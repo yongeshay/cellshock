@@ -358,7 +358,7 @@
   "render": {
    "agent": "producer",
    "started": "2026-12-11T22:30:30+00:00",
-   "status": "failed",
+   "status": "done",
    "output": {
     "versions": [
      {
@@ -405,10 +405,585 @@
       },
       "what": "",
       "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [],
+      "retrieval": {
+       "beats": 6,
+       "above": 0,
+       "weak": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "reused": 0,
+       "share": 0.0
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 3.567
+       },
+       {
+        "scene": 1,
+        "start": 3.567,
+        "end": 6.7
+       },
+       {
+        "scene": 2,
+        "start": 6.7,
+        "end": 11.667
+       },
+       {
+        "scene": 3,
+        "start": 11.667,
+        "end": 14.8
+       },
+       {
+        "scene": 4,
+        "start": 14.8,
+        "end": 19.167
+       },
+       {
+        "scene": 5,
+        "start": 19.167,
+        "end": 25.5
+       }
+      ],
+      "sheet": "run-026-v2-sheet.jpg",
+      "poster": "run-026-v2.jpg",
+      "file": "run-026-v2.mp4",
+      "duration": 25.5,
+      "lufs": -15.2,
+      "words": [
+       [
+        {
+         "word": "Woke",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "up",
+         "start": 0.2,
+         "end": 0.32
+        },
+        {
+         "word": "to",
+         "start": 0.32,
+         "end": 0.44
+        },
+        {
+         "word": "a",
+         "start": 0.44,
+         "end": 0.56
+        },
+        {
+         "word": "wet",
+         "start": 0.56,
+         "end": 0.84
+        },
+        {
+         "word": "bed",
+         "start": 0.84,
+         "end": 1.12
+        },
+        {
+         "word": "again?",
+         "start": 1.12,
+         "end": 1.48
+        },
+        {
+         "word": "Read",
+         "start": 1.48,
+         "end": 1.84
+        },
+        {
+         "word": "this",
+         "start": 1.84,
+         "end": 2.12
+        },
+        {
+         "word": "before",
+         "start": 2.12,
+         "end": 2.36
+        },
+        {
+         "word": "you",
+         "start": 2.36,
+         "end": 2.56
+        },
+        {
+         "word": "feel",
+         "start": 2.56,
+         "end": 2.84
+        },
+        {
+         "word": "bad.",
+         "start": 2.84,
+         "end": 3.221
+        }
+       ],
+       [
+        {
+         "word": "Before",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "you",
+         "start": 0.2,
+         "end": 0.4
+        },
+        {
+         "word": "sigh,",
+         "start": 0.4,
+         "end": 0.68
+        },
+        {
+         "word": "remember",
+         "start": 0.68,
+         "end": 1.24
+        },
+        {
+         "word": "your",
+         "start": 1.24,
+         "end": 1.52
+        },
+        {
+         "word": "child",
+         "start": 1.52,
+         "end": 1.8
+        },
+        {
+         "word": "didn't",
+         "start": 1.8,
+         "end": 2.12
+        },
+        {
+         "word": "choose",
+         "start": 2.12,
+         "end": 2.48
+        },
+        {
+         "word": "this.",
+         "start": 2.48,
+         "end": 2.773
+        }
+       ],
+       [
+        {
+         "word": "Night",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "dryness",
+         "start": 0.2,
+         "end": 0.72
+        },
+        {
+         "word": "depends",
+         "start": 0.72,
+         "end": 1.12
+        },
+        {
+         "word": "on",
+         "start": 1.12,
+         "end": 1.48
+        },
+        {
+         "word": "hormones",
+         "start": 1.48,
+         "end": 1.84
+        },
+        {
+         "word": "and",
+         "start": 1.84,
+         "end": 1.96
+        },
+        {
+         "word": "the",
+         "start": 1.96,
+         "end": 2.12
+        },
+        {
+         "word": "bladder",
+         "start": 2.12,
+         "end": 2.52
+        },
+        {
+         "word": "maturing,",
+         "start": 2.52,
+         "end": 3.24
+        },
+        {
+         "word": "not",
+         "start": 3.24,
+         "end": 3.52
+        },
+        {
+         "word": "on",
+         "start": 3.52,
+         "end": 3.72
+        },
+        {
+         "word": "trying",
+         "start": 3.72,
+         "end": 4.16
+        },
+        {
+         "word": "harder.",
+         "start": 4.16,
+         "end": 4.629
+        }
+       ],
+       [
+        {
+         "word": "Stay",
+         "start": 0.0,
+         "end": 0.24
+        },
+        {
+         "word": "calm,",
+         "start": 0.24,
+         "end": 0.6
+        },
+        {
+         "word": "swap",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "the",
+         "start": 0.96,
+         "end": 1.08
+        },
+        {
+         "word": "sheets,",
+         "start": 1.08,
+         "end": 1.48
+        },
+        {
+         "word": "and",
+         "start": 1.48,
+         "end": 1.64
+        },
+        {
+         "word": "keep",
+         "start": 1.64,
+         "end": 1.84
+        },
+        {
+         "word": "the",
+         "start": 1.84,
+         "end": 2.0
+        },
+        {
+         "word": "lights",
+         "start": 2.0,
+         "end": 2.4
+        },
+        {
+         "word": "low.",
+         "start": 2.4,
+         "end": 2.773
+        }
+       ],
+       [
+        {
+         "word": "Tomorrow,",
+         "start": 0.26,
+         "end": 0.56
+        },
+        {
+         "word": "try",
+         "start": 0.56,
+         "end": 0.84
+        },
+        {
+         "word": "fewer",
+         "start": 0.84,
+         "end": 1.16
+        },
+        {
+         "word": "drinks",
+         "start": 1.16,
+         "end": 1.52
+        },
+        {
+         "word": "near",
+         "start": 1.52,
+         "end": 1.72
+        },
+        {
+         "word": "bedtime",
+         "start": 1.72,
+         "end": 2.32
+        },
+        {
+         "word": "and",
+         "start": 2.32,
+         "end": 2.52
+        },
+        {
+         "word": "one",
+         "start": 2.52,
+         "end": 2.8
+        },
+        {
+         "word": "last",
+         "start": 2.8,
+         "end": 3.12
+        },
+        {
+         "word": "bathroom",
+         "start": 3.12,
+         "end": 3.64
+        },
+        {
+         "word": "trip.",
+         "start": 3.64,
+         "end": 4.011
+        }
+       ],
+       [
+        {
+         "word": "Every",
+         "start": 0.0,
+         "end": 0.24
+        },
+        {
+         "word": "child",
+         "start": 0.24,
+         "end": 0.6
+        },
+        {
+         "word": "learns",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "at",
+         "start": 0.96,
+         "end": 1.08
+        },
+        {
+         "word": "their",
+         "start": 1.08,
+         "end": 1.24
+        },
+        {
+         "word": "own",
+         "start": 1.24,
+         "end": 1.48
+        },
+        {
+         "word": "pace,",
+         "start": 1.48,
+         "end": 1.84
+        },
+        {
+         "word": "and",
+         "start": 1.84,
+         "end": 2.04
+        },
+        {
+         "word": "this",
+         "start": 2.04,
+         "end": 2.24
+        },
+        {
+         "word": "phase",
+         "start": 2.24,
+         "end": 2.76
+        },
+        {
+         "word": "passes.",
+         "start": 2.76,
+         "end": 3.48
+        },
+        {
+         "word": "Follow",
+         "start": 3.48,
+         "end": 3.98
+        },
+        {
+         "word": "Bedwetting",
+         "start": 3.98,
+         "end": 4.48
+        },
+        {
+         "word": "and",
+         "start": 4.48,
+         "end": 4.64
+        },
+        {
+         "word": "potty",
+         "start": 4.64,
+         "end": 5.04
+        },
+        {
+         "word": "training",
+         "start": 5.04,
+         "end": 5.4
+        },
+        {
+         "word": "for",
+         "start": 5.4,
+         "end": 5.64
+        },
+        {
+         "word": "more.",
+         "start": 5.64,
+         "end": 5.995
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "credits": [],
+    "poster": "run-026-v2.jpg",
+    "file": "run-026-v2.mp4",
+    "version": "v2",
+    "duration": "25.5 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.2 LUFS"
    },
-   "finished": "2026-12-11T22:30:32+00:00"
+   "finished": "2026-12-11T22:47:32+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T22:47:32+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Facts match the sources, Footage match",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "The script adds an unsupported specific, 'hormones and the bladder maturing', where the source only says 'body development'; it also gives two habits (fewer drinks plus a last bathroom trip) where the source calls for one, and it never names the 3 a.m. moment.",
+      "pass": false
+     },
+     {
+      "name": "Length",
+      "detail": "25.5 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.2 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "detail": "0 of 6 clips match their shot. Weak: beat 1 \"parent walking into a dim bedroom toward a sleeping child\" has no footage (no clip at threshold: best scored 0.2509, needs 0.2777); beat 2 \"small child in pajamas sitting on a bed looking down\" has no footage (no clip at threshold: best scored 0.2196, needs 0.2777); beat 3 \"animated bladder kidneys inside a child's body outline\" has no footage (no clip at the threshold passed the vision check); beat 4 \"hands pulling a fresh sheet onto a mattress in low light\" has no footage (no clip at threshold: best scored 0.2165, needs 0.2777); beat 5 \"child in a bathroom at bedtime near a toilet sink\" has no footage (no clip at threshold: best scored 0.1768, needs 0.2777); beat 6 \"parent hugging a smiling child on a bed in morning light\" has no footage (no clip at threshold: best scored 0.2666, needs 0.2777)"
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-11T22:47:36+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T22:47:36+00:00",
+   "status": "done",
+   "output": {
+    "title": "Wet Bed Again? Why It's Not Your Child's Fault",
+    "description": "Woke up at 3 a.m. to a wet bed? Night dryness depends on hormones and bladder maturity, not effort or willpower. Here's how to stay calm during the cleanup and one simple habit to try tomorrow evening. Follow Bedwetting and potty training for more gentle, reassuring tips.\n\nSources:\nReframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.: https://www.tiktok.com/@bienesal/video/7703309584546532630",
+    "tags": [
+     "bedwetting",
+     "pottytraining",
+     "nighttimewetting",
+     "parentingtips",
+     "toddlerparenting",
+     "gentleparenting"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-11T22:47:37+00:00"
   }
  },
  "events": [
@@ -459,10 +1034,198 @@
    "agent": "producer",
    "msg": "Stopped: Voice neutral not found in available voices",
    "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:46:02+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 6 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0039",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 1 \"parent walking into a dim bedroom toward a sleeping child\": best score 0.2509 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 1: parent walking into a dim bedroom toward a sleeping child",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0053",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 2 \"small child in pajamas sitting on a bed looking down\": best score 0.2196 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 2: small child in pajamas sitting on a bed looking down",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0037",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Shot 3: rejected \"brain, medical, anatomy, mind, human, medicine, biology, 3d \" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A close-up, smooth-shaded 3D render of skin-toned folded forms centered in a squ; A cluttered close-up of intertwined skin-toned 3D shapes inside a square inset o; A pink 3D-rendered human brain on a plain gray backdrop inside a square inset ov), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Shot 3 \"animated bladder kidneys inside a child's body outline\": no clip at the threshold passed the check; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 3: animated bladder kidneys inside a child's body outline",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "6 unreadable (Pixabay 6); e.g. t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/02/04/106674-673786323_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0026",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 4 \"hands pulling a fresh sheet onto a mattress in low light\": best score 0.2165 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 4: hands pulling a fresh sheet onto a mattress in low light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0063",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 5 \"child in a bathroom at bedtime near a toilet sink\": best score 0.1768 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 5: child in a bathroom at bedtime near a toilet sink",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0123",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 6 \"parent hugging a smiling child on a bed in morning light\": best score 0.2666 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 6: parent hugging a smiling child on a bed in morning light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Footage from 6 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "0 of 6 clips match their shot; weak: shots 1, 2, 3, 4, 5, 6",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 0 clips from ",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (13/13, 9/9, 12/13, 10/10, 10/11, 17/18 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:35+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:32+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 25.5 s, -15.2 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:32+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:36+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources, Footage match",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:47:37+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
   }
  ],
  "ratings": {},
- "media": {},
+ "media": {
+  "v2": "run-026-v2.mp4"
+ },
  "brief": {
   "angle": "Reframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.",
   "hook": "Woke up to a wet bed again? Read this before you feel bad.",
@@ -573,7 +1336,7 @@
   "banned": [],
   "voice": "af_heart"
  },
- "updated": "2026-12-11T22:30:32+00:00",
+ "updated": "2026-12-11T22:47:37+00:00",
  "autoloop": {
   "hash": "631109f9b5d3813d2619a9fe237076437229feb9",
   "score": 0.55944,
@@ -581,18 +1344,25 @@
   "niche": "bedwetting-and-potty-training"
  },
  "cost": {
-  "calls": 2,
-  "input_tokens": 2474,
-  "output_tokens": 799,
+  "calls": 6,
+  "input_tokens": 6511,
+  "output_tokens": 2609,
   "web_searches": 0,
-  "est_usd": 0.012938,
+  "est_usd": 0.022802,
   "by_model": {
    "claude-sonnet-5-5": {
-    "calls": 2,
-    "input_tokens": 2474,
-    "output_tokens": 799,
+    "calls": 4,
+    "input_tokens": 3557,
+    "output_tokens": 1483,
     "web_searches": 0,
-    "est_usd": 0.012938
+    "est_usd": 0.021944
+   },
+   "claude-haiku-5-5": {
+    "calls": 2,
+    "input_tokens": 2954,
+    "output_tokens": 1126,
+    "web_searches": 0,
+    "est_usd": 0.000858
    }
   },
   "by_stage": {
@@ -609,10 +1379,1904 @@
     "output_tokens": 707,
     "web_searches": 0,
     "est_usd": 0.010878
+   },
+   "footage": {
+    "calls": 2,
+    "input_tokens": 2954,
+    "output_tokens": 1126,
+    "web_searches": 0,
+    "est_usd": 0.000858
+   },
+   "qa": {
+    "calls": 1,
+    "input_tokens": 542,
+    "output_tokens": 499,
+    "web_searches": 0,
+    "est_usd": 0.006074
+   },
+   "package": {
+    "calls": 1,
+    "input_tokens": 541,
+    "output_tokens": 185,
+    "web_searches": 0,
+    "est_usd": 0.002932
    }
   },
   "providers": [
    "claude"
   ]
+ },
+ "retrieval": {
+  "0": {
+   "target": "parent walking into a dim bedroom toward a sleeping child",
+   "query": "parent entering child bedroom night",
+   "retry_query": "parent walking dim",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2509,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:237643",
+     "source": "Pixabay",
+     "title": "trees, father, parent, girl, child, care, love, autumn, fall, baby, park, leaves",
+     "url": "https://pixabay.com/videos/id-237643/",
+     "duration": 8.0,
+     "motion": 0.02909,
+     "score": 0.1446,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.1446,
+      0.1215,
+      0.1341,
+      0.132
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:253998",
+     "source": "Pixabay",
+     "title": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man,",
+     "url": "https://pixabay.com/videos/id-253998/",
+     "duration": 9.0,
+     "motion": 0.01226,
+     "score": 0.1742,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.156,
+      0.1615,
+      0.1742,
+      0.1684
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:253997",
+     "source": "Pixabay",
+     "title": "kiss, love, together, father, family, baby, parent, child, dad, man, people, hap",
+     "url": "https://pixabay.com/videos/id-253997/",
+     "duration": 8.0,
+     "motion": 0.04572,
+     "score": 0.1879,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.1697,
+      0.1879,
+      0.1567,
+      0.1654
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:233390",
+     "source": "Pixabay",
+     "title": "woman, smartphone, bed, bedroom, candle, phone-use, texting, scrolling, night, r",
+     "url": "https://pixabay.com/videos/id-233390/",
+     "duration": 13.0,
+     "motion": 0.0037,
+     "score": null,
+     "rejected": "static",
+     "query": "parent entering child bedroom night"
+    },
+    {
+     "id": "pb:215407",
+     "source": "Pixabay",
+     "title": "anime, student, study, desk, desk lamp, laptop, rain, window, night, bedroom, bo",
+     "url": "https://pixabay.com/videos/id-215407/",
+     "duration": 60.0,
+     "motion": 0.00358,
+     "score": null,
+     "rejected": "static",
+     "query": "parent entering child bedroom night"
+    },
+    {
+     "id": "pb:11283",
+     "source": "Pixabay",
+     "title": "family, drawing, child-art, umbrella, rain, rain-boot, rubber-boot, yellow, hand",
+     "url": "https://pixabay.com/videos/id-11283/",
+     "duration": 12.0,
+     "motion": 0.00386,
+     "score": null,
+     "rejected": "static",
+     "query": "parent entering child bedroom night"
+    },
+    {
+     "id": "pb:168353",
+     "source": "Pixabay",
+     "title": "family, beach, ocean, sea, shoreline, wave, sand, swimsuit, vacation, summer, tr",
+     "url": "https://pixabay.com/videos/id-168353/",
+     "duration": 9.0,
+     "motion": 0.0261,
+     "score": 0.1247,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.1052,
+      0.1188,
+      0.1247,
+      0.1203
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:212511",
+     "source": "Pixabay",
+     "title": "family, father, mother, daughter, child, parent, high-five, play, smile, affecti",
+     "url": "https://pixabay.com/videos/id-212511/",
+     "duration": 6.0,
+     "motion": 0.04395,
+     "score": 0.2421,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.1539,
+      0.1661,
+      0.1931,
+      0.2421
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:172667",
+     "source": "Pixabay",
+     "title": "family, grandparent, parent, child, multigenerational, meal, outdoor dining, gar",
+     "url": "https://pixabay.com/videos/id-172667/",
+     "duration": 23.0,
+     "motion": 0.01322,
+     "score": 0.0811,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.0647,
+      0.0811,
+      0.0683,
+      0.0685
+     ],
+     "best_t": 9.2
+    },
+    {
+     "id": "pb:91853",
+     "source": "Pixabay",
+     "title": "bicycle, cycling, parent and child, family, autumn, autumn foliage, tree-lined p",
+     "url": "https://pixabay.com/videos/id-91853/",
+     "duration": 59.0,
+     "motion": 0.00413,
+     "score": 0.1571,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.1507,
+      0.1571,
+      0.155,
+      0.1115
+     ],
+     "best_t": 23.6
+    },
+    {
+     "id": "pb:76889",
+     "source": "Pixabay",
+     "title": "family, parent, mother, father, child, son, smile, laughter, affection, bonding,",
+     "url": "https://pixabay.com/videos/id-76889/",
+     "duration": 28.0,
+     "motion": 0.01996,
+     "score": 0.1159,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.1159,
+      0.0967,
+      0.1118,
+      0.1032
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:85336",
+     "source": "Pixabay",
+     "title": "baby, toddler, child, stroller, pushchair, caregiver, parent, park, fountain, wa",
+     "url": "https://pixabay.com/videos/id-85336/",
+     "duration": 7.0,
+     "motion": 0.01257,
+     "score": 0.2509,
+     "rejected": null,
+     "query": "parent entering child bedroom night",
+     "scores": [
+      0.2403,
+      0.2375,
+      0.2509,
+      0.245
+     ],
+     "best_t": 4.2
+    },
+    {
+     "id": "pb:85434",
+     "source": "Pixabay",
+     "title": "man, walking, underground garage, parking garage, concrete pillar, yellow stripe",
+     "url": "https://pixabay.com/videos/id-85434/",
+     "duration": 9.0,
+     "motion": 0.00611,
+     "score": 0.2153,
+     "rejected": null,
+     "query": "parent walking dim",
+     "scores": [
+      0.1915,
+      0.2152,
+      0.2153,
+      0.2063
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:329674",
+     "source": "Pixabay",
+     "title": "snow, winter, nature, river, wharf, dock, girl, walking, snowy, cold, landscape",
+     "url": "https://pixabay.com/videos/id-329674/",
+     "duration": 10.0,
+     "motion": 0.03032,
+     "score": 0.1654,
+     "rejected": null,
+     "query": "parent walking dim",
+     "scores": [
+      0.1522,
+      0.1562,
+      0.1511,
+      0.1654
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:123165",
+     "source": "Pixabay",
+     "title": "Egyptian goose, goose, gosling, chick, bird, waterbird, family, parent, wildlife",
+     "url": "https://pixabay.com/videos/id-123165/",
+     "duration": 18.0,
+     "motion": 0.00844,
+     "score": 0.0762,
+     "rejected": null,
+     "query": "parent walking dim",
+     "scores": [
+      0.0702,
+      0.0493,
+      0.0697,
+      0.0762
+     ],
+     "best_t": 14.4
+    },
+    {
+     "id": "pb:200882",
+     "source": "Pixabay",
+     "title": "woman, sleep, sleeping, rain, heavy-rain, forest, night, camper-van, interior, w",
+     "url": "https://pixabay.com/videos/id-200882/",
+     "duration": 16.0,
+     "motion": 0.00161,
+     "score": null,
+     "rejected": "static",
+     "query": "parent walking dim"
+    },
+    {
+     "id": "pb:28480",
+     "source": "Pixabay",
+     "title": "red fox, fox, fox cub, adult fox, wildlife, forest, woodland clearing, meadow, m",
+     "url": "https://pixabay.com/videos/id-28480/",
+     "duration": 43.0,
+     "motion": 0.01126,
+     "score": 0.1038,
+     "rejected": null,
+     "query": "parent walking dim",
+     "scores": [
+      0.1038,
+      0.0982,
+      0.1009,
+      0.0992
+     ],
+     "best_t": 8.6
+    },
+    {
+     "id": "pb:170258",
+     "source": "Pixabay",
+     "title": "woman, silhouette, beach, sunset, ocean, shoreline, walking, dancing, twilight, ",
+     "url": "https://pixabay.com/videos/id-170258/",
+     "duration": 37.0,
+     "motion": 0.00579,
+     "score": 0.2005,
+     "rejected": null,
+     "query": "parent walking dim",
+     "scores": [
+      0.1662,
+      0.2005,
+      0.1273,
+      0.151
+     ],
+     "best_t": 14.8
+    },
+    {
+     "id": "pb:61706",
+     "source": "Pixabay",
+     "title": "woman, portrait, close-up, indoors, home, resting, crossed-arms, thoughtful, pen",
+     "url": "https://pixabay.com/videos/id-61706/",
+     "duration": 27.0,
+     "motion": 0.00177,
+     "score": null,
+     "rejected": "static",
+     "query": "parent walking dim"
+    },
+    {
+     "id": "pb:188710",
+     "source": "Pixabay",
+     "title": "open book, book, candle, candlelight, reading, literature, education, study, lib",
+     "url": "https://pixabay.com/videos/id-188710/",
+     "duration": 8.0,
+     "motion": 0.00368,
+     "score": null,
+     "rejected": "static",
+     "query": "parent walking dim"
+    },
+    {
+     "id": "pb:282995",
+     "source": "Pixabay",
+     "title": "hiking, walking, trail, man, alone, single, middle-aged, adult, human, forest, l",
+     "url": "https://pixabay.com/videos/id-282995/",
+     "duration": 14.0,
+     "motion": 0.0028,
+     "score": null,
+     "rejected": "static",
+     "query": "parent walking dim"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "1": {
+   "target": "small child in pajamas sitting on a bed looking down",
+   "query": "sad child sitting on bed",
+   "retry_query": "small child pajamas",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2196,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:86867",
+     "source": "Pixabay",
+     "title": "woman, bedroom, sitting, drinking, mug, hot drink, relaxation, home, comfort, lo",
+     "url": "https://pixabay.com/videos/id-86867/",
+     "duration": 12.0,
+     "motion": 0.00514,
+     "score": null,
+     "rejected": "static",
+     "query": "sad child sitting on bed"
+    },
+    {
+     "id": "pb:283431",
+     "source": "Pixabay",
+     "title": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky",
+     "url": "https://pixabay.com/videos/id-283431/",
+     "duration": 8.0,
+     "motion": 0.00453,
+     "score": null,
+     "rejected": "static",
+     "query": "sad child sitting on bed"
+    },
+    {
+     "id": "pb:233399",
+     "source": "Pixabay",
+     "title": "couple, love, romance, relationship, bedroom, bed, breakfast, breakfast-in-bed, ",
+     "url": "https://pixabay.com/videos/id-233399/",
+     "duration": 22.0,
+     "motion": 0.01153,
+     "score": 0.2001,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.2001,
+      0.192,
+      0.1679,
+      0.1614
+     ],
+     "best_t": 4.4
+    },
+    {
+     "id": "pb:272633",
+     "source": "Pixabay",
+     "title": "sad, depression, sadness, loneliness, stress",
+     "url": "https://pixabay.com/videos/id-272633/",
+     "duration": 10.0,
+     "motion": 0.00896,
+     "score": 0.1587,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.1386,
+      0.1587,
+      0.1563,
+      0.1409
+     ],
+     "best_t": 4.0
+    },
+    {
+     "id": "pb:272632",
+     "source": "Pixabay",
+     "title": "sad, depression, sadness, loneliness, stress",
+     "url": "https://pixabay.com/videos/id-272632/",
+     "duration": 11.0,
+     "motion": 0.00917,
+     "score": 0.2196,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.1954,
+      0.1945,
+      0.2196,
+      0.213
+     ],
+     "best_t": 6.6
+    },
+    {
+     "id": "pb:237643",
+     "source": "Pixabay",
+     "title": "trees, father, parent, girl, child, care, love, autumn, fall, baby, park, leaves",
+     "url": "https://pixabay.com/videos/id-237643/",
+     "duration": 8.0,
+     "motion": 0.02909,
+     "score": 0.0974,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.0974,
+      0.0253,
+      0.0346,
+      0.0628
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:253998",
+     "source": "Pixabay",
+     "title": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man,",
+     "url": "https://pixabay.com/videos/id-253998/",
+     "duration": 9.0,
+     "motion": 0.01226,
+     "score": 0.1218,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.1077,
+      0.1134,
+      0.1218,
+      0.1144
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:233390",
+     "source": "Pixabay",
+     "title": "woman, smartphone, bed, bedroom, candle, phone-use, texting, scrolling, night, r",
+     "url": "https://pixabay.com/videos/id-233390/",
+     "duration": 13.0,
+     "motion": 0.0037,
+     "score": null,
+     "rejected": "static",
+     "query": "sad child sitting on bed"
+    },
+    {
+     "id": "pb:253997",
+     "source": "Pixabay",
+     "title": "kiss, love, together, father, family, baby, parent, child, dad, man, people, hap",
+     "url": "https://pixabay.com/videos/id-253997/",
+     "duration": 8.0,
+     "motion": 0.04572,
+     "score": 0.0961,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.0809,
+      0.0961,
+      0.0478,
+      0.0518
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:216696",
+     "source": "Pixabay",
+     "title": "gelada, baboon, primate, monkey, mammal, wildlife, family, infant, adult, huddle",
+     "url": "https://pixabay.com/videos/id-216696/",
+     "duration": 16.0,
+     "motion": 0.00617,
+     "score": 0.094,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.0691,
+      0.0928,
+      0.0885,
+      0.094
+     ],
+     "best_t": 12.8
+    },
+    {
+     "id": "pb:42695",
+     "source": "Pixabay",
+     "title": "toddler, child, woman, caregiver, adult, park, city park, grass, tree, outdoors,",
+     "url": "https://pixabay.com/videos/id-42695/",
+     "duration": 44.0,
+     "motion": 0.03229,
+     "score": 0.1576,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.1576,
+      0.1474,
+      0.1123,
+      0.1185
+     ],
+     "best_t": 8.8
+    },
+    {
+     "id": "pb:3681",
+     "source": "Pixabay",
+     "title": "woman, bedroom, bed, window, tropical, island, sunset, palm tree, ocean view, ba",
+     "url": "https://pixabay.com/videos/id-3681/",
+     "duration": 6.0,
+     "motion": 0.06217,
+     "score": 0.2156,
+     "rejected": null,
+     "query": "sad child sitting on bed",
+     "scores": [
+      0.2125,
+      0.2076,
+      0.2156,
+      0.2023
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:379062",
+     "source": "Pixabay",
+     "title": "landscape, yamada's rice fields, flowers, cluster amaryllis, rice, small diamete",
+     "url": "https://pixabay.com/videos/id-379062/",
+     "duration": 47.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/09/27/379062_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:311089",
+     "source": "Pixabay",
+     "title": "baby, child, cute, boy, girl, autum, nature, forest, trees, fall",
+     "url": "https://pixabay.com/videos/id-311089/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/10/20/311089_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:311099",
+     "source": "Pixabay",
+     "title": "baby, child, cute, boy, girl, autum, nature, forest, trees, fall",
+     "url": "https://pixabay.com/videos/id-311099/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/10/20/311099_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:44224",
+     "source": "Pixabay",
+     "title": "boy, child, tablet, touchscreen, technology, digital device, screen, tablet use,",
+     "url": "https://pixabay.com/videos/id-44224/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/08/44224-438212573_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:3742",
+     "source": "Pixabay",
+     "title": "fire, flame, twig, kindling, wood, burning, combustion, ember, ignition, heat, f",
+     "url": "https://pixabay.com/videos/id-3742/",
+     "duration": 58.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/07/08/3742-174173818_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:46782",
+     "source": "Pixabay",
+     "title": "ants, insects, small, work, jungle",
+     "url": "https://pixabay.com/videos/id-46782/",
+     "duration": 34.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/08/10/46782-449244490_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:187970",
+     "source": "Pixabay",
+     "title": "blue tit, bird, bird feeder, feeding, birdseed, songbird, wildlife, nature, gard",
+     "url": "https://pixabay.com/videos/id-187970/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/11/05/187970-881517500_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:303275",
+     "source": "Pixabay",
+     "title": "insect, mantis, child, natural",
+     "url": "https://pixabay.com/videos/id-303275/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "small child pajamas",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/09/11/303275_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "2": {
+   "target": "animated bladder kidneys inside a child's body outline",
+   "query": "child bladder anatomy animation",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2977,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:21617",
+     "source": "Pixabay",
+     "title": "red blood cell, bloodstream, artery, blood vessel, circulation, flow, human body",
+     "url": "https://pixabay.com/videos/id-21617/",
+     "duration": 42.0,
+     "motion": 0.01274,
+     "score": 0.2692,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.2591,
+      0.2692,
+      0.2571,
+      0.2609
+     ],
+     "best_t": 16.8
+    },
+    {
+     "id": "pb:37422",
+     "source": "Pixabay",
+     "title": "brain, medical, anatomy, mind, human, medicine, biology, 3d animation",
+     "url": "https://pixabay.com/videos/id-37422/",
+     "duration": 10.0,
+     "motion": 0.02238,
+     "score": 0.2977,
+     "rejected": "not confirmed after cut",
+     "query": "child bladder anatomy animation",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       422,
+       0,
+       1145,
+       1080
+      ],
+      "subject": [
+       483,
+       3,
+       1505,
+       999
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "24000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 6.5,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         422,
+         0,
+         1145,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 14,
+        "frames_with_subject": 1,
+        "weak_detection": true,
+        "subject": [
+         483,
+         3,
+         1505,
+         999
+        ],
+        "subject_visible": true,
+        "keep": [
+         483,
+         3,
+         1505,
+         999
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2977,
+      0.2356,
+      0.2349,
+      0.2268
+     ],
+     "best_t": 2.0,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A close-up, smooth-shaded 3D render of skin-toned folded forms centered in a squ",
+        "things": [
+         "close-up 3D render of skin-toned folded forms",
+         "central vertical cleft",
+         "blurred reddish background"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A cluttered close-up of intertwined skin-toned 3D shapes inside a square inset o",
+        "things": [
+         "tangle of skin-toned lumpy 3D forms",
+         "reddish shading at right edge",
+         "blurred reddish background"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.05,
+        "raw_score": 0.05,
+        "subject_visible": "no",
+        "seen": "A pink 3D-rendered human brain on a plain gray backdrop inside a square inset ov",
+        "things": [
+         "3D rendered human brain",
+         "cerebellum and brainstem below",
+         "plain gray backdrop",
+         "blurred reddish background"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.1,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       5.35
+      ]
+     }
+    },
+    {
+     "id": "pb:84705",
+     "source": "Pixabay",
+     "title": "skeleton, dance, dancing, bone, anatomy, human-skeleton, 3D-animation, CGI, digi",
+     "url": "https://pixabay.com/videos/id-84705/",
+     "duration": 16.0,
+     "motion": 0.00359,
+     "score": null,
+     "rejected": "static",
+     "query": "child bladder anatomy animation"
+    },
+    {
+     "id": "pb:84708",
+     "source": "Pixabay",
+     "title": "skeleton, bone, human-anatomy, walking, gait, side-view, full-body, 3d-animation",
+     "url": "https://pixabay.com/videos/id-84708/",
+     "duration": 5.0,
+     "motion": 0.00401,
+     "score": 0.2575,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.2198,
+      0.2575,
+      0.1947,
+      0.1942
+     ],
+     "best_t": 2.0
+    },
+    {
+     "id": "pb:363572",
+     "source": "Pixabay",
+     "title": "fly, fly art, insect, nature, broad-fronted bladder-headed fly, bubble-headed fl",
+     "url": "https://pixabay.com/videos/id-363572/",
+     "duration": 29.0,
+     "motion": 0.005,
+     "score": 0.0763,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.0687,
+      0.0724,
+      0.0763,
+      0.0757
+     ],
+     "best_t": 17.4
+    },
+    {
+     "id": "pb:115995",
+     "source": "Pixabay",
+     "title": "brain, cerebrum, question mark, curiosity, thinking, psychology, mind, cartoon, ",
+     "url": "https://pixabay.com/videos/id-115995/",
+     "duration": 12.0,
+     "motion": 0.24251,
+     "score": 0.2742,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.226,
+      0.2247,
+      0.2618,
+      0.2742
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:42670",
+     "source": "Pixabay",
+     "title": "wireframe, human, bust, head, face, torso, rotation, rotating, 3D model, mesh, d",
+     "url": "https://pixabay.com/videos/id-42670/",
+     "duration": 40.0,
+     "motion": 0.00367,
+     "score": null,
+     "rejected": "static",
+     "query": "child bladder anatomy animation"
+    },
+    {
+     "id": "pb:208372",
+     "source": "Pixabay",
+     "title": "baby, infant, child, toddler, dance, dancing, animation, 3D, cartoon, happy, cut",
+     "url": "https://pixabay.com/videos/id-208372/",
+     "duration": 9.0,
+     "motion": 0.00764,
+     "score": 0.2676,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.2585,
+      0.2676,
+      0.2276,
+      0.2278
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:206173",
+     "source": "Pixabay",
+     "title": "brain, mind, knowledge, think, thinking, creativity, anatomy, memory, head, ment",
+     "url": "https://pixabay.com/videos/id-206173/",
+     "duration": 25.0,
+     "motion": 0.03745,
+     "score": 0.2047,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.2047,
+      0.1753,
+      0.1823,
+      0.1916
+     ],
+     "best_t": 5.0
+    },
+    {
+     "id": "pb:4058",
+     "source": "Pixabay",
+     "title": "cartoon, boy, human body, anatomy, organ, heart, kidney, liver, stomach, lung, b",
+     "url": "https://pixabay.com/videos/id-4058/",
+     "duration": 79.0,
+     "motion": 0.00156,
+     "score": null,
+     "rejected": "static",
+     "query": "child bladder anatomy animation"
+    },
+    {
+     "id": "pb:49808",
+     "source": "Pixabay",
+     "title": "female-doctor, pediatrician, child, boy, patient, stethoscope, medical-exam, con",
+     "url": "https://pixabay.com/videos/id-49808/",
+     "duration": 14.0,
+     "motion": 0.02454,
+     "score": 0.2005,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.2005,
+      0.1908,
+      0.1651,
+      0.1833
+     ],
+     "best_t": 2.8
+    },
+    {
+     "id": "pb:7374",
+     "source": "Pixabay",
+     "title": "abstract, 3D animation, motion graphics, rotation, metallic object, blue light, ",
+     "url": "https://pixabay.com/videos/id-7374/",
+     "duration": 10.0,
+     "motion": 0.03087,
+     "score": 0.2151,
+     "rejected": null,
+     "query": "child bladder anatomy animation",
+     "scores": [
+      0.2151,
+      0.1835,
+      0.073,
+      0.1363
+     ],
+     "best_t": 2.0
+    }
+   ],
+   "weak_reason": "no clip passed the check"
+  },
+  "3": {
+   "target": "hands pulling a fresh sheet onto a mattress in low light",
+   "query": "changing bed sheets night",
+   "retry_query": "hands pulling fresh",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2165,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:233390",
+     "source": "Pixabay",
+     "title": "woman, smartphone, bed, bedroom, candle, phone-use, texting, scrolling, night, r",
+     "url": "https://pixabay.com/videos/id-233390/",
+     "duration": 13.0,
+     "motion": 0.0037,
+     "score": 0.2165,
+     "rejected": null,
+     "query": "changing bed sheets night",
+     "scores": [
+      0.204,
+      0.2165,
+      0.202
+     ],
+     "best_t": 5.2
+    },
+    {
+     "id": "pb:233399",
+     "source": "Pixabay",
+     "title": "couple, love, romance, relationship, bedroom, bed, breakfast, breakfast-in-bed, ",
+     "url": "https://pixabay.com/videos/id-233399/",
+     "duration": 22.0,
+     "motion": 0.01153,
+     "score": 0.1841,
+     "rejected": null,
+     "query": "changing bed sheets night",
+     "scores": [
+      0.1661,
+      0.1841
+     ],
+     "best_t": 8.8
+    },
+    {
+     "id": "pb:250395",
+     "source": "Pixabay",
+     "title": "building, castle, japanese castle, osaka castle, crescent moon, night view",
+     "url": "https://pixabay.com/videos/id-250395/",
+     "duration": 24.0,
+     "motion": 0.00183,
+     "score": null,
+     "rejected": "static",
+     "query": "changing bed sheets night"
+    },
+    {
+     "id": "pb:283737",
+     "source": "Pixabay",
+     "title": "weather, flashes, sheet lightning, heaven, night sky, clouds, storm",
+     "url": "https://pixabay.com/videos/id-283737/",
+     "duration": 53.0,
+     "motion": 0.00281,
+     "score": 0.179,
+     "rejected": null,
+     "query": "changing bed sheets night",
+     "scores": [
+      0.179,
+      0.1715
+     ],
+     "best_t": 10.6
+    },
+    {
+     "id": "pb:201290",
+     "source": "Pixabay",
+     "title": "winter, cabin, bedroom, fireplace, snow, mountain, forest, pine-tree, cozy, inte",
+     "url": "https://pixabay.com/videos/id-201290/",
+     "duration": 13.0,
+     "motion": 0.00262,
+     "score": 0.169,
+     "rejected": null,
+     "query": "changing bed sheets night",
+     "scores": [
+      0.1678,
+      0.1633,
+      0.1649,
+      0.169
+     ],
+     "best_t": 10.4
+    },
+    {
+     "id": "pb:9153",
+     "source": "Pixabay",
+     "title": "cloud, sky, blue sky, gray cloud, cumulus cloud, sunlight, sunbeam, ray, weather",
+     "url": "https://pixabay.com/videos/id-9153/",
+     "duration": 45.0,
+     "motion": 0.02421,
+     "score": 0.0964,
+     "rejected": null,
+     "query": "changing bed sheets night",
+     "scores": [
+      0.0962,
+      0.0944,
+      0.0964
+     ],
+     "best_t": 27.0
+    },
+    {
+     "id": "pb:106674",
+     "source": "Pixabay",
+     "title": "cabin, bedroom, bed, fireplace, fire, snow, winter, forest, window, wooden-inter",
+     "url": "https://pixabay.com/videos/id-106674/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "changing bed sheets night",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/02/04/106674-673786323_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:172144",
+     "source": "Pixabay",
+     "title": "bedroom, bed, interior, room, city, night, window, skyline, skyscraper, apartmen",
+     "url": "https://pixabay.com/videos/id-172144/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "changing bed sheets night",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/19/172144-846731218_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43459",
+     "source": "Pixabay",
+     "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, wind",
+     "url": "https://pixabay.com/videos/id-43459/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "changing bed sheets night",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/30/43459-436106182_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:120483",
+     "source": "Pixabay",
+     "title": "bedroom, bed, cityscape, night, window, city skyline, modern, interior, apartmen",
+     "url": "https://pixabay.com/videos/id-120483/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "changing bed sheets night",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/06/15/120483-720880625_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:10853",
+     "source": "Pixabay",
+     "title": "mechanical counter, split-flap display, number, digit, countdown, numeric displa",
+     "url": "https://pixabay.com/videos/id-10853/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "changing bed sheets night",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/07/23/10853-226632937_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:39521",
+     "source": "Pixabay",
+     "title": "sleep, nightmare, dream, sleep paralysis, bed, sleeping person, bedroom, night, ",
+     "url": "https://pixabay.com/videos/id-39521/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "changing bed sheets night",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/05/19/39521-422803379_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:223122",
+     "source": "Pixabay",
+     "title": "lemon, lemon slice, lime, water, glass, drinking glass, carafe, citrus, beverage",
+     "url": "https://pixabay.com/videos/id-223122/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/07/25/223122_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:11606",
+     "source": "Pixabay",
+     "title": "garlic, scallion, chopping, knife, cutting-board, mortar, grinding, slicing, foo",
+     "url": "https://pixabay.com/videos/id-11606/",
+     "duration": 38.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/08/29/11606-231571862_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1019",
+     "source": "Pixabay",
+     "title": "fruit salad, bowl, fruit, fresh, mixed fruit, chopped fruit, spoon, mixing, prep",
+     "url": "https://pixabay.com/videos/id-1019/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/10/16/1019-142621240_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:11610",
+     "source": "Pixabay",
+     "title": "cabbage, napa cabbage, vegetable, chopping, slicing, knife, cutting board, hand,",
+     "url": "https://pixabay.com/videos/id-11610/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/08/29/11610-231571879_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:73847",
+     "source": "Pixabay",
+     "title": "sand, hand, beach, dessert, sea, live wallpaper",
+     "url": "https://pixabay.com/videos/id-73847/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4952",
+     "source": "Pixabay",
+     "title": "writing, notebook, diary, pen, hand, teddy bear, plush toy, sticky note, bookmar",
+     "url": "https://pixabay.com/videos/id-4952/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/05/4952-181538531_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7549",
+     "source": "Pixabay",
+     "title": "clock, analog clock, wall clock, clock face, clock hand, Roman numeral, time, ti",
+     "url": "https://pixabay.com/videos/id-7549/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/01/27/7549-201442276_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:152798",
+     "source": "Pixabay",
+     "title": "couple, holding hands, love, romance, relationship, affection, walk, street, cit",
+     "url": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/03/01/152798-803733100_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:133760",
+     "source": "Pixabay",
+     "title": "pineapple, fruit, peeling, cutting, knife, gloved hand, food preparation, slicin",
+     "url": "https://pixabay.com/videos/id-133760/",
+     "duration": 59.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/10/06/133760-758327895_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:129422",
+     "source": "Pixabay",
+     "title": "open hand, outstretched hand, helping hand, hello, offering, invitation, gesture",
+     "url": "https://pixabay.com/videos/id-129422/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/08/28/129422-744370591_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:63066",
+     "source": "Pixabay",
+     "title": "bread, loaf, bread knife, slicing, slice, crust, crumb, wheat bread, homemade, b",
+     "url": "https://pixabay.com/videos/id-63066/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/01/27/63066-505518648_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:14239",
+     "source": "Pixabay",
+     "title": "bread, loaf, slicing, knife, hand, cutting-board, bakery, baking, wheat-bread, c",
+     "url": "https://pixabay.com/videos/id-14239/",
+     "duration": 21.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hands pulling fresh",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/02/10/14239-255658087_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "4": {
+   "target": "child in a bathroom at bedtime near a toilet sink",
+   "query": "child brushing teeth bathroom",
+   "retry_query": "child bathroom bedtime",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.1768,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:237643",
+     "source": "Pixabay",
+     "title": "trees, father, parent, girl, child, care, love, autumn, fall, baby, park, leaves",
+     "url": "https://pixabay.com/videos/id-237643/",
+     "duration": 8.0,
+     "motion": 0.02909,
+     "score": 0.077,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.077,
+      0.0323,
+      0.0244,
+      0.0519
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:253998",
+     "source": "Pixabay",
+     "title": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man,",
+     "url": "https://pixabay.com/videos/id-253998/",
+     "duration": 9.0,
+     "motion": 0.01226,
+     "score": 0.1113,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.0931,
+      0.1074,
+      0.1113,
+      0.1098
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:253997",
+     "source": "Pixabay",
+     "title": "kiss, love, together, father, family, baby, parent, child, dad, man, people, hap",
+     "url": "https://pixabay.com/videos/id-253997/",
+     "duration": 8.0,
+     "motion": 0.04572,
+     "score": 0.0828,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.0765,
+      0.0828,
+      0.0476,
+      0.0498
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:311089",
+     "source": "Pixabay",
+     "title": "baby, child, cute, boy, girl, autum, nature, forest, trees, fall",
+     "url": "https://pixabay.com/videos/id-311089/",
+     "duration": 7.0,
+     "motion": 0.00844,
+     "score": 0.1233,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.101,
+      0.1137,
+      0.1233,
+      0.1093
+     ],
+     "best_t": 4.2
+    },
+    {
+     "id": "pb:311099",
+     "source": "Pixabay",
+     "title": "baby, child, cute, boy, girl, autum, nature, forest, trees, fall",
+     "url": "https://pixabay.com/videos/id-311099/",
+     "duration": 9.0,
+     "motion": 0.00787,
+     "score": 0.1768,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.173,
+      0.1768,
+      0.1684,
+      0.1632
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:79155",
+     "source": "Pixabay",
+     "title": "mother, baby, infant, parenthood, motherhood, toothbrush, toothbrushing, oral-hy",
+     "url": "https://pixabay.com/videos/id-79155/",
+     "duration": 36.0,
+     "motion": 0.0058,
+     "score": null,
+     "rejected": "static",
+     "query": "child brushing teeth bathroom"
+    },
+    {
+     "id": "pb:353900",
+     "source": "Pixabay",
+     "title": "wolf, animal, nature, grass, teeth, loop, fur",
+     "url": "https://pixabay.com/videos/id-353900/",
+     "duration": 8.0,
+     "motion": 0.04024,
+     "score": 0.0476,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.0476,
+      0.0162,
+      0.0334,
+      0.0224
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:85464",
+     "source": "Pixabay",
+     "title": "cat, ginger cat, long-haired cat, pet, feline, grooming, brushing, brush, fur, a",
+     "url": "https://pixabay.com/videos/id-85464/",
+     "duration": 20.0,
+     "motion": 0.02545,
+     "score": 0.1,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.0819,
+      0.1,
+      0.0971,
+      0.0951
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:337903",
+     "source": "Pixabay",
+     "title": "cheetah, head, hunger, teeth, wildcat, namibia, africa",
+     "url": "https://pixabay.com/videos/id-337903/",
+     "duration": 12.0,
+     "motion": 0.07627,
+     "score": 0.0721,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.0721,
+      0.0673,
+      0.0626,
+      0.0591
+     ],
+     "best_t": 2.4
+    },
+    {
+     "id": "pb:13989",
+     "source": "Pixabay",
+     "title": "crocodile, reptiel, dangerous, predator, lizard, water, reptile, teeth",
+     "url": "https://pixabay.com/videos/id-13989/",
+     "duration": 10.0,
+     "motion": 0.00724,
+     "score": 0.0781,
+     "rejected": null,
+     "query": "child brushing teeth bathroom",
+     "scores": [
+      0.077,
+      0.0781,
+      0.0467,
+      0.0579
+     ],
+     "best_t": 4.0
+    },
+    {
+     "id": "pb:6282",
+     "source": "Pixabay",
+     "title": "skull, radiology, healthcare, x-ray, brain, teeth, human, anatomy, medicine, 3d,",
+     "url": "https://pixabay.com/videos/id-6282/",
+     "duration": 13.0,
+     "motion": 0.00606,
+     "score": null,
+     "rejected": "static",
+     "query": "child brushing teeth bathroom"
+    },
+    {
+     "id": "pb:4014",
+     "source": "Pixabay",
+     "title": "dental implant, tooth, gum, jawbone, titanium, implant screw, dentistry, dental ",
+     "url": "https://pixabay.com/videos/id-4014/",
+     "duration": 13.0,
+     "motion": 0.00314,
+     "score": null,
+     "rejected": "static",
+     "query": "child brushing teeth bathroom"
+    },
+    {
+     "id": "pb:171850",
+     "source": "Pixabay",
+     "title": "animation, cartoon, star, shooting star, rainbow, cloud, night sky, purple, fant",
+     "url": "https://pixabay.com/videos/id-171850/",
+     "duration": 40.0,
+     "motion": 0.02366,
+     "score": 0.1039,
+     "rejected": null,
+     "query": "child bathroom bedtime",
+     "scores": [
+      0.1039
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:303275",
+     "source": "Pixabay",
+     "title": "insect, mantis, child, natural",
+     "url": "https://pixabay.com/videos/id-303275/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "child bathroom bedtime",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/09/11/303275_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:165651",
+     "source": "Pixabay",
+     "title": "bathtub, bath, rose, petal, candle, relaxation, spa, bathroom, window, autumn, s",
+     "url": "https://pixabay.com/videos/id-165651/",
+     "duration": 59.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "child bathroom bedtime",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/06/03/165651-832964038_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:34818",
+     "source": "Pixabay",
+     "title": "washing, hands, coronavirus, soap, hygiene, corona, wash, protection, covid-19, ",
+     "url": "https://pixabay.com/videos/id-34818/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "child bathroom bedtime",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/02/34818-403432727_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:205001",
+     "source": "Pixabay",
+     "title": "candle, spa, relaxation, meditation, bathroom, interior, towel, houseplant, mirr",
+     "url": "https://pixabay.com/videos/id-205001/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "child bathroom bedtime",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/21/205001-926015670_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:134791",
+     "source": "Pixabay",
+     "title": "child, aeroplane, flight, game, fly, wings, nature",
+     "url": "https://pixabay.com/videos/id-134791/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "child bathroom bedtime",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/10/14/134791-760686019_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "5": {
+   "target": "parent hugging a smiling child on a bed in morning light",
+   "query": "parent hugging child morning",
+   "retry_query": "parent hugging smiling",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2666,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:237643",
+     "source": "Pixabay",
+     "title": "trees, father, parent, girl, child, care, love, autumn, fall, baby, park, leaves",
+     "url": "https://pixabay.com/videos/id-237643/",
+     "duration": 8.0,
+     "motion": 0.02909,
+     "score": 0.2088,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.2073,
+      0.1829,
+      0.2088,
+      0.1992
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:253998",
+     "source": "Pixabay",
+     "title": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man,",
+     "url": "https://pixabay.com/videos/id-253998/",
+     "duration": 9.0,
+     "motion": 0.01226,
+     "score": null,
+     "rejected": "static",
+     "query": "parent hugging child morning"
+    },
+    {
+     "id": "pb:253997",
+     "source": "Pixabay",
+     "title": "kiss, love, together, father, family, baby, parent, child, dad, man, people, hap",
+     "url": "https://pixabay.com/videos/id-253997/",
+     "duration": 8.0,
+     "motion": 0.04572,
+     "score": 0.2666,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.261,
+      0.2666,
+      0.2638,
+      0.2639
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:258799",
+     "source": "Pixabay",
+     "title": "morning, fog, winter, forest, netherlands, grass, trees, drenthe, sun, quiet, si",
+     "url": "https://pixabay.com/videos/id-258799/",
+     "duration": 54.0,
+     "motion": 0.02622,
+     "score": 0.1146,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.1025,
+      0.089,
+      0.0956,
+      0.1146
+     ],
+     "best_t": 43.2
+    },
+    {
+     "id": "pb:227567",
+     "source": "Pixabay",
+     "title": "beach, sea, wave, sunrise, reflection, sand, shoreline, foam, surf, golden-hour,",
+     "url": "https://pixabay.com/videos/id-227567/",
+     "duration": 18.0,
+     "motion": 0.0867,
+     "score": 0.0752,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.0561,
+      0.0535,
+      0.0752,
+      0.0514
+     ],
+     "best_t": 10.8
+    },
+    {
+     "id": "pb:11283",
+     "source": "Pixabay",
+     "title": "family, drawing, child-art, umbrella, rain, rain-boot, rubber-boot, yellow, hand",
+     "url": "https://pixabay.com/videos/id-11283/",
+     "duration": 12.0,
+     "motion": 0.00386,
+     "score": null,
+     "rejected": "static",
+     "query": "parent hugging child morning"
+    },
+    {
+     "id": "pb:168353",
+     "source": "Pixabay",
+     "title": "family, beach, ocean, sea, shoreline, wave, sand, swimsuit, vacation, summer, tr",
+     "url": "https://pixabay.com/videos/id-168353/",
+     "duration": 9.0,
+     "motion": 0.0261,
+     "score": 0.1013,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.086,
+      0.0981,
+      0.1013,
+      0.099
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:212511",
+     "source": "Pixabay",
+     "title": "family, father, mother, daughter, child, parent, high-five, play, smile, affecti",
+     "url": "https://pixabay.com/videos/id-212511/",
+     "duration": 6.0,
+     "motion": 0.04395,
+     "score": 0.2024,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.0661,
+      0.1661,
+      0.177,
+      0.2024
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:172667",
+     "source": "Pixabay",
+     "title": "family, grandparent, parent, child, multigenerational, meal, outdoor dining, gar",
+     "url": "https://pixabay.com/videos/id-172667/",
+     "duration": 23.0,
+     "motion": 0.01322,
+     "score": 0.0932,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.0805,
+      0.0932,
+      0.0785,
+      0.0804
+     ],
+     "best_t": 9.2
+    },
+    {
+     "id": "pb:91853",
+     "source": "Pixabay",
+     "title": "bicycle, cycling, parent and child, family, autumn, autumn foliage, tree-lined p",
+     "url": "https://pixabay.com/videos/id-91853/",
+     "duration": 59.0,
+     "motion": 0.00413,
+     "score": null,
+     "rejected": "static",
+     "query": "parent hugging child morning"
+    },
+    {
+     "id": "pb:76889",
+     "source": "Pixabay",
+     "title": "family, parent, mother, father, child, son, smile, laughter, affection, bonding,",
+     "url": "https://pixabay.com/videos/id-76889/",
+     "duration": 28.0,
+     "motion": 0.01996,
+     "score": 0.1992,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.1992,
+      0.1887,
+      0.1797,
+      0.1645
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:85336",
+     "source": "Pixabay",
+     "title": "baby, toddler, child, stroller, pushchair, caregiver, parent, park, fountain, wa",
+     "url": "https://pixabay.com/videos/id-85336/",
+     "duration": 7.0,
+     "motion": 0.01257,
+     "score": 0.1376,
+     "rejected": null,
+     "query": "parent hugging child morning",
+     "scores": [
+      0.1294,
+      0.1356,
+      0.1376,
+      0.1277
+     ],
+     "best_t": 4.2
+    },
+    {
+     "id": "pb:229551",
+     "source": "Pixabay",
+     "title": "mother, daughter, family, woman, girl, love, affection, hug, bonding, motherhood",
+     "url": "https://pixabay.com/videos/id-229551/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "parent hugging smiling",
+     "error": "0/mjpeg @ 0x56c687df25c0] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x56c687d1fd80] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:79608",
+     "source": "Pixabay",
+     "title": "hoopoe, bird, nestling, nest, tree trunk, tree cavity, feeding, parent bird, bea",
+     "url": "https://pixabay.com/videos/id-79608/",
+     "duration": 27.0,
+     "motion": 0.00568,
+     "score": null,
+     "rejected": "static",
+     "query": "parent hugging smiling"
+    },
+    {
+     "id": "pb:39976",
+     "source": "Pixabay",
+     "title": "mute swan, cygnet, swan, waterfowl, waterbird, bird, parent, offspring, family, ",
+     "url": "https://pixabay.com/videos/id-39976/",
+     "duration": 10.0,
+     "motion": 0.05527,
+     "score": 0.0771,
+     "rejected": null,
+     "query": "parent hugging smiling",
+     "scores": [
+      0.0488,
+      0.0585,
+      0.0771,
+      0.0462
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:76055",
+     "source": "Pixabay",
+     "title": "swan, cygnet, mute-swan, bird, waterbird, nest, twig, reed, wetland, wildlife, p",
+     "url": "https://pixabay.com/videos/id-76055/",
+     "duration": 15.0,
+     "motion": 0.00731,
+     "score": null,
+     "rejected": "static",
+     "query": "parent hugging smiling"
+    },
+    {
+     "id": "pb:207829",
+     "source": "Pixabay",
+     "title": "baboon, monkey, primate, mammal, infant, mother, parent, cuddling, embrace, care",
+     "url": "https://pixabay.com/videos/id-207829/",
+     "duration": 31.0,
+     "motion": 0.00722,
+     "score": null,
+     "rejected": "static",
+     "query": "parent hugging smiling"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v2",
+  "candidates": 112
  }
 }
