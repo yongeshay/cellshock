@@ -1,0 +1,553 @@
+{
+ "id": "run-023",
+ "profileId": "korean-skincare-routines",
+ "floor": "korean-skincare-routines",
+ "brand": "Korean skincare routines",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "The gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:33:25+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "The gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.",
+     "source": "derived brief",
+     "url": "https://www.instagram.com/reel/DXdjaAnkaUT/",
+     "date": "2026-12-11",
+     "why": "Reuse the curiosity gap and the insider-reveal tone: challenge a belief the audience holds about trending products, then give a calm, actionable replacement rule so viewers feel smarter and save or share it.",
+     "facts": [
+      "Open on the contrast between a trendy shelf and everyday reality",
+      "Explain that viral does not mean daily use",
+      "Show what practical routines are built on: simple, pharmacy-style basics",
+      "Highlight the fundamentals: cleanser, moisturizer, sunscreen",
+      "Teach reading the ingredient list over the packaging",
+      "Close with a self-check question before the next purchase"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "The gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.",
+      "url": "https://www.instagram.com/reel/DXdjaAnkaUT/"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:25+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:33:25+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "The skincare shelves in Seoul look nothing like your feed."
+     },
+     {
+      "id": "B",
+      "text": "Viral doesn't mean daily: what actually stays in a Seoul routine."
+     },
+     {
+      "id": "C",
+      "text": "Before you buy that trending product, ask yourself one simple question."
+     }
+    ],
+    "angle": "The gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.",
+    "recommended": "B"
+   },
+   "finished": "2026-12-11T16:33:26+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:33:26+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "The skincare shelves in Seoul look nothing like your feed."
+     },
+     {
+      "id": "B",
+      "text": "Viral doesn't mean daily: what actually stays in a Seoul routine."
+     },
+     {
+      "id": "C",
+      "text": "Before you buy that trending product, ask yourself one simple question."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "Skincare shelves in Seoul look different from what your feed shows.",
+      "shot": {
+       "query": "skincare products store shelf",
+       "alts": [
+        "cosmetics shop shelves",
+        "beauty store aisle"
+       ],
+       "science": false
+      },
+      "target": "rows of bottles and jars on a bright store shelf",
+      "subject": "shelf",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Viral does not mean daily; many famous jars are made for export.",
+      "shot": {
+       "query": "cosmetic jars on table",
+       "alts": [
+        "cream jars pastel background",
+        "skincare jars flat lay"
+       ],
+       "science": false
+      },
+      "target": "pastel cream jars arranged on a table camera slowly panning",
+      "subject": "jars",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Locals often reach for plain, practical tubes from the pharmacy.",
+      "shot": {
+       "query": "pharmacy skincare counter",
+       "alts": [
+        "woman shopping pharmacy",
+        "skincare tubes close up"
+       ],
+       "science": false
+      },
+      "target": "a hand picking a plain tube from a pharmacy counter",
+      "subject": "tube",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Their basics are a gentle cleanser, moisturizer, and plenty of sunscreen.",
+      "shot": {
+       "query": "applying sunscreen face",
+       "alts": [
+        "woman applying sunscreen",
+        "sunscreen cream hand"
+       ],
+       "science": false
+      },
+      "target": "a woman smoothing sunscreen onto her cheek in soft morning light",
+      "subject": "sunscreen",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Smart shoppers read the ingredient list before the packaging.",
+      "shot": {
+       "query": "reading ingredient label",
+       "alts": [
+        "skincare label close up",
+        "hand holding cosmetic bottle"
+       ],
+       "science": true
+      },
+      "target": "a hand holding a bottle eyes scanning the ingredient label",
+      "subject": "label",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Before you buy, ask what your skin needs. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "woman moisturizing face mirror",
+       "alts": [
+        "glowing skin close up",
+        "woman skincare routine bathroom"
+       ],
+       "science": false
+      },
+      "target": "a woman patting moisturizer on her face in front of a mirror",
+      "subject": "face",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 67,
+    "seconds": 26,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "korean-skincare-routines",
+     "name": "Korean skincare routines",
+     "tagline": "Korean skincare routines, explained",
+     "accent": "#dd925f",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "Viral doesn't mean daily: what actually stays in a Seoul routine.",
+      "shot": {
+       "query": "skincare products store shelf",
+       "alts": [
+        "cosmetics shop shelves",
+        "beauty store aisle"
+       ],
+       "science": false
+      },
+      "target": "rows of bottles and jars on a bright store shelf",
+      "subject": "shelf",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Viral does not mean daily; many famous jars are made for export.",
+      "shot": {
+       "query": "cosmetic jars on table",
+       "alts": [
+        "cream jars pastel background",
+        "skincare jars flat lay"
+       ],
+       "science": false
+      },
+      "target": "pastel cream jars arranged on a table camera slowly panning",
+      "subject": "jars",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Locals often reach for plain, practical tubes from the pharmacy.",
+      "shot": {
+       "query": "pharmacy skincare counter",
+       "alts": [
+        "woman shopping pharmacy",
+        "skincare tubes close up"
+       ],
+       "science": false
+      },
+      "target": "a hand picking a plain tube from a pharmacy counter",
+      "subject": "tube",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Their basics are a gentle cleanser, moisturizer, and plenty of sunscreen.",
+      "shot": {
+       "query": "applying sunscreen face",
+       "alts": [
+        "woman applying sunscreen",
+        "sunscreen cream hand"
+       ],
+       "science": false
+      },
+      "target": "a woman smoothing sunscreen onto her cheek in soft morning light",
+      "subject": "sunscreen",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Smart shoppers read the ingredient list before the packaging.",
+      "shot": {
+       "query": "reading ingredient label",
+       "alts": [
+        "skincare label close up",
+        "hand holding cosmetic bottle"
+       ],
+       "science": true
+      },
+      "target": "a hand holding a bottle eyes scanning the ingredient label",
+      "subject": "label",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Before you buy, ask what your skin needs. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "woman moisturizing face mirror",
+       "alts": [
+        "glowing skin close up",
+        "woman skincare routine bathroom"
+       ],
+       "science": false
+      },
+      "target": "a woman patting moisturizer on her face in front of a mirror",
+      "subject": "face",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:31+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:33:31+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "B",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:33:31+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:33:25+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (The gap between what goes viral online and what locals actually keep in their da)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:25+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:26+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:26+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:31+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 6 scenes, about 26 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:31+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook B",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "The gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.",
+  "hook": "The skincare shelves in Seoul look nothing like your feed.",
+  "beats": [
+   "Open on the contrast between a trendy shelf and everyday reality",
+   "Explain that viral does not mean daily use",
+   "Show what practical routines are built on: simple, pharmacy-style basics",
+   "Highlight the fundamentals: cleanser, moisturizer, sunscreen",
+   "Teach reading the ingredient list over the packaging",
+   "Close with a self-check question before the next purchase"
+  ],
+  "scenes": [
+   {
+    "text": "The skincare shelves in Seoul look nothing like your feed.",
+    "shot": {
+     "query": "skincare products store shelf",
+     "alts": [
+      "cosmetics shop shelves",
+      "beauty store aisle"
+     ],
+     "science": false
+    },
+    "target": "rows of skincare bottles and jars on a bright store shelf",
+    "subject": "shelf"
+   },
+   {
+    "text": "Viral doesn't mean daily; many famous jars are made for export.",
+    "shot": {
+     "query": "cosmetic jars on table",
+     "alts": [
+      "cream jars pastel background",
+      "skincare jars flat lay"
+     ],
+     "science": false
+    },
+    "target": "pastel cream jars arranged on a table, camera slowly panning",
+    "subject": "jars"
+   },
+   {
+    "text": "Locals often reach for plain, practical tubes from the pharmacy.",
+    "shot": {
+     "query": "pharmacy skincare counter",
+     "alts": [
+      "woman shopping pharmacy",
+      "skincare tubes close up"
+     ],
+     "science": false
+    },
+    "target": "a hand picking a plain skincare tube from a pharmacy counter",
+    "subject": "tube"
+   },
+   {
+    "text": "Their basics are gentle cleanser, moisturizer, and plenty of sunscreen.",
+    "shot": {
+     "query": "applying sunscreen face",
+     "alts": [
+      "woman applying sunscreen",
+      "sunscreen cream hand"
+     ],
+     "science": false
+    },
+    "target": "a woman smoothing sunscreen onto her cheek in soft morning light",
+    "subject": "sunscreen"
+   },
+   {
+    "text": "Smart shoppers read the ingredient list before the packaging.",
+    "shot": {
+     "query": "reading ingredient label",
+     "alts": [
+      "skincare label close up",
+      "hand holding cosmetic bottle"
+     ],
+     "science": true
+    },
+    "target": "a hand holding a bottle, eyes scanning the ingredient label",
+    "subject": "label"
+   },
+   {
+    "text": "Before you chase hype, ask what your skin actually needs.",
+    "shot": {
+     "query": "woman moisturizing face mirror",
+     "alts": [
+      "glowing skin close up",
+      "woman skincare routine bathroom"
+     ],
+     "science": false
+    },
+    "target": "a woman patting moisturizer on her face in front of a mirror",
+    "subject": "face"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DXdjaAnkaUT/"
+  ],
+  "why_viral": "Reuse the curiosity gap and the insider-reveal tone: challenge a belief the audience holds about trending products, then give a calm, actionable replacement rule so viewers feel smarter and save or share it."
+ },
+ "niche_report": {
+  "name": "Korean skincare routines",
+  "tagline": "Korean skincare routines, explained",
+  "audience": "Korean skincare routines viewers (about 21,998,600 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:33:31+00:00",
+ "autoloop": {
+  "hash": "96897ef6cc726673507bc7877e36b5c3a593f0a8",
+  "score": 1.074375,
+  "rank": 5,
+  "niche": "korean-skincare-routines"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2552,
+  "output_tokens": 754,
+  "web_searches": 0,
+  "est_usd": 0.012644,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2552,
+    "output_tokens": 754,
+    "web_searches": 0,
+    "est_usd": 0.012644
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 620,
+    "output_tokens": 87,
+    "web_searches": 0,
+    "est_usd": 0.00211
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1932,
+    "output_tokens": 667,
+    "web_searches": 0,
+    "est_usd": 0.010534
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "cats-fishing",
+ "name": "Cats fishing",
+ "hashtags": [
+  "funnycats",
+  "fishing",
+  "fishi"
+ ],
+ "source": "derived",
+ "category": "pets",
+ "generated_at": 1796999608,
+ "audience": {
+  "creator_followers_sum": 0,
+  "playstore_installs_proxy": 1051015,
+  "estimated_total": 1051015
+ },
+ "posting_velocity": {
+  "posts_per_day": 0,
+  "by_platform": {}
+ },
+ "competition": {
+  "distinct_creators": 0,
+  "median_followers": null
+ },
+ "sample_count": 10,
+ "top_music": [],
+ "samples": [],
+ "score": 0.0,
+ "platform_coverage": {
+  "youtube": 10,
+  "tiktok": 0,
+  "instagram": 0
+ },
+ "coverage_note": "tiktok: no samples; instagram: no samples; 10 samples metadata_partial",
+ "fallback": false
+}

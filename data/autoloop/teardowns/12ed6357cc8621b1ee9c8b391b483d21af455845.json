@@ -1,0 +1,266 @@
+{
+ "hash": "12ed6357cc8621b1ee9c8b391b483d21af455845",
+ "url": "https://www.tiktok.com/@nhatkihoctiengcualim/video/7277965121857670418",
+ "platform": "tiktok",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:17:52+00:00",
+ "transcript": "When I was a kid being, I feel like you heard the thing, you heard the term don't cry. You don't need to cry. Crying is the most beautiful thing you can do. I encourage people to cry. I cry all the time. And I think it's the most healthy expression of how you're feeling. And I, I sometimes wish I just could have been told, you can cry. There's no shame in that. There's no shame in how you're feeling. And also, you don't need to always be justifying it because I think I was constantly trying to come up with reasons why rather than just being accepted for what it was. I have anxiety, I have depression. Okay. But why? Well, sometimes there isn't.",
+ "transcript_source": "subs",
+ "transcript_segments": [
+  {
+   "start": 0.36,
+   "end": 2.68,
+   "text": "When I was a kid being,"
+  },
+  {
+   "start": 2.68,
+   "end": 4.48,
+   "text": "I feel like you heard the thing,"
+  },
+  {
+   "start": 4.48,
+   "end": 6.7,
+   "text": "you heard the term don't cry."
+  },
+  {
+   "start": 6.72,
+   "end": 7.94,
+   "text": "You don't need to cry."
+  },
+  {
+   "start": 9.08,
+   "end": 11.2,
+   "text": "Crying is the most beautiful thing you can do."
+  },
+  {
+   "start": 11.2,
+   "end": 13.0,
+   "text": "I encourage people to cry."
+  },
+  {
+   "start": 13.0,
+   "end": 14.76,
+   "text": "I cry all the time."
+  },
+  {
+   "start": 14.76,
+   "end": 16.54,
+   "text": "And I think it's the most"
+  },
+  {
+   "start": 16.68,
+   "end": 19.46,
+   "text": "healthy expression of how you're feeling. And I,"
+  },
+  {
+   "start": 19.52,
+   "end": 23.98,
+   "text": "I sometimes wish I just could have been told,"
+  },
+  {
+   "start": 24.76,
+   "end": 25.78,
+   "text": "you can cry."
+  },
+  {
+   "start": 26.0,
+   "end": 28.24,
+   "text": "There's no shame in that."
+  },
+  {
+   "start": 28.24,
+   "end": 32.04,
+   "text": "There's no shame in how you're feeling."
+  },
+  {
+   "start": 32.04,
+   "end": 36.04,
+   "text": "And also, you don't need to always be justifying it"
+  },
+  {
+   "start": 36.04,
+   "end": 37.5,
+   "text": "because I think I was"
+  },
+  {
+   "start": 37.52,
+   "end": 40.74,
+   "text": "constantly trying to come up with reasons why"
+  },
+  {
+   "start": 41.04,
+   "end": 44.64,
+   "text": "rather than just being accepted for what it was."
+  },
+  {
+   "start": 44.64,
+   "end": 45.6,
+   "text": "I have anxiety,"
+  },
+  {
+   "start": 45.6,
+   "end": 46.84,
+   "text": "I have depression."
+  },
+  {
+   "start": 46.84,
+   "end": 48.26,
+   "text": "Okay. But why?"
+  },
+  {
+   "start": 48.44,
+   "end": 51.015,
+   "text": "Well, sometimes there isn't."
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 51.0,
+  "per_min": 0.0
+ },
+ "velocity": 63.237,
+ "velocity_ratio": 0.06324,
+ "audio_trending": false,
+ "music": {
+  "id": null,
+  "title": "Take It Easy (feat. Liu Grace)",
+  "artist": "RAP VI\u1ec6T"
+ },
+ "hook": {
+  "text": "When I was a kid being,",
+  "visual": "```json\n{\"visual\": \"A woman with shoulder-length blonde hair sits in front of a bookshelf and speaks to someone off-camera,",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.6,
+ "audience": "Intermediate English learners, mostly non-native speakers aged 18-35, who want to sound natural and are doing a daily shadowing challenge. They watch because the clip gives them a real, emotional, slow-paced native speech sample they can repeat along with. It also feels more meaningful than textbook lines.",
+ "structure": {
+  "beats": [
+   "A speaker starts a personal, vulnerable story, with no intro and no cuts",
+   "Simple, emotional phrases are repeated, which makes them easy to shadow",
+   "Slow, honest delivery with natural pauses gives learners room to copy the rhythm",
+   "Ends on a short, quotable line that leaves a feeling",
+   "Hashtags frame it as Day 1 of a challenge, which invites viewers to join in"
+  ],
+  "cta": "none (implicit invitation to join the shadowing challenge through the hashtags)"
+ },
+ "why_viral": "It works because the language practice rides on content people actually feel. The speaker talks slowly, in plain words, about something relatable, so learners can repeat along without being overwhelmed. The single unbroken shot feels like a real conversation rather than a lesson, and the 'Day 1' framing turns watching into a challenge viewers can join. The emotional payload is what makes people save and share it.",
+ "reusable_brief": {
+  "angle": "Stop practicing English with dull textbook lines. Shadow honest, emotional speech, because feeling something is what makes phrases stick in your memory.",
+  "hook": "Your English practice is boring because the sentences mean nothing to you.",
+  "beats": [
+   "Call out the problem with textbook sentences",
+   "Tell the viewer to pick a short, honest clip",
+   "Show the method: play one line, then repeat it right after",
+   "Copy the pauses and breathing, not just the words",
+   "Explain that emotion helps memory",
+   "Give a one-week challenge",
+   "End with a small action for tonight"
+  ],
+  "scenes": [
+   {
+    "text": "Your English practice feels boring because those textbook sentences mean nothing to you.",
+    "shot": {
+     "query": "closed textbook on desk",
+     "alts": [
+      "student bored studying",
+      "stack of books table"
+     ],
+     "science": false
+    },
+    "target": "closed textbook on a wooden desk beside a coffee cup",
+    "subject": "textbook"
+   },
+   {
+    "text": "Pick a short clip where someone speaks slowly, honestly, and from the heart.",
+    "shot": {
+     "query": "person watching laptop headphones",
+     "alts": [
+      "woman wearing headphones desk",
+      "watching video on laptop"
+     ],
+     "science": false
+    },
+    "target": "woman wearing headphones watching a video on a laptop",
+    "subject": "headphones"
+   },
+   {
+    "text": "Play one sentence, then say it right after them, matching the rhythm.",
+    "shot": {
+     "query": "hand pausing laptop video",
+     "alts": [
+      "finger touching laptop trackpad",
+      "typing laptop close up"
+     ],
+     "science": false
+    },
+    "target": "hand tapping the trackpad of a laptop playing a video",
+    "subject": "hand"
+   },
+   {
+    "text": "Copy the pauses and the breath, not only the words.",
+    "shot": {
+     "query": "woman speaking softly window",
+     "alts": [
+      "young woman talking to herself",
+      "woman whispering at home"
+     ],
+     "science": false
+    },
+    "target": "young woman speaking softly beside a sunlit window",
+    "subject": "woman"
+   },
+   {
+    "text": "When a sentence moves you, your brain keeps it much longer.",
+    "shot": {
+     "query": "brain neurons animation",
+     "alts": [
+      "brain activity glowing",
+      "neural network visualization"
+     ],
+     "science": true
+    },
+    "target": "glowing brain with firing neurons in an animated render",
+    "subject": "brain"
+   },
+   {
+    "text": "Do this every day for one week and watch your voice change.",
+    "shot": {
+     "query": "marking calendar with pen",
+     "alts": [
+      "hand crossing off calendar days",
+      "wall calendar close up"
+     ],
+     "science": false
+    },
+    "target": "hand marking a day on a wall calendar with a pen",
+    "subject": "calendar"
+   },
+   {
+    "text": "Tonight, choose one honest sentence and say it out loud.",
+    "shot": {
+     "query": "woman sitting bed night lamp",
+     "alts": [
+      "person speaking bedroom evening",
+      "cozy bedroom lamp night"
+     ],
+     "science": false
+    },
+    "target": "woman sitting on a bed beside a glowing lamp at night",
+    "subject": "lamp"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.tiktok.com/@nhatkihoctiengcualim/video/7277965121857670418"
+  ],
+  "why_viral": "Make learners feel something while they practice. A slow, honest, relatable sentence is easy to repeat and emotional enough to remember, and a simple 'try it for a week' challenge gives viewers something to act on."
+ },
+ "cost": {
+  "est_usd": 0.026259,
+  "input_tokens": 2983,
+  "output_tokens": 2791,
+  "calls": 2
+ }
+}

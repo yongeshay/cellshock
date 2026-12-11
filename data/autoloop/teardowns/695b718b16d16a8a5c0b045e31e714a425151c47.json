@@ -1,0 +1,33 @@
+{
+ "hash": "695b718b16d16a8a5c0b045e31e714a425151c47",
+ "url": "https://www.instagram.com/reel/DYzZctWPoaG/",
+ "platform": "instagram",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:22:40+00:00",
+ "transcript": "",
+ "transcript_source": "none",
+ "transcript_segments": [],
+ "cuts": null,
+ "velocity": 544.611,
+ "velocity_ratio": 0.54461,
+ "audio_trending": true,
+ "music": {
+  "id": "27120622177554279",
+  "title": "Original audio",
+  "artist": "tracyy_skin"
+ },
+ "hook": {
+  "text": "",
+  "visual": null,
+  "overlay_text": null
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.8, \"audience\": \"Acne-prone skincare shoppers, mostly teens and twenty-somethings, who have been through several failed products. They watch for proof that patience and consistency pay off, and for a product they can try themselves.\", \"structure\": {\"beats\": [\"Emotional caption promises a payoff for not quitting\", \"Close-up of the creator's skin as the visible result\", \"Implied progress across 7 tubes of the same product\", \"Product shown as the hero of the transformation\", \"Hashtags pointing to acne-prone and clear-skin searchers\"], \"cta\": \"none, only the caption 'never give up'\"}, \"why_viral\": \"The caption sells a long-term transformation with a concrete number, '7th tube', which makes the effort feel real and the result earned. 'Never give up' speaks to people who are tired of failed routines. Clear skin is an instantly readable payoff, and the emoji-laden tone feels like a friend sharing a win rather than an ad. Broad acne-prone hashtags then carry it to a large search audience.\", \"reusable_brief\": {\"angle\": \"Skin needs weeks, not days: a calm explainer on why quitting a routine too early hides real progress, and how to track it honestly.\", \"hook\": \"Your skin isn't failing, you just quit the routine too early.\", \"beats\": [\"Hook: reframe quitting as the problem\", \"Skin renews slowly, so judge over weeks\", \"Switching products resets progress\", \"Keep the routine simple and stay put\", \"Track change with same-light photos\", \"Empty tubes as proof of consistency\", \"Gentle closing encouragement\"], \"scenes\": [{\"voiceover\": \"Your skin isn't failing, you just quit the routine too early.\", \"shot\": {\"query\": \"woman looking in bathroom mirror\", \"alts\": [\"girl examining cheek mirror\", \"woman face mirror morning\"], \"science\": false}, \"target\": \"woman leaning toward a bathroom mirror, studying her cheek\", \"subject\": \"mirror\"}, {\"voiceover\": \"Skin renews itself roughly every month, so one week proves nothing.\", \"shot\": {\"query\": \"calendar pages turning\", \"alts\": [\"calendar days passing\", \"wall calendar close up\"], \"science\": false}, \"target\": \"calendar pages turning slowly on a desk\", \"subject\": \"calendar\"}, {\"voiceover\": \"Most people switch products right when their skin barrier starts to settle.\", \"shot\": {\"query\": \"hand picking skincare bottles shelf\", \"alts\": [\"skincare products store shelf\", \"choosing cosmetics bottles\"], \"science\": false}, \"target\": \"a hand reaching for a skincare bottle on a crowded shelf\", \"subject\": \"bottles\"}, {\"voiceover\": \"Pick one gentle cleanser, one moisturizer, and one active, then stay put.\", \"shot\": {\"query\": \"woman applying face cream\", \"alts\": [\"applying moisturizer cheek\", \"skincare routine close up\"], \"science\": false}, \"target\": \"woman smoothing moisturizer onto her cheek with her fingertips\", \"subject\": \"moisturizer\"}, {\"voiceover\": \"Take a photo in the same light each week to see real change.\", \"shot\": {\"query\": \"woman taking selfie window light\", \"alts\": [\"girl phone selfie natural light\", \"holding smartp",
+ "cost": {
+  "est_usd": 0.049278,
+  "input_tokens": 1429,
+  "output_tokens": 4642,
+  "calls": 2
+ }
+}

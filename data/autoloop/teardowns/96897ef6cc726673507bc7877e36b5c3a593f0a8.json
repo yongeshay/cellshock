@@ -1,0 +1,141 @@
+{
+ "hash": "96897ef6cc726673507bc7877e36b5c3a593f0a8",
+ "url": "https://www.instagram.com/reel/DXdjaAnkaUT/",
+ "platform": "instagram",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:24:43+00:00",
+ "transcript": "",
+ "transcript_source": "none",
+ "transcript_segments": [],
+ "cuts": null,
+ "velocity": 1193.75,
+ "velocity_ratio": 1.19375,
+ "audio_trending": true,
+ "music": {
+  "id": "26848808614757026",
+  "title": "Original audio",
+  "artist": "heymin_unnie"
+ },
+ "hook": {
+  "text": "",
+  "visual": null,
+  "overlay_text": null
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Western and international K-beauty fans, mostly women 18-34, who follow viral skincare trends and worry they are overspending on hyped products. They want an insider to say what is real and what is marketing.",
+ "structure": {
+  "beats": [
+   "Bold claim that a popular belief about K-beauty is wrong",
+   "Credibility stamp: a decade of industry experience",
+   "Tease that a reveal follows ('let me tell you which ones')",
+   "Presumed list of brands, with the payoff withheld until the end of the video",
+   "Loop-back that pushes viewers to rewatch or comment"
+  ],
+  "cta": "none explicit; the 'which ones' tease implicitly drives comments and follows"
+ },
+ "why_viral": "It pairs a contrarian claim ('Koreans don't use these') with an insider credential, which creates an instant curiosity gap and makes viewers doubt their own shelves. The topic touches money and identity (what I bought, what I believed), so people comment, save, and share to check their own products. Broad hashtags like glassskin and kbeauty feed a large searching audience, and the withheld list encourages rewatches.",
+ "reusable_brief": {
+  "angle": "The gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.",
+  "hook": "The skincare shelves in Seoul look nothing like your feed.",
+  "beats": [
+   "Open on the contrast between a trendy shelf and everyday reality",
+   "Explain that viral does not mean daily use",
+   "Show what practical routines are built on: simple, pharmacy-style basics",
+   "Highlight the fundamentals: cleanser, moisturizer, sunscreen",
+   "Teach reading the ingredient list over the packaging",
+   "Close with a self-check question before the next purchase"
+  ],
+  "scenes": [
+   {
+    "text": "The skincare shelves in Seoul look nothing like your feed.",
+    "shot": {
+     "query": "skincare products store shelf",
+     "alts": [
+      "cosmetics shop shelves",
+      "beauty store aisle"
+     ],
+     "science": false
+    },
+    "target": "rows of skincare bottles and jars on a bright store shelf",
+    "subject": "shelf"
+   },
+   {
+    "text": "Viral doesn't mean daily; many famous jars are made for export.",
+    "shot": {
+     "query": "cosmetic jars on table",
+     "alts": [
+      "cream jars pastel background",
+      "skincare jars flat lay"
+     ],
+     "science": false
+    },
+    "target": "pastel cream jars arranged on a table, camera slowly panning",
+    "subject": "jars"
+   },
+   {
+    "text": "Locals often reach for plain, practical tubes from the pharmacy.",
+    "shot": {
+     "query": "pharmacy skincare counter",
+     "alts": [
+      "woman shopping pharmacy",
+      "skincare tubes close up"
+     ],
+     "science": false
+    },
+    "target": "a hand picking a plain skincare tube from a pharmacy counter",
+    "subject": "tube"
+   },
+   {
+    "text": "Their basics are gentle cleanser, moisturizer, and plenty of sunscreen.",
+    "shot": {
+     "query": "applying sunscreen face",
+     "alts": [
+      "woman applying sunscreen",
+      "sunscreen cream hand"
+     ],
+     "science": false
+    },
+    "target": "a woman smoothing sunscreen onto her cheek in soft morning light",
+    "subject": "sunscreen"
+   },
+   {
+    "text": "Smart shoppers read the ingredient list before the packaging.",
+    "shot": {
+     "query": "reading ingredient label",
+     "alts": [
+      "skincare label close up",
+      "hand holding cosmetic bottle"
+     ],
+     "science": true
+    },
+    "target": "a hand holding a bottle, eyes scanning the ingredient label",
+    "subject": "label"
+   },
+   {
+    "text": "Before you chase hype, ask what your skin actually needs.",
+    "shot": {
+     "query": "woman moisturizing face mirror",
+     "alts": [
+      "glowing skin close up",
+      "woman skincare routine bathroom"
+     ],
+     "science": false
+    },
+    "target": "a woman patting moisturizer on her face in front of a mirror",
+    "subject": "face"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DXdjaAnkaUT/"
+  ],
+  "why_viral": "Reuse the curiosity gap and the insider-reveal tone: challenge a belief the audience holds about trending products, then give a calm, actionable replacement rule so viewers feel smarter and save or share it."
+ },
+ "cost": {
+  "est_usd": 0.037762,
+  "input_tokens": 1511,
+  "output_tokens": 3474,
+  "calls": 2
+ }
+}

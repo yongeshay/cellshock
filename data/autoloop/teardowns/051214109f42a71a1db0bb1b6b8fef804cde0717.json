@@ -1,0 +1,49 @@
+{
+ "hash": "051214109f42a71a1db0bb1b6b8fef804cde0717",
+ "url": "https://www.instagram.com/reel/DN3SAOV2Gfv/",
+ "platform": "instagram",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:16:16+00:00",
+ "transcript": "Thank you. Thank you. Thank you very much. I appreciate it. Many thanks. I'm so grateful. I can't thank you enough.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Thank you. Thank you."
+  },
+  {
+   "start": 2.0,
+   "end": 12.28,
+   "text": "Thank you very much. I appreciate it. Many thanks. I'm so grateful. I can't thank you enough."
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 12.28,
+  "per_min": 0.0
+ },
+ "velocity": 399.031,
+ "velocity_ratio": 0.39903,
+ "audio_trending": true,
+ "music": {
+  "id": "2000923684047986",
+  "title": "Original audio",
+  "artist": "vickysenglish"
+ },
+ "hook": {
+  "text": "Thank you. Thank you.",
+  "visual": "",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.9, \"audience\": \"Intermediate and beginner English learners, including IELTS candidates, who want ready-made phrases to sound more fluent. They watch for quick vocabulary upgrades they can copy and say aloud straight away.\", \"structure\": {\"beats\": [\"Title promises a climb from A1 to C2 with flag emojis\", \"One everyday phrase said as a ladder of rising difficulty\", \"Each line is short, rhythmic and easy to repeat aloud\", \"The last line is the most advanced and emotionally strongest\", \"Loops cleanly because the learner wants to replay the ladder\"], \"cta\": \"none\"}, \"why_viral\": \"It uses one simple, universal idea, saying thanks, and stretches it across proficiency levels. Viewers instantly judge themselves against the ladder and want to learn the 'next' phrase. A single shot with repeated short phrases makes it very easy to watch to the end, replay, and save for practice. The A1\u2013C2 title also works as a self-test, which invites shares and comments.\", \"reusable_brief\": {\"angle\": \"The same feeling, being tired, said five ways from beginner to fluent. Each step sounds more natural and more native.\", \"hook\": \"One feeling, five ways to say it, from beginner to fluent.\", \"beats\": [\"Hook promises the ladder for one common feeling\", \"A1 and B1 phrases: simple and clear\", \"B2 and C1 phrases: more natural and idiomatic\", \"C2 phrase: the most vivid and native-sounding\", \"Prompt to say the ladder aloud and pick a level\"], \"scenes\": [{\"voiceover\": \"One feeling, five ways to say it, from beginner to fluent.\", \"shot\": {\"query\": \"woman yawning at desk\", \"alts\": [\"tired office worker yawning\", \"yawning woman laptop\"], \"science\": false}, \"target\": \"A woman yawns at her office desk in front of a laptop\", \"subject\": \"woman\"}, {\"voiceover\": \"Level A1: I am tired. Simple, clear, and always understood.\", \"shot\": {\"query\": \"man rubbing eyes laptop\", \"alts\": [\"tired man at computer\", \"man eye strain desk\"], \"science\": false}, \"target\": \"A man rubs his eyes while sitting at a laptop\", \"subject\": \"man\"}, {\"voiceover\": \"Level B1: I'm exhausted, I barely slept last night.\", \"shot\": {\"query\": \"person awake in bed night\", \"alts\": [\"insomnia bed night\", \"woman cannot sleep bedroom\"], \"science\": false}, \"target\": \"A person lies awake in a dark bed at night\", \"subject\": \"bed\"}, {\"voiceover\": \"Level B2: I'm completely worn out after this week.\", \"shot\": {\"query\": \"tired commuter on train\", \"alts\": [\"exhausted passenger subway\", \"sleepy man train window\"], \"science\": false}, \"target\": \"A tired commuter leans against the window of a moving train\", \"subject\": \"commuter\"}, {\"voiceover\": \"Level C1: I'm running on fumes, I really need to recharge.\", \"shot\": {\"query\": \"pouring coffee into cup\", \"alts\": [\"coffee morning kitchen\", \"hands holding coffee mug\"], \"science\": false}, \"target\": \"Hands pour hot coffee into a cup on a kitchen counter\", \"subject\": \"coffee\"}, {\"voiceover\": \"Level C2: I'm utterly drained, I could sleep for a week.\", \"shot\": {\"query\": \"man sleeping on sofa\"",
+ "cost": {
+  "est_usd": 0.039051,
+  "input_tokens": 3844,
+  "output_tokens": 3898,
+  "calls": 3
+ }
+}

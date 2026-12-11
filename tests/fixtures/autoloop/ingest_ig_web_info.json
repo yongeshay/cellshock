@@ -1,0 +1,41 @@
+{
+ "data": {
+  "top": {
+   "sections": [
+    {
+     "layout_content": {
+      "medias": [
+       {
+        "media": {
+         "pk": "7",
+         "code": "Cz9",
+         "media_type": 2,
+         "play_count": 500,
+         "like_count": 3,
+         "caption": {
+          "text": "hi #fit"
+         },
+         "user": {
+          "pk": "1",
+          "username": "u",
+          "follower_count": 10
+         },
+         "video_versions": [
+          {
+           "url": "https://cdn.example/v7.mp4"
+          }
+         ],
+         "video_duration": 15.0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "recent": {
+   "sections": []
+  },
+  "related_tags": []
+ }
+}

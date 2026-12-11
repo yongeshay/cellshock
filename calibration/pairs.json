@@ -1,0 +1,407 @@
+{
+ "about": "Hand-matched target/clip pairs for calibrating the clip-match threshold. Each target was written by looking at the middle frame of the clip. Clips are assets of the named run's GitHub Release. Add pairs freely, then run the 'calibrate' stage. The frames/ folder holds each pair's middle frame; some newer pairs are still photos.",
+ "pairs": [
+  {
+   "clip": "run-003/clip-grab-00.mp4",
+   "target": "purple stained cells under a microscope",
+   "frame": "frames/r3-00.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-01.mp4",
+   "target": "gloved hand holding a small tube of blood",
+   "frame": "frames/r3-01.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-02.mp4",
+   "target": "red digital timer display on a black device",
+   "frame": "frames/r3-02.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-03.mp4",
+   "target": "round cells floating under a microscope close up",
+   "frame": "frames/r3-03.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-04.mp4",
+   "target": "neurons branching in grayscale microscope footage",
+   "frame": "frames/r3-04.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-05.mp4",
+   "target": "scientist in white lab coat looking at a sample",
+   "frame": "frames/r3-05.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-06.mp4",
+   "target": "black computer keyboard on a desk close up",
+   "frame": "frames/r3-06.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-07.mp4",
+   "target": "perforated stainless steel surface inside a lab cabinet",
+   "frame": "frames/r3-07.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-08.mp4",
+   "target": "man wearing a face mask and white lab coat talking",
+   "frame": "frames/r3-08.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-09.mp4",
+   "target": "woman in lab coat and purple gloves standing at a bench",
+   "frame": "frames/r3-09.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-10.mp4",
+   "target": "dna double helix animation on a blue background",
+   "frame": "frames/r3-10.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-11.mp4",
+   "target": "needle dripping liquid into a glass beaker",
+   "frame": "frames/r3-11.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-003/clip-grab-12.mp4",
+   "target": "dark microscope view of thin crystals and fibers",
+   "frame": "frames/r3-12.jpg",
+   "niche": "biotech-lab"
+  },
+  {
+   "clip": "run-004/clip-grab-00.mp4",
+   "target": "black and white snake striking in slow motion",
+   "frame": "frames/r4-00.jpg",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "run-004/clip-grab-01.mp4",
+   "target": "aerial view of green rice fields in fog",
+   "frame": "frames/r4-01.jpg",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "run-004/clip-grab-02.mp4",
+   "target": "machine filling a glass vial with yellow liquid",
+   "frame": "frames/r4-02.jpg",
+   "niche": "health-medicine"
+  },
+  {
+   "clip": "run-004/clip-grab-03.mp4",
+   "target": "hand opening a blue medical kit bag",
+   "frame": "frames/r4-03.jpg",
+   "niche": "health-medicine"
+  },
+  {
+   "clip": "run-004/clip-grab-04.mp4",
+   "target": "white cabinet drawer with a metal handle",
+   "frame": "frames/r4-04.jpg",
+   "niche": "health-medicine"
+  },
+  {
+   "clip": "run-004/clip-grab-05.mp4",
+   "target": "fingers holding a white capsule pill close up",
+   "frame": "frames/r4-05.jpg",
+   "niche": "health-medicine"
+  },
+  {
+   "clip": "run-004/clip-grab-06.mp4",
+   "target": "red snake crawling over blue aquarium gravel",
+   "frame": "frames/r4-06.jpg",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "run-004/clip-grab-07.mp4",
+   "target": "smiling bearded man wearing a cap outdoors",
+   "frame": "frames/r4-07.jpg",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "run-004/clip-grab-08.mp4",
+   "target": "soldier with camouflage face paint sitting in a car",
+   "frame": "frames/r4-08.jpg",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "run-004/clip-grab-09.mp4",
+   "target": "paramedic opening the door of a yellow ambulance",
+   "frame": "frames/r4-09.jpg",
+   "niche": "health-medicine"
+  },
+  {
+   "clip": "run-004/clip-grab-10.mp4",
+   "target": "man with glasses in a teal sweater talking",
+   "frame": "frames/r4-10.jpg",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "run-004/clip-grab-11.mp4",
+   "target": "black cobra raising its head in green grass",
+   "frame": "frames/r4-11.jpg",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "run-004/clip-grab-12.mp4",
+   "target": "rattlesnake coiled on the ground",
+   "frame": "frames/r4-12.jpg",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "run-004/clip-grab-13.mp4",
+   "target": "white tablets in a pill counting tray",
+   "frame": "frames/r4-13.jpg",
+   "niche": "health-medicine"
+  },
+  {
+   "clip": "run-004/clip-grab-14.mp4",
+   "target": "gloved hands adjusting an iv drip chamber",
+   "frame": "frames/r4-14.jpg",
+   "niche": "health-medicine"
+  },
+  {
+   "clip": "opencv-samples/HappyFish.jpg",
+   "frame": "frames/n01-cartoon-fish.jpg",
+   "target": "cartoon fish with rainbow colors and bubbles",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/aero1.jpg",
+   "frame": "frames/n02-aerial-city.jpg",
+   "target": "aerial view of a city beside a river",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/aloeL.jpg",
+   "frame": "frames/n03-aloe-plant.jpg",
+   "target": "aloe plant in a clay pot on patterned cloth",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/apple.jpg",
+   "frame": "frames/n04-red-apple.jpg",
+   "target": "shiny red apple beside a yellow pencil",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/baboon.jpg",
+   "frame": "frames/n05-mandrill-face.jpg",
+   "target": "close up of a mandrill face with blue and red markings",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/building.jpg",
+   "frame": "frames/n06-hotel-facade.jpg",
+   "target": "tall hotel building with rows of windows and lawn",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/butterfly.jpg",
+   "frame": "frames/n07-butterfly-leaf.jpg",
+   "target": "black and white butterfly resting on green leaf",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "darknet/eagle.jpg",
+   "frame": "frames/n08-eagle-shore.jpg",
+   "target": "brown eagle standing on a muddy shore",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/fruits.jpg",
+   "frame": "frames/n09-fruit-table.jpg",
+   "target": "sliced orange with lime and kiwi on a table",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/home.jpg",
+   "frame": "frames/n10-palace-birds.jpg",
+   "target": "yellow ornate palace with birds flying in the sky",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "opencv-samples/orange.jpg",
+   "frame": "frames/n11-orange-fruit.jpg",
+   "target": "close up of a ripe orange on a yellow surface",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "darknet/person.jpg",
+   "frame": "frames/n12-man-dog-horse.jpg",
+   "target": "man in blue jacket with a dog and white horse on grass",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "local-stills/dog.jpg",
+   "frame": "frames/n13-dog-bicycle.jpg",
+   "target": "dog sitting beside a red bicycle on a porch",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "local-stills/giraffe.jpg",
+   "frame": "frames/n14-giraffe-zebra.jpg",
+   "target": "giraffe and zebra standing in green foliage",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "local-stills/horses.jpg",
+   "frame": "frames/n15-horses-hills.jpg",
+   "target": "horses standing on dry grassland with hills behind",
+   "niche": "animals-nature"
+  },
+  {
+   "clip": "darknet/kite.jpg",
+   "frame": "frames/n16-kite-beach.jpg",
+   "target": "people on a beach under kites above choppy water",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "opencv-samples/messi5.jpg",
+   "frame": "frames/n17-soccer-player.jpg",
+   "target": "soccer player in blue and red kit kicking a ball",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "local-stills/bus.jpg",
+   "frame": "frames/n18-city-bus.jpg",
+   "target": "people walking past a blue city bus on a street",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "opencv-samples/basketball1.png",
+   "frame": "frames/n19-man-holding-ball.jpg",
+   "target": "man holding a ball beside a seated woman in patterned shirt",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "local-stills/zidane.jpg",
+   "frame": "frames/n21-two-men-sideline.jpg",
+   "target": "two men in dark suits gesturing on the sidelines",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/head-pose-face-detection-female.mp4@28s",
+   "frame": "frames/n22-woman-facing-camera.jpg",
+   "target": "woman with long dark hair facing the camera",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/head-pose-face-detection-male.mp4@39s",
+   "frame": "frames/n23-man-blue-tshirt.jpg",
+   "target": "man in blue t-shirt facing the camera",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/face-demographics-walking-and-pause.mp4@11s",
+   "frame": "frames/n24-man-hallway.jpg",
+   "target": "man in blue shirt standing in a hallway",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/face-demographics-walking-and-pause.mp4@41s",
+   "frame": "frames/n25-woman-and-man-pair.jpg",
+   "target": "woman in embroidered top beside man in patterned sash",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/face-demographics-walking-and-pause.mp4@50s",
+   "frame": "frames/n26-empty-hallway.jpg",
+   "target": "empty white hallway with frosted glass doors",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/one-by-one-person-detection.mp4@29s",
+   "frame": "frames/n27-person-back-camera.jpg",
+   "target": "person in dark jacket standing back to camera on wooden floor",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/one-by-one-person-detection.mp4@89s",
+   "frame": "frames/n28-small-round-table.jpg",
+   "target": "small round white table in an empty room",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/worker-zone-detection.mp4@16s",
+   "frame": "frames/n29-worker-hi-vis.jpg",
+   "target": "worker in orange vest and yellow hard hat on concrete floor",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/classroom.mp4@2s",
+   "frame": "frames/n30-four-people-classroom.jpg",
+   "target": "four people seated at tables in a blue room",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/store-aisle-detection.mp4@12s",
+   "frame": "frames/n31-shop-aisle-bowls.jpg",
+   "target": "two people walking through a shop aisle of white ceramic bowls",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/bottle-detection.mp4@33s",
+   "frame": "frames/n32-water-bottles-table.jpg",
+   "target": "two plastic water bottles on a table",
+   "niche": "people-workplace"
+  },
+  {
+   "clip": "intel-sample-videos/person-bicycle-car-detection.mp4@10s",
+   "frame": "frames/n33-parking-lines-asphalt.jpg",
+   "target": "white parking space lines painted on grey asphalt",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "youtube-id/R6llTwEh07w.mp4@3s",
+   "frame": "frames/n34-man-personal-transporter.jpg",
+   "target": "man in helmet riding a personal transporter on a brick street",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "torchvision-test-assets/v_SoccerJuggling_g23_c01.avi@2s",
+   "frame": "frames/n35-child-kicking-ball.jpg",
+   "target": "child in white shirt kicking a soccer ball on grass",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "torchvision-test-assets/hmdb51_Turnk_r_Pippi_Michel_cartwheel_f_cm_np2_le_med_6.avi@1s",
+   "frame": "frames/n36-gymnast-gym.jpg",
+   "target": "gymnast in black outfit mid-move on a gym floor",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "openmmlab-demo/mmaction2-demo.mp4@3s",
+   "frame": "frames/n39-arm-wrestling.jpg",
+   "target": "two people arm wrestling across a wooden table",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "openmmlab-demo/mmdetection-demo.mp4@1.1s",
+   "frame": "frames/n40-highway-white-bus.jpg",
+   "target": "white bus driving on a highway with cars",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "youtube-id/WUzgd7C1pWA.mp4@3s",
+   "frame": "frames/n41-two-personal-transporters-street.jpg",
+   "target": "two people riding personal transporters down a street",
+   "niche": "sport-street-transport"
+  },
+  {
+   "clip": "youtube-id/SOX5yA1l24A.mp4@3s",
+   "frame": "frames/n42-man-red-shirt-transporter.jpg",
+   "target": "man in red shirt riding a personal transporter past a building",
+   "niche": "sport-street-transport"
+  }
+ ]
+}

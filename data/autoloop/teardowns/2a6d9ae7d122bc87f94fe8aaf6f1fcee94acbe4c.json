@@ -1,0 +1,156 @@
+{
+ "hash": "2a6d9ae7d122bc87f94fe8aaf6f1fcee94acbe4c",
+ "url": "https://www.instagram.com/reel/DbAhBOPAbo1/",
+ "platform": "instagram",
+ "niche": "bedwetting-and-potty-training",
+ "created_at": "2026-12-11T16:19:16+00:00",
+ "transcript": "legs. sensitive skin, Nondis. Sensery over low, Nondis. Brashes, Nondis. Kafing, Nondis. If you're ready to make life a lot, let's dress for check out Nondis website or chat with our friendly team today.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "legs."
+  },
+  {
+   "start": 2.0,
+   "end": 18.994,
+   "text": "sensitive skin, Nondis. Sensery over low, Nondis. Brashes, Nondis. Kafing, Nondis. If you're ready to make life a lot, let's dress for check out Nondis website or chat with our friendly team today."
+  }
+ ],
+ "cuts": {
+  "count": 4,
+  "shots": 5,
+  "pacing_s": 3.799,
+  "per_min": 12.64
+ },
+ "velocity": 1.685,
+ "velocity_ratio": 0.00169,
+ "audio_trending": true,
+ "music": {
+  "id": "37102488796066256",
+  "title": "Original audio",
+  "artist": "nundies_"
+ },
+ "hook": {
+  "text": "legs.",
+  "visual": "{\"visual\": \"A woman with glasses and a light sweater stands beside a whiteboard, pointing with a marker at the words \\\"Leaks\\\" and \\\"Nundies\\\" written in the upper and lower halves. Over the next second she draws a vertical line between the two words, and by the last frame she is pointing at \\\"Nundies\\\" while speaking. A blue disposable absorbent pant sits on the desk to the right, and the shot is",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.8,
+ "audience": "Parents of school-age kids dealing with nighttime bedwetting or late potty training, plus caregivers of children with sensitive skin. They watch looking for practical, low-stress product solutions to leaks, rashes and chafing.",
+ "structure": {
+  "beats": [
+   "Teacher-style presenter at a whiteboard points at 'Leaks' as the problem",
+   "Draws a dividing line to set up a before/after, problem vs. product split",
+   "Points to the brand's product as the answer",
+   "Rapid list of common worries (sensitive skin, rashes, chafing), each answered with the product name",
+   "Soft CTA: visit website or chat with the team"
+  ],
+  "cta": "Visit the website via link in bio or chat with the friendly team"
+ },
+ "why_viral": "It frames a taboo, embarrassing topic as a calm classroom lesson, so it feels safe and non-shaming. The whiteboard split gives a clear problem-versus-solution visual, and the rapid list of worries with one repeated answer is easy to follow. Views are low (about 5.8k), so it is a modest performer; the strength is in clarity of structure, not reach.",
+ "reusable_brief": {
+  "angle": "A gentle 'night-time worry checklist' for parents: name the three fears that keep them up (leaks, cold sheets, a child's embarrassment), then answer each with one calm, practical habit.",
+  "hook": "Three worries keep parents awake over bedwetting, and each has a simple fix.",
+  "beats": [
+   "Name the shared worry so parents feel understood",
+   "Worry one: leaks and wet sheets, answered with a layered bed setup",
+   "Worry two: skin irritation, answered with gentle fabrics and a morning rinse",
+   "Worry three: embarrassment, answered with calm, no-blame language",
+   "Close with reassurance that this phase passes and invite a save or follow"
+  ],
+  "scenes": [
+   {
+    "text": "Three worries keep parents awake over bedwetting, and each one has a simple fix.",
+    "shot": {
+     "query": "parent standing in child's bedroom at night",
+     "alts": [
+      "tired mother dim bedroom",
+      "father watching sleeping child"
+     ],
+     "science": false
+    },
+    "target": "parent standing in a dim bedroom beside a sleeping child's bed",
+    "subject": "parent"
+   },
+   {
+    "text": "First worry: leaks. Layer a waterproof pad under the sheet so cleanup takes seconds.",
+    "shot": {
+     "query": "changing bed sheets",
+     "alts": [
+      "making bed with fresh linen",
+      "mother stripping bed"
+     ],
+     "science": false
+    },
+    "target": "hands pulling a fresh sheet over a child's mattress",
+    "subject": "mattress"
+   },
+   {
+    "text": "Second worry: sensitive skin. Soft cotton and a gentle morning rinse help prevent irritation.",
+    "shot": {
+     "query": "child washing hands bathroom",
+     "alts": [
+      "toddler bath warm water",
+      "soft cotton pajamas folded"
+     ],
+     "science": false
+    },
+    "target": "child's hands rinsing under a bathroom tap with soap",
+    "subject": "hands"
+   },
+   {
+    "text": "Third worry: embarrassment. Keep your tone calm, and never let it feel like blame.",
+    "shot": {
+     "query": "mother comforting child hug",
+     "alts": [
+      "parent talking gently to child",
+      "father hugging son"
+     ],
+     "science": false
+    },
+    "target": "mother hugging a young child on a bed",
+    "subject": "mother"
+   },
+   {
+    "text": "Keep a spare pajama set and towel by the bed for easy night changes.",
+    "shot": {
+     "query": "folded pajamas on bed",
+     "alts": [
+      "nightstand with towel",
+      "stack of clean linens"
+     ],
+     "science": false
+    },
+    "target": "folded pajamas and a towel stacked on a bed",
+    "subject": "pajamas"
+   },
+   {
+    "text": "This phase passes, and calm routines make the nights easier for everyone.",
+    "shot": {
+     "query": "child sleeping peacefully morning light",
+     "alts": [
+      "kid asleep with teddy bear",
+      "sunrise bedroom child waking"
+     ],
+     "science": false
+    },
+    "target": "child sleeping peacefully in a bed with morning light",
+    "subject": "child"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.instagram.com/reel/DbAhBOPAbo1/"
+  ],
+  "why_viral": "Reuse the classroom-calm framing and the problem-then-answer checklist: a shame-free tone plus a clear numbered list of worries makes a sensitive topic easy to watch, save and share."
+ },
+ "cost": {
+  "est_usd": 0.016157,
+  "input_tokens": 3052,
+  "output_tokens": 1767,
+  "calls": 2
+ }
+}

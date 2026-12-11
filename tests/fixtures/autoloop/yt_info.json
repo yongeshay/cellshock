@@ -1,0 +1,20 @@
+{
+ "id": "abc123",
+ "webpage_url": "https://www.youtube.com/shorts/abc123",
+ "title": "5 min abs #fitness",
+ "uploader": "FitGuy",
+ "channel_id": "UC1",
+ "channel_follower_count": 25000,
+ "view_count": 120000,
+ "like_count": 9000,
+ "comment_count": 300,
+ "timestamp": 1765000000,
+ "duration": 34,
+ "width": 1080,
+ "height": 1920,
+ "tags": [
+  "fitness",
+  "#abs",
+  "shorts"
+ ]
+}

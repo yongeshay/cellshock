@@ -1,0 +1,11 @@
+{
+ "spend_usd": 0.0,
+ "fetches": {
+  "instagram": 19,
+  "tiktok": 15
+ },
+ "reels": 9,
+ "apify_usd": 0.0,
+ "apify_results": 0,
+ "apify_calls": 0
+}

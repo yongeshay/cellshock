@@ -1,0 +1,59 @@
+{
+ "youtube": {
+  "queued": 24,
+  "attempted": 24,
+  "ok": 0,
+  "failed": 24,
+  "skipped": 0,
+  "cap_hit": false,
+  "reasons": {
+   "extractor_error": 24
+  },
+  "status": "degraded",
+  "already_fetched": 0,
+  "apify": {
+   "results": 0,
+   "usd": 0.0,
+   "cap_hit": false
+  }
+ },
+ "tiktok": {
+  "queued": 24,
+  "attempted": 15,
+  "ok": 14,
+  "failed": 1,
+  "skipped": 9,
+  "cap_hit": false,
+  "reasons": {
+   "too_long": 9,
+   "extractor_error": 1
+  },
+  "status": "degraded",
+  "already_fetched": 0,
+  "apify": {
+   "results": 24,
+   "usd": 0.072,
+   "cap_hit": false
+  }
+ },
+ "instagram": {
+  "queued": 16,
+  "attempted": 15,
+  "ok": 12,
+  "failed": 3,
+  "skipped": 1,
+  "cap_hit": false,
+  "reasons": {
+   "no_video_url": 3,
+   "too_long": 1
+  },
+  "status": "degraded",
+  "already_fetched": 4,
+  "apify": {
+   "results": 36,
+   "usd": 0.0936,
+   "cap_hit": false
+  },
+  "dropped_non_video": 21
+ }
+}

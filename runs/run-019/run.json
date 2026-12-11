@@ -1,0 +1,598 @@
+{
+ "id": "run-019",
+ "profileId": "speaking-english-practice",
+ "floor": "speaking-english-practice",
+ "brand": "Speaking English practice",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Frame hesitation as a hidden translation delay in the brain, and present one steady rhythm (a metronome beat) as the cure. Viewers read a short paragraph aloud at the same speed each day for a week.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:32:48+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "Frame hesitation as a hidden translation delay in the brain, and present one steady rhythm (a metronome beat) as the cure. Viewers read a short paragraph aloud at the same speed each day for a week.",
+     "source": "derived brief",
+     "url": "https://www.instagram.com/reel/Dafr4GAKtIj/",
+     "date": "2026-12-11",
+     "why": "Interactive challenge: the viewer does the drill while watching, so they stay to the end, replay, save it for daily use, and comment their result.",
+     "facts": [
+      "Reframe the problem: the pause is a checking habit, not a vocabulary gap",
+      "Show the mental translation step that causes the delay",
+      "Introduce the steady beat as the fix",
+      "Give the drill: one short paragraph, same speed, every day",
+      "Permission to stumble: keep the rhythm going",
+      "Promise a result after one week",
+      "Close with a save-and-try-now prompt"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "Frame hesitation as a hidden translation delay in the brain, and present one steady rhythm (a metronome beat) as the cure. Viewers read a short paragraph aloud at the same speed each day for a week.",
+      "url": "https://www.instagram.com/reel/Dafr4GAKtIj/"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:32:48+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:32:48+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "You don't freeze because you lack words. You freeze because you check them."
+     },
+     {
+      "id": "B",
+      "text": "That pause before you speak English? It's a hidden translation step, not missing words."
+     },
+     {
+      "id": "C",
+      "text": "Try this while watching: read aloud to a steady beat and skip the mental check."
+     }
+    ],
+    "angle": "Frame hesitation as a hidden translation delay in the brain, and present one steady rhythm (a metronome beat) as the cure. Viewers read a short paragraph aloud at the same speed each day for a week.",
+    "recommended": "A"
+   },
+   "finished": "2026-12-11T16:32:49+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:32:49+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "You don't freeze because you lack words. You freeze because you check them."
+     },
+     {
+      "id": "B",
+      "text": "That pause before you speak English? It's a hidden translation step, not missing words."
+     },
+     {
+      "id": "C",
+      "text": "Try this while watching: read aloud to a steady beat and skip the mental check."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "The pause is a checking habit, not a missing word.",
+      "shot": {
+       "query": "woman pausing during conversation",
+       "alts": [
+        "thoughtful woman cafe talking",
+        "hesitating person speaking"
+       ],
+       "science": false
+      },
+      "target": "woman pausing mid-sentence at a cafe table searching for words",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "You translate in your head first, then speak, and the delay shows.",
+      "shot": {
+       "query": "brain scan MRI",
+       "alts": [
+        "brain activity monitor",
+        "neurons glowing animation"
+       ],
+       "science": true
+      },
+      "target": "brain scan on a monitor with glowing activity in different areas",
+      "subject": "brain scan",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A steady beat leaves no time to translate.",
+      "shot": {
+       "query": "metronome swinging close up",
+       "alts": [
+        "pendulum metronome piano",
+        "metronome ticking"
+       ],
+       "science": false
+      },
+      "target": "metronome pendulum swinging back and forth on a wooden table",
+      "subject": "metronome",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Read one short paragraph aloud, at the same speed, every day.",
+      "shot": {
+       "query": "person reading book aloud",
+       "alts": [
+        "reading aloud by window",
+        "student reading out loud"
+       ],
+       "science": false
+      },
+      "target": "person reading a book aloud by a sunny window",
+      "subject": "book",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "If you stumble, keep going and keep the rhythm steady.",
+      "shot": {
+       "query": "runner jogging steady pace",
+       "alts": [
+        "jogger park morning",
+        "running trail steady"
+       ],
+       "science": false
+      },
+      "target": "runner jogging at a steady pace along a park path",
+      "subject": "runner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "After one week, sentences start arriving faster.",
+      "shot": {
+       "query": "calendar page turning",
+       "alts": [
+        "week planner pen checkmark",
+        "marking calendar days"
+       ],
+       "science": false
+      },
+      "target": "hand turning a calendar page and ticking off a day with a",
+      "subject": "calendar",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Save this and try it now. Follow Speaking English practice for more.",
+      "shot": {
+       "query": "hand holding smartphone",
+       "alts": [
+        "person using phone bookmark",
+        "scrolling phone close up"
+       ],
+       "science": false
+      },
+      "target": "hand holding a smartphone thumb tapping the screen to save",
+      "subject": "smartphone",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 70,
+    "seconds": 27,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "speaking-english-practice",
+     "name": "Speaking English practice",
+     "tagline": "Speaking English practice, explained",
+     "accent": "#5f8bdd",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "You don't freeze because you lack words. You freeze because you check them.",
+      "shot": {
+       "query": "woman pausing during conversation",
+       "alts": [
+        "thoughtful woman cafe talking",
+        "hesitating person speaking"
+       ],
+       "science": false
+      },
+      "target": "woman pausing mid-sentence at a cafe table searching for words",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "You translate in your head first, then speak, and the delay shows.",
+      "shot": {
+       "query": "brain scan MRI",
+       "alts": [
+        "brain activity monitor",
+        "neurons glowing animation"
+       ],
+       "science": true
+      },
+      "target": "brain scan on a monitor with glowing activity in different areas",
+      "subject": "brain scan",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A steady beat leaves no time to translate.",
+      "shot": {
+       "query": "metronome swinging close up",
+       "alts": [
+        "pendulum metronome piano",
+        "metronome ticking"
+       ],
+       "science": false
+      },
+      "target": "metronome pendulum swinging back and forth on a wooden table",
+      "subject": "metronome",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Read one short paragraph aloud, at the same speed, every day.",
+      "shot": {
+       "query": "person reading book aloud",
+       "alts": [
+        "reading aloud by window",
+        "student reading out loud"
+       ],
+       "science": false
+      },
+      "target": "person reading a book aloud by a sunny window",
+      "subject": "book",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "If you stumble, keep going and keep the rhythm steady.",
+      "shot": {
+       "query": "runner jogging steady pace",
+       "alts": [
+        "jogger park morning",
+        "running trail steady"
+       ],
+       "science": false
+      },
+      "target": "runner jogging at a steady pace along a park path",
+      "subject": "runner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "After one week, sentences start arriving faster.",
+      "shot": {
+       "query": "calendar page turning",
+       "alts": [
+        "week planner pen checkmark",
+        "marking calendar days"
+       ],
+       "science": false
+      },
+      "target": "hand turning a calendar page and ticking off a day with a",
+      "subject": "calendar",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Save this and try it now. Follow Speaking English practice for more.",
+      "shot": {
+       "query": "hand holding smartphone",
+       "alts": [
+        "person using phone bookmark",
+        "scrolling phone close up"
+       ],
+       "science": false
+      },
+      "target": "hand holding a smartphone thumb tapping the screen to save",
+      "subject": "smartphone",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:32:53+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:32:53+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "A",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:32:53+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:32:48+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (Frame hesitation as a hidden translation delay in the brain, and present one ste)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:32:48+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:32:49+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:32:49+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:32:53+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 27 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:32:53+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook A",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Frame hesitation as a hidden translation delay in the brain, and present one steady rhythm (a metronome beat) as the cure. Viewers read a short paragraph aloud at the same speed each day for a week.",
+  "hook": "You don't freeze because you lack words. You freeze because you check them.",
+  "beats": [
+   "Reframe the problem: the pause is a checking habit, not a vocabulary gap",
+   "Show the mental translation step that causes the delay",
+   "Introduce the steady beat as the fix",
+   "Give the drill: one short paragraph, same speed, every day",
+   "Permission to stumble: keep the rhythm going",
+   "Promise a result after one week",
+   "Close with a save-and-try-now prompt"
+  ],
+  "scenes": [
+   {
+    "text": "You don't freeze because you lack words. You freeze because you check them.",
+    "shot": {
+     "query": "woman pausing during conversation",
+     "alts": [
+      "thoughtful woman cafe talking",
+      "hesitating person speaking"
+     ],
+     "science": false
+    },
+    "target": "woman pausing mid-sentence at a cafe table, searching for words",
+    "subject": "woman"
+   },
+   {
+    "text": "Inside your head, you translate first, then speak, and that delay shows.",
+    "shot": {
+     "query": "brain scan MRI",
+     "alts": [
+      "brain activity monitor",
+      "neurons glowing animation"
+     ],
+     "science": true
+    },
+    "target": "brain scan on a monitor with glowing activity in different areas",
+    "subject": "brain scan"
+   },
+   {
+    "text": "A steady beat removes that delay, because you have no time to translate.",
+    "shot": {
+     "query": "metronome swinging close up",
+     "alts": [
+      "pendulum metronome piano",
+      "metronome ticking"
+     ],
+     "science": false
+    },
+    "target": "metronome pendulum swinging back and forth on a wooden table",
+    "subject": "metronome"
+   },
+   {
+    "text": "Pick one short paragraph and read it aloud at the same speed daily.",
+    "shot": {
+     "query": "person reading book aloud",
+     "alts": [
+      "reading aloud by window",
+      "student reading out loud"
+     ],
+     "science": false
+    },
+    "target": "person reading a book aloud by a sunny window",
+    "subject": "book"
+   },
+   {
+    "text": "When you stumble, keep going. Smooth rhythm matters more than perfect words.",
+    "shot": {
+     "query": "runner jogging steady pace",
+     "alts": [
+      "jogger park morning",
+      "running trail steady"
+     ],
+     "science": false
+    },
+    "target": "runner jogging at a steady pace along a park path",
+    "subject": "runner"
+   },
+   {
+    "text": "Do this for one week and notice how sentences start arriving faster.",
+    "shot": {
+     "query": "calendar page turning",
+     "alts": [
+      "week planner pen checkmark",
+      "marking calendar days"
+     ],
+     "science": false
+    },
+    "target": "hand turning a calendar page and ticking off a day with a",
+    "subject": "calendar"
+   },
+   {
+    "text": "Save this, then try your first read-aloud round right now.",
+    "shot": {
+     "query": "hand holding smartphone",
+     "alts": [
+      "person using phone bookmark",
+      "scrolling phone close up"
+     ],
+     "science": false
+    },
+    "target": "hand holding a smartphone, thumb tapping the screen to save",
+    "subject": "smartphone"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.instagram.com/reel/Dafr4GAKtIj/"
+  ],
+  "why_viral": "Interactive challenge: the viewer does the drill while watching, so they stay to the end, replay, save it for daily use, and comment their result."
+ },
+ "niche_report": {
+  "name": "Speaking English practice",
+  "tagline": "Speaking English practice, explained",
+  "audience": "Speaking English practice viewers (about 122,608,700 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:53+00:00",
+ "autoloop": {
+  "hash": "a4f1a5b3650124a70015e4e293a64da63467513b",
+  "score": 3.5078960000000006,
+  "rank": 1,
+  "niche": "speaking-english-practice"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2586,
+  "output_tokens": 799,
+  "web_searches": 0,
+  "est_usd": 0.013162,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2586,
+    "output_tokens": 799,
+    "web_searches": 0,
+    "est_usd": 0.013162
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 600,
+    "output_tokens": 90,
+    "web_searches": 0,
+    "est_usd": 0.0021
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1986,
+    "output_tokens": 709,
+    "web_searches": 0,
+    "est_usd": 0.011062
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

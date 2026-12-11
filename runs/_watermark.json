@@ -1,0 +1,198 @@
+{
+ "t": "2026-12-10T13:06:25+00:00",
+ "brain": "gemini",
+ "confidence": 0.7,
+ "margin": 0.15,
+ "clips": [
+  {
+   "clip": "pathe",
+   "expected": true,
+   "present": true,
+   "confidence": 1.0,
+   "boxes": [
+    [
+     0.83,
+     0.02,
+     0.97,
+     0.28
+    ],
+    [
+     0.83,
+     0.02,
+     0.97,
+     0.28
+    ],
+    [
+     0.83,
+     0.02,
+     0.97,
+     0.28
+    ]
+   ],
+   "box": [
+    0.83,
+    0.02,
+    0.97,
+    0.28
+   ],
+   "static": true,
+   "location": "top-right",
+   "what": "British Path\u00e9 logo",
+   "action": "reject",
+   "crop": null,
+   "why": "not inside the outer 15%"
+  },
+  {
+   "clip": "tiktok",
+   "expected": true,
+   "present": true,
+   "confidence": 0.95,
+   "boxes": [
+    [
+     0.68,
+     0.93,
+     0.96,
+     1.0
+    ],
+    [
+     0.68,
+     0.93,
+     0.96,
+     1.0
+    ],
+    [
+     0.68,
+     0.93,
+     0.96,
+     1.0
+    ]
+   ],
+   "box": [
+    0.68,
+    0.93,
+    0.96,
+    1.0
+   ],
+   "static": true,
+   "location": "bottom-right",
+   "what": "TikTok watermark logo and username",
+   "action": "crop",
+   "crop": [
+    0,
+    0,
+    1,
+    0.85
+   ],
+   "side": "bottom"
+  },
+  {
+   "clip": "00-empty-frame.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "",
+   "action": "ok",
+   "crop": null
+  },
+  {
+   "clip": "01-profile.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "",
+   "action": "ok",
+   "crop": null
+  },
+  {
+   "clip": "02-back-to-camera.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "",
+   "action": "ok",
+   "crop": null
+  },
+  {
+   "clip": "03-seated.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "none",
+   "action": "ok",
+   "crop": null
+  },
+  {
+   "clip": "04-occluded.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "",
+   "action": "ok",
+   "crop": null
+  },
+  {
+   "clip": "05-animal.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "none",
+   "action": "ok",
+   "crop": null
+  },
+  {
+   "clip": "06-product.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "none",
+   "action": "ok",
+   "crop": null
+  },
+  {
+   "clip": "07-low-angle.mp4",
+   "expected": false,
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "",
+   "action": "ok",
+   "crop": null
+  }
+ ],
+ "known_caught": 2,
+ "known": 2,
+ "clean_flagged": 0,
+ "clean": 8,
+ "errors": 0
+}

@@ -1,0 +1,66 @@
+{
+ "data": {
+  "related_tags": [
+   {
+    "name": "gym"
+   },
+   "workout"
+  ],
+  "top": {
+   "sections": [
+    {
+     "layout_content": {
+      "medias": [
+       {
+        "media": {
+         "pk": "900",
+         "code": "Cabc",
+         "media_type": 2,
+         "play_count": 5000,
+         "like_count": 50,
+         "comment_count": 2,
+         "taken_at": 1765000000,
+         "video_duration": 12,
+         "original_width": 720,
+         "original_height": 1280,
+         "caption": {
+          "text": "hi #fitness"
+         },
+         "user": {
+          "username": "u1",
+          "pk": "7",
+          "follower_count": 3000
+         },
+         "clips_metadata": {
+          "music_info": {
+           "music_asset_info": {
+            "audio_cluster_id": "c1",
+            "title": "T",
+            "display_artist": "Art"
+           }
+          }
+         }
+        }
+       },
+       {
+        "media": {
+         "pk": "901",
+         "code": "Cphoto",
+         "media_type": 1,
+         "caption": null,
+         "user": {
+          "username": "u2",
+          "pk": "8"
+         }
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "recent": {
+   "sections": []
+  }
+ }
+}

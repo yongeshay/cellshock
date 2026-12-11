@@ -1,0 +1,7580 @@
+{
+ "id": "run-003",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-06T14:41:26+00:00",
+ "topic": null,
+ "settings": {
+  "brand": {
+   "id": "bio",
+   "name": "Cell Shock",
+   "tagline": "biotech that sounds made up",
+   "accent": "#5eead4",
+   "colors": {
+    "teal": "#5eead4",
+    "lime": "#bef264",
+    "pink": "#f472b6",
+    "sky": "#7dd3fc",
+    "white": "#f0f8fa"
+   },
+   "bg": [
+    "#081226",
+    "#041e2c"
+   ],
+   "rules": "Explain real, recent biotech news so anyone can follow. No 'cure', 'miracle' or 'breakthrough'. Name the journal. Say what it is not. 30-45 seconds."
+  },
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "ambient",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.07
+  },
+  "render": {
+   "format": "footage",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "footage": {
+   "provider": "grabber",
+   "sources": "youtube, reddit, tiktok",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 5
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "status": "done",
+   "output": {
+    "picked": {
+     "title": "Stem cells build the beginnings of a human midsection",
+     "source": "Nature",
+     "url": "https://doi.org/10.1038/s41586-026-11326-5",
+     "date": "2026-11-25",
+     "why": "Cells take over their own building",
+     "facts": [
+      "Signals were placed at exact spots and given only for the first 2 days",
+      "The cells then made their own signalling centres, which took over shaping",
+      "The trunk-like structure lines up starting tissues for the spine, kidneys and heart",
+      "It is not an embryo and not organs: \u201cWe are still very far from generating organs in vitro, but this is a first step.\u201d",
+      "Could help explain causes of disease and, someday, grow replacement organs"
+     ]
+    },
+    "candidates": [
+     {
+      "title": "Stem cells build the beginnings of a human midsection",
+      "source": "Nature",
+      "url": "",
+      "date": "Nature, 25 Nov 2026 (news 1\u20132 Dec)",
+      "why": "",
+      "facts": [
+       "Signals were placed at exact spots and given only for the first 2 days",
+       "The cells then made their own signalling centres, which took over shaping",
+       "The trunk-like structure lines up starting tissues for the spine, kidneys and heart",
+       "It is not an embryo and not organs: \u201cWe are still very far from generating organs in vitro, but this is a first step.\u201d",
+       "Could help explain causes of disease and, someday, grow replacement organs"
+      ]
+     },
+     {
+      "title": "A fungus and a bacterium team up to turn plant waste into chemicals",
+      "source": "Trends in Biotechnology",
+      "url": "",
+      "date": "5 Dec 2026",
+      "why": "",
+      "facts": [
+       "Turned 21% of plant biomass carbon into medium-chain fatty acids",
+       "No costly pretreatment of the plant material",
+       "The fungus fed the bacterium lactate"
+      ]
+     },
+     {
+      "title": "Virus-resistant rice for Africa",
+      "source": "not yet checked",
+      "url": "",
+      "date": "2 Dec 2026",
+      "why": "",
+      "facts": [
+       "Targets the most common rice virus in Africa"
+      ]
+     },
+     {
+      "title": "A handheld bioprinter for bone repair",
+      "source": "not yet checked",
+      "url": "",
+      "date": "Dec 2026",
+      "why": "",
+      "facts": [
+       "3D-prints bone tissue at the point of care"
+      ]
+     },
+     {
+      "title": "A 'caged' protease that cuts false positives in cell tests",
+      "source": "not yet checked",
+      "url": "",
+      "date": "1 Dec 2026",
+      "why": "",
+      "facts": [
+       "Reduces false-positive signals in protein-interaction assays"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "title": "Harvard release (via Lifeboat)",
+      "url": "https://lifeboat.com/blog/2026/12/precisely-placed-signals-coax-stem-cells-to-form-the-beginnings-of-a-human-midsection"
+     },
+     {
+      "title": "Paper (Nature)",
+      "url": "https://doi.org/10.1038/s41586-026-11326-5"
+     }
+    ]
+   }
+  },
+  "ideas": {
+   "agent": "ideas",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Scientists gave stem cells directions for two days. Then the cells built the start of a human body on their own."
+     },
+     {
+      "id": "B",
+      "text": "Harvard just grew the beginnings of a human midsection from stem cells."
+     },
+     {
+      "id": "C",
+      "text": "Your spine, kidneys and heart all start from one tiny strip of tissue. Scientists just grew it in a dish."
+     }
+    ],
+    "angle": "Cells take over and build themselves"
+   }
+  },
+  "script": {
+   "agent": "writer",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Scientists gave stem cells directions for two days. Then the cells built the start of a human body on their own."
+     },
+     {
+      "id": "B",
+      "text": "Harvard just grew the beginnings of a human midsection from stem cells."
+     },
+     {
+      "id": "C",
+      "text": "Your spine, kidneys and heart all start from one tiny strip of tissue. Scientists just grew it in a dish."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "In a petri dish, a cluster of human stem cells slowly organizes itself.",
+      "shot": {
+       "query": "stem cells dividing microscope",
+       "alts": [
+        "microscope cell culture growing",
+        "petri dish microplate close up"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Researchers guided these cells with chemical signals for just two days.",
+      "shot": {
+       "query": "gloved hand pipetting liquid",
+       "alts": [
+        "lab technician pipette dish",
+        "microfluidic chip laboratory"
+       ],
+       "science": true
+      },
+      "overlays": [
+       {
+        "type": "pill",
+        "text": "2 Days",
+        "cue": "two"
+       }
+      ],
+      "sfx": []
+     },
+     {
+      "text": "After forty-eight hours, the scientists stopped adding outside signals entirely.",
+      "shot": {
+       "query": "laboratory digital timer display",
+       "alts": [
+        "digital incubator control panel",
+        "microscope camera monitor"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The cells then created their own internal signaling centers.",
+      "shot": {
+       "query": "fluorescent cell staining microscope",
+       "alts": [
+        "glowing cell culture microscope",
+        "cellular signaling fluorescence"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "They took over their own assembly, shaping a tiny human midsection.",
+      "shot": {
+       "query": "microscopic cell cluster elongating",
+       "alts": [
+        "embryoid body microscope",
+        "3d cell culture sphere"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "This trunk-like structure lined up starting tissues for the spine, kidneys, and heart.",
+      "shot": {
+       "query": "human spine x-ray close up",
+       "alts": [
+        "3d medical model spine",
+        "human heart anatomical model"
+       ],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The findings were published in the journal Nature.",
+      "shot": {
+       "query": "scientific journal reading desk",
+       "alts": [
+        "tablet display research paper",
+        "computer screen scientific data"
+       ],
+       "science": false
+      },
+      "overlays": [
+       {
+        "type": "pill",
+        "text": "Nature",
+        "cue": "Nature"
+       }
+      ],
+      "sfx": []
+     },
+     {
+      "text": "To be clear, this self-assembling tissue is not an embryo.",
+      "shot": {
+       "query": "incubator glass door laboratory",
+       "alts": [
+        "laboratory freezer storage",
+        "stem cell lab equipment"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It is also not a set of functioning human organs.",
+      "shot": {
+       "query": "dialysis machine hospital room",
+       "alts": [
+        "medical monitor heart rate",
+        "hospital ultrasound scanner"
+       ],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Scientists stress that growing complete organs in a lab remains far away.",
+      "shot": {
+       "query": "lab researcher looking into microscope",
+       "alts": [
+        "gloved hands holding petri dish",
+        "biotech lab cleanroom"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Watching cells direct themselves could explain how early developmental diseases begin.",
+      "shot": {
+       "query": "dna sequence screen analysis",
+       "alts": [
+        "medical researcher computer data",
+        "microscope slide preparation"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Someday, this process might help scientists grow replacement tissues for patients.",
+      "shot": {
+       "query": "3d bioprinter printing tissue",
+       "alts": [
+        "bioreactor chamber laboratory",
+        "biotech tissue culture vessel"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Follow Cell Shock for more.",
+      "shot": {
+       "query": "microscope lens rotation close up",
+       "alts": [
+        "laboratory glass beaker dark",
+        "pipette tip box close up"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 134,
+    "seconds": 52,
+    "format": "footage",
+    "final": [
+     {
+      "text": "In a petri dish, a cluster of human stem cells slowly organizes itself.",
+      "shot": {
+       "query": "stem cells dividing microscope",
+       "alts": [
+        "microscope cell culture growing",
+        "petri dish microplate close up"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Researchers guided these cells with chemical signals for just two days.",
+      "shot": {
+       "query": "gloved hand pipetting liquid",
+       "alts": [
+        "lab technician pipette dish",
+        "microfluidic chip laboratory"
+       ],
+       "science": true
+      },
+      "overlays": [
+       {
+        "type": "pill",
+        "text": "2 Days",
+        "cue": "two"
+       }
+      ],
+      "sfx": []
+     },
+     {
+      "text": "After forty-eight hours, the scientists stopped adding outside signals entirely.",
+      "shot": {
+       "query": "laboratory digital timer display",
+       "alts": [
+        "digital incubator control panel",
+        "microscope camera monitor"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The cells then created their own internal signaling centers.",
+      "shot": {
+       "query": "fluorescent cell staining microscope",
+       "alts": [
+        "glowing cell culture microscope",
+        "cellular signaling fluorescence"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "They took over their own assembly, shaping a tiny human midsection.",
+      "shot": {
+       "query": "microscopic cell cluster elongating",
+       "alts": [
+        "embryoid body microscope",
+        "3d cell culture sphere"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "This trunk-like structure lined up starting tissues for the spine, kidneys, and heart.",
+      "shot": {
+       "query": "human spine x-ray close up",
+       "alts": [
+        "3d medical model spine",
+        "human heart anatomical model"
+       ],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The findings were published in the journal Nature.",
+      "shot": {
+       "query": "scientific journal reading desk",
+       "alts": [
+        "tablet display research paper",
+        "computer screen scientific data"
+       ],
+       "science": false
+      },
+      "overlays": [
+       {
+        "type": "pill",
+        "text": "Nature",
+        "cue": "Nature"
+       }
+      ],
+      "sfx": []
+     },
+     {
+      "text": "To be clear, this self-assembling tissue is not an embryo.",
+      "shot": {
+       "query": "incubator glass door laboratory",
+       "alts": [
+        "laboratory freezer storage",
+        "stem cell lab equipment"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It is also not a set of functioning human organs.",
+      "shot": {
+       "query": "dialysis machine hospital room",
+       "alts": [
+        "medical monitor heart rate",
+        "hospital ultrasound scanner"
+       ],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Scientists stress that growing complete organs in a lab remains far away.",
+      "shot": {
+       "query": "lab researcher looking into microscope",
+       "alts": [
+        "gloved hands holding petri dish",
+        "biotech lab cleanroom"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Watching cells direct themselves could explain how early developmental diseases begin.",
+      "shot": {
+       "query": "dna sequence screen analysis",
+       "alts": [
+        "medical researcher computer data",
+        "microscope slide preparation"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Someday, this process might help scientists grow replacement tissues for patients.",
+      "shot": {
+       "query": "3d bioprinter printing tissue",
+       "alts": [
+        "bioreactor chamber laboratory",
+        "biotech tissue culture vessel"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Follow Cell Shock for more.",
+      "shot": {
+       "query": "microscope lens rotation close up",
+       "alts": [
+        "laboratory glass beaker dark",
+        "pipette tip box close up"
+       ],
+       "science": true
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-08T17:32:11+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-07T13:36:41+00:00",
+   "status": "done",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "synth",
+        "bpm": 96,
+        "level": 0.22
+       },
+       "render": {
+        "fps": 30,
+        "captions": "kinetic",
+        "sfx": true,
+        "loudness": -14
+       }
+      },
+      "what": "First render inside Studio",
+      "status": "done",
+      "file": "run-003-v1.mp4",
+      "duration": 38.7,
+      "lufs": -14.9,
+      "words": [
+       [
+        {
+         "word": "Harvard",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "just",
+         "start": 0.44,
+         "end": 0.72
+        },
+        {
+         "word": "grew",
+         "start": 0.72,
+         "end": 0.92
+        },
+        {
+         "word": "the",
+         "start": 0.92,
+         "end": 1.08
+        },
+        {
+         "word": "beginnings",
+         "start": 1.08,
+         "end": 1.56
+        },
+        {
+         "word": "of",
+         "start": 1.56,
+         "end": 1.68
+        },
+        {
+         "word": "a",
+         "start": 1.68,
+         "end": 1.8
+        },
+        {
+         "word": "human",
+         "start": 1.8,
+         "end": 2.36
+        },
+        {
+         "word": "midsection",
+         "start": 2.36,
+         "end": 2.92
+        },
+        {
+         "word": "from",
+         "start": 2.92,
+         "end": 3.16
+        },
+        {
+         "word": "stem",
+         "start": 3.16,
+         "end": 3.52
+        },
+        {
+         "word": "cells.",
+         "start": 3.52,
+         "end": 4.011
+        }
+       ],
+       [
+        {
+         "word": "Stem",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "cells",
+         "start": 0.28,
+         "end": 0.68
+        },
+        {
+         "word": "can",
+         "start": 0.68,
+         "end": 0.84
+        },
+        {
+         "word": "become",
+         "start": 0.84,
+         "end": 1.2
+        },
+        {
+         "word": "almost",
+         "start": 1.2,
+         "end": 1.6
+        },
+        {
+         "word": "anything.",
+         "start": 1.6,
+         "end": 2.12
+        },
+        {
+         "word": "The",
+         "start": 2.12,
+         "end": 2.4
+        },
+        {
+         "word": "hard",
+         "start": 2.4,
+         "end": 2.76
+        },
+        {
+         "word": "part",
+         "start": 2.76,
+         "end": 3.04
+        },
+        {
+         "word": "is",
+         "start": 3.04,
+         "end": 3.24
+        },
+        {
+         "word": "telling",
+         "start": 3.24,
+         "end": 3.56
+        },
+        {
+         "word": "them",
+         "start": 3.56,
+         "end": 3.8
+        },
+        {
+         "word": "where",
+         "start": 3.8,
+         "end": 4.0
+        },
+        {
+         "word": "to",
+         "start": 4.0,
+         "end": 4.16
+        },
+        {
+         "word": "go.",
+         "start": 4.16,
+         "end": 4.501
+        }
+       ],
+       [
+        {
+         "word": "So",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "a",
+         "start": 0.12,
+         "end": 0.2
+        },
+        {
+         "word": "team",
+         "start": 0.2,
+         "end": 0.44
+        },
+        {
+         "word": "at",
+         "start": 0.44,
+         "end": 0.6
+        },
+        {
+         "word": "Harvard",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "placed",
+         "start": 1.0,
+         "end": 1.32
+        },
+        {
+         "word": "signals",
+         "start": 1.32,
+         "end": 1.8
+        },
+        {
+         "word": "at",
+         "start": 1.8,
+         "end": 1.96
+        },
+        {
+         "word": "exact",
+         "start": 1.96,
+         "end": 2.44
+        },
+        {
+         "word": "spots,",
+         "start": 2.44,
+         "end": 3.0
+        },
+        {
+         "word": "for",
+         "start": 3.0,
+         "end": 3.24
+        },
+        {
+         "word": "just",
+         "start": 3.24,
+         "end": 3.48
+        },
+        {
+         "word": "the",
+         "start": 3.48,
+         "end": 3.64
+        },
+        {
+         "word": "first",
+         "start": 3.64,
+         "end": 3.96
+        },
+        {
+         "word": "two",
+         "start": 3.96,
+         "end": 4.24
+        },
+        {
+         "word": "days.",
+         "start": 4.24,
+         "end": 4.693
+        }
+       ],
+       [
+        {
+         "word": "Then",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "the",
+         "start": 0.12,
+         "end": 0.24
+        },
+        {
+         "word": "cells",
+         "start": 0.24,
+         "end": 0.64
+        },
+        {
+         "word": "built",
+         "start": 0.64,
+         "end": 0.88
+        },
+        {
+         "word": "their",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "own",
+         "start": 1.08,
+         "end": 1.28
+        },
+        {
+         "word": "control",
+         "start": 1.28,
+         "end": 1.72
+        },
+        {
+         "word": "centres",
+         "start": 1.72,
+         "end": 2.24
+        },
+        {
+         "word": "and",
+         "start": 2.24,
+         "end": 2.44
+        },
+        {
+         "word": "took",
+         "start": 2.44,
+         "end": 2.68
+        },
+        {
+         "word": "over,",
+         "start": 2.68,
+         "end": 3.08
+        },
+        {
+         "word": "stretching",
+         "start": 3.08,
+         "end": 3.72
+        },
+        {
+         "word": "into",
+         "start": 3.72,
+         "end": 3.92
+        },
+        {
+         "word": "a",
+         "start": 3.92,
+         "end": 4.34
+        },
+        {
+         "word": "trunk-like",
+         "start": 4.34,
+         "end": 4.76
+        },
+        {
+         "word": "shape",
+         "start": 4.76,
+         "end": 5.08
+        },
+        {
+         "word": "with",
+         "start": 5.08,
+         "end": 5.2
+        },
+        {
+         "word": "the",
+         "start": 5.2,
+         "end": 5.32
+        },
+        {
+         "word": "starting",
+         "start": 5.32,
+         "end": 5.72
+        },
+        {
+         "word": "tissues",
+         "start": 5.72,
+         "end": 6.28
+        },
+        {
+         "word": "for",
+         "start": 6.28,
+         "end": 6.44
+        },
+        {
+         "word": "the",
+         "start": 6.44,
+         "end": 6.56
+        },
+        {
+         "word": "spine,",
+         "start": 6.56,
+         "end": 7.16
+        },
+        {
+         "word": "kidneys",
+         "start": 7.16,
+         "end": 7.76
+        },
+        {
+         "word": "and",
+         "start": 7.76,
+         "end": 7.96
+        },
+        {
+         "word": "heart,",
+         "start": 7.96,
+         "end": 8.44
+        },
+        {
+         "word": "lined",
+         "start": 8.44,
+         "end": 8.88
+        },
+        {
+         "word": "up",
+         "start": 8.88,
+         "end": 9.08
+        },
+        {
+         "word": "in",
+         "start": 9.08,
+         "end": 9.24
+        },
+        {
+         "word": "order.",
+         "start": 9.24,
+         "end": 9.621
+        }
+       ],
+       [
+        {
+         "word": "It's",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "not",
+         "start": 0.16,
+         "end": 0.28
+        },
+        {
+         "word": "an",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "embryo,",
+         "start": 0.44,
+         "end": 1.0
+        },
+        {
+         "word": "and",
+         "start": 1.0,
+         "end": 1.16
+        },
+        {
+         "word": "it's",
+         "start": 1.16,
+         "end": 1.44
+        },
+        {
+         "word": "not",
+         "start": 1.44,
+         "end": 1.68
+        },
+        {
+         "word": "organs.",
+         "start": 1.68,
+         "end": 2.36
+        },
+        {
+         "word": "The",
+         "start": 2.36,
+         "end": 2.64
+        },
+        {
+         "word": "lead",
+         "start": 2.64,
+         "end": 3.0
+        },
+        {
+         "word": "scientist",
+         "start": 3.0,
+         "end": 3.64
+        },
+        {
+         "word": "calls",
+         "start": 3.64,
+         "end": 3.96
+        },
+        {
+         "word": "it",
+         "start": 3.96,
+         "end": 4.08
+        },
+        {
+         "word": "a",
+         "start": 4.08,
+         "end": 4.2
+        },
+        {
+         "word": "first",
+         "start": 4.2,
+         "end": 4.48
+        },
+        {
+         "word": "step.",
+         "start": 4.48,
+         "end": 4.92
+        },
+        {
+         "word": "But",
+         "start": 4.92,
+         "end": 5.16
+        },
+        {
+         "word": "it",
+         "start": 5.16,
+         "end": 5.32
+        },
+        {
+         "word": "could",
+         "start": 5.32,
+         "end": 5.48
+        },
+        {
+         "word": "help",
+         "start": 5.48,
+         "end": 5.76
+        },
+        {
+         "word": "explain",
+         "start": 5.76,
+         "end": 6.28
+        },
+        {
+         "word": "how",
+         "start": 6.28,
+         "end": 6.52
+        },
+        {
+         "word": "some",
+         "start": 6.52,
+         "end": 6.76
+        },
+        {
+         "word": "diseases",
+         "start": 6.76,
+         "end": 7.44
+        },
+        {
+         "word": "begin,",
+         "start": 7.44,
+         "end": 7.92
+        },
+        {
+         "word": "and",
+         "start": 7.92,
+         "end": 8.12
+        },
+        {
+         "word": "one",
+         "start": 8.12,
+         "end": 8.4
+        },
+        {
+         "word": "day,",
+         "start": 8.4,
+         "end": 8.72
+        },
+        {
+         "word": "help",
+         "start": 8.72,
+         "end": 9.12
+        },
+        {
+         "word": "grow",
+         "start": 9.12,
+         "end": 9.36
+        },
+        {
+         "word": "replacement",
+         "start": 9.36,
+         "end": 10.08
+        },
+        {
+         "word": "organs.",
+         "start": 10.08,
+         "end": 10.667
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.46
+        },
+        {
+         "word": "biotech",
+         "start": 1.46,
+         "end": 1.92
+        },
+        {
+         "word": "that",
+         "start": 1.92,
+         "end": 2.12
+        },
+        {
+         "word": "sounds",
+         "start": 2.12,
+         "end": 2.56
+        },
+        {
+         "word": "made",
+         "start": 2.56,
+         "end": 2.84
+        },
+        {
+         "word": "up.",
+         "start": 2.84,
+         "end": 3.093
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "piper",
+        "voice": "en_US-lessac-high",
+        "speed": 1.0
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "synth",
+        "bpm": 96,
+        "level": 0.22
+       },
+       "render": {
+        "fps": 30,
+        "captions": "kinetic",
+        "sfx": true,
+        "loudness": -14
+       }
+      },
+      "what": "Piper voice test",
+      "status": "done",
+      "file": "run-003-v2.mp4",
+      "duration": 37.6,
+      "lufs": -15.0,
+      "words": [
+       [
+        {
+         "word": "Harvard",
+         "start": 0.14,
+         "end": 0.32
+        },
+        {
+         "word": "just",
+         "start": 0.32,
+         "end": 0.56
+        },
+        {
+         "word": "grew",
+         "start": 0.56,
+         "end": 0.8
+        },
+        {
+         "word": "the",
+         "start": 0.8,
+         "end": 0.96
+        },
+        {
+         "word": "beginnings",
+         "start": 0.96,
+         "end": 1.44
+        },
+        {
+         "word": "of",
+         "start": 1.44,
+         "end": 1.52
+        },
+        {
+         "word": "a",
+         "start": 1.52,
+         "end": 1.64
+        },
+        {
+         "word": "human",
+         "start": 1.64,
+         "end": 2.12
+        },
+        {
+         "word": "midsection",
+         "start": 2.12,
+         "end": 2.6
+        },
+        {
+         "word": "from",
+         "start": 2.6,
+         "end": 2.76
+        },
+        {
+         "word": "stem",
+         "start": 2.76,
+         "end": 3.16
+        },
+        {
+         "word": "cells.",
+         "start": 3.16,
+         "end": 3.75
+        }
+       ],
+       [
+        {
+         "word": "Stem",
+         "start": 0.173,
+         "end": 0.387
+        },
+        {
+         "word": "cells",
+         "start": 0.387,
+         "end": 0.6
+        },
+        {
+         "word": "can",
+         "start": 0.6,
+         "end": 0.76
+        },
+        {
+         "word": "become",
+         "start": 0.76,
+         "end": 1.2
+        },
+        {
+         "word": "almost",
+         "start": 1.2,
+         "end": 1.64
+        },
+        {
+         "word": "anything.",
+         "start": 1.64,
+         "end": 2.12
+        },
+        {
+         "word": "The",
+         "start": 2.12,
+         "end": 2.36
+        },
+        {
+         "word": "hard",
+         "start": 2.36,
+         "end": 2.68
+        },
+        {
+         "word": "part",
+         "start": 2.68,
+         "end": 2.96
+        },
+        {
+         "word": "is",
+         "start": 2.96,
+         "end": 3.16
+        },
+        {
+         "word": "telling",
+         "start": 3.16,
+         "end": 3.48
+        },
+        {
+         "word": "them",
+         "start": 3.48,
+         "end": 3.76
+        },
+        {
+         "word": "where",
+         "start": 3.76,
+         "end": 4.0
+        },
+        {
+         "word": "to",
+         "start": 4.0,
+         "end": 4.16
+        },
+        {
+         "word": "go.",
+         "start": 4.16,
+         "end": 4.516
+        }
+       ],
+       [
+        {
+         "word": "So",
+         "start": 0.04,
+         "end": 0.12
+        },
+        {
+         "word": "a",
+         "start": 0.12,
+         "end": 0.2
+        },
+        {
+         "word": "team",
+         "start": 0.2,
+         "end": 0.44
+        },
+        {
+         "word": "at",
+         "start": 0.44,
+         "end": 0.64
+        },
+        {
+         "word": "Harvard",
+         "start": 0.64,
+         "end": 1.08
+        },
+        {
+         "word": "placed",
+         "start": 1.08,
+         "end": 1.4
+        },
+        {
+         "word": "signals",
+         "start": 1.4,
+         "end": 1.96
+        },
+        {
+         "word": "at",
+         "start": 1.96,
+         "end": 2.12
+        },
+        {
+         "word": "exact",
+         "start": 2.12,
+         "end": 2.6
+        },
+        {
+         "word": "spots,",
+         "start": 2.6,
+         "end": 3.16
+        },
+        {
+         "word": "for",
+         "start": 3.16,
+         "end": 3.32
+        },
+        {
+         "word": "just",
+         "start": 3.32,
+         "end": 3.56
+        },
+        {
+         "word": "the",
+         "start": 3.56,
+         "end": 3.72
+        },
+        {
+         "word": "first",
+         "start": 3.72,
+         "end": 4.0
+        },
+        {
+         "word": "two",
+         "start": 4.0,
+         "end": 4.28
+        },
+        {
+         "word": "days.",
+         "start": 4.28,
+         "end": 4.818
+        }
+       ],
+       [
+        {
+         "word": "Then",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "the",
+         "start": 0.08,
+         "end": 0.2
+        },
+        {
+         "word": "cells",
+         "start": 0.2,
+         "end": 0.6
+        },
+        {
+         "word": "built",
+         "start": 0.6,
+         "end": 0.84
+        },
+        {
+         "word": "their",
+         "start": 0.84,
+         "end": 1.0
+        },
+        {
+         "word": "own",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "control",
+         "start": 1.2,
+         "end": 1.64
+        },
+        {
+         "word": "centres",
+         "start": 1.64,
+         "end": 2.16
+        },
+        {
+         "word": "and",
+         "start": 2.16,
+         "end": 2.36
+        },
+        {
+         "word": "took",
+         "start": 2.36,
+         "end": 2.64
+        },
+        {
+         "word": "over,",
+         "start": 2.64,
+         "end": 3.08
+        },
+        {
+         "word": "stretching",
+         "start": 3.08,
+         "end": 3.72
+        },
+        {
+         "word": "into",
+         "start": 3.72,
+         "end": 3.88
+        },
+        {
+         "word": "a",
+         "start": 3.88,
+         "end": 4.24
+        },
+        {
+         "word": "trunk-like",
+         "start": 4.24,
+         "end": 4.6
+        },
+        {
+         "word": "shape",
+         "start": 4.6,
+         "end": 4.88
+        },
+        {
+         "word": "with",
+         "start": 4.88,
+         "end": 5.0
+        },
+        {
+         "word": "the",
+         "start": 5.0,
+         "end": 5.12
+        },
+        {
+         "word": "starting",
+         "start": 5.12,
+         "end": 5.48
+        },
+        {
+         "word": "tissues",
+         "start": 5.48,
+         "end": 6.0
+        },
+        {
+         "word": "for",
+         "start": 6.0,
+         "end": 6.16
+        },
+        {
+         "word": "the",
+         "start": 6.16,
+         "end": 6.28
+        },
+        {
+         "word": "spine,",
+         "start": 6.28,
+         "end": 6.84
+        },
+        {
+         "word": "kidneys",
+         "start": 6.84,
+         "end": 7.48
+        },
+        {
+         "word": "and",
+         "start": 7.48,
+         "end": 7.68
+        },
+        {
+         "word": "heart,",
+         "start": 7.68,
+         "end": 8.04
+        },
+        {
+         "word": "lined",
+         "start": 8.04,
+         "end": 8.36
+        },
+        {
+         "word": "up",
+         "start": 8.36,
+         "end": 8.56
+        },
+        {
+         "word": "in",
+         "start": 8.56,
+         "end": 8.72
+        },
+        {
+         "word": "order.",
+         "start": 8.72,
+         "end": 9.091
+        }
+       ],
+       [
+        {
+         "word": "It's",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "not",
+         "start": 0.2,
+         "end": 0.32
+        },
+        {
+         "word": "an",
+         "start": 0.32,
+         "end": 0.66
+        },
+        {
+         "word": "embryo,",
+         "start": 0.66,
+         "end": 1.0
+        },
+        {
+         "word": "and",
+         "start": 1.0,
+         "end": 1.16
+        },
+        {
+         "word": "it's",
+         "start": 1.16,
+         "end": 1.4
+        },
+        {
+         "word": "not",
+         "start": 1.4,
+         "end": 1.74
+        },
+        {
+         "word": "organs.",
+         "start": 1.74,
+         "end": 2.08
+        },
+        {
+         "word": "The",
+         "start": 2.08,
+         "end": 2.28
+        },
+        {
+         "word": "lead",
+         "start": 2.28,
+         "end": 2.52
+        },
+        {
+         "word": "scientist",
+         "start": 2.52,
+         "end": 3.16
+        },
+        {
+         "word": "calls",
+         "start": 3.16,
+         "end": 3.4
+        },
+        {
+         "word": "it",
+         "start": 3.4,
+         "end": 3.64
+        },
+        {
+         "word": "a",
+         "start": 3.64,
+         "end": 3.76
+        },
+        {
+         "word": "first",
+         "start": 3.76,
+         "end": 4.08
+        },
+        {
+         "word": "step.",
+         "start": 4.08,
+         "end": 4.44
+        },
+        {
+         "word": "But",
+         "start": 4.44,
+         "end": 4.64
+        },
+        {
+         "word": "it",
+         "start": 4.64,
+         "end": 4.8
+        },
+        {
+         "word": "could",
+         "start": 4.8,
+         "end": 5.0
+        },
+        {
+         "word": "help",
+         "start": 5.0,
+         "end": 5.24
+        },
+        {
+         "word": "explain",
+         "start": 5.24,
+         "end": 5.72
+        },
+        {
+         "word": "how",
+         "start": 5.72,
+         "end": 5.88
+        },
+        {
+         "word": "some",
+         "start": 5.88,
+         "end": 6.08
+        },
+        {
+         "word": "diseases",
+         "start": 6.08,
+         "end": 6.68
+        },
+        {
+         "word": "begin,",
+         "start": 6.68,
+         "end": 7.16
+        },
+        {
+         "word": "and",
+         "start": 7.16,
+         "end": 7.4
+        },
+        {
+         "word": "one",
+         "start": 7.4,
+         "end": 7.76
+        },
+        {
+         "word": "day,",
+         "start": 7.76,
+         "end": 8.36
+        },
+        {
+         "word": "help",
+         "start": 8.36,
+         "end": 8.8
+        },
+        {
+         "word": "grow",
+         "start": 8.8,
+         "end": 9.08
+        },
+        {
+         "word": "replacement",
+         "start": 9.08,
+         "end": 9.8
+        },
+        {
+         "word": "organs.",
+         "start": 9.8,
+         "end": 10.519
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.16,
+         "end": 0.36
+        },
+        {
+         "word": "Cell",
+         "start": 0.36,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "for",
+         "start": 0.96,
+         "end": 1.34
+        },
+        {
+         "word": "biotech",
+         "start": 1.34,
+         "end": 1.72
+        },
+        {
+         "word": "that",
+         "start": 1.72,
+         "end": 1.88
+        },
+        {
+         "word": "sounds",
+         "start": 1.88,
+         "end": 2.28
+        },
+        {
+         "word": "made",
+         "start": 2.28,
+         "end": 2.56
+        },
+        {
+         "word": "up.",
+         "start": 2.56,
+         "end": 2.844
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v3",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "synth",
+        "bpm": 96,
+        "level": 0.22
+       },
+       "render": {
+        "fps": 30,
+        "captions": "kinetic",
+        "sfx": true,
+        "loudness": -14
+       }
+      },
+      "what": "Kokoro voice with poster thumbnail",
+      "status": "done",
+      "poster": "run-003-v3.jpg",
+      "file": "run-003-v3.mp4",
+      "duration": 38.6,
+      "lufs": -14.9,
+      "words": [
+       [
+        {
+         "word": "Harvard",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "just",
+         "start": 0.44,
+         "end": 0.72
+        },
+        {
+         "word": "grew",
+         "start": 0.72,
+         "end": 0.92
+        },
+        {
+         "word": "the",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "beginnings",
+         "start": 1.04,
+         "end": 1.56
+        },
+        {
+         "word": "of",
+         "start": 1.56,
+         "end": 1.64
+        },
+        {
+         "word": "a",
+         "start": 1.64,
+         "end": 1.76
+        },
+        {
+         "word": "human",
+         "start": 1.76,
+         "end": 2.3
+        },
+        {
+         "word": "midsection",
+         "start": 2.3,
+         "end": 2.84
+        },
+        {
+         "word": "from",
+         "start": 2.84,
+         "end": 3.08
+        },
+        {
+         "word": "stem",
+         "start": 3.08,
+         "end": 3.44
+        },
+        {
+         "word": "cells.",
+         "start": 3.44,
+         "end": 3.947
+        }
+       ],
+       [
+        {
+         "word": "Stem",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "cells",
+         "start": 0.28,
+         "end": 0.68
+        },
+        {
+         "word": "can",
+         "start": 0.68,
+         "end": 0.84
+        },
+        {
+         "word": "become",
+         "start": 0.84,
+         "end": 1.2
+        },
+        {
+         "word": "almost",
+         "start": 1.2,
+         "end": 1.56
+        },
+        {
+         "word": "anything.",
+         "start": 1.56,
+         "end": 2.12
+        },
+        {
+         "word": "The",
+         "start": 2.12,
+         "end": 2.36
+        },
+        {
+         "word": "hard",
+         "start": 2.36,
+         "end": 2.76
+        },
+        {
+         "word": "part",
+         "start": 2.76,
+         "end": 3.0
+        },
+        {
+         "word": "is",
+         "start": 3.0,
+         "end": 3.24
+        },
+        {
+         "word": "telling",
+         "start": 3.24,
+         "end": 3.52
+        },
+        {
+         "word": "them",
+         "start": 3.52,
+         "end": 3.76
+        },
+        {
+         "word": "where",
+         "start": 3.76,
+         "end": 3.96
+        },
+        {
+         "word": "to",
+         "start": 3.96,
+         "end": 4.12
+        },
+        {
+         "word": "go.",
+         "start": 4.12,
+         "end": 4.459
+        }
+       ],
+       [
+        {
+         "word": "So",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "a",
+         "start": 0.08,
+         "end": 0.2
+        },
+        {
+         "word": "team",
+         "start": 0.2,
+         "end": 0.44
+        },
+        {
+         "word": "at",
+         "start": 0.44,
+         "end": 0.6
+        },
+        {
+         "word": "Harvard",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "placed",
+         "start": 1.0,
+         "end": 1.32
+        },
+        {
+         "word": "signals",
+         "start": 1.32,
+         "end": 1.8
+        },
+        {
+         "word": "at",
+         "start": 1.8,
+         "end": 1.96
+        },
+        {
+         "word": "exact",
+         "start": 1.96,
+         "end": 2.44
+        },
+        {
+         "word": "spots,",
+         "start": 2.44,
+         "end": 3.0
+        },
+        {
+         "word": "for",
+         "start": 3.0,
+         "end": 3.24
+        },
+        {
+         "word": "just",
+         "start": 3.24,
+         "end": 3.48
+        },
+        {
+         "word": "the",
+         "start": 3.48,
+         "end": 3.64
+        },
+        {
+         "word": "first",
+         "start": 3.64,
+         "end": 3.96
+        },
+        {
+         "word": "two",
+         "start": 3.96,
+         "end": 4.24
+        },
+        {
+         "word": "days.",
+         "start": 4.24,
+         "end": 4.693
+        }
+       ],
+       [
+        {
+         "word": "Then",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "the",
+         "start": 0.12,
+         "end": 0.24
+        },
+        {
+         "word": "cells",
+         "start": 0.24,
+         "end": 0.64
+        },
+        {
+         "word": "built",
+         "start": 0.64,
+         "end": 0.88
+        },
+        {
+         "word": "their",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "own",
+         "start": 1.08,
+         "end": 1.28
+        },
+        {
+         "word": "control",
+         "start": 1.28,
+         "end": 1.72
+        },
+        {
+         "word": "centres",
+         "start": 1.72,
+         "end": 2.28
+        },
+        {
+         "word": "and",
+         "start": 2.28,
+         "end": 2.44
+        },
+        {
+         "word": "took",
+         "start": 2.44,
+         "end": 2.72
+        },
+        {
+         "word": "over,",
+         "start": 2.72,
+         "end": 3.08
+        },
+        {
+         "word": "stretching",
+         "start": 3.08,
+         "end": 3.76
+        },
+        {
+         "word": "into",
+         "start": 3.76,
+         "end": 3.96
+        },
+        {
+         "word": "a",
+         "start": 3.96,
+         "end": 4.36
+        },
+        {
+         "word": "trunk-like",
+         "start": 4.36,
+         "end": 4.76
+        },
+        {
+         "word": "shape",
+         "start": 4.76,
+         "end": 5.08
+        },
+        {
+         "word": "with",
+         "start": 5.08,
+         "end": 5.24
+        },
+        {
+         "word": "the",
+         "start": 5.24,
+         "end": 5.36
+        },
+        {
+         "word": "starting",
+         "start": 5.36,
+         "end": 5.72
+        },
+        {
+         "word": "tissues",
+         "start": 5.72,
+         "end": 6.28
+        },
+        {
+         "word": "for",
+         "start": 6.28,
+         "end": 6.4
+        },
+        {
+         "word": "the",
+         "start": 6.4,
+         "end": 6.52
+        },
+        {
+         "word": "spine,",
+         "start": 6.52,
+         "end": 7.12
+        },
+        {
+         "word": "kidneys",
+         "start": 7.12,
+         "end": 7.72
+        },
+        {
+         "word": "and",
+         "start": 7.72,
+         "end": 7.92
+        },
+        {
+         "word": "heart,",
+         "start": 7.92,
+         "end": 8.4
+        },
+        {
+         "word": "lined",
+         "start": 8.4,
+         "end": 8.88
+        },
+        {
+         "word": "up",
+         "start": 8.88,
+         "end": 9.04
+        },
+        {
+         "word": "in",
+         "start": 9.04,
+         "end": 9.24
+        },
+        {
+         "word": "order.",
+         "start": 9.24,
+         "end": 9.621
+        }
+       ],
+       [
+        {
+         "word": "It's",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "not",
+         "start": 0.16,
+         "end": 0.28
+        },
+        {
+         "word": "an",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "embryo,",
+         "start": 0.44,
+         "end": 1.0
+        },
+        {
+         "word": "and",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "it's",
+         "start": 1.2,
+         "end": 1.44
+        },
+        {
+         "word": "not",
+         "start": 1.44,
+         "end": 1.68
+        },
+        {
+         "word": "organs.",
+         "start": 1.68,
+         "end": 2.36
+        },
+        {
+         "word": "The",
+         "start": 2.36,
+         "end": 2.68
+        },
+        {
+         "word": "lead",
+         "start": 2.68,
+         "end": 3.0
+        },
+        {
+         "word": "scientist",
+         "start": 3.0,
+         "end": 3.64
+        },
+        {
+         "word": "calls",
+         "start": 3.64,
+         "end": 3.96
+        },
+        {
+         "word": "it",
+         "start": 3.96,
+         "end": 4.12
+        },
+        {
+         "word": "a",
+         "start": 4.12,
+         "end": 4.24
+        },
+        {
+         "word": "first",
+         "start": 4.24,
+         "end": 4.52
+        },
+        {
+         "word": "step.",
+         "start": 4.52,
+         "end": 4.96
+        },
+        {
+         "word": "But",
+         "start": 4.96,
+         "end": 5.2
+        },
+        {
+         "word": "it",
+         "start": 5.2,
+         "end": 5.36
+        },
+        {
+         "word": "could",
+         "start": 5.36,
+         "end": 5.52
+        },
+        {
+         "word": "help",
+         "start": 5.52,
+         "end": 5.8
+        },
+        {
+         "word": "explain",
+         "start": 5.8,
+         "end": 6.36
+        },
+        {
+         "word": "how",
+         "start": 6.36,
+         "end": 6.56
+        },
+        {
+         "word": "some",
+         "start": 6.56,
+         "end": 6.8
+        },
+        {
+         "word": "diseases",
+         "start": 6.8,
+         "end": 7.48
+        },
+        {
+         "word": "begin,",
+         "start": 7.48,
+         "end": 7.96
+        },
+        {
+         "word": "and",
+         "start": 7.96,
+         "end": 8.2
+        },
+        {
+         "word": "one",
+         "start": 8.2,
+         "end": 8.48
+        },
+        {
+         "word": "day,",
+         "start": 8.48,
+         "end": 8.8
+        },
+        {
+         "word": "help",
+         "start": 8.8,
+         "end": 9.2
+        },
+        {
+         "word": "grow",
+         "start": 9.2,
+         "end": 9.44
+        },
+        {
+         "word": "replacement",
+         "start": 9.44,
+         "end": 10.16
+        },
+        {
+         "word": "organs.",
+         "start": 10.16,
+         "end": 10.752
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "for",
+         "start": 0.96,
+         "end": 1.42
+        },
+        {
+         "word": "biotech",
+         "start": 1.42,
+         "end": 1.88
+        },
+        {
+         "word": "that",
+         "start": 1.88,
+         "end": 2.08
+        },
+        {
+         "word": "sounds",
+         "start": 2.08,
+         "end": 2.52
+        },
+        {
+         "word": "made",
+         "start": 2.52,
+         "end": 2.8
+        },
+        {
+         "word": "up.",
+         "start": 2.8,
+         "end": 3.051
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v4",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, wikimedia, youtube",
+        "science_sources": "wikimedia, youtube, pexels, pixabay",
+        "youtube_license": "creative_commons",
+        "candidates": 4,
+        "vision_check": true
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "ambient",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.07
+       },
+       "render": {
+        "format": "footage",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "credits": [
+       {
+        "scene": 4,
+        "source": "Wikimedia Commons",
+        "title": "The-Ventral-Organs-of-Pycnogonida-(Arthropoda)-Are-Neurogenic-Niches-of-Late-Embryonic-and-Post-pone.0095435.s005.ogv",
+        "author": "Brenneis G, Scholtz G",
+        "license": "CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:The-Ventral-Organs-of-Pycnogonida-(Arthropoda)-Are-Neurogenic-Niches-of-Late-Embryonic-and-Post-pone.0095435.s005.ogv"
+       }
+      ],
+      "poster": "run-003-v4.jpg",
+      "file": "run-003-v4.mp4",
+      "duration": 54.3,
+      "lufs": -14.8,
+      "words": [
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "a",
+         "start": 0.08,
+         "end": 0.387
+        },
+        {
+         "word": "lab",
+         "start": 0.387,
+         "end": 0.693
+        },
+        {
+         "word": "dish,",
+         "start": 0.693,
+         "end": 1.0
+        },
+        {
+         "word": "human",
+         "start": 1.0,
+         "end": 1.387
+        },
+        {
+         "word": "stem",
+         "start": 1.387,
+         "end": 1.773
+        },
+        {
+         "word": "cells",
+         "start": 1.773,
+         "end": 2.16
+        },
+        {
+         "word": "are",
+         "start": 2.16,
+         "end": 2.36
+        },
+        {
+         "word": "organizing",
+         "start": 2.36,
+         "end": 3.0
+        },
+        {
+         "word": "into",
+         "start": 3.0,
+         "end": 3.16
+        },
+        {
+         "word": "the",
+         "start": 3.16,
+         "end": 3.32
+        },
+        {
+         "word": "start",
+         "start": 3.32,
+         "end": 3.6
+        },
+        {
+         "word": "of",
+         "start": 3.6,
+         "end": 3.68
+        },
+        {
+         "word": "a",
+         "start": 3.68,
+         "end": 3.981
+        },
+        {
+         "word": "midsection.",
+         "start": 3.981,
+         "end": 4.523
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.6
+        },
+        {
+         "word": "gave",
+         "start": 0.6,
+         "end": 0.84
+        },
+        {
+         "word": "them",
+         "start": 0.84,
+         "end": 1.0
+        },
+        {
+         "word": "precise",
+         "start": 1.0,
+         "end": 1.44
+        },
+        {
+         "word": "chemical",
+         "start": 1.44,
+         "end": 1.96
+        },
+        {
+         "word": "signals",
+         "start": 1.96,
+         "end": 2.56
+        },
+        {
+         "word": "for",
+         "start": 2.56,
+         "end": 2.8
+        },
+        {
+         "word": "only",
+         "start": 2.8,
+         "end": 3.04
+        },
+        {
+         "word": "the",
+         "start": 3.04,
+         "end": 3.2
+        },
+        {
+         "word": "first",
+         "start": 3.2,
+         "end": 3.48
+        },
+        {
+         "word": "two",
+         "start": 3.48,
+         "end": 3.76
+        },
+        {
+         "word": "days.",
+         "start": 3.76,
+         "end": 4.181
+        }
+       ],
+       [
+        {
+         "word": "After",
+         "start": 0.0,
+         "end": 0.4
+        },
+        {
+         "word": "forty-eight",
+         "start": 0.4,
+         "end": 0.84
+        },
+        {
+         "word": "hours,",
+         "start": 0.84,
+         "end": 1.28
+        },
+        {
+         "word": "the",
+         "start": 1.28,
+         "end": 1.48
+        },
+        {
+         "word": "cells",
+         "start": 1.48,
+         "end": 1.92
+        },
+        {
+         "word": "created",
+         "start": 1.92,
+         "end": 2.28
+        },
+        {
+         "word": "their",
+         "start": 2.28,
+         "end": 2.48
+        },
+        {
+         "word": "own",
+         "start": 2.48,
+         "end": 2.68
+        },
+        {
+         "word": "signaling",
+         "start": 2.68,
+         "end": 3.119
+        },
+        {
+         "word": "centers.",
+         "start": 3.119,
+         "end": 3.797
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "stem",
+         "start": 0.08,
+         "end": 0.36
+        },
+        {
+         "word": "cells",
+         "start": 0.36,
+         "end": 0.84
+        },
+        {
+         "word": "took",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "over",
+         "start": 1.04,
+         "end": 1.2
+        },
+        {
+         "word": "the",
+         "start": 1.2,
+         "end": 1.32
+        },
+        {
+         "word": "building",
+         "start": 1.32,
+         "end": 1.72
+        },
+        {
+         "word": "process",
+         "start": 1.72,
+         "end": 2.32
+        },
+        {
+         "word": "entirely",
+         "start": 2.32,
+         "end": 3.04
+        },
+        {
+         "word": "on",
+         "start": 3.04,
+         "end": 3.24
+        },
+        {
+         "word": "their",
+         "start": 3.24,
+         "end": 3.44
+        },
+        {
+         "word": "own.",
+         "start": 3.44,
+         "end": 3.776
+        }
+       ],
+       [
+        {
+         "word": "They",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "assembled",
+         "start": 0.08,
+         "end": 0.56
+        },
+        {
+         "word": "a",
+         "start": 0.56,
+         "end": 0.94
+        },
+        {
+         "word": "trunk-like",
+         "start": 0.94,
+         "end": 1.32
+        },
+        {
+         "word": "structure",
+         "start": 1.32,
+         "end": 1.92
+        },
+        {
+         "word": "that",
+         "start": 1.92,
+         "end": 2.16
+        },
+        {
+         "word": "organizes",
+         "start": 2.16,
+         "end": 2.92
+        },
+        {
+         "word": "key",
+         "start": 2.92,
+         "end": 3.2
+        },
+        {
+         "word": "developing",
+         "start": 3.2,
+         "end": 3.76
+        },
+        {
+         "word": "tissues.",
+         "start": 3.76,
+         "end": 4.373
+        }
+       ],
+       [
+        {
+         "word": "This",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "pattern",
+         "start": 0.12,
+         "end": 0.52
+        },
+        {
+         "word": "sets",
+         "start": 0.52,
+         "end": 0.8
+        },
+        {
+         "word": "up",
+         "start": 0.8,
+         "end": 0.92
+        },
+        {
+         "word": "the",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "early",
+         "start": 1.04,
+         "end": 1.28
+        },
+        {
+         "word": "groundwork",
+         "start": 1.28,
+         "end": 1.84
+        },
+        {
+         "word": "for",
+         "start": 1.84,
+         "end": 1.96
+        },
+        {
+         "word": "the",
+         "start": 1.96,
+         "end": 2.08
+        },
+        {
+         "word": "spine,",
+         "start": 2.08,
+         "end": 2.68
+        },
+        {
+         "word": "kidneys,",
+         "start": 2.68,
+         "end": 3.4
+        },
+        {
+         "word": "and",
+         "start": 3.4,
+         "end": 3.64
+        },
+        {
+         "word": "heart.",
+         "start": 3.64,
+         "end": 4.053
+        }
+       ],
+       [
+        {
+         "word": "Researchers",
+         "start": 0.0,
+         "end": 0.5
+        },
+        {
+         "word": "published",
+         "start": 0.5,
+         "end": 1.0
+        },
+        {
+         "word": "these",
+         "start": 1.0,
+         "end": 1.28
+        },
+        {
+         "word": "findings",
+         "start": 1.28,
+         "end": 1.88
+        },
+        {
+         "word": "in",
+         "start": 1.88,
+         "end": 2.0
+        },
+        {
+         "word": "the",
+         "start": 2.0,
+         "end": 2.16
+        },
+        {
+         "word": "journal",
+         "start": 2.16,
+         "end": 2.6
+        },
+        {
+         "word": "Nature.",
+         "start": 2.6,
+         "end": 3.093
+        }
+       ],
+       [
+        {
+         "word": "To",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "be",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "clear,",
+         "start": 0.28,
+         "end": 0.68
+        },
+        {
+         "word": "this",
+         "start": 0.68,
+         "end": 0.96
+        },
+        {
+         "word": "laboratory",
+         "start": 0.96,
+         "end": 1.68
+        },
+        {
+         "word": "structure",
+         "start": 1.68,
+         "end": 2.2
+        },
+        {
+         "word": "is",
+         "start": 2.2,
+         "end": 2.4
+        },
+        {
+         "word": "not",
+         "start": 2.4,
+         "end": 2.6
+        },
+        {
+         "word": "a",
+         "start": 2.6,
+         "end": 2.72
+        },
+        {
+         "word": "human",
+         "start": 2.72,
+         "end": 3.04
+        },
+        {
+         "word": "embryo.",
+         "start": 3.04,
+         "end": 3.648
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "is",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "also",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "not",
+         "start": 0.6,
+         "end": 0.8
+        },
+        {
+         "word": "a",
+         "start": 0.8,
+         "end": 0.92
+        },
+        {
+         "word": "complete",
+         "start": 0.92,
+         "end": 1.4
+        },
+        {
+         "word": "set",
+         "start": 1.4,
+         "end": 1.64
+        },
+        {
+         "word": "of",
+         "start": 1.64,
+         "end": 1.76
+        },
+        {
+         "word": "living",
+         "start": 1.76,
+         "end": 2.12
+        },
+        {
+         "word": "organs.",
+         "start": 2.12,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.68
+        },
+        {
+         "word": "are",
+         "start": 0.68,
+         "end": 0.84
+        },
+        {
+         "word": "still",
+         "start": 0.84,
+         "end": 1.08
+        },
+        {
+         "word": "far",
+         "start": 1.08,
+         "end": 1.32
+        },
+        {
+         "word": "from",
+         "start": 1.32,
+         "end": 1.56
+        },
+        {
+         "word": "generating",
+         "start": 1.56,
+         "end": 2.16
+        },
+        {
+         "word": "functioning",
+         "start": 2.16,
+         "end": 2.8
+        },
+        {
+         "word": "organs",
+         "start": 2.8,
+         "end": 3.44
+        },
+        {
+         "word": "outside",
+         "start": 3.44,
+         "end": 3.92
+        },
+        {
+         "word": "the",
+         "start": 3.92,
+         "end": 4.08
+        },
+        {
+         "word": "body.",
+         "start": 4.08,
+         "end": 4.544
+        }
+       ],
+       [
+        {
+         "word": "But",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "studying",
+         "start": 0.0,
+         "end": 0.52
+        },
+        {
+         "word": "how",
+         "start": 0.52,
+         "end": 0.68
+        },
+        {
+         "word": "cells",
+         "start": 0.68,
+         "end": 1.08
+        },
+        {
+         "word": "direct",
+         "start": 1.08,
+         "end": 1.48
+        },
+        {
+         "word": "themselves",
+         "start": 1.48,
+         "end": 2.04
+        },
+        {
+         "word": "helps",
+         "start": 2.04,
+         "end": 2.48
+        },
+        {
+         "word": "explain",
+         "start": 2.48,
+         "end": 2.96
+        },
+        {
+         "word": "the",
+         "start": 2.96,
+         "end": 3.08
+        },
+        {
+         "word": "causes",
+         "start": 3.08,
+         "end": 3.52
+        },
+        {
+         "word": "of",
+         "start": 3.52,
+         "end": 3.68
+        },
+        {
+         "word": "early",
+         "start": 3.68,
+         "end": 4.04
+        },
+        {
+         "word": "diseases.",
+         "start": 4.04,
+         "end": 4.8
+        }
+       ],
+       [
+        {
+         "word": "Eventually,",
+         "start": 0.0,
+         "end": 0.76
+        },
+        {
+         "word": "this",
+         "start": 0.76,
+         "end": 1.04
+        },
+        {
+         "word": "knowledge",
+         "start": 1.04,
+         "end": 1.52
+        },
+        {
+         "word": "may",
+         "start": 1.52,
+         "end": 1.68
+        },
+        {
+         "word": "help",
+         "start": 1.68,
+         "end": 1.96
+        },
+        {
+         "word": "engineers",
+         "start": 1.96,
+         "end": 2.6
+        },
+        {
+         "word": "grow",
+         "start": 2.6,
+         "end": 2.84
+        },
+        {
+         "word": "replacement",
+         "start": 2.84,
+         "end": 3.52
+        },
+        {
+         "word": "organs",
+         "start": 3.52,
+         "end": 3.96
+        },
+        {
+         "word": "for",
+         "start": 3.96,
+         "end": 4.16
+        },
+        {
+         "word": "patients.",
+         "start": 4.16,
+         "end": 4.757
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "more.",
+         "start": 1.2,
+         "end": 1.579
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v5",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "grabber",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "ambient",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.07
+       },
+       "render": {
+        "format": "footage",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "Real footage from the grabber on your PC",
+      "status": "done",
+      "credits": [
+       {
+        "scene": 0,
+        "source": "YouTube",
+        "title": "2v_StemCells.avi",
+        "author": "aenni9",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=XsjVqpBwui4"
+       },
+       {
+        "scene": 1,
+        "source": "YouTube",
+        "title": "Pipetting small volumes",
+        "author": "Julian Pakay",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=54kN88U4Y6w"
+       },
+       {
+        "scene": 2,
+        "source": "YouTube",
+        "title": "Using GFP to Detect Protein Localization | Cell Biology Research | Techniques",
+        "author": "Heliosphere (Life Sciences)",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=qZB8V5AxkEg"
+       },
+       {
+        "scene": 3,
+        "source": "YouTube",
+        "title": "muscle cells growing and dividing",
+        "author": "Garvan Institute of Medical Research",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=ct8AYRSNM5o"
+       },
+       {
+        "scene": 4,
+        "source": "YouTube",
+        "title": "Spatiotemporal distribution of different extracellular polymeric substances and filamentation",
+        "author": "ScienceVio",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=glFBtab5-jI"
+       },
+       {
+        "scene": 5,
+        "source": "YouTube",
+        "title": "Spine Anatomy | Know Your Spine",
+        "author": "Atlantic Spine Center",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=gUG_zbKqlaU"
+       },
+       {
+        "scene": 6,
+        "source": "YouTube",
+        "title": "Modern Biology Lab Tour: Complete Furniture & Design Solution | LAB-YR",
+        "author": "Lab Furniture-YR",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=eNWsdRJTZWc"
+       },
+       {
+        "scene": 7,
+        "source": "YouTube",
+        "title": "Four Quadrant Streak procedure - How to properly streak a Petri plate for isolated colonies",
+        "author": "Hardy Diagnostics",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=FutAgWDymAM"
+       },
+       {
+        "scene": 8,
+        "source": "YouTube",
+        "title": "How To Kick Off Your Microscopic Journey",
+        "author": "Journey to the Microcosmos",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=6PMmpwlbv2w"
+       },
+       {
+        "scene": 9,
+        "source": "YouTube",
+        "title": "Johns Hopkins BME Cell & Tissue Engineering Lab Tour",
+        "author": "Johns Hopkins Biomedical Engineering",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=FgwjmB_ZMmE"
+       },
+       {
+        "scene": 10,
+        "source": "YouTube",
+        "title": "Medical Mini: Making Sense of Your Medical Scan - Todd Goldberg, Avatar Medical",
+        "author": "This Is Your Brain",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=DwIKpGr-JPE"
+       },
+       {
+        "scene": 11,
+        "source": "YouTube",
+        "title": "Watch as Woman Takes Her First Steps Hours after Knee Replacement Surgery",
+        "author": "The Doctors",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=c3X8LeMwHeI"
+       },
+       {
+        "scene": 12,
+        "source": "YouTube",
+        "title": "AmScope T490B-DKO Trinocular Darkfield Microscope: Honest Proof It Actually Delivers",
+        "author": "Best Buys Reviewed Health and Best Buys Reviewed",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=zr9bs3JmFGU"
+       }
+      ],
+      "poster": "run-003-v5.jpg",
+      "file": "run-003-v5.mp4",
+      "duration": 54.3,
+      "lufs": -14.8,
+      "words": [
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "a",
+         "start": 0.08,
+         "end": 0.387
+        },
+        {
+         "word": "lab",
+         "start": 0.387,
+         "end": 0.693
+        },
+        {
+         "word": "dish,",
+         "start": 0.693,
+         "end": 1.0
+        },
+        {
+         "word": "human",
+         "start": 1.0,
+         "end": 1.387
+        },
+        {
+         "word": "stem",
+         "start": 1.387,
+         "end": 1.773
+        },
+        {
+         "word": "cells",
+         "start": 1.773,
+         "end": 2.16
+        },
+        {
+         "word": "are",
+         "start": 2.16,
+         "end": 2.36
+        },
+        {
+         "word": "organizing",
+         "start": 2.36,
+         "end": 3.0
+        },
+        {
+         "word": "into",
+         "start": 3.0,
+         "end": 3.16
+        },
+        {
+         "word": "the",
+         "start": 3.16,
+         "end": 3.32
+        },
+        {
+         "word": "start",
+         "start": 3.32,
+         "end": 3.6
+        },
+        {
+         "word": "of",
+         "start": 3.6,
+         "end": 3.68
+        },
+        {
+         "word": "a",
+         "start": 3.68,
+         "end": 3.981
+        },
+        {
+         "word": "midsection.",
+         "start": 3.981,
+         "end": 4.523
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.6
+        },
+        {
+         "word": "gave",
+         "start": 0.6,
+         "end": 0.84
+        },
+        {
+         "word": "them",
+         "start": 0.84,
+         "end": 1.0
+        },
+        {
+         "word": "precise",
+         "start": 1.0,
+         "end": 1.44
+        },
+        {
+         "word": "chemical",
+         "start": 1.44,
+         "end": 1.96
+        },
+        {
+         "word": "signals",
+         "start": 1.96,
+         "end": 2.56
+        },
+        {
+         "word": "for",
+         "start": 2.56,
+         "end": 2.8
+        },
+        {
+         "word": "only",
+         "start": 2.8,
+         "end": 3.04
+        },
+        {
+         "word": "the",
+         "start": 3.04,
+         "end": 3.2
+        },
+        {
+         "word": "first",
+         "start": 3.2,
+         "end": 3.48
+        },
+        {
+         "word": "two",
+         "start": 3.48,
+         "end": 3.76
+        },
+        {
+         "word": "days.",
+         "start": 3.76,
+         "end": 4.181
+        }
+       ],
+       [
+        {
+         "word": "After",
+         "start": 0.0,
+         "end": 0.4
+        },
+        {
+         "word": "forty-eight",
+         "start": 0.4,
+         "end": 0.84
+        },
+        {
+         "word": "hours,",
+         "start": 0.84,
+         "end": 1.28
+        },
+        {
+         "word": "the",
+         "start": 1.28,
+         "end": 1.48
+        },
+        {
+         "word": "cells",
+         "start": 1.48,
+         "end": 1.92
+        },
+        {
+         "word": "created",
+         "start": 1.92,
+         "end": 2.28
+        },
+        {
+         "word": "their",
+         "start": 2.28,
+         "end": 2.48
+        },
+        {
+         "word": "own",
+         "start": 2.48,
+         "end": 2.68
+        },
+        {
+         "word": "signaling",
+         "start": 2.68,
+         "end": 3.119
+        },
+        {
+         "word": "centers.",
+         "start": 3.119,
+         "end": 3.797
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "stem",
+         "start": 0.08,
+         "end": 0.36
+        },
+        {
+         "word": "cells",
+         "start": 0.36,
+         "end": 0.84
+        },
+        {
+         "word": "took",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "over",
+         "start": 1.04,
+         "end": 1.2
+        },
+        {
+         "word": "the",
+         "start": 1.2,
+         "end": 1.32
+        },
+        {
+         "word": "building",
+         "start": 1.32,
+         "end": 1.72
+        },
+        {
+         "word": "process",
+         "start": 1.72,
+         "end": 2.32
+        },
+        {
+         "word": "entirely",
+         "start": 2.32,
+         "end": 3.04
+        },
+        {
+         "word": "on",
+         "start": 3.04,
+         "end": 3.24
+        },
+        {
+         "word": "their",
+         "start": 3.24,
+         "end": 3.44
+        },
+        {
+         "word": "own.",
+         "start": 3.44,
+         "end": 3.776
+        }
+       ],
+       [
+        {
+         "word": "They",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "assembled",
+         "start": 0.08,
+         "end": 0.56
+        },
+        {
+         "word": "a",
+         "start": 0.56,
+         "end": 0.94
+        },
+        {
+         "word": "trunk-like",
+         "start": 0.94,
+         "end": 1.32
+        },
+        {
+         "word": "structure",
+         "start": 1.32,
+         "end": 1.92
+        },
+        {
+         "word": "that",
+         "start": 1.92,
+         "end": 2.16
+        },
+        {
+         "word": "organizes",
+         "start": 2.16,
+         "end": 2.92
+        },
+        {
+         "word": "key",
+         "start": 2.92,
+         "end": 3.2
+        },
+        {
+         "word": "developing",
+         "start": 3.2,
+         "end": 3.76
+        },
+        {
+         "word": "tissues.",
+         "start": 3.76,
+         "end": 4.373
+        }
+       ],
+       [
+        {
+         "word": "This",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "pattern",
+         "start": 0.12,
+         "end": 0.52
+        },
+        {
+         "word": "sets",
+         "start": 0.52,
+         "end": 0.8
+        },
+        {
+         "word": "up",
+         "start": 0.8,
+         "end": 0.92
+        },
+        {
+         "word": "the",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "early",
+         "start": 1.04,
+         "end": 1.28
+        },
+        {
+         "word": "groundwork",
+         "start": 1.28,
+         "end": 1.84
+        },
+        {
+         "word": "for",
+         "start": 1.84,
+         "end": 1.96
+        },
+        {
+         "word": "the",
+         "start": 1.96,
+         "end": 2.08
+        },
+        {
+         "word": "spine,",
+         "start": 2.08,
+         "end": 2.68
+        },
+        {
+         "word": "kidneys,",
+         "start": 2.68,
+         "end": 3.4
+        },
+        {
+         "word": "and",
+         "start": 3.4,
+         "end": 3.64
+        },
+        {
+         "word": "heart.",
+         "start": 3.64,
+         "end": 4.053
+        }
+       ],
+       [
+        {
+         "word": "Researchers",
+         "start": 0.0,
+         "end": 0.5
+        },
+        {
+         "word": "published",
+         "start": 0.5,
+         "end": 1.0
+        },
+        {
+         "word": "these",
+         "start": 1.0,
+         "end": 1.28
+        },
+        {
+         "word": "findings",
+         "start": 1.28,
+         "end": 1.88
+        },
+        {
+         "word": "in",
+         "start": 1.88,
+         "end": 2.0
+        },
+        {
+         "word": "the",
+         "start": 2.0,
+         "end": 2.16
+        },
+        {
+         "word": "journal",
+         "start": 2.16,
+         "end": 2.6
+        },
+        {
+         "word": "Nature.",
+         "start": 2.6,
+         "end": 3.093
+        }
+       ],
+       [
+        {
+         "word": "To",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "be",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "clear,",
+         "start": 0.28,
+         "end": 0.68
+        },
+        {
+         "word": "this",
+         "start": 0.68,
+         "end": 0.96
+        },
+        {
+         "word": "laboratory",
+         "start": 0.96,
+         "end": 1.68
+        },
+        {
+         "word": "structure",
+         "start": 1.68,
+         "end": 2.2
+        },
+        {
+         "word": "is",
+         "start": 2.2,
+         "end": 2.4
+        },
+        {
+         "word": "not",
+         "start": 2.4,
+         "end": 2.6
+        },
+        {
+         "word": "a",
+         "start": 2.6,
+         "end": 2.72
+        },
+        {
+         "word": "human",
+         "start": 2.72,
+         "end": 3.04
+        },
+        {
+         "word": "embryo.",
+         "start": 3.04,
+         "end": 3.648
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "is",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "also",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "not",
+         "start": 0.6,
+         "end": 0.8
+        },
+        {
+         "word": "a",
+         "start": 0.8,
+         "end": 0.92
+        },
+        {
+         "word": "complete",
+         "start": 0.92,
+         "end": 1.4
+        },
+        {
+         "word": "set",
+         "start": 1.4,
+         "end": 1.64
+        },
+        {
+         "word": "of",
+         "start": 1.64,
+         "end": 1.76
+        },
+        {
+         "word": "living",
+         "start": 1.76,
+         "end": 2.12
+        },
+        {
+         "word": "organs.",
+         "start": 2.12,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.68
+        },
+        {
+         "word": "are",
+         "start": 0.68,
+         "end": 0.84
+        },
+        {
+         "word": "still",
+         "start": 0.84,
+         "end": 1.08
+        },
+        {
+         "word": "far",
+         "start": 1.08,
+         "end": 1.32
+        },
+        {
+         "word": "from",
+         "start": 1.32,
+         "end": 1.56
+        },
+        {
+         "word": "generating",
+         "start": 1.56,
+         "end": 2.16
+        },
+        {
+         "word": "functioning",
+         "start": 2.16,
+         "end": 2.8
+        },
+        {
+         "word": "organs",
+         "start": 2.8,
+         "end": 3.44
+        },
+        {
+         "word": "outside",
+         "start": 3.44,
+         "end": 3.92
+        },
+        {
+         "word": "the",
+         "start": 3.92,
+         "end": 4.08
+        },
+        {
+         "word": "body.",
+         "start": 4.08,
+         "end": 4.544
+        }
+       ],
+       [
+        {
+         "word": "But",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "studying",
+         "start": 0.0,
+         "end": 0.52
+        },
+        {
+         "word": "how",
+         "start": 0.52,
+         "end": 0.68
+        },
+        {
+         "word": "cells",
+         "start": 0.68,
+         "end": 1.08
+        },
+        {
+         "word": "direct",
+         "start": 1.08,
+         "end": 1.48
+        },
+        {
+         "word": "themselves",
+         "start": 1.48,
+         "end": 2.04
+        },
+        {
+         "word": "helps",
+         "start": 2.04,
+         "end": 2.48
+        },
+        {
+         "word": "explain",
+         "start": 2.48,
+         "end": 2.96
+        },
+        {
+         "word": "the",
+         "start": 2.96,
+         "end": 3.08
+        },
+        {
+         "word": "causes",
+         "start": 3.08,
+         "end": 3.52
+        },
+        {
+         "word": "of",
+         "start": 3.52,
+         "end": 3.68
+        },
+        {
+         "word": "early",
+         "start": 3.68,
+         "end": 4.04
+        },
+        {
+         "word": "diseases.",
+         "start": 4.04,
+         "end": 4.8
+        }
+       ],
+       [
+        {
+         "word": "Eventually,",
+         "start": 0.0,
+         "end": 0.76
+        },
+        {
+         "word": "this",
+         "start": 0.76,
+         "end": 1.04
+        },
+        {
+         "word": "knowledge",
+         "start": 1.04,
+         "end": 1.52
+        },
+        {
+         "word": "may",
+         "start": 1.52,
+         "end": 1.68
+        },
+        {
+         "word": "help",
+         "start": 1.68,
+         "end": 1.96
+        },
+        {
+         "word": "engineers",
+         "start": 1.96,
+         "end": 2.6
+        },
+        {
+         "word": "grow",
+         "start": 2.6,
+         "end": 2.84
+        },
+        {
+         "word": "replacement",
+         "start": 2.84,
+         "end": 3.52
+        },
+        {
+         "word": "organs",
+         "start": 3.52,
+         "end": 3.96
+        },
+        {
+         "word": "for",
+         "start": 3.96,
+         "end": 4.16
+        },
+        {
+         "word": "patients.",
+         "start": 4.16,
+         "end": 4.757
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "more.",
+         "start": 1.2,
+         "end": 1.579
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v6",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "grabber",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "ambient",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.07
+       },
+       "render": {
+        "format": "footage",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "Grabber v2: checks the real frame",
+      "status": "done",
+      "credits": [
+       {
+        "scene": 0,
+        "source": "YouTube",
+        "title": "Stem cell clusters",
+        "author": "THORNELAB",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=YY3-H4BxVwM"
+       },
+       {
+        "scene": 1,
+        "source": "YouTube",
+        "title": "Pipetting small volumes",
+        "author": "Julian Pakay",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=54kN88U4Y6w"
+       },
+       {
+        "scene": 2,
+        "source": "YouTube",
+        "title": "Do plants feel pain? Arabidopsis calcium wave Wounding GCAMP 8fps",
+        "author": "AstroBotany SpaceBiology ",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=7y4-7QHgJvc"
+       },
+       {
+        "scene": 3,
+        "source": "YouTube",
+        "title": "muscle cells growing and dividing",
+        "author": "Garvan Institute of Medical Research",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=ct8AYRSNM5o"
+       },
+       {
+        "scene": 4,
+        "source": "YouTube",
+        "title": "Spatiotemporal distribution of different extracellular polymeric substances and filamentation",
+        "author": "",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=glFBtab5-jI"
+       },
+       {
+        "scene": 5,
+        "source": "YouTube",
+        "title": "Spine Anatomy | Know Your Spine",
+        "author": "Atlantic Spine Center",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=gUG_zbKqlaU"
+       },
+       {
+        "scene": 6,
+        "source": "YouTube",
+        "title": "A Look in the Lab - Basic Research",
+        "author": "Stowers Institute for Medical Research",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=JMOcy0SUogg"
+       },
+       {
+        "scene": 7,
+        "source": "YouTube",
+        "title": "Researching Bacteria in Food, 1950s - Film 1004361",
+        "author": "HuntleyFilmArchives",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=FvbBMowTpAQ"
+       },
+       {
+        "scene": 8,
+        "source": "YouTube",
+        "title": "BIOLOGY 10 - Basic Microscope Setup and Use",
+        "author": "Fresno State",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=SUo2fHZaZCU"
+       },
+       {
+        "scene": 9,
+        "source": "YouTube",
+        "title": "List Lab Instruments and Their Use | medical laboratory equipment name and use",
+        "author": "MLTLab Manual",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=KXtGklXMCQU"
+       },
+       {
+        "scene": 10,
+        "source": "YouTube",
+        "title": "Medical Mini: Making Sense of Your Medical Scan - Todd Goldberg, Avatar Medical",
+        "author": "This Is Your Brain",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=DwIKpGr-JPE"
+       },
+       {
+        "scene": 11,
+        "source": "YouTube",
+        "title": "Watch as Woman Takes Her First Steps Hours after Knee Replacement Surgery",
+        "author": "The Doctors",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=c3X8LeMwHeI"
+       },
+       {
+        "scene": 12,
+        "source": "YouTube",
+        "title": "Zoom In on Bees with A Microscope \ud83d\udd2c| Mindy's Laboratory of Bad Ideas | Science Experiments for Kids",
+        "author": "WowTube",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=BP2bmCcRmjA"
+       }
+      ],
+      "poster": "run-003-v6.jpg",
+      "file": "run-003-v6.mp4",
+      "duration": 54.4,
+      "lufs": -14.8,
+      "words": [
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "a",
+         "start": 0.08,
+         "end": 0.387
+        },
+        {
+         "word": "lab",
+         "start": 0.387,
+         "end": 0.693
+        },
+        {
+         "word": "dish,",
+         "start": 0.693,
+         "end": 1.0
+        },
+        {
+         "word": "human",
+         "start": 1.0,
+         "end": 1.373
+        },
+        {
+         "word": "stem",
+         "start": 1.373,
+         "end": 1.747
+        },
+        {
+         "word": "cells",
+         "start": 1.747,
+         "end": 2.12
+        },
+        {
+         "word": "are",
+         "start": 2.12,
+         "end": 2.32
+        },
+        {
+         "word": "organizing",
+         "start": 2.32,
+         "end": 2.96
+        },
+        {
+         "word": "into",
+         "start": 2.96,
+         "end": 3.16
+        },
+        {
+         "word": "the",
+         "start": 3.16,
+         "end": 3.28
+        },
+        {
+         "word": "start",
+         "start": 3.28,
+         "end": 3.6
+        },
+        {
+         "word": "of",
+         "start": 3.6,
+         "end": 3.68
+        },
+        {
+         "word": "a",
+         "start": 3.68,
+         "end": 3.971
+        },
+        {
+         "word": "midsection.",
+         "start": 3.971,
+         "end": 4.501
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.64
+        },
+        {
+         "word": "gave",
+         "start": 0.64,
+         "end": 0.84
+        },
+        {
+         "word": "them",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "precise",
+         "start": 1.04,
+         "end": 1.48
+        },
+        {
+         "word": "chemical",
+         "start": 1.48,
+         "end": 2.0
+        },
+        {
+         "word": "signals",
+         "start": 2.0,
+         "end": 2.6
+        },
+        {
+         "word": "for",
+         "start": 2.6,
+         "end": 2.8
+        },
+        {
+         "word": "only",
+         "start": 2.8,
+         "end": 3.08
+        },
+        {
+         "word": "the",
+         "start": 3.08,
+         "end": 3.2
+        },
+        {
+         "word": "first",
+         "start": 3.2,
+         "end": 3.52
+        },
+        {
+         "word": "two",
+         "start": 3.52,
+         "end": 3.8
+        },
+        {
+         "word": "days.",
+         "start": 3.8,
+         "end": 4.224
+        }
+       ],
+       [
+        {
+         "word": "After",
+         "start": 0.0,
+         "end": 0.4
+        },
+        {
+         "word": "forty-eight",
+         "start": 0.4,
+         "end": 0.84
+        },
+        {
+         "word": "hours,",
+         "start": 0.84,
+         "end": 1.28
+        },
+        {
+         "word": "the",
+         "start": 1.28,
+         "end": 1.48
+        },
+        {
+         "word": "cells",
+         "start": 1.48,
+         "end": 1.92
+        },
+        {
+         "word": "created",
+         "start": 1.92,
+         "end": 2.28
+        },
+        {
+         "word": "their",
+         "start": 2.28,
+         "end": 2.48
+        },
+        {
+         "word": "own",
+         "start": 2.48,
+         "end": 2.68
+        },
+        {
+         "word": "signaling",
+         "start": 2.68,
+         "end": 3.119
+        },
+        {
+         "word": "centers.",
+         "start": 3.119,
+         "end": 3.797
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "stem",
+         "start": 0.08,
+         "end": 0.36
+        },
+        {
+         "word": "cells",
+         "start": 0.36,
+         "end": 0.8
+        },
+        {
+         "word": "took",
+         "start": 0.8,
+         "end": 1.0
+        },
+        {
+         "word": "over",
+         "start": 1.0,
+         "end": 1.16
+        },
+        {
+         "word": "the",
+         "start": 1.16,
+         "end": 1.32
+        },
+        {
+         "word": "building",
+         "start": 1.32,
+         "end": 1.68
+        },
+        {
+         "word": "process",
+         "start": 1.68,
+         "end": 2.24
+        },
+        {
+         "word": "entirely",
+         "start": 2.24,
+         "end": 2.92
+        },
+        {
+         "word": "on",
+         "start": 2.92,
+         "end": 3.12
+        },
+        {
+         "word": "their",
+         "start": 3.12,
+         "end": 3.32
+        },
+        {
+         "word": "own.",
+         "start": 3.32,
+         "end": 3.669
+        }
+       ],
+       [
+        {
+         "word": "They",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "assembled",
+         "start": 0.08,
+         "end": 0.56
+        },
+        {
+         "word": "a",
+         "start": 0.56,
+         "end": 0.94
+        },
+        {
+         "word": "trunk-like",
+         "start": 0.94,
+         "end": 1.32
+        },
+        {
+         "word": "structure",
+         "start": 1.32,
+         "end": 1.92
+        },
+        {
+         "word": "that",
+         "start": 1.92,
+         "end": 2.16
+        },
+        {
+         "word": "organizes",
+         "start": 2.16,
+         "end": 2.92
+        },
+        {
+         "word": "key",
+         "start": 2.92,
+         "end": 3.2
+        },
+        {
+         "word": "developing",
+         "start": 3.2,
+         "end": 3.76
+        },
+        {
+         "word": "tissues.",
+         "start": 3.76,
+         "end": 4.373
+        }
+       ],
+       [
+        {
+         "word": "This",
+         "start": 0.0,
+         "end": 0.24
+        },
+        {
+         "word": "pattern",
+         "start": 0.24,
+         "end": 0.52
+        },
+        {
+         "word": "sets",
+         "start": 0.52,
+         "end": 0.8
+        },
+        {
+         "word": "up",
+         "start": 0.8,
+         "end": 0.92
+        },
+        {
+         "word": "the",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "early",
+         "start": 1.04,
+         "end": 1.28
+        },
+        {
+         "word": "groundwork",
+         "start": 1.28,
+         "end": 1.84
+        },
+        {
+         "word": "for",
+         "start": 1.84,
+         "end": 1.96
+        },
+        {
+         "word": "the",
+         "start": 1.96,
+         "end": 2.08
+        },
+        {
+         "word": "spine,",
+         "start": 2.08,
+         "end": 2.68
+        },
+        {
+         "word": "kidneys,",
+         "start": 2.68,
+         "end": 3.4
+        },
+        {
+         "word": "and",
+         "start": 3.4,
+         "end": 3.628
+        },
+        {
+         "word": "heart.",
+         "start": 3.628,
+         "end": 4.096
+        }
+       ],
+       [
+        {
+         "word": "Researchers",
+         "start": 0.0,
+         "end": 0.5
+        },
+        {
+         "word": "published",
+         "start": 0.5,
+         "end": 1.0
+        },
+        {
+         "word": "these",
+         "start": 1.0,
+         "end": 1.28
+        },
+        {
+         "word": "findings",
+         "start": 1.28,
+         "end": 1.84
+        },
+        {
+         "word": "in",
+         "start": 1.84,
+         "end": 2.0
+        },
+        {
+         "word": "the",
+         "start": 2.0,
+         "end": 2.12
+        },
+        {
+         "word": "journal",
+         "start": 2.12,
+         "end": 2.56
+        },
+        {
+         "word": "Nature.",
+         "start": 2.56,
+         "end": 3.072
+        }
+       ],
+       [
+        {
+         "word": "To",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "be",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "clear,",
+         "start": 0.28,
+         "end": 0.68
+        },
+        {
+         "word": "this",
+         "start": 0.68,
+         "end": 0.96
+        },
+        {
+         "word": "laboratory",
+         "start": 0.96,
+         "end": 1.68
+        },
+        {
+         "word": "structure",
+         "start": 1.68,
+         "end": 2.2
+        },
+        {
+         "word": "is",
+         "start": 2.2,
+         "end": 2.36
+        },
+        {
+         "word": "not",
+         "start": 2.36,
+         "end": 2.56
+        },
+        {
+         "word": "a",
+         "start": 2.56,
+         "end": 2.72
+        },
+        {
+         "word": "human",
+         "start": 2.72,
+         "end": 3.04
+        },
+        {
+         "word": "embryo.",
+         "start": 3.04,
+         "end": 3.648
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "is",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "also",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "not",
+         "start": 0.6,
+         "end": 0.8
+        },
+        {
+         "word": "a",
+         "start": 0.8,
+         "end": 0.92
+        },
+        {
+         "word": "complete",
+         "start": 0.92,
+         "end": 1.4
+        },
+        {
+         "word": "set",
+         "start": 1.4,
+         "end": 1.64
+        },
+        {
+         "word": "of",
+         "start": 1.64,
+         "end": 1.76
+        },
+        {
+         "word": "living",
+         "start": 1.76,
+         "end": 2.12
+        },
+        {
+         "word": "organs.",
+         "start": 2.12,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.68
+        },
+        {
+         "word": "are",
+         "start": 0.68,
+         "end": 0.8
+        },
+        {
+         "word": "still",
+         "start": 0.8,
+         "end": 1.08
+        },
+        {
+         "word": "far",
+         "start": 1.08,
+         "end": 1.32
+        },
+        {
+         "word": "from",
+         "start": 1.32,
+         "end": 1.52
+        },
+        {
+         "word": "generating",
+         "start": 1.52,
+         "end": 2.16
+        },
+        {
+         "word": "functioning",
+         "start": 2.16,
+         "end": 2.76
+        },
+        {
+         "word": "organs",
+         "start": 2.76,
+         "end": 3.4
+        },
+        {
+         "word": "outside",
+         "start": 3.4,
+         "end": 3.88
+        },
+        {
+         "word": "the",
+         "start": 3.88,
+         "end": 4.04
+        },
+        {
+         "word": "body.",
+         "start": 4.04,
+         "end": 4.501
+        }
+       ],
+       [
+        {
+         "word": "But",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "studying",
+         "start": 0.04,
+         "end": 0.52
+        },
+        {
+         "word": "how",
+         "start": 0.52,
+         "end": 0.72
+        },
+        {
+         "word": "cells",
+         "start": 0.72,
+         "end": 1.08
+        },
+        {
+         "word": "direct",
+         "start": 1.08,
+         "end": 1.52
+        },
+        {
+         "word": "themselves",
+         "start": 1.52,
+         "end": 2.08
+        },
+        {
+         "word": "helps",
+         "start": 2.08,
+         "end": 2.56
+        },
+        {
+         "word": "explain",
+         "start": 2.56,
+         "end": 3.04
+        },
+        {
+         "word": "the",
+         "start": 3.04,
+         "end": 3.2
+        },
+        {
+         "word": "causes",
+         "start": 3.2,
+         "end": 3.64
+        },
+        {
+         "word": "of",
+         "start": 3.64,
+         "end": 3.8
+        },
+        {
+         "word": "early",
+         "start": 3.8,
+         "end": 4.16
+        },
+        {
+         "word": "diseases.",
+         "start": 4.16,
+         "end": 4.885
+        }
+       ],
+       [
+        {
+         "word": "Eventually,",
+         "start": 0.0,
+         "end": 0.76
+        },
+        {
+         "word": "this",
+         "start": 0.76,
+         "end": 1.04
+        },
+        {
+         "word": "knowledge",
+         "start": 1.04,
+         "end": 1.52
+        },
+        {
+         "word": "may",
+         "start": 1.52,
+         "end": 1.68
+        },
+        {
+         "word": "help",
+         "start": 1.68,
+         "end": 1.96
+        },
+        {
+         "word": "engineers",
+         "start": 1.96,
+         "end": 2.6
+        },
+        {
+         "word": "grow",
+         "start": 2.6,
+         "end": 2.84
+        },
+        {
+         "word": "replacement",
+         "start": 2.84,
+         "end": 3.52
+        },
+        {
+         "word": "organs",
+         "start": 3.52,
+         "end": 3.96
+        },
+        {
+         "word": "for",
+         "start": 3.96,
+         "end": 4.16
+        },
+        {
+         "word": "patients.",
+         "start": 4.16,
+         "end": 4.757
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "more.",
+         "start": 1.2,
+         "end": 1.579
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v7",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "grabber",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "ambient",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.07
+       },
+       "render": {
+        "format": "footage",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "credits": [
+       {
+        "scene": 0,
+        "source": "YouTube",
+        "title": "HeLa Cells Dividing",
+        "author": "David Barlow",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=dj04fUAOwtA"
+       },
+       {
+        "scene": 1,
+        "source": "YouTube",
+        "title": "Electronic pipette",
+        "author": "Trustlab",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=2yd5MhERQLU"
+       },
+       {
+        "scene": 2,
+        "source": "YouTube",
+        "title": "Traceable triple display timer",
+        "author": "Rosalie ILAO RN",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=76pOsaGgwFk"
+       },
+       {
+        "scene": 3,
+        "source": "YouTube",
+        "title": "Staining Ciliates for fluorescent microscopy",
+        "author": "VANOXmicroscopy",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=lsUuqevDbTU"
+       },
+       {
+        "scene": 4,
+        "source": "YouTube",
+        "title": "Fetal Neurons",
+        "author": "",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=hb7tjqhfDus"
+       },
+       {
+        "scene": 5,
+        "source": "YouTube",
+        "title": "Cervical Spine X-Ray Positioning | Open Mouth View Made Easy (C1\u2013C2 Tips)",
+        "author": "Brown's Medical Imaging",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=oV30oMi1n-4"
+       },
+       {
+        "scene": 6,
+        "source": "YouTube",
+        "title": "where I write books (ultrafocus desk setup 2026)",
+        "author": "jvscholz",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=5uV5ySLcGIU"
+       },
+       {
+        "scene": 7,
+        "source": "YouTube",
+        "title": "ILC 180 SMART PRO CO2 incubator is the optimal solution for cell culture in your laboratory!",
+        "author": "POL EKO",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=8cAkqWQ-Igk"
+       },
+       {
+        "scene": 8,
+        "source": "YouTube",
+        "title": "Inside a DaVita\u00ae Dialysis Center",
+        "author": "DaVita Kidney Care",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=2Yt-eT-kwNc"
+       },
+       {
+        "scene": 9,
+        "source": "YouTube",
+        "title": "How Scientists Turn Tissue Into Microscope Slides \ud83e\uddec (Virtual Lab)",
+        "author": "yourgenome",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=jYhJIVy13gk"
+       },
+       {
+        "scene": 10,
+        "source": "YouTube",
+        "title": "What is Genomic Sequencing?",
+        "author": "Mayo Clinic",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=2JUu1WqidC4"
+       },
+       {
+        "scene": 11,
+        "source": "YouTube",
+        "title": "How do you print 3D organs and tissue? Watch this.",
+        "author": "ASME American Society of Mechanical Engineers",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=Y-ntiRHsO8I"
+       },
+       {
+        "scene": 12,
+        "source": "YouTube",
+        "title": "Close-up of hand rotating 1970s microscope.",
+        "author": "Global ImageWorks",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=ONvxmkDNqIc"
+       }
+      ],
+      "poster": "run-003-v7.jpg",
+      "file": "run-003-v7.mp4",
+      "duration": 53.2,
+      "lufs": -14.7,
+      "words": [
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "a",
+         "start": 0.04,
+         "end": 0.32
+        },
+        {
+         "word": "petri",
+         "start": 0.32,
+         "end": 0.6
+        },
+        {
+         "word": "dish,",
+         "start": 0.6,
+         "end": 0.92
+        },
+        {
+         "word": "a",
+         "start": 0.92,
+         "end": 1.12
+        },
+        {
+         "word": "cluster",
+         "start": 1.12,
+         "end": 1.56
+        },
+        {
+         "word": "of",
+         "start": 1.56,
+         "end": 1.68
+        },
+        {
+         "word": "human",
+         "start": 1.68,
+         "end": 2.04
+        },
+        {
+         "word": "stem",
+         "start": 2.04,
+         "end": 2.4
+        },
+        {
+         "word": "cells",
+         "start": 2.4,
+         "end": 2.76
+        },
+        {
+         "word": "slowly",
+         "start": 2.76,
+         "end": 3.28
+        },
+        {
+         "word": "organizes",
+         "start": 3.28,
+         "end": 4.0
+        },
+        {
+         "word": "itself.",
+         "start": 4.0,
+         "end": 4.523
+        }
+       ],
+       [
+        {
+         "word": "Researchers",
+         "start": 0.04,
+         "end": 0.64
+        },
+        {
+         "word": "guided",
+         "start": 0.64,
+         "end": 1.08
+        },
+        {
+         "word": "these",
+         "start": 1.08,
+         "end": 1.32
+        },
+        {
+         "word": "cells",
+         "start": 1.32,
+         "end": 1.76
+        },
+        {
+         "word": "with",
+         "start": 1.76,
+         "end": 1.96
+        },
+        {
+         "word": "chemical",
+         "start": 1.96,
+         "end": 2.44
+        },
+        {
+         "word": "signals",
+         "start": 2.44,
+         "end": 2.92
+        },
+        {
+         "word": "for",
+         "start": 2.92,
+         "end": 3.08
+        },
+        {
+         "word": "just",
+         "start": 3.08,
+         "end": 3.32
+        },
+        {
+         "word": "two",
+         "start": 3.32,
+         "end": 3.56
+        },
+        {
+         "word": "days.",
+         "start": 3.56,
+         "end": 3.968
+        }
+       ],
+       [
+        {
+         "word": "After",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "forty-eight",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "hours,",
+         "start": 0.76,
+         "end": 1.24
+        },
+        {
+         "word": "the",
+         "start": 1.24,
+         "end": 1.48
+        },
+        {
+         "word": "scientists",
+         "start": 1.48,
+         "end": 2.2
+        },
+        {
+         "word": "stopped",
+         "start": 2.2,
+         "end": 2.52
+        },
+        {
+         "word": "adding",
+         "start": 2.52,
+         "end": 2.88
+        },
+        {
+         "word": "outside",
+         "start": 2.88,
+         "end": 3.36
+        },
+        {
+         "word": "signals",
+         "start": 3.36,
+         "end": 3.96
+        },
+        {
+         "word": "entirely.",
+         "start": 3.96,
+         "end": 4.651
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "cells",
+         "start": 0.12,
+         "end": 0.6
+        },
+        {
+         "word": "then",
+         "start": 0.6,
+         "end": 0.76
+        },
+        {
+         "word": "created",
+         "start": 0.76,
+         "end": 1.24
+        },
+        {
+         "word": "their",
+         "start": 1.24,
+         "end": 1.48
+        },
+        {
+         "word": "own",
+         "start": 1.48,
+         "end": 1.72
+        },
+        {
+         "word": "internal",
+         "start": 1.72,
+         "end": 2.28
+        },
+        {
+         "word": "signaling",
+         "start": 2.28,
+         "end": 2.695
+        },
+        {
+         "word": "centers.",
+         "start": 2.695,
+         "end": 3.349
+        }
+       ],
+       [
+        {
+         "word": "They",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "took",
+         "start": 0.04,
+         "end": 0.24
+        },
+        {
+         "word": "over",
+         "start": 0.24,
+         "end": 0.44
+        },
+        {
+         "word": "their",
+         "start": 0.44,
+         "end": 0.64
+        },
+        {
+         "word": "own",
+         "start": 0.64,
+         "end": 0.88
+        },
+        {
+         "word": "assembly,",
+         "start": 0.88,
+         "end": 1.56
+        },
+        {
+         "word": "shaping",
+         "start": 1.56,
+         "end": 2.04
+        },
+        {
+         "word": "a",
+         "start": 2.04,
+         "end": 2.2
+        },
+        {
+         "word": "tiny",
+         "start": 2.2,
+         "end": 2.64
+        },
+        {
+         "word": "human",
+         "start": 2.64,
+         "end": 3.067
+        },
+        {
+         "word": "midsection.",
+         "start": 3.067,
+         "end": 3.733
+        }
+       ],
+       [
+        {
+         "word": "This",
+         "start": 0.187,
+         "end": 0.413
+        },
+        {
+         "word": "trunk-like",
+         "start": 0.413,
+         "end": 0.64
+        },
+        {
+         "word": "structure",
+         "start": 0.64,
+         "end": 1.12
+        },
+        {
+         "word": "lined",
+         "start": 1.12,
+         "end": 1.48
+        },
+        {
+         "word": "up",
+         "start": 1.48,
+         "end": 1.64
+        },
+        {
+         "word": "starting",
+         "start": 1.64,
+         "end": 1.96
+        },
+        {
+         "word": "tissues",
+         "start": 1.96,
+         "end": 2.48
+        },
+        {
+         "word": "for",
+         "start": 2.48,
+         "end": 2.6
+        },
+        {
+         "word": "the",
+         "start": 2.6,
+         "end": 2.76
+        },
+        {
+         "word": "spine,",
+         "start": 2.76,
+         "end": 3.32
+        },
+        {
+         "word": "kidneys,",
+         "start": 3.32,
+         "end": 3.96
+        },
+        {
+         "word": "and",
+         "start": 3.96,
+         "end": 4.2
+        },
+        {
+         "word": "heart.",
+         "start": 4.2,
+         "end": 4.587
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "findings",
+         "start": 0.12,
+         "end": 0.68
+        },
+        {
+         "word": "were",
+         "start": 0.68,
+         "end": 0.8
+        },
+        {
+         "word": "published",
+         "start": 0.8,
+         "end": 1.28
+        },
+        {
+         "word": "in",
+         "start": 1.28,
+         "end": 1.4
+        },
+        {
+         "word": "the",
+         "start": 1.4,
+         "end": 1.56
+        },
+        {
+         "word": "journal",
+         "start": 1.56,
+         "end": 1.96
+        },
+        {
+         "word": "Nature.",
+         "start": 1.96,
+         "end": 2.475
+        }
+       ],
+       [
+        {
+         "word": "To",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "be",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "clear,",
+         "start": 0.28,
+         "end": 0.64
+        },
+        {
+         "word": "this",
+         "start": 0.64,
+         "end": 1.16
+        },
+        {
+         "word": "self-assembling",
+         "start": 1.16,
+         "end": 1.68
+        },
+        {
+         "word": "tissue",
+         "start": 1.68,
+         "end": 2.16
+        },
+        {
+         "word": "is",
+         "start": 2.16,
+         "end": 2.32
+        },
+        {
+         "word": "not",
+         "start": 2.32,
+         "end": 2.48
+        },
+        {
+         "word": "an",
+         "start": 2.48,
+         "end": 2.64
+        },
+        {
+         "word": "embryo.",
+         "start": 2.64,
+         "end": 3.243
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "is",
+         "start": 0.04,
+         "end": 0.24
+        },
+        {
+         "word": "also",
+         "start": 0.24,
+         "end": 0.52
+        },
+        {
+         "word": "not",
+         "start": 0.52,
+         "end": 0.72
+        },
+        {
+         "word": "a",
+         "start": 0.72,
+         "end": 0.84
+        },
+        {
+         "word": "set",
+         "start": 0.84,
+         "end": 1.08
+        },
+        {
+         "word": "of",
+         "start": 1.08,
+         "end": 1.2
+        },
+        {
+         "word": "functioning",
+         "start": 1.2,
+         "end": 1.76
+        },
+        {
+         "word": "human",
+         "start": 1.76,
+         "end": 2.12
+        },
+        {
+         "word": "organs.",
+         "start": 2.12,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.4
+        },
+        {
+         "word": "stress",
+         "start": 0.4,
+         "end": 0.84
+        },
+        {
+         "word": "that",
+         "start": 0.84,
+         "end": 1.0
+        },
+        {
+         "word": "growing",
+         "start": 1.0,
+         "end": 1.4
+        },
+        {
+         "word": "complete",
+         "start": 1.4,
+         "end": 1.84
+        },
+        {
+         "word": "organs",
+         "start": 1.84,
+         "end": 2.32
+        },
+        {
+         "word": "in",
+         "start": 2.32,
+         "end": 2.44
+        },
+        {
+         "word": "a",
+         "start": 2.44,
+         "end": 2.56
+        },
+        {
+         "word": "lab",
+         "start": 2.56,
+         "end": 2.96
+        },
+        {
+         "word": "remains",
+         "start": 2.96,
+         "end": 3.56
+        },
+        {
+         "word": "far",
+         "start": 3.56,
+         "end": 3.8
+        },
+        {
+         "word": "away.",
+         "start": 3.8,
+         "end": 4.267
+        }
+       ],
+       [
+        {
+         "word": "Watching",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "cells",
+         "start": 0.44,
+         "end": 0.84
+        },
+        {
+         "word": "direct",
+         "start": 0.84,
+         "end": 1.28
+        },
+        {
+         "word": "themselves",
+         "start": 1.28,
+         "end": 1.96
+        },
+        {
+         "word": "could",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "explain",
+         "start": 2.2,
+         "end": 2.68
+        },
+        {
+         "word": "how",
+         "start": 2.68,
+         "end": 2.88
+        },
+        {
+         "word": "early",
+         "start": 2.88,
+         "end": 3.28
+        },
+        {
+         "word": "developmental",
+         "start": 3.28,
+         "end": 4.04
+        },
+        {
+         "word": "diseases",
+         "start": 4.04,
+         "end": 4.64
+        },
+        {
+         "word": "begin.",
+         "start": 4.64,
+         "end": 5.12
+        }
+       ],
+       [
+        {
+         "word": "Someday,",
+         "start": 0.22,
+         "end": 0.48
+        },
+        {
+         "word": "this",
+         "start": 0.48,
+         "end": 0.76
+        },
+        {
+         "word": "process",
+         "start": 0.76,
+         "end": 1.24
+        },
+        {
+         "word": "might",
+         "start": 1.24,
+         "end": 1.44
+        },
+        {
+         "word": "help",
+         "start": 1.44,
+         "end": 1.72
+        },
+        {
+         "word": "scientists",
+         "start": 1.72,
+         "end": 2.36
+        },
+        {
+         "word": "grow",
+         "start": 2.36,
+         "end": 2.6
+        },
+        {
+         "word": "replacement",
+         "start": 2.6,
+         "end": 3.16
+        },
+        {
+         "word": "tissues",
+         "start": 3.16,
+         "end": 3.68
+        },
+        {
+         "word": "for",
+         "start": 3.68,
+         "end": 3.84
+        },
+        {
+         "word": "patients.",
+         "start": 3.84,
+         "end": 4.437
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "more.",
+         "start": 1.2,
+         "end": 1.579
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v8",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "grabber",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "ambient",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.07
+       },
+       "render": {
+        "format": "footage",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "Strict two-frame footage check",
+      "status": "done",
+      "credits": [
+       {
+        "scene": 0,
+        "source": "YouTube",
+        "title": "HeLa Cells Dividing",
+        "author": "David Barlow",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=dj04fUAOwtA"
+       },
+       {
+        "scene": 1,
+        "source": "YouTube",
+        "title": "Socorex Acura Manual Pipette",
+        "author": "The Lab Depot",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=NCwGXJ4ErVI"
+       },
+       {
+        "scene": 2,
+        "source": "YouTube",
+        "title": "CK-3 LED Digital Lab Timer Small Display Desk Timer : Electronics USA",
+        "author": "Electronics USA",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=T0ChX9tZeew"
+       },
+       {
+        "scene": 3,
+        "source": "YouTube",
+        "title": "Staining Ciliates for fluorescent microscopy",
+        "author": "VANOXmicroscopy",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=lsUuqevDbTU"
+       },
+       {
+        "scene": 4,
+        "source": "YouTube",
+        "title": "Fetal Neurons",
+        "author": "abahnson",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=hb7tjqhfDus"
+       },
+       {
+        "scene": 5,
+        "source": "YouTube",
+        "title": "Cervical Spine X-Ray Positioning | Open Mouth View Made Easy (C1\u2013C2 Tips)",
+        "author": "Brown's Medical Imaging",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=oV30oMi1n-4"
+       },
+       {
+        "scene": 6,
+        "source": "YouTube",
+        "title": "where I write books (ultrafocus desk setup 2026)",
+        "author": "jvscholz",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=5uV5ySLcGIU"
+       },
+       {
+        "scene": 7,
+        "source": "YouTube",
+        "title": "ILC 180 SMART PRO CO2 incubator is the optimal solution for cell culture in your laboratory!",
+        "author": "POL EKO",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=8cAkqWQ-Igk"
+       },
+       {
+        "scene": 8,
+        "source": "YouTube",
+        "title": "Inside a DaVita\u00ae Dialysis Center",
+        "author": "DaVita Kidney Care",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=2Yt-eT-kwNc"
+       },
+       {
+        "scene": 9,
+        "source": "YouTube",
+        "title": "How Scientists Turn Tissue Into Microscope Slides \ud83e\uddec (Virtual Lab)",
+        "author": "yourgenome",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=jYhJIVy13gk"
+       },
+       {
+        "scene": 10,
+        "source": "YouTube",
+        "title": "What is Genomic Sequencing?",
+        "author": "",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=2JUu1WqidC4"
+       },
+       {
+        "scene": 11,
+        "source": "YouTube",
+        "title": "How do you print 3D organs and tissue? Watch this.",
+        "author": "ASME American Society of Mechanical Engineers",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=Y-ntiRHsO8I"
+       },
+       {
+        "scene": 12,
+        "source": "YouTube",
+        "title": "Close-up of hand rotating 1970s microscope.",
+        "author": "Global ImageWorks",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=ONvxmkDNqIc"
+       }
+      ],
+      "poster": "run-003-v8.jpg",
+      "file": "run-003-v8.mp4",
+      "duration": 53.2,
+      "lufs": -14.7,
+      "words": [
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "a",
+         "start": 0.04,
+         "end": 0.32
+        },
+        {
+         "word": "petri",
+         "start": 0.32,
+         "end": 0.6
+        },
+        {
+         "word": "dish,",
+         "start": 0.6,
+         "end": 0.92
+        },
+        {
+         "word": "a",
+         "start": 0.92,
+         "end": 1.12
+        },
+        {
+         "word": "cluster",
+         "start": 1.12,
+         "end": 1.56
+        },
+        {
+         "word": "of",
+         "start": 1.56,
+         "end": 1.68
+        },
+        {
+         "word": "human",
+         "start": 1.68,
+         "end": 2.04
+        },
+        {
+         "word": "stem",
+         "start": 2.04,
+         "end": 2.4
+        },
+        {
+         "word": "cells",
+         "start": 2.4,
+         "end": 2.76
+        },
+        {
+         "word": "slowly",
+         "start": 2.76,
+         "end": 3.28
+        },
+        {
+         "word": "organizes",
+         "start": 3.28,
+         "end": 4.0
+        },
+        {
+         "word": "itself.",
+         "start": 4.0,
+         "end": 4.523
+        }
+       ],
+       [
+        {
+         "word": "Researchers",
+         "start": 0.04,
+         "end": 0.64
+        },
+        {
+         "word": "guided",
+         "start": 0.64,
+         "end": 1.08
+        },
+        {
+         "word": "these",
+         "start": 1.08,
+         "end": 1.32
+        },
+        {
+         "word": "cells",
+         "start": 1.32,
+         "end": 1.76
+        },
+        {
+         "word": "with",
+         "start": 1.76,
+         "end": 1.96
+        },
+        {
+         "word": "chemical",
+         "start": 1.96,
+         "end": 2.44
+        },
+        {
+         "word": "signals",
+         "start": 2.44,
+         "end": 2.92
+        },
+        {
+         "word": "for",
+         "start": 2.92,
+         "end": 3.08
+        },
+        {
+         "word": "just",
+         "start": 3.08,
+         "end": 3.32
+        },
+        {
+         "word": "two",
+         "start": 3.32,
+         "end": 3.56
+        },
+        {
+         "word": "days.",
+         "start": 3.56,
+         "end": 3.968
+        }
+       ],
+       [
+        {
+         "word": "After",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "forty-eight",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "hours,",
+         "start": 0.76,
+         "end": 1.24
+        },
+        {
+         "word": "the",
+         "start": 1.24,
+         "end": 1.48
+        },
+        {
+         "word": "scientists",
+         "start": 1.48,
+         "end": 2.2
+        },
+        {
+         "word": "stopped",
+         "start": 2.2,
+         "end": 2.52
+        },
+        {
+         "word": "adding",
+         "start": 2.52,
+         "end": 2.88
+        },
+        {
+         "word": "outside",
+         "start": 2.88,
+         "end": 3.36
+        },
+        {
+         "word": "signals",
+         "start": 3.36,
+         "end": 3.96
+        },
+        {
+         "word": "entirely.",
+         "start": 3.96,
+         "end": 4.651
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "cells",
+         "start": 0.12,
+         "end": 0.6
+        },
+        {
+         "word": "then",
+         "start": 0.6,
+         "end": 0.76
+        },
+        {
+         "word": "created",
+         "start": 0.76,
+         "end": 1.24
+        },
+        {
+         "word": "their",
+         "start": 1.24,
+         "end": 1.48
+        },
+        {
+         "word": "own",
+         "start": 1.48,
+         "end": 1.72
+        },
+        {
+         "word": "internal",
+         "start": 1.72,
+         "end": 2.28
+        },
+        {
+         "word": "signaling",
+         "start": 2.28,
+         "end": 2.695
+        },
+        {
+         "word": "centers.",
+         "start": 2.695,
+         "end": 3.349
+        }
+       ],
+       [
+        {
+         "word": "They",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "took",
+         "start": 0.04,
+         "end": 0.24
+        },
+        {
+         "word": "over",
+         "start": 0.24,
+         "end": 0.44
+        },
+        {
+         "word": "their",
+         "start": 0.44,
+         "end": 0.64
+        },
+        {
+         "word": "own",
+         "start": 0.64,
+         "end": 0.88
+        },
+        {
+         "word": "assembly,",
+         "start": 0.88,
+         "end": 1.56
+        },
+        {
+         "word": "shaping",
+         "start": 1.56,
+         "end": 2.04
+        },
+        {
+         "word": "a",
+         "start": 2.04,
+         "end": 2.2
+        },
+        {
+         "word": "tiny",
+         "start": 2.2,
+         "end": 2.64
+        },
+        {
+         "word": "human",
+         "start": 2.64,
+         "end": 3.067
+        },
+        {
+         "word": "midsection.",
+         "start": 3.067,
+         "end": 3.733
+        }
+       ],
+       [
+        {
+         "word": "This",
+         "start": 0.187,
+         "end": 0.413
+        },
+        {
+         "word": "trunk-like",
+         "start": 0.413,
+         "end": 0.64
+        },
+        {
+         "word": "structure",
+         "start": 0.64,
+         "end": 1.12
+        },
+        {
+         "word": "lined",
+         "start": 1.12,
+         "end": 1.48
+        },
+        {
+         "word": "up",
+         "start": 1.48,
+         "end": 1.64
+        },
+        {
+         "word": "starting",
+         "start": 1.64,
+         "end": 1.96
+        },
+        {
+         "word": "tissues",
+         "start": 1.96,
+         "end": 2.48
+        },
+        {
+         "word": "for",
+         "start": 2.48,
+         "end": 2.6
+        },
+        {
+         "word": "the",
+         "start": 2.6,
+         "end": 2.76
+        },
+        {
+         "word": "spine,",
+         "start": 2.76,
+         "end": 3.32
+        },
+        {
+         "word": "kidneys,",
+         "start": 3.32,
+         "end": 3.96
+        },
+        {
+         "word": "and",
+         "start": 3.96,
+         "end": 4.2
+        },
+        {
+         "word": "heart.",
+         "start": 4.2,
+         "end": 4.587
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "findings",
+         "start": 0.12,
+         "end": 0.68
+        },
+        {
+         "word": "were",
+         "start": 0.68,
+         "end": 0.8
+        },
+        {
+         "word": "published",
+         "start": 0.8,
+         "end": 1.28
+        },
+        {
+         "word": "in",
+         "start": 1.28,
+         "end": 1.4
+        },
+        {
+         "word": "the",
+         "start": 1.4,
+         "end": 1.56
+        },
+        {
+         "word": "journal",
+         "start": 1.56,
+         "end": 1.96
+        },
+        {
+         "word": "Nature.",
+         "start": 1.96,
+         "end": 2.475
+        }
+       ],
+       [
+        {
+         "word": "To",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "be",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "clear,",
+         "start": 0.28,
+         "end": 0.64
+        },
+        {
+         "word": "this",
+         "start": 0.64,
+         "end": 1.16
+        },
+        {
+         "word": "self-assembling",
+         "start": 1.16,
+         "end": 1.68
+        },
+        {
+         "word": "tissue",
+         "start": 1.68,
+         "end": 2.16
+        },
+        {
+         "word": "is",
+         "start": 2.16,
+         "end": 2.32
+        },
+        {
+         "word": "not",
+         "start": 2.32,
+         "end": 2.48
+        },
+        {
+         "word": "an",
+         "start": 2.48,
+         "end": 2.64
+        },
+        {
+         "word": "embryo.",
+         "start": 2.64,
+         "end": 3.243
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "is",
+         "start": 0.04,
+         "end": 0.24
+        },
+        {
+         "word": "also",
+         "start": 0.24,
+         "end": 0.52
+        },
+        {
+         "word": "not",
+         "start": 0.52,
+         "end": 0.72
+        },
+        {
+         "word": "a",
+         "start": 0.72,
+         "end": 0.84
+        },
+        {
+         "word": "set",
+         "start": 0.84,
+         "end": 1.08
+        },
+        {
+         "word": "of",
+         "start": 1.08,
+         "end": 1.2
+        },
+        {
+         "word": "functioning",
+         "start": 1.2,
+         "end": 1.76
+        },
+        {
+         "word": "human",
+         "start": 1.76,
+         "end": 2.12
+        },
+        {
+         "word": "organs.",
+         "start": 2.12,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.4
+        },
+        {
+         "word": "stress",
+         "start": 0.4,
+         "end": 0.84
+        },
+        {
+         "word": "that",
+         "start": 0.84,
+         "end": 1.0
+        },
+        {
+         "word": "growing",
+         "start": 1.0,
+         "end": 1.4
+        },
+        {
+         "word": "complete",
+         "start": 1.4,
+         "end": 1.84
+        },
+        {
+         "word": "organs",
+         "start": 1.84,
+         "end": 2.32
+        },
+        {
+         "word": "in",
+         "start": 2.32,
+         "end": 2.44
+        },
+        {
+         "word": "a",
+         "start": 2.44,
+         "end": 2.56
+        },
+        {
+         "word": "lab",
+         "start": 2.56,
+         "end": 2.96
+        },
+        {
+         "word": "remains",
+         "start": 2.96,
+         "end": 3.56
+        },
+        {
+         "word": "far",
+         "start": 3.56,
+         "end": 3.8
+        },
+        {
+         "word": "away.",
+         "start": 3.8,
+         "end": 4.267
+        }
+       ],
+       [
+        {
+         "word": "Watching",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "cells",
+         "start": 0.44,
+         "end": 0.84
+        },
+        {
+         "word": "direct",
+         "start": 0.84,
+         "end": 1.28
+        },
+        {
+         "word": "themselves",
+         "start": 1.28,
+         "end": 1.96
+        },
+        {
+         "word": "could",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "explain",
+         "start": 2.2,
+         "end": 2.68
+        },
+        {
+         "word": "how",
+         "start": 2.68,
+         "end": 2.88
+        },
+        {
+         "word": "early",
+         "start": 2.88,
+         "end": 3.28
+        },
+        {
+         "word": "developmental",
+         "start": 3.28,
+         "end": 4.04
+        },
+        {
+         "word": "diseases",
+         "start": 4.04,
+         "end": 4.64
+        },
+        {
+         "word": "begin.",
+         "start": 4.64,
+         "end": 5.12
+        }
+       ],
+       [
+        {
+         "word": "Someday,",
+         "start": 0.22,
+         "end": 0.48
+        },
+        {
+         "word": "this",
+         "start": 0.48,
+         "end": 0.76
+        },
+        {
+         "word": "process",
+         "start": 0.76,
+         "end": 1.24
+        },
+        {
+         "word": "might",
+         "start": 1.24,
+         "end": 1.44
+        },
+        {
+         "word": "help",
+         "start": 1.44,
+         "end": 1.72
+        },
+        {
+         "word": "scientists",
+         "start": 1.72,
+         "end": 2.36
+        },
+        {
+         "word": "grow",
+         "start": 2.36,
+         "end": 2.6
+        },
+        {
+         "word": "replacement",
+         "start": 2.6,
+         "end": 3.16
+        },
+        {
+         "word": "tissues",
+         "start": 3.16,
+         "end": 3.68
+        },
+        {
+         "word": "for",
+         "start": 3.68,
+         "end": 3.84
+        },
+        {
+         "word": "patients.",
+         "start": 3.84,
+         "end": 4.437
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "more.",
+         "start": 1.2,
+         "end": 1.579
+        }
+       ]
+      ]
+     }
+    ],
+    "art": [],
+    "art_options": [],
+    "clips": [
+     "clip-00.mp4",
+     "clip-01.mp4",
+     "clip-02.mp4",
+     "clip-03.mp4",
+     "clip-04.mp4",
+     "clip-05.mp4",
+     "clip-06.mp4",
+     "clip-07.mp4",
+     "clip-08.mp4",
+     "clip-09.mp4",
+     "clip-10.mp4",
+     "clip-11.mp4",
+     "clip-12.mp4"
+    ],
+    "file": "run-003-v8.mp4",
+    "version": "v8",
+    "duration": "53.2 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: ambient, loudness -14.7 LUFS",
+    "poster": "run-003-v8.jpg",
+    "credits": [
+     {
+      "scene": 0,
+      "source": "YouTube",
+      "title": "HeLa Cells Dividing",
+      "author": "David Barlow",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=dj04fUAOwtA"
+     },
+     {
+      "scene": 1,
+      "source": "YouTube",
+      "title": "Socorex Acura Manual Pipette",
+      "author": "The Lab Depot",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=NCwGXJ4ErVI"
+     },
+     {
+      "scene": 2,
+      "source": "YouTube",
+      "title": "CK-3 LED Digital Lab Timer Small Display Desk Timer : Electronics USA",
+      "author": "Electronics USA",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=T0ChX9tZeew"
+     },
+     {
+      "scene": 3,
+      "source": "YouTube",
+      "title": "Staining Ciliates for fluorescent microscopy",
+      "author": "VANOXmicroscopy",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=lsUuqevDbTU"
+     },
+     {
+      "scene": 4,
+      "source": "YouTube",
+      "title": "Fetal Neurons",
+      "author": "abahnson",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=hb7tjqhfDus"
+     },
+     {
+      "scene": 5,
+      "source": "YouTube",
+      "title": "Cervical Spine X-Ray Positioning | Open Mouth View Made Easy (C1\u2013C2 Tips)",
+      "author": "Brown's Medical Imaging",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=oV30oMi1n-4"
+     },
+     {
+      "scene": 6,
+      "source": "YouTube",
+      "title": "where I write books (ultrafocus desk setup 2026)",
+      "author": "jvscholz",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=5uV5ySLcGIU"
+     },
+     {
+      "scene": 7,
+      "source": "YouTube",
+      "title": "ILC 180 SMART PRO CO2 incubator is the optimal solution for cell culture in your laboratory!",
+      "author": "POL EKO",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=8cAkqWQ-Igk"
+     },
+     {
+      "scene": 8,
+      "source": "YouTube",
+      "title": "Inside a DaVita\u00ae Dialysis Center",
+      "author": "DaVita Kidney Care",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=2Yt-eT-kwNc"
+     },
+     {
+      "scene": 9,
+      "source": "YouTube",
+      "title": "How Scientists Turn Tissue Into Microscope Slides \ud83e\uddec (Virtual Lab)",
+      "author": "yourgenome",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=jYhJIVy13gk"
+     },
+     {
+      "scene": 10,
+      "source": "YouTube",
+      "title": "What is Genomic Sequencing?",
+      "author": "",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=2JUu1WqidC4"
+     },
+     {
+      "scene": 11,
+      "source": "YouTube",
+      "title": "How do you print 3D organs and tissue? Watch this.",
+      "author": "ASME American Society of Mechanical Engineers",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=Y-ntiRHsO8I"
+     },
+     {
+      "scene": 12,
+      "source": "YouTube",
+      "title": "Close-up of hand rotating 1970s microscope.",
+      "author": "Global ImageWorks",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=ONvxmkDNqIc"
+     }
+    ],
+    "thumbs": []
+   },
+   "finished": "2026-12-08T19:10:59+00:00",
+   "need": "kaggle"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-07T13:40:14+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Facts match the sources",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "Line 12 states the research could help grow replacement tissues, but the source specifically states replacement organs.",
+      "pass": false
+     },
+     {
+      "name": "Length",
+      "detail": "53.2 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-14.7 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     }
+    ],
+    "version": "v8"
+   },
+   "finished": "2026-12-08T19:11:08+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-07T13:40:14+00:00",
+   "status": "done",
+   "finished": "2026-12-08T19:11:13+00:00",
+   "output": {
+    "title": "Stem Cells Build Their Own Human Midsection",
+    "description": "Researchers found that human stem cells can take over their own development, self-assembling into a trunk-like structure that organizes tissues for the spine, kidneys, and heart. While not an embryo or a functional organ, this breakthrough could unlock causes of early developmental diseases and pave the way for lab-grown replacement tissues.\n\nSources:\nHarvard release (via Lifeboat): https://lifeboat.com/blog/2026/12/precisely-placed-signals-coax-stem-cells-to-form-the-beginnings-of-a-human-midsection\nPaper (Nature): https://doi.org/10.1038/s41586-026-11326-5\n\nFootage:\nHeLa Cells Dividing by David Barlow (YouTube, used with credit) https://www.youtube.com/watch?v=dj04fUAOwtA\nSocorex Acura Manual Pipette by The Lab Depot (YouTube, used with credit) https://www.youtube.com/watch?v=NCwGXJ4ErVI\nCK-3 LED Digital Lab Timer Small Display Desk Timer : Electronics USA by Electronics USA (YouTube, used with credit) https://www.youtube.com/watch?v=T0ChX9tZeew\nStaining Ciliates for fluorescent microscopy by VANOXmicroscopy (YouTube, used with credit) https://www.youtube.com/watch?v=lsUuqevDbTU\nFetal Neurons by abahnson (YouTube, used with credit) https://www.youtube.com/watch?v=hb7tjqhfDus\nCervical Spine X-Ray Positioning | Open Mouth View Made Easy (C1\u2013C2 Tips) by Brown's Medical Imaging (YouTube, used with credit) https://www.youtube.com/watch?v=oV30oMi1n-4\nwhere I write books (ultrafocus desk setup 2026) by jvscholz (YouTube, used with credit) https://www.youtube.com/watch?v=5uV5ySLcGIU\nILC 180 SMART PRO CO2 incubator is the optimal solution for cell culture in your laboratory! by POL EKO (YouTube, used with credit) https://www.youtube.com/watch?v=8cAkqWQ-Igk\nInside a DaVita\u00ae Dialysis Center by DaVita Kidney Care (YouTube, used with credit) https://www.youtube.com/watch?v=2Yt-eT-kwNc\nHow Scientists Turn Tissue Into Microscope Slides \ud83e\uddec (Virtual Lab) by yourgenome (YouTube, used with credit) https://www.youtube.com/watch?v=jYhJIVy13gk\nWhat is Genomic Sequencing? by unknown (YouTube, used with credit) https://www.youtube.com/watch?v=2JUu1WqidC4\nHow do you print 3D organs and tissue? Watch this. by ASME American Society of Mechanical Engineers (YouTube, used with credit) https://www.youtube.com/watch?v=Y-ntiRHsO8I\nClose-up of hand rotating 1970s microscope. by Global ImageWorks (YouTube, used with credit) https://www.youtube.com/watch?v=ONvxmkDNqIc",
+    "tags": [
+     "Cell Shock",
+     "Stem Cells",
+     "Science News",
+     "Biology",
+     "Regenerative Medicine",
+     "Nature"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   }
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-08T17:30:36+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "as written",
+    "note": "Test render with concrete shots (approved by Claude for testing)",
+    "by": "you"
+   },
+   "finished": "2026-12-08T17:32:11+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-06T14:41:26+00:00",
+   "agent": "director",
+   "msg": "Started run #003 on the Cell Shock floor",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:41:26+00:00",
+   "agent": "scout",
+   "msg": "Reading this week's biotech news",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:41:26+00:00",
+   "agent": "scout",
+   "msg": "Found 5 stories; top pick checked in two independent write-ups",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:41:27+00:00",
+   "agent": "format",
+   "msg": "Reused the template 'Surprise source'",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:41:27+00:00",
+   "agent": "brand",
+   "msg": "Checked against the Cell Shock brand bible v1",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:41:27+00:00",
+   "agent": "ideas",
+   "msg": "Scored 5 ideas. Winner: stem cells build a human midsection, 8.8/10",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:41:27+00:00",
+   "agent": "writer",
+   "msg": "Wrote script #3 with 3 hooks; every claim linked to a source",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:41:27+00:00",
+   "agent": "director",
+   "msg": "Script #3 is waiting at Your approval",
+   "need": true
+  },
+  {
+   "t": "2026-12-06T14:46:24+00:00",
+   "agent": "you",
+   "msg": "Approved script #3 with hook B",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:46:24+00:00",
+   "agent": "director",
+   "msg": "Sent script #3 to the Film Studio",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:46:24+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:52:50+00:00",
+   "agent": "producer",
+   "msg": "Recorded the voice: 36.3 s, 6 scenes",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:52:50+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time with speech recognition",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:52:50+00:00",
+   "agent": "producer",
+   "msg": "Built the scenes on Reel's new template; rendered in about 1 minute",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:52:50+00:00",
+   "agent": "qa",
+   "msg": "Checked facts, sync, sound level (-14.9 LUFS), rights and AI label: all pass",
+   "need": false
+  },
+  {
+   "t": "2026-12-06T14:52:50+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": false
+  },
+  {
+   "t": "2026-12-07T13:07:33+00:00",
+   "agent": "producer",
+   "msg": "Added AI art to every scene (Canva + Kaggle SDXL); rendered v3",
+   "need": false
+  },
+  {
+   "t": "2026-12-07T13:40:00+00:00",
+   "agent": "director",
+   "msg": "Moved into Cell Shock Studio",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T13:36:45+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T13:37:42+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (11/12, 15/15, 16/16, 29/30, 32/32, 7/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T13:37:43+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T13:40:14+00:00",
+   "agent": "producer",
+   "msg": "v1 rendered: 38.7 s, -14.9 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T13:40:14+00:00",
+   "agent": "qa",
+   "msg": "Checking v1",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T13:40:14+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-07T13:40:14+00:00",
+   "agent": "publisher",
+   "msg": "Could not write the package: ANTHROPIC_API_KEY is not set (add it in GitHub \u2192 Settings \u2192 Secrets \u2192 Actions).",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-07T14:00:06+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (piper: en_US-lessac-high)",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T14:00:28+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (10/12, 13/15, 15/16, 29/30, 29/32, 7/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T14:00:28+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T14:02:14+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 37.6 s, -15.0 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T14:02:14+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T14:02:14+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-07T14:02:14+00:00",
+   "agent": "publisher",
+   "msg": "Could not write the package: ANTHROPIC_API_KEY is not set (add it in GitHub \u2192 Settings \u2192 Secrets \u2192 Actions).",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-07T19:40:13+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T19:40:36+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (11/12, 15/15, 16/16, 29/30, 32/32, 7/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T19:40:36+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T19:42:24+00:00",
+   "agent": "producer",
+   "msg": "v3 rendered: 38.6 s, -14.9 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T19:42:24+00:00",
+   "agent": "qa",
+   "msg": "Checking v3",
+   "need": null
+  },
+  {
+   "t": "2026-12-07T19:42:28+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-07T19:42:32+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:41:39+00:00",
+   "agent": "writer",
+   "msg": "Writing the script (note: Rewrite in the real-footage format)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:42:19+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 13 scenes, about 54 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:42:19+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T09:43:53+00:00",
+   "agent": "you",
+   "msg": "Approved with hook as written: Test of the real-footage format (approved by Claude for testing)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:43:58+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:44:38+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 13 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:45:07+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 0",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:45:23+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 1",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:45:40+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 2",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:45:54+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 3",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:46:17+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 5",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:47:08+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 6",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:47:20+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 7",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:47:42+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 8",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:47:53+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 9",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:49:59+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 10",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:50:29+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 11",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:50:58+00:00",
+   "agent": "producer",
+   "msg": "Could not download footage for shot 12",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:50:58+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 1 clips from Wikimedia Commons",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:50:58+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (10/15, 12/12, 8/10, 12/12, 9/10, 13/13, 7/8, 11/11, 10/10, 11/11, 12/13, 11/11, 4/5 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:50:58+00:00",
+   "agent": "producer",
+   "msg": "Rendering 13 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:53:37+00:00",
+   "agent": "producer",
+   "msg": "v4 rendered: 54.3 s, -14.8 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:53:37+00:00",
+   "agent": "qa",
+   "msg": "Checking v4",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:53:55+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T09:54:36+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T13:47:55+00:00",
+   "agent": "producer",
+   "msg": "Asked the grabber on your PC for 13 clips",
+   "need": "grabber"
+  },
+  {
+   "t": "2026-12-08T16:47:32+00:00",
+   "agent": "producer",
+   "msg": "Kaggle finished; picking the best images and rendering",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:47:36+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:48:14+00:00",
+   "agent": "producer",
+   "msg": "Footage from your PC: 13 clips",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:48:14+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (10/15, 12/12, 8/10, 12/12, 9/10, 13/13, 7/8, 11/11, 10/10, 11/11, 12/13, 11/11, 4/5 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:48:14+00:00",
+   "agent": "producer",
+   "msg": "Rendering 13 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:49:52+00:00",
+   "agent": "producer",
+   "msg": "v5 rendered: 54.3 s, -14.8 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:49:52+00:00",
+   "agent": "qa",
+   "msg": "Checking v5",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:50:04+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:50:14+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T16:52:31+00:00",
+   "agent": "producer",
+   "msg": "Asked the grabber on your PC for 13 clips",
+   "need": "grabber"
+  },
+  {
+   "t": "2026-12-08T17:18:53+00:00",
+   "agent": "producer",
+   "msg": "Kaggle finished; picking the best images and rendering",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:18:58+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:19:29+00:00",
+   "agent": "producer",
+   "msg": "Footage from your PC: 13 clips",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:19:29+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (10/15, 12/12, 8/10, 12/12, 9/10, 11/13, 7/8, 11/11, 10/10, 11/11, 13/13, 11/11, 4/5 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:19:29+00:00",
+   "agent": "producer",
+   "msg": "Rendering 13 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:20:50+00:00",
+   "agent": "producer",
+   "msg": "v6 rendered: 54.4 s, -14.8 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:20:50+00:00",
+   "agent": "qa",
+   "msg": "Checking v6",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:24:46+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:25:15+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:30:18+00:00",
+   "agent": "writer",
+   "msg": "Writing the script (note: Concrete visual shots only)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:30:36+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 13 scenes, about 52 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:30:36+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T17:32:11+00:00",
+   "agent": "you",
+   "msg": "Approved with hook as written: Test render with concrete shots (approved by Claude for testing)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:32:49+00:00",
+   "agent": "producer",
+   "msg": "Asked the grabber on your PC for 13 clips",
+   "need": "grabber"
+  },
+  {
+   "t": "2026-12-08T17:59:45+00:00",
+   "agent": "producer",
+   "msg": "Kaggle finished; picking the best images and rendering",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T17:59:50+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:00:11+00:00",
+   "agent": "producer",
+   "msg": "Footage from your PC: 13 clips",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:00:11+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (10/13, 11/11, 9/10, 8/9, 10/11, 11/13, 8/8, 9/10, 10/10, 11/12, 11/11, 10/11, 4/5 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:00:11+00:00",
+   "agent": "producer",
+   "msg": "Rendering 13 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:01:31+00:00",
+   "agent": "producer",
+   "msg": "v7 rendered: 53.2 s, -14.7 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:01:31+00:00",
+   "agent": "qa",
+   "msg": "Checking v7",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:02:30+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T18:02:37+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:51:15+00:00",
+   "agent": "producer",
+   "msg": "Asked the grabber on your PC for 13 clips",
+   "need": "grabber"
+  },
+  {
+   "t": "2026-12-08T19:09:00+00:00",
+   "agent": "producer",
+   "msg": "Kaggle finished; picking the best images and rendering",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:09:05+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:09:36+00:00",
+   "agent": "producer",
+   "msg": "Footage from your PC: 13 clips",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:09:36+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (10/13, 11/11, 9/10, 8/9, 10/11, 11/13, 8/8, 9/10, 10/10, 11/12, 11/11, 10/11, 4/5 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:09:36+00:00",
+   "agent": "producer",
+   "msg": "Rendering 13 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:10:59+00:00",
+   "agent": "producer",
+   "msg": "v8 rendered: 53.2 s, -14.7 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:10:59+00:00",
+   "agent": "qa",
+   "msg": "Checking v8",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:11:08+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T19:11:13+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v1": "run-003-v1.mp4",
+  "v2": "run-003-v2.mp4",
+  "v3": "run-003-v3.mp4",
+  "v4": "run-003-v4.mp4",
+  "v5": "run-003-v5.mp4",
+  "v6": "run-003-v6.mp4",
+  "v7": "run-003-v7.mp4",
+  "v8": "run-003-v8.mp4"
+ },
+ "updated": "2026-12-08T19:11:13+00:00"
+}

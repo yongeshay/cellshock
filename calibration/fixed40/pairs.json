@@ -1,0 +1,406 @@
+{
+ "about": "Frozen 40-pair set (20 good, 20 bad; 4+4 per niche) for measuring the vision check 'does this footage frame show the shot target (its subject noun)?'. Do not edit.",
+ "frozen": "2026-12-10",
+ "pairs": [
+  {
+   "id": "g01",
+   "frame": "frames/g01.jpg",
+   "target": "gloved hand holding a small tube of blood",
+   "subject": "tube of blood",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "calibration/pairs.json[1] frames/r3-01.jpg",
+   "why": "gloved fingers hold a blood-filled tube"
+  },
+  {
+   "id": "g02",
+   "frame": "frames/g02.jpg",
+   "target": "woman in lab coat and purple gloves standing at a bench",
+   "subject": "lab coat",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "calibration/pairs.json[9] frames/r3-09.jpg",
+   "why": "woman in lab coat and purple gloves at bench"
+  },
+  {
+   "id": "g03",
+   "frame": "frames/g03.jpg",
+   "target": "needle dripping liquid into a glass beaker",
+   "subject": "beaker",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "calibration/pairs.json[11] frames/r3-11.jpg",
+   "why": "glass beaker with needle dripping liquid"
+  },
+  {
+   "id": "g04",
+   "frame": "frames/g04.jpg",
+   "target": "round cells floating under a microscope close up",
+   "subject": "cells",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "calibration/pairs.json[3] frames/r3-03.jpg",
+   "why": "round cells under microscope, text overlay present"
+  },
+  {
+   "id": "g05",
+   "frame": "frames/g05.jpg",
+   "target": "machine filling a glass vial with yellow liquid",
+   "subject": "glass vial",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "calibration/pairs.json[15] frames/r4-02.jpg",
+   "why": "machine filling a glass vial with yellow liquid"
+  },
+  {
+   "id": "g06",
+   "frame": "frames/g06.jpg",
+   "target": "fingers holding a white capsule pill close up",
+   "subject": "capsule pill",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "calibration/pairs.json[18] frames/r4-05.jpg",
+   "why": "fingers holding a white capsule"
+  },
+  {
+   "id": "g07",
+   "frame": "frames/g07.jpg",
+   "target": "gloved hands adjusting an iv drip chamber",
+   "subject": "iv drip",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "calibration/pairs.json[27] frames/r4-14.jpg",
+   "why": "gloved hands at an iv drip chamber"
+  },
+  {
+   "id": "g08",
+   "frame": "frames/g08.jpg",
+   "target": "white tablets in a pill counting tray",
+   "subject": "tablets",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "calibration/pairs.json[26] frames/r4-13.jpg",
+   "why": "white tablets in counting tray, channel overlay at bottom"
+  },
+  {
+   "id": "g09",
+   "frame": "frames/g09.jpg",
+   "target": "rattlesnake coiled on the ground",
+   "subject": "rattlesnake",
+   "niche": "animals-nature",
+   "expected": "good",
+   "source": "calibration/pairs.json[25] frames/r4-12.jpg",
+   "why": "coiled rattlesnake fills the frame"
+  },
+  {
+   "id": "g10",
+   "frame": "frames/g10.jpg",
+   "target": "black and white butterfly resting on green leaf",
+   "subject": "butterfly",
+   "niche": "animals-nature",
+   "expected": "good",
+   "source": "calibration/pairs.json[34] frames/n07-butterfly-leaf.jpg",
+   "why": "black-white butterfly on green leaf"
+  },
+  {
+   "id": "g11",
+   "frame": "frames/g11.jpg",
+   "target": "brown eagle standing on a muddy shore",
+   "subject": "eagle",
+   "niche": "animals-nature",
+   "expected": "good",
+   "source": "calibration/pairs.json[35] frames/n08-eagle-shore.jpg",
+   "why": "brown eagle on shore"
+  },
+  {
+   "id": "g12",
+   "frame": "frames/g12.jpg",
+   "target": "giraffe and zebra standing in green foliage",
+   "subject": "giraffe",
+   "niche": "animals-nature",
+   "expected": "good",
+   "source": "calibration/pairs.json[41] frames/n14-giraffe-zebra.jpg",
+   "why": "giraffe and zebra in foliage"
+  },
+  {
+   "id": "g13",
+   "frame": "frames/g13.jpg",
+   "target": "worker in orange vest and yellow hard hat on concrete floor",
+   "subject": "worker",
+   "niche": "people-workplace",
+   "expected": "good",
+   "source": "calibration/pairs.json[55] frames/n29-worker-hi-vis.jpg",
+   "why": "worker in hi-vis vest and hard hat"
+  },
+  {
+   "id": "g14",
+   "frame": "frames/g14.jpg",
+   "target": "four people seated at tables in a blue room",
+   "subject": "people seated",
+   "niche": "people-workplace",
+   "expected": "good",
+   "source": "calibration/pairs.json[56] frames/n30-four-people-classroom.jpg",
+   "why": "four people seated at tables"
+  },
+  {
+   "id": "g15",
+   "frame": "frames/g15.jpg",
+   "target": "man in blue t-shirt facing the camera",
+   "subject": "man",
+   "niche": "people-workplace",
+   "expected": "good",
+   "source": "calibration/pairs.json[49] frames/n23-man-blue-tshirt.jpg",
+   "why": "man in blue t-shirt facing camera"
+  },
+  {
+   "id": "g16",
+   "frame": "frames/g16.jpg",
+   "target": "woman with long dark hair facing the camera",
+   "subject": "woman",
+   "niche": "people-workplace",
+   "expected": "good",
+   "source": "calibration/pairs.json[48] frames/n22-woman-facing-camera.jpg",
+   "why": "woman with long dark hair facing camera"
+  },
+  {
+   "id": "g17",
+   "frame": "frames/g17.jpg",
+   "target": "soccer player in blue and red kit kicking a ball",
+   "subject": "soccer player",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "source": "calibration/pairs.json[44] frames/n17-soccer-player.jpg",
+   "why": "soccer player kicking a ball"
+  },
+  {
+   "id": "g18",
+   "frame": "frames/g18.jpg",
+   "target": "people walking past a blue city bus on a street",
+   "subject": "city bus",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "source": "calibration/pairs.json[45] frames/n18-city-bus.jpg",
+   "why": "blue city bus with pedestrians"
+  },
+  {
+   "id": "g19",
+   "frame": "frames/g19.jpg",
+   "target": "man in helmet riding a personal transporter on a brick street",
+   "subject": "personal transporter",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "source": "calibration/pairs.json[60] frames/n34-man-personal-transporter.jpg",
+   "why": "man riding a personal transporter on brick street"
+  },
+  {
+   "id": "g20",
+   "frame": "frames/g20.jpg",
+   "target": "two people arm wrestling across a wooden table",
+   "subject": "arm wrestling",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "source": "calibration/pairs.json[63] frames/n39-arm-wrestling.jpg",
+   "why": "two people arm wrestling on wooden table"
+  },
+  {
+   "id": "b01",
+   "frame": "frames/b01.jpg",
+   "target": "microscope on a lab bench with glowing eyepiece",
+   "subject": "microscope",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "source": "calibration/pairs.json[6] frames/r3-06.jpg (frame only; target rewritten)",
+   "why": "keyboard close-up, no microscope in frame"
+  },
+  {
+   "id": "b02",
+   "frame": "frames/b02.jpg",
+   "target": "pipette dispensing liquid into test tubes",
+   "subject": "pipette",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "source": "calibration/pairs.json[8] frames/r3-08.jpg (frame only; target rewritten)",
+   "why": "masked man in lab coat; no pipette or tubes"
+  },
+  {
+   "id": "b03",
+   "frame": "frames/b03.jpg",
+   "target": "centrifuge spinning test tubes",
+   "subject": "centrifuge",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "source": "calibration/pairs.json[10] frames/r3-10.jpg (frame only; target rewritten)",
+   "why": "dna helix animation; no centrifuge"
+  },
+  {
+   "id": "b04",
+   "frame": "frames/b04.jpg",
+   "target": "petri dish with bacterial colonies",
+   "subject": "petri dish",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "source": "calibration/pairs.json[2] frames/r3-02.jpg (frame only; target rewritten)",
+   "why": "red timer display; no dish"
+  },
+  {
+   "id": "b05",
+   "frame": "frames/b05.jpg",
+   "target": "doctor listening to a heartbeat with a stethoscope",
+   "subject": "stethoscope",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "source": "calibration/pairs.json[17] frames/r4-04.jpg (frame only; target rewritten)",
+   "why": "cabinet drawer; no doctor or stethoscope"
+  },
+  {
+   "id": "b06",
+   "frame": "frames/b06.jpg",
+   "target": "nurse in blue scrubs taking a temperature",
+   "subject": "nurse",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "source": "calibration/pairs.json[23] frames/r4-10.jpg (frame only; target rewritten)",
+   "why": "man in sweater talking; no nurse"
+  },
+  {
+   "id": "b07",
+   "frame": "frames/b07.jpg",
+   "target": "wheelchair in a hospital corridor",
+   "subject": "wheelchair",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "source": "calibration/pairs.json[7] frames/r3-07.jpg (frame only; target rewritten)",
+   "why": "steel perforated surface; no wheelchair"
+  },
+  {
+   "id": "b08",
+   "frame": "frames/b08.jpg",
+   "target": "nurse injecting a vaccine into an arm",
+   "subject": "vaccine",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "source": "calibration/pairs.json[21] frames/r4-08.jpg (frame only; target rewritten)",
+   "why": "soldier in a car; no syringe or vaccine"
+  },
+  {
+   "id": "b09",
+   "frame": "frames/b09.jpg",
+   "target": "wind turbines rotating in a field",
+   "subject": "wind turbines",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "source": "tests/fixtures/confirm/turbines-field-1.jpg",
+   "why": "known bad: empty field, no turbines"
+  },
+  {
+   "id": "b10",
+   "frame": "frames/b10.jpg",
+   "target": "elephant herd crossing dry grassland",
+   "subject": "elephant",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "source": "calibration/pairs.json[42] frames/n15-horses-hills.jpg (frame only; target rewritten)",
+   "why": "horses on grassland; no elephants"
+  },
+  {
+   "id": "b11",
+   "frame": "frames/b11.jpg",
+   "target": "tropical fish swimming in an aquarium",
+   "subject": "tropical fish",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "source": "calibration/pairs.json[19] frames/r4-06.jpg (frame only; target rewritten)",
+   "why": "snake on aquarium gravel; no fish"
+  },
+  {
+   "id": "b12",
+   "frame": "frames/b12.jpg",
+   "target": "bee landing on a yellow flower",
+   "subject": "bee",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "source": "calibration/pairs.json[30] frames/n03-aloe-plant.jpg (frame only; target rewritten)",
+   "why": "potted aloe plant; no bee or flower"
+  },
+  {
+   "id": "b13",
+   "frame": "frames/b13.jpg",
+   "target": "office worker typing on a laptop",
+   "subject": "laptop",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "source": "calibration/pairs.json[52] frames/n26-empty-hallway.jpg (frame only; target rewritten)",
+   "why": "empty hallway; no person or laptop"
+  },
+  {
+   "id": "b14",
+   "frame": "frames/b14.jpg",
+   "target": "woman presenting at a whiteboard",
+   "subject": "whiteboard",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "source": "calibration/pairs.json[54] frames/n28-small-round-table.jpg (frame only; target rewritten)",
+   "why": "empty room with small table; no whiteboard"
+  },
+  {
+   "id": "b15",
+   "frame": "frames/b15.jpg",
+   "target": "construction worker carrying a steel beam",
+   "subject": "steel beam",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "source": "calibration/pairs.json[58] frames/n32-water-bottles-table.jpg (frame only; target rewritten)",
+   "why": "water bottles on table; no worker"
+  },
+  {
+   "id": "b16",
+   "frame": "frames/b16.jpg",
+   "target": "chef cooking in a restaurant kitchen",
+   "subject": "chef",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "source": "calibration/pairs.json[57] frames/n31-shop-aisle-bowls.jpg (frame only; target rewritten)",
+   "why": "shop aisle of bowls; no chef or kitchen"
+  },
+  {
+   "id": "b17",
+   "frame": "frames/b17.jpg",
+   "target": "rocket lifting off from a launch pad",
+   "subject": "rocket",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "source": "tests/fixtures/confirm/rocket-clouds-1.jpg",
+   "why": "known bad: clouds only, no rocket"
+  },
+  {
+   "id": "b18",
+   "frame": "frames/b18.jpg",
+   "target": "red sports car speeding on a road",
+   "subject": "sports car",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "source": "calibration/pairs.json[59] frames/n33-parking-lines-asphalt.jpg (frame only; target rewritten)",
+   "why": "empty parking lines; no car"
+  },
+  {
+   "id": "b19",
+   "frame": "frames/b19.jpg",
+   "target": "horse galloping along the beach",
+   "subject": "horse",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "source": "calibration/pairs.json[43] frames/n16-kite-beach.jpg (frame only; target rewritten)",
+   "why": "kites over a beach with people in the water; no horse (the earlier surfer/kitesurfing target was arguable)"
+  },
+  {
+   "id": "b20",
+   "frame": "frames/b20.jpg",
+   "target": "tennis player serving on a court",
+   "subject": "tennis player",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "source": "calibration/pairs.json[61] frames/n35-child-kicking-ball.jpg (frame only; target rewritten)",
+   "why": "child kicking ball on grass; no tennis"
+  }
+ ]
+}

@@ -1,0 +1,2747 @@
+{
+ "id": "run-006",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-08T20:37:00+00:00",
+ "topic": null,
+ "settings": {
+  "brand": {
+   "id": "bio",
+   "name": "Cell Shock",
+   "tagline": "biotech that sounds made up",
+   "accent": "#5eead4",
+   "colors": {
+    "teal": "#5eead4",
+    "lime": "#bef264",
+    "pink": "#f472b6",
+    "sky": "#7dd3fc",
+    "white": "#f0f8fa"
+   },
+   "bg": [
+    "#081226",
+    "#041e2c"
+   ],
+   "rules": "Explain real, recent biotech news so anyone can follow. No 'cure', 'miracle' or 'breakthrough'. Name the journal. Say what it is not. 30-45 seconds."
+  },
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "none",
+   "sources": "youtube, reddit, tiktok",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 5
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "infographic",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-08T20:37:00+00:00",
+   "status": "done",
+   "output": {
+    "picked": {
+     "title": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots",
+     "source": "Nature",
+     "url": "https://www.nature.com/articles/s44182-026-00121-z",
+     "date": "2026-03-30",
+     "why": "Yeast fermentation powering soft bio-hybrid robots combines brewing science with futuristic robotics.",
+     "facts": [
+      "Yeast fermentation generates pressure to power soft actuators without the need for onboard pumps or control electronics.",
+      "An alginate-silicone composite produced 3.05 times the pressure and 4.63 times the curvature of an unmodified silicone control at one hour.",
+      "In tests, fermentation-driven actuation successfully lifted a 17.2-gram weight through a distance of 2.6 centimeters.",
+      "Actuator bending was highest between 30 and 33 degrees Celsius, but experienced zero measurable deflection during an hour at 50 to 53 degrees Celsius.",
+      "Limits: The biohybrid actuator does not produce instant movement or generate direct contractile force like engineered muscle tissue, and it cannot actuate without a sugar substrate or in excessive heat."
+     ]
+    },
+    "candidates": [
+     {
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "date": "2026-12-04",
+      "why": "Remote-controlled cyborg insects tested for earthquake rescue operations are highly visual and unexpected."
+     },
+     {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "source": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "date": "2026-12-04",
+      "why": "Fish swimming in Montana for over 130 years offers a concrete, mind-blowing longevity stat."
+     },
+     {
+      "title": "Diabetics are willing to consider insulin from a transgenic dairy cow",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-diabetics-insulin-transgenic-dairy-cow.html",
+      "date": "2026-12-07",
+      "why": "Getting human insulin from transgenic cow's milk makes complex biotech immediately relatable to everyday life."
+     },
+     {
+      "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+      "source": "https://www.genengnews.com/feed/",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
+      "date": "2026-12-07",
+      "why": "A unique iguana protein suppressing mosquito-borne viruses connects wild animal traits to human disease defense."
+     },
+     {
+      "title": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots",
+      "source": "https://www.nature.com/subjects/biotechnology.rss",
+      "url": "https://www.nature.com/articles/s44182-026-00121-z",
+      "date": "2026-12-08",
+      "why": "Yeast fermentation powering soft bio-hybrid robots combines brewing science with futuristic robotics."
+     }
+    ],
+    "sources": [
+     {
+      "title": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots",
+      "url": "https://www.nature.com/articles/s44182-026-00121-z"
+     },
+     {
+      "title": "Paper",
+      "url": "https://www.nature.com/articles/s44182-026-00121-z"
+     }
+    ]
+   },
+   "finished": "2026-12-08T20:44:46+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-08T20:44:46+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "What if baking yeast could power a robot?"
+     },
+     {
+      "id": "B",
+      "text": "Fermenting beer just created a new kind of soft robot."
+     },
+     {
+      "id": "C",
+      "text": "Scientists used living yeast to move soft robotic actuators."
+     }
+    ],
+    "angle": "Combining everyday brewing science with robotics shows how simple biological processes like yeast fermentation can replace heavy pumps and batteries to power soft machines."
+   },
+   "finished": "2026-12-08T20:46:16+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-08T20:46:16+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "What if baking yeast could power a robot?"
+     },
+     {
+      "id": "B",
+      "text": "Fermenting beer just created a new kind of soft robot."
+     },
+     {
+      "id": "C",
+      "text": "Scientists used living yeast to move soft robotic actuators."
+     }
+    ],
+    "scenes": [
+     {
+      "header": "LIVING ROBOTS",
+      "sub": "brew science meets robotics",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "test_tube",
+        "x": 540,
+        "y": 860,
+        "size": 600,
+        "cue": "yeast",
+        "color": "teal",
+        "accent": "amber"
+       }
+      ],
+      "text": "What if baking yeast could power a robot?"
+     },
+     {
+      "header": "FERMENTATION",
+      "sub": "generating pressure naturally",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 800,
+        "items": [
+         {
+          "icon": "test_tube",
+          "label": "yeast",
+          "cue": "fermentation",
+          "color": "amber"
+         },
+         {
+          "icon": "shield",
+          "label": "silicone",
+          "cue": "pressure",
+          "color": "teal"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "no pumps or electronics needed",
+       "cue": "pumps",
+       "y": 1450,
+       "size": 54,
+       "color": "muted"
+      },
+      "text": "Yeast fermentation generates pressure to power soft actuators without onboard pumps."
+     },
+     {
+      "header": "NATURE STUDY",
+      "sub": "published in Nature",
+      "visual": [
+       {
+        "type": "bar_compare",
+        "y": 800,
+        "bars": [
+         {
+          "label": "Control silicone",
+          "value": 1.0,
+          "value_text": "1x",
+          "color": "muted",
+          "cue": "control"
+         },
+         {
+          "label": "Alginate composite",
+          "value": 3.05,
+          "value_text": "3.05x",
+          "color": "teal",
+          "cue": "pressure"
+         }
+        ]
+       }
+      ],
+      "text": "A composite produced three times the pressure of a control."
+     },
+     {
+      "header": "THE TWIST",
+      "sub": "thermal limits",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "warning",
+        "x": 540,
+        "y": 860,
+        "size": 600,
+        "cue": "heat",
+        "color": "red",
+        "accent": "amber"
+       }
+      ],
+      "text": "But excess heat stops movement entirely."
+     },
+     {
+      "header": "TEST RESULTS",
+      "sub": "weight lifting limit",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "weight",
+        "a": {
+         "icon": "test_tube",
+         "label": "actuator",
+         "cue": "lifted",
+         "color": "teal"
+        },
+        "b": {
+         "icon": "shield",
+         "label": "17.2 grams",
+         "cue": "weight",
+         "color": "amber"
+        }
+       }
+      ],
+      "support": {
+       "type": "source_card",
+       "source": "Nature",
+       "title": "Biohybrid actuation of yeast silicone living materials",
+       "cue": "Nature",
+       "y": 1500
+      },
+      "text": "Tests showed it successfully lifted a seventeen gram weight."
+     },
+     {
+      "header": "BOT LAB",
+      "sub": "temperature range",
+      "visual": [
+       {
+        "type": "timeline",
+        "y": 900,
+        "points": [
+         {
+          "at": 0.2,
+          "label": "30 C",
+          "sub": "active bending",
+          "icon": "test_tube",
+          "cue": "degrees",
+          "color": "teal"
+         },
+         {
+          "at": 0.8,
+          "label": "50 C",
+          "sub": "zero deflection",
+          "icon": "warning",
+          "cue": "heat",
+          "color": "red"
+         }
+        ]
+       }
+      ],
+      "text": "Bending peaked at thirty degrees Celsius with zero deflection in high heat."
+     },
+     {
+      "header": "FINAL PAYOFF",
+      "sub": "powering soft machines",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 850,
+        "items": [
+         {
+          "icon": "test_tube",
+          "label": "yeast",
+          "cue": "yeast",
+          "color": "teal"
+         },
+         {
+          "icon": "shield",
+          "label": "robots",
+          "cue": "robot",
+          "color": "amber"
+         }
+        ]
+       }
+      ],
+      "text": "This tech shows how yeast fermentation powers a robot."
+     }
+    ],
+    "words": 65,
+    "seconds": 25,
+    "format": "infographic",
+    "vera_fixes": [
+     {
+      "i": 6,
+      "problem": "brewing science is not in the facts, which only mention yeast fermentation powering soft actuators.",
+      "fixed": "This tech shows how yeast fermentation powers a robot."
+     }
+    ],
+    "final": [
+     {
+      "header": "LIVING ROBOTS",
+      "sub": "brew science meets robotics",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "test_tube",
+        "x": 540,
+        "y": 860,
+        "size": 600,
+        "cue": "yeast",
+        "color": "teal",
+        "accent": "amber"
+       }
+      ],
+      "text": "What if baking yeast could power a robot?"
+     },
+     {
+      "header": "FERMENTATION",
+      "sub": "generating pressure naturally",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 800,
+        "items": [
+         {
+          "icon": "test_tube",
+          "label": "yeast",
+          "cue": "fermentation",
+          "color": "amber"
+         },
+         {
+          "icon": "shield",
+          "label": "silicone",
+          "cue": "pressure",
+          "color": "teal"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "no pumps or electronics needed",
+       "cue": "pumps",
+       "y": 1450,
+       "size": 54,
+       "color": "muted"
+      },
+      "text": "Yeast fermentation generates pressure to power soft actuators without onboard pumps."
+     },
+     {
+      "header": "NATURE STUDY",
+      "sub": "published in Nature",
+      "visual": [
+       {
+        "type": "bar_compare",
+        "y": 800,
+        "bars": [
+         {
+          "label": "Control silicone",
+          "value": 1.0,
+          "value_text": "1x",
+          "color": "muted",
+          "cue": "control"
+         },
+         {
+          "label": "Alginate composite",
+          "value": 3.05,
+          "value_text": "3.05x",
+          "color": "teal",
+          "cue": "pressure"
+         }
+        ]
+       }
+      ],
+      "text": "A composite produced three times the pressure of a control."
+     },
+     {
+      "header": "THE TWIST",
+      "sub": "thermal limits",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "warning",
+        "x": 540,
+        "y": 860,
+        "size": 600,
+        "cue": "heat",
+        "color": "red",
+        "accent": "amber"
+       }
+      ],
+      "text": "But excess heat stops movement entirely."
+     },
+     {
+      "header": "TEST RESULTS",
+      "sub": "weight lifting limit",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "weight",
+        "a": {
+         "icon": "test_tube",
+         "label": "actuator",
+         "cue": "lifted",
+         "color": "teal"
+        },
+        "b": {
+         "icon": "shield",
+         "label": "17.2 grams",
+         "cue": "weight",
+         "color": "amber"
+        }
+       }
+      ],
+      "support": {
+       "type": "source_card",
+       "source": "Nature",
+       "title": "Biohybrid actuation of yeast silicone living materials",
+       "cue": "Nature",
+       "y": 1500
+      },
+      "text": "Tests showed it successfully lifted a seventeen gram weight."
+     },
+     {
+      "header": "BOT LAB",
+      "sub": "temperature range",
+      "visual": [
+       {
+        "type": "timeline",
+        "y": 900,
+        "points": [
+         {
+          "at": 0.2,
+          "label": "30 C",
+          "sub": "active bending",
+          "icon": "test_tube",
+          "cue": "degrees",
+          "color": "teal"
+         },
+         {
+          "at": 0.8,
+          "label": "50 C",
+          "sub": "zero deflection",
+          "icon": "warning",
+          "cue": "heat",
+          "color": "red"
+         }
+        ]
+       }
+      ],
+      "text": "Bending peaked at thirty degrees Celsius with zero deflection in high heat."
+     },
+     {
+      "header": "FINAL PAYOFF",
+      "sub": "powering soft machines",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 850,
+        "items": [
+         {
+          "icon": "test_tube",
+          "label": "yeast",
+          "cue": "yeast",
+          "color": "teal"
+         },
+         {
+          "icon": "shield",
+          "label": "robots",
+          "cue": "robot",
+          "color": "amber"
+         }
+        ]
+       }
+      ],
+      "text": "This tech shows how yeast fermentation powers a robot."
+     }
+    ]
+   },
+   "finished": "2026-12-08T22:43:26+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-08T21:03:18+00:00",
+   "status": "done",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-006-v1.jpg",
+      "file": "run-006-v1.mp4",
+      "duration": 31.9,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "What",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "if",
+         "start": 0.08,
+         "end": 0.24
+        },
+        {
+         "word": "baking",
+         "start": 0.24,
+         "end": 0.6
+        },
+        {
+         "word": "yeast",
+         "start": 0.6,
+         "end": 0.92
+        },
+        {
+         "word": "could",
+         "start": 0.92,
+         "end": 1.12
+        },
+        {
+         "word": "power",
+         "start": 1.12,
+         "end": 1.4
+        },
+        {
+         "word": "a",
+         "start": 1.4,
+         "end": 1.48
+        },
+        {
+         "word": "robot?",
+         "start": 1.48,
+         "end": 2.112
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.72
+        },
+        {
+         "word": "used",
+         "start": 0.72,
+         "end": 1.0
+        },
+        {
+         "word": "fermentation",
+         "start": 1.0,
+         "end": 1.72
+        },
+        {
+         "word": "to",
+         "start": 1.72,
+         "end": 1.88
+        },
+        {
+         "word": "power",
+         "start": 1.88,
+         "end": 2.2
+        },
+        {
+         "word": "soft",
+         "start": 2.2,
+         "end": 2.6
+        },
+        {
+         "word": "actuators",
+         "start": 2.6,
+         "end": 3.44
+        },
+        {
+         "word": "without",
+         "start": 3.44,
+         "end": 3.82
+        },
+        {
+         "word": "onboard",
+         "start": 3.82,
+         "end": 4.2
+        },
+        {
+         "word": "pumps",
+         "start": 4.2,
+         "end": 4.64
+        },
+        {
+         "word": "or",
+         "start": 4.64,
+         "end": 4.84
+        },
+        {
+         "word": "control",
+         "start": 4.84,
+         "end": 5.32
+        },
+        {
+         "word": "electronics.",
+         "start": 5.32,
+         "end": 6.208
+        }
+       ],
+       [
+        {
+         "word": "Their",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "silicone",
+         "start": 0.12,
+         "end": 0.76
+        },
+        {
+         "word": "composite",
+         "start": 0.76,
+         "end": 1.44
+        },
+        {
+         "word": "generated",
+         "start": 1.44,
+         "end": 2.08
+        },
+        {
+         "word": "over",
+         "start": 2.08,
+         "end": 2.36
+        },
+        {
+         "word": "three",
+         "start": 2.36,
+         "end": 2.64
+        },
+        {
+         "word": "times",
+         "start": 2.64,
+         "end": 3.0
+        },
+        {
+         "word": "the",
+         "start": 3.0,
+         "end": 3.16
+        },
+        {
+         "word": "pressure",
+         "start": 3.16,
+         "end": 3.56
+        },
+        {
+         "word": "of",
+         "start": 3.56,
+         "end": 3.72
+        },
+        {
+         "word": "plain",
+         "start": 3.72,
+         "end": 4.0
+        },
+        {
+         "word": "silicone.",
+         "start": 4.0,
+         "end": 4.693
+        }
+       ],
+       [
+        {
+         "word": "That",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "pressure",
+         "start": 0.12,
+         "end": 0.52
+        },
+        {
+         "word": "lifted",
+         "start": 0.52,
+         "end": 0.84
+        },
+        {
+         "word": "a",
+         "start": 0.84,
+         "end": 1.36
+        },
+        {
+         "word": "seventeen-gram",
+         "start": 1.36,
+         "end": 1.88
+        },
+        {
+         "word": "weight",
+         "start": 1.88,
+         "end": 2.24
+        },
+        {
+         "word": "across",
+         "start": 2.24,
+         "end": 2.72
+        },
+        {
+         "word": "two",
+         "start": 2.72,
+         "end": 3.0
+        },
+        {
+         "word": "point",
+         "start": 3.0,
+         "end": 3.28
+        },
+        {
+         "word": "six",
+         "start": 3.28,
+         "end": 3.52
+        },
+        {
+         "word": "centimeters.",
+         "start": 3.52,
+         "end": 4.245
+        }
+       ],
+       [
+        {
+         "word": "Here's",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "the",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "catch:",
+         "start": 0.44,
+         "end": 0.84
+        },
+        {
+         "word": "it",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "is",
+         "start": 1.04,
+         "end": 1.2
+        },
+        {
+         "word": "not",
+         "start": 1.2,
+         "end": 1.4
+        },
+        {
+         "word": "muscle",
+         "start": 1.4,
+         "end": 1.8
+        },
+        {
+         "word": "tissue,",
+         "start": 1.8,
+         "end": 2.28
+        },
+        {
+         "word": "and",
+         "start": 2.28,
+         "end": 2.44
+        },
+        {
+         "word": "cannot",
+         "start": 2.44,
+         "end": 2.84
+        },
+        {
+         "word": "move",
+         "start": 2.84,
+         "end": 3.16
+        },
+        {
+         "word": "instantly.",
+         "start": 3.16,
+         "end": 3.819
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "needs",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "sugar,",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "and",
+         "start": 0.76,
+         "end": 1.0
+        },
+        {
+         "word": "past",
+         "start": 1.0,
+         "end": 1.32
+        },
+        {
+         "word": "fifty",
+         "start": 1.32,
+         "end": 1.64
+        },
+        {
+         "word": "degrees",
+         "start": 1.64,
+         "end": 2.18
+        },
+        {
+         "word": "Celsius,",
+         "start": 2.18,
+         "end": 2.72
+        },
+        {
+         "word": "movement",
+         "start": 2.72,
+         "end": 3.2
+        },
+        {
+         "word": "drops",
+         "start": 3.2,
+         "end": 3.52
+        },
+        {
+         "word": "to",
+         "start": 3.52,
+         "end": 3.68
+        },
+        {
+         "word": "zero.",
+         "start": 3.68,
+         "end": 4.224
+        }
+       ],
+       [
+        {
+         "word": "Yet",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "brewing",
+         "start": 0.16,
+         "end": 0.56
+        },
+        {
+         "word": "science",
+         "start": 0.56,
+         "end": 0.96
+        },
+        {
+         "word": "can",
+         "start": 0.96,
+         "end": 1.16
+        },
+        {
+         "word": "move",
+         "start": 1.16,
+         "end": 1.4
+        },
+        {
+         "word": "machines",
+         "start": 1.4,
+         "end": 1.96
+        },
+        {
+         "word": "without",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "electronics,",
+         "start": 2.2,
+         "end": 3.12
+        },
+        {
+         "word": "making",
+         "start": 3.12,
+         "end": 3.52
+        },
+        {
+         "word": "engineers",
+         "start": 3.52,
+         "end": 4.28
+        },
+        {
+         "word": "ask:",
+         "start": 4.28,
+         "end": 4.672
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-006-v2.jpg",
+      "file": "run-006-v2.mp4",
+      "duration": 31.9,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "What",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "if",
+         "start": 0.08,
+         "end": 0.28
+        },
+        {
+         "word": "baking",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "yeast",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "could",
+         "start": 0.96,
+         "end": 1.16
+        },
+        {
+         "word": "power",
+         "start": 1.16,
+         "end": 1.4
+        },
+        {
+         "word": "a",
+         "start": 1.4,
+         "end": 1.52
+        },
+        {
+         "word": "robot?",
+         "start": 1.52,
+         "end": 2.133
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.68
+        },
+        {
+         "word": "used",
+         "start": 0.68,
+         "end": 1.0
+        },
+        {
+         "word": "fermentation",
+         "start": 1.0,
+         "end": 1.68
+        },
+        {
+         "word": "to",
+         "start": 1.68,
+         "end": 1.88
+        },
+        {
+         "word": "power",
+         "start": 1.88,
+         "end": 2.2
+        },
+        {
+         "word": "soft",
+         "start": 2.2,
+         "end": 2.56
+        },
+        {
+         "word": "actuators",
+         "start": 2.56,
+         "end": 3.4
+        },
+        {
+         "word": "without",
+         "start": 3.4,
+         "end": 3.8
+        },
+        {
+         "word": "onboard",
+         "start": 3.8,
+         "end": 4.2
+        },
+        {
+         "word": "pumps",
+         "start": 4.2,
+         "end": 4.64
+        },
+        {
+         "word": "or",
+         "start": 4.64,
+         "end": 4.84
+        },
+        {
+         "word": "control",
+         "start": 4.84,
+         "end": 5.32
+        },
+        {
+         "word": "electronics.",
+         "start": 5.32,
+         "end": 6.208
+        }
+       ],
+       [
+        {
+         "word": "Their",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "silicone",
+         "start": 0.12,
+         "end": 0.76
+        },
+        {
+         "word": "composite",
+         "start": 0.76,
+         "end": 1.44
+        },
+        {
+         "word": "generated",
+         "start": 1.44,
+         "end": 2.12
+        },
+        {
+         "word": "over",
+         "start": 2.12,
+         "end": 2.4
+        },
+        {
+         "word": "three",
+         "start": 2.4,
+         "end": 2.68
+        },
+        {
+         "word": "times",
+         "start": 2.68,
+         "end": 3.0
+        },
+        {
+         "word": "the",
+         "start": 3.0,
+         "end": 3.16
+        },
+        {
+         "word": "pressure",
+         "start": 3.16,
+         "end": 3.56
+        },
+        {
+         "word": "of",
+         "start": 3.56,
+         "end": 3.72
+        },
+        {
+         "word": "plain",
+         "start": 3.72,
+         "end": 4.0
+        },
+        {
+         "word": "silicone.",
+         "start": 4.0,
+         "end": 4.693
+        }
+       ],
+       [
+        {
+         "word": "That",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "pressure",
+         "start": 0.08,
+         "end": 0.52
+        },
+        {
+         "word": "lifted",
+         "start": 0.52,
+         "end": 0.84
+        },
+        {
+         "word": "a",
+         "start": 0.84,
+         "end": 1.36
+        },
+        {
+         "word": "seventeen-gram",
+         "start": 1.36,
+         "end": 1.88
+        },
+        {
+         "word": "weight",
+         "start": 1.88,
+         "end": 2.24
+        },
+        {
+         "word": "across",
+         "start": 2.24,
+         "end": 2.72
+        },
+        {
+         "word": "two",
+         "start": 2.72,
+         "end": 3.0
+        },
+        {
+         "word": "point",
+         "start": 3.0,
+         "end": 3.28
+        },
+        {
+         "word": "six",
+         "start": 3.28,
+         "end": 3.48
+        },
+        {
+         "word": "centimeters.",
+         "start": 3.48,
+         "end": 4.224
+        }
+       ],
+       [
+        {
+         "word": "Here's",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "the",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "catch:",
+         "start": 0.44,
+         "end": 0.84
+        },
+        {
+         "word": "it",
+         "start": 0.84,
+         "end": 1.08
+        },
+        {
+         "word": "is",
+         "start": 1.08,
+         "end": 1.2
+        },
+        {
+         "word": "not",
+         "start": 1.2,
+         "end": 1.4
+        },
+        {
+         "word": "muscle",
+         "start": 1.4,
+         "end": 1.8
+        },
+        {
+         "word": "tissue,",
+         "start": 1.8,
+         "end": 2.32
+        },
+        {
+         "word": "and",
+         "start": 2.32,
+         "end": 2.48
+        },
+        {
+         "word": "cannot",
+         "start": 2.48,
+         "end": 2.84
+        },
+        {
+         "word": "move",
+         "start": 2.84,
+         "end": 3.16
+        },
+        {
+         "word": "instantly.",
+         "start": 3.16,
+         "end": 3.819
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "needs",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "sugar,",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "and",
+         "start": 0.76,
+         "end": 1.0
+        },
+        {
+         "word": "past",
+         "start": 1.0,
+         "end": 1.32
+        },
+        {
+         "word": "fifty",
+         "start": 1.32,
+         "end": 1.64
+        },
+        {
+         "word": "degrees",
+         "start": 1.64,
+         "end": 2.2
+        },
+        {
+         "word": "Celsius,",
+         "start": 2.2,
+         "end": 2.76
+        },
+        {
+         "word": "movement",
+         "start": 2.76,
+         "end": 3.2
+        },
+        {
+         "word": "drops",
+         "start": 3.2,
+         "end": 3.56
+        },
+        {
+         "word": "to",
+         "start": 3.56,
+         "end": 3.72
+        },
+        {
+         "word": "zero.",
+         "start": 3.72,
+         "end": 4.245
+        }
+       ],
+       [
+        {
+         "word": "Yet",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "brewing",
+         "start": 0.16,
+         "end": 0.56
+        },
+        {
+         "word": "science",
+         "start": 0.56,
+         "end": 0.96
+        },
+        {
+         "word": "can",
+         "start": 0.96,
+         "end": 1.16
+        },
+        {
+         "word": "move",
+         "start": 1.16,
+         "end": 1.4
+        },
+        {
+         "word": "machines",
+         "start": 1.4,
+         "end": 1.96
+        },
+        {
+         "word": "without",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "electronics,",
+         "start": 2.2,
+         "end": 3.12
+        },
+        {
+         "word": "making",
+         "start": 3.12,
+         "end": 3.48
+        },
+        {
+         "word": "engineers",
+         "start": 3.48,
+         "end": 4.24
+        },
+        {
+         "word": "ask:",
+         "start": 4.24,
+         "end": 4.651
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v3",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-006-v3.jpg",
+      "file": "run-006-v3.mp4",
+      "duration": 31.9,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "What",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "if",
+         "start": 0.08,
+         "end": 0.24
+        },
+        {
+         "word": "baking",
+         "start": 0.24,
+         "end": 0.6
+        },
+        {
+         "word": "yeast",
+         "start": 0.6,
+         "end": 0.92
+        },
+        {
+         "word": "could",
+         "start": 0.92,
+         "end": 1.12
+        },
+        {
+         "word": "power",
+         "start": 1.12,
+         "end": 1.4
+        },
+        {
+         "word": "a",
+         "start": 1.4,
+         "end": 1.48
+        },
+        {
+         "word": "robot?",
+         "start": 1.48,
+         "end": 2.112
+        }
+       ],
+       [
+        {
+         "word": "Scientists",
+         "start": 0.0,
+         "end": 0.72
+        },
+        {
+         "word": "used",
+         "start": 0.72,
+         "end": 1.0
+        },
+        {
+         "word": "fermentation",
+         "start": 1.0,
+         "end": 1.72
+        },
+        {
+         "word": "to",
+         "start": 1.72,
+         "end": 1.88
+        },
+        {
+         "word": "power",
+         "start": 1.88,
+         "end": 2.2
+        },
+        {
+         "word": "soft",
+         "start": 2.2,
+         "end": 2.6
+        },
+        {
+         "word": "actuators",
+         "start": 2.6,
+         "end": 3.44
+        },
+        {
+         "word": "without",
+         "start": 3.44,
+         "end": 3.82
+        },
+        {
+         "word": "onboard",
+         "start": 3.82,
+         "end": 4.2
+        },
+        {
+         "word": "pumps",
+         "start": 4.2,
+         "end": 4.64
+        },
+        {
+         "word": "or",
+         "start": 4.64,
+         "end": 4.84
+        },
+        {
+         "word": "control",
+         "start": 4.84,
+         "end": 5.32
+        },
+        {
+         "word": "electronics.",
+         "start": 5.32,
+         "end": 6.208
+        }
+       ],
+       [
+        {
+         "word": "Their",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "silicone",
+         "start": 0.12,
+         "end": 0.76
+        },
+        {
+         "word": "composite",
+         "start": 0.76,
+         "end": 1.44
+        },
+        {
+         "word": "generated",
+         "start": 1.44,
+         "end": 2.08
+        },
+        {
+         "word": "over",
+         "start": 2.08,
+         "end": 2.36
+        },
+        {
+         "word": "three",
+         "start": 2.36,
+         "end": 2.64
+        },
+        {
+         "word": "times",
+         "start": 2.64,
+         "end": 3.0
+        },
+        {
+         "word": "the",
+         "start": 3.0,
+         "end": 3.16
+        },
+        {
+         "word": "pressure",
+         "start": 3.16,
+         "end": 3.56
+        },
+        {
+         "word": "of",
+         "start": 3.56,
+         "end": 3.72
+        },
+        {
+         "word": "plain",
+         "start": 3.72,
+         "end": 4.0
+        },
+        {
+         "word": "silicone.",
+         "start": 4.0,
+         "end": 4.693
+        }
+       ],
+       [
+        {
+         "word": "That",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "pressure",
+         "start": 0.12,
+         "end": 0.52
+        },
+        {
+         "word": "lifted",
+         "start": 0.52,
+         "end": 0.84
+        },
+        {
+         "word": "a",
+         "start": 0.84,
+         "end": 1.36
+        },
+        {
+         "word": "seventeen-gram",
+         "start": 1.36,
+         "end": 1.88
+        },
+        {
+         "word": "weight",
+         "start": 1.88,
+         "end": 2.24
+        },
+        {
+         "word": "across",
+         "start": 2.24,
+         "end": 2.72
+        },
+        {
+         "word": "two",
+         "start": 2.72,
+         "end": 3.0
+        },
+        {
+         "word": "point",
+         "start": 3.0,
+         "end": 3.28
+        },
+        {
+         "word": "six",
+         "start": 3.28,
+         "end": 3.52
+        },
+        {
+         "word": "centimeters.",
+         "start": 3.52,
+         "end": 4.245
+        }
+       ],
+       [
+        {
+         "word": "Here's",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "the",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "catch:",
+         "start": 0.44,
+         "end": 0.84
+        },
+        {
+         "word": "it",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "is",
+         "start": 1.04,
+         "end": 1.2
+        },
+        {
+         "word": "not",
+         "start": 1.2,
+         "end": 1.4
+        },
+        {
+         "word": "muscle",
+         "start": 1.4,
+         "end": 1.8
+        },
+        {
+         "word": "tissue,",
+         "start": 1.8,
+         "end": 2.28
+        },
+        {
+         "word": "and",
+         "start": 2.28,
+         "end": 2.44
+        },
+        {
+         "word": "cannot",
+         "start": 2.44,
+         "end": 2.84
+        },
+        {
+         "word": "move",
+         "start": 2.84,
+         "end": 3.16
+        },
+        {
+         "word": "instantly.",
+         "start": 3.16,
+         "end": 3.819
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "needs",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "sugar,",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "and",
+         "start": 0.76,
+         "end": 1.0
+        },
+        {
+         "word": "past",
+         "start": 1.0,
+         "end": 1.32
+        },
+        {
+         "word": "fifty",
+         "start": 1.32,
+         "end": 1.64
+        },
+        {
+         "word": "degrees",
+         "start": 1.64,
+         "end": 2.18
+        },
+        {
+         "word": "Celsius,",
+         "start": 2.18,
+         "end": 2.72
+        },
+        {
+         "word": "movement",
+         "start": 2.72,
+         "end": 3.2
+        },
+        {
+         "word": "drops",
+         "start": 3.2,
+         "end": 3.52
+        },
+        {
+         "word": "to",
+         "start": 3.52,
+         "end": 3.68
+        },
+        {
+         "word": "zero.",
+         "start": 3.68,
+         "end": 4.224
+        }
+       ],
+       [
+        {
+         "word": "Yet",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "brewing",
+         "start": 0.16,
+         "end": 0.56
+        },
+        {
+         "word": "science",
+         "start": 0.56,
+         "end": 0.96
+        },
+        {
+         "word": "can",
+         "start": 0.96,
+         "end": 1.16
+        },
+        {
+         "word": "move",
+         "start": 1.16,
+         "end": 1.4
+        },
+        {
+         "word": "machines",
+         "start": 1.4,
+         "end": 1.96
+        },
+        {
+         "word": "without",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "electronics,",
+         "start": 2.2,
+         "end": 3.12
+        },
+        {
+         "word": "making",
+         "start": 3.12,
+         "end": 3.52
+        },
+        {
+         "word": "engineers",
+         "start": 3.52,
+         "end": 4.28
+        },
+        {
+         "word": "ask:",
+         "start": 4.28,
+         "end": 4.672
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v4",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-006-v4.jpg",
+      "file": "run-006-v4.mp4",
+      "duration": 24.7,
+      "lufs": -14.6,
+      "words": [
+       [
+        {
+         "word": "What",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "if",
+         "start": 0.08,
+         "end": 0.24
+        },
+        {
+         "word": "baking",
+         "start": 0.24,
+         "end": 0.6
+        },
+        {
+         "word": "yeast",
+         "start": 0.6,
+         "end": 0.92
+        },
+        {
+         "word": "could",
+         "start": 0.92,
+         "end": 1.12
+        },
+        {
+         "word": "power",
+         "start": 1.12,
+         "end": 1.4
+        },
+        {
+         "word": "a",
+         "start": 1.4,
+         "end": 1.48
+        },
+        {
+         "word": "robot?",
+         "start": 1.48,
+         "end": 2.112
+        }
+       ],
+       [
+        {
+         "word": "Yeast",
+         "start": 0.12,
+         "end": 0.28
+        },
+        {
+         "word": "fermentation",
+         "start": 0.28,
+         "end": 1.0
+        },
+        {
+         "word": "generates",
+         "start": 1.0,
+         "end": 1.64
+        },
+        {
+         "word": "pressure",
+         "start": 1.64,
+         "end": 2.04
+        },
+        {
+         "word": "to",
+         "start": 2.04,
+         "end": 2.2
+        },
+        {
+         "word": "power",
+         "start": 2.2,
+         "end": 2.52
+        },
+        {
+         "word": "soft",
+         "start": 2.52,
+         "end": 2.88
+        },
+        {
+         "word": "actuators",
+         "start": 2.88,
+         "end": 3.72
+        },
+        {
+         "word": "without",
+         "start": 3.72,
+         "end": 4.12
+        },
+        {
+         "word": "onboard",
+         "start": 4.12,
+         "end": 4.52
+        },
+        {
+         "word": "pumps.",
+         "start": 4.52,
+         "end": 4.992
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "composite",
+         "start": 0.04,
+         "end": 0.6
+        },
+        {
+         "word": "produced",
+         "start": 0.6,
+         "end": 1.04
+        },
+        {
+         "word": "three",
+         "start": 1.04,
+         "end": 1.32
+        },
+        {
+         "word": "times",
+         "start": 1.32,
+         "end": 1.64
+        },
+        {
+         "word": "the",
+         "start": 1.64,
+         "end": 1.84
+        },
+        {
+         "word": "pressure",
+         "start": 1.84,
+         "end": 2.24
+        },
+        {
+         "word": "of",
+         "start": 2.24,
+         "end": 2.36
+        },
+        {
+         "word": "a",
+         "start": 2.36,
+         "end": 2.44
+        },
+        {
+         "word": "control.",
+         "start": 2.44,
+         "end": 3.051
+        }
+       ],
+       [
+        {
+         "word": "But",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "excess",
+         "start": 0.08,
+         "end": 0.56
+        },
+        {
+         "word": "heat",
+         "start": 0.56,
+         "end": 0.88
+        },
+        {
+         "word": "stops",
+         "start": 0.88,
+         "end": 1.24
+        },
+        {
+         "word": "movement",
+         "start": 1.24,
+         "end": 1.72
+        },
+        {
+         "word": "entirely.",
+         "start": 1.72,
+         "end": 2.432
+        }
+       ],
+       [
+        {
+         "word": "Tests",
+         "start": 0.12,
+         "end": 0.28
+        },
+        {
+         "word": "showed",
+         "start": 0.28,
+         "end": 0.48
+        },
+        {
+         "word": "it",
+         "start": 0.48,
+         "end": 0.6
+        },
+        {
+         "word": "successfully",
+         "start": 0.6,
+         "end": 1.24
+        },
+        {
+         "word": "lifted",
+         "start": 1.24,
+         "end": 1.56
+        },
+        {
+         "word": "a",
+         "start": 1.56,
+         "end": 1.72
+        },
+        {
+         "word": "seventeen",
+         "start": 1.72,
+         "end": 2.24
+        },
+        {
+         "word": "gram",
+         "start": 2.24,
+         "end": 2.6
+        },
+        {
+         "word": "weight.",
+         "start": 2.6,
+         "end": 3.008
+        }
+       ],
+       [
+        {
+         "word": "Bending",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "peaked",
+         "start": 0.32,
+         "end": 0.68
+        },
+        {
+         "word": "at",
+         "start": 0.68,
+         "end": 0.8
+        },
+        {
+         "word": "thirty",
+         "start": 0.8,
+         "end": 1.12
+        },
+        {
+         "word": "degrees",
+         "start": 1.12,
+         "end": 1.62
+        },
+        {
+         "word": "Celsius",
+         "start": 1.62,
+         "end": 2.12
+        },
+        {
+         "word": "with",
+         "start": 2.12,
+         "end": 2.36
+        },
+        {
+         "word": "zero",
+         "start": 2.36,
+         "end": 2.9
+        },
+        {
+         "word": "deflection",
+         "start": 2.9,
+         "end": 3.44
+        },
+        {
+         "word": "in",
+         "start": 3.44,
+         "end": 3.6
+        },
+        {
+         "word": "high",
+         "start": 3.6,
+         "end": 3.88
+        },
+        {
+         "word": "heat.",
+         "start": 3.88,
+         "end": 4.267
+        }
+       ],
+       [
+        {
+         "word": "This",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "tech",
+         "start": 0.16,
+         "end": 0.36
+        },
+        {
+         "word": "shows",
+         "start": 0.36,
+         "end": 0.64
+        },
+        {
+         "word": "how",
+         "start": 0.64,
+         "end": 0.8
+        },
+        {
+         "word": "yeast",
+         "start": 0.8,
+         "end": 1.12
+        },
+        {
+         "word": "fermentation",
+         "start": 1.12,
+         "end": 1.84
+        },
+        {
+         "word": "powers",
+         "start": 1.84,
+         "end": 2.2
+        },
+        {
+         "word": "a",
+         "start": 2.2,
+         "end": 2.32
+        },
+        {
+         "word": "robot.",
+         "start": 2.32,
+         "end": 2.901
+        }
+       ]
+      ]
+     }
+    ],
+    "poster": "run-006-v4.jpg",
+    "file": "run-006-v4.mp4",
+    "version": "v4",
+    "duration": "24.7 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -14.6 LUFS"
+   },
+   "finished": "2026-12-08T22:44:39+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-08T21:04:33+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Length",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "All claims in the script lines match the provided source facts accurately.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "24.7 s (target 25-60 s)",
+      "pass": false
+     },
+     {
+      "name": "Sound level",
+      "detail": "-14.6 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     }
+    ],
+    "version": "v4"
+   },
+   "finished": "2026-12-08T22:46:14+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-08T21:05:54+00:00",
+   "status": "done",
+   "output": {
+    "title": "This Robot Is Powered by Living Yeast",
+    "description": "Researchers have developed biohybrid soft robots that move using pressure generated purely by fermenting yeast, eliminating the need for bulky pumps or electronics. The silicone-based composite can lift small weights as the yeast consumes sugar. However, excessive heat halts the biological reaction entirely.\n\nSources:\nBiohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots: https://www.nature.com/articles/s44182-026-00121-z\nPaper: https://www.nature.com/articles/s44182-026-00121-z",
+    "tags": [
+     "softrobotics",
+     "biohybrid",
+     "robotics",
+     "science",
+     "biotech",
+     "technology"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-08T22:49:15+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-08T22:41:51+00:00",
+   "status": "approved",
+   "output": {
+    "choice": null,
+    "note": "auto-approved test",
+    "by": "you"
+   },
+   "finished": "2026-12-08T22:43:26+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-08T20:37:00+00:00",
+   "agent": "scout",
+   "msg": "Searching recent papers and university news",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:44:46+00:00",
+   "agent": "scout",
+   "msg": "Picked: Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots (Nature)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:44:46+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:46:16+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:46:16+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:50:35+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 27 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:50:35+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T20:52:14+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:55:33+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 31 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:55:33+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T20:57:16+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:57:25+00:00",
+   "agent": "writer",
+   "msg": "Stopped: list indices must be integers or slices, not str",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T20:58:28+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:02:18+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 30 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:02:18+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T21:03:18+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None: auto-approved test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:03:18+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:03:30+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (8/8, 12/13, 12/12, 10/11, 12/12, 10/12, 11/11 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:03:30+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:04:33+00:00",
+   "agent": "producer",
+   "msg": "v1 rendered: 31.9 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:04:33+00:00",
+   "agent": "qa",
+   "msg": "Checking v1",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:05:54+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:05:58+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:58:02+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:58:28+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (8/8, 12/13, 12/12, 10/11, 12/12, 10/12, 11/11 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:58:28+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:00:14+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 31.9 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:00:14+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:01:23+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:02:05+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:21:23+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:21:31+00:00",
+   "agent": "writer",
+   "msg": "Stopped: Expecting property name enclosed in double quotes: line 168 column 7 (char 3819)",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:22:34+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None: auto-approved test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:22:34+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:22:53+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (8/8, 12/13, 12/12, 10/11, 12/12, 10/12, 11/11 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:22:53+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:24:18+00:00",
+   "agent": "producer",
+   "msg": "v3 rendered: 31.9 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:24:18+00:00",
+   "agent": "qa",
+   "msg": "Checking v3",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:24:19+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:24:24+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:38:35+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:41:51+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 25 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:41:51+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:43:26+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None: auto-approved test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:43:26+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:43:43+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (8/8, 9/11, 10/10, 6/6, 8/9, 10/12, 8/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:43:43+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:44:39+00:00",
+   "agent": "producer",
+   "msg": "v4 rendered: 24.7 s, -14.6 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:44:39+00:00",
+   "agent": "qa",
+   "msg": "Checking v4",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:46:14+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Length",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:49:15+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v1": "run-006-v1.mp4",
+  "v2": "run-006-v2.mp4",
+  "v3": "run-006-v3.mp4",
+  "v4": "run-006-v4.mp4"
+ },
+ "updated": "2026-12-08T22:49:15+00:00"
+}

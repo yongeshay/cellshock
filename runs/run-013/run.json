@@ -1,0 +1,4859 @@
+{
+ "id": "run-013",
+ "profileId": "cellshock",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-10T16:28:00+00:00",
+ "topic": "Synthetic 10-beat brief (clip retrieval test)",
+ "settings": {
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-10T16:28:00+00:00",
+   "status": "done",
+   "output": {
+    "picked": {
+     "title": "Synthetic brief: ten plain shots",
+     "source": "test",
+     "url": "",
+     "facts": [
+      "honey bee collecting pollen on a flower",
+      "ocean waves breaking on a sandy beach",
+      "steam locomotive pulling a train",
+      "waterfall flowing over rocks in a forest",
+      "rocket lifting off from a launch pad",
+      "hummingbird hovering at a feeder",
+      "wind turbines rotating in a field",
+      "elephant walking through dry grass",
+      "jellyfish swimming in dark water",
+      "snow falling on trees"
+     ]
+    },
+    "candidates": [],
+    "sources": []
+   },
+   "finished": "2026-12-10T16:28:00+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-10T16:28:00+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A honey bee lands on a flower and gathers pollen."
+     }
+    ],
+    "angle": "retrieval test"
+   },
+   "finished": "2026-12-10T16:28:00+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-10T16:28:00+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A honey bee lands on a flower and gathers pollen."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "A honey bee lands on a flower and gathers pollen.",
+      "target": "honey bee collecting pollen on a flower",
+      "subject": "bee",
+      "shot": {
+       "query": "honey bee flower",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Ocean waves roll in and break on a sandy beach.",
+      "target": "ocean waves breaking on a sandy beach",
+      "subject": "waves",
+      "shot": {
+       "query": "ocean waves beach",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A steam locomotive pulls a train along the track.",
+      "target": "steam locomotive pulling a train",
+      "subject": "locomotive",
+      "shot": {
+       "query": "steam locomotive",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A waterfall pours over rocks in a green forest.",
+      "target": "waterfall flowing over rocks in a forest",
+      "subject": "waterfall",
+      "shot": {
+       "query": "waterfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A rocket lifts off from its launch pad.",
+      "target": "rocket lifting off from a launch pad",
+      "subject": "rocket",
+      "shot": {
+       "query": "rocket launch",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A hummingbird hovers while it feeds.",
+      "target": "hummingbird hovering at a feeder",
+      "subject": "hummingbird",
+      "shot": {
+       "query": "hummingbird",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Wind turbines turn slowly above an open field.",
+      "target": "wind turbines rotating in a field",
+      "subject": "turbines",
+      "shot": {
+       "query": "wind turbine",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "An elephant walks through dry grass.",
+      "target": "elephant walking through dry grass",
+      "subject": "elephant",
+      "shot": {
+       "query": "elephant walking",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A jellyfish drifts through dark water.",
+      "target": "jellyfish swimming in dark water",
+      "subject": "jellyfish",
+      "shot": {
+       "query": "jellyfish",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Snow falls quietly on the trees.",
+      "target": "snow falling on trees",
+      "subject": "snow",
+      "shot": {
+       "query": "snowfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 78,
+    "seconds": 30,
+    "format": "footage",
+    "final": [
+     {
+      "text": "A honey bee lands on a flower and gathers pollen.",
+      "target": "honey bee collecting pollen on a flower",
+      "subject": "bee",
+      "shot": {
+       "query": "honey bee flower",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Ocean waves roll in and break on a sandy beach.",
+      "target": "ocean waves breaking on a sandy beach",
+      "subject": "waves",
+      "shot": {
+       "query": "ocean waves beach",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A steam locomotive pulls a train along the track.",
+      "target": "steam locomotive pulling a train",
+      "subject": "locomotive",
+      "shot": {
+       "query": "steam locomotive",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A waterfall pours over rocks in a green forest.",
+      "target": "waterfall flowing over rocks in a forest",
+      "subject": "waterfall",
+      "shot": {
+       "query": "waterfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A rocket lifts off from its launch pad.",
+      "target": "rocket lifting off from a launch pad",
+      "subject": "rocket",
+      "shot": {
+       "query": "rocket launch",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A hummingbird hovers while it feeds.",
+      "target": "hummingbird hovering at a feeder",
+      "subject": "hummingbird",
+      "shot": {
+       "query": "hummingbird",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Wind turbines turn slowly above an open field.",
+      "target": "wind turbines rotating in a field",
+      "subject": "turbines",
+      "shot": {
+       "query": "wind turbine",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "An elephant walks through dry grass.",
+      "target": "elephant walking through dry grass",
+      "subject": "elephant",
+      "shot": {
+       "query": "elephant walking",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A jellyfish drifts through dark water.",
+      "target": "jellyfish swimming in dark water",
+      "subject": "jellyfish",
+      "shot": {
+       "query": "jellyfish",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Snow falls quietly on the trees.",
+      "target": "snow falling on trees",
+      "subject": "snow",
+      "shot": {
+       "query": "snowfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-10T16:29:46+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-10T16:28:00+00:00",
+   "status": "approved",
+   "output": {
+    "choice": null,
+    "note": "",
+    "by": "you"
+   },
+   "finished": "2026-12-10T16:29:46+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-10T16:29:46+00:00",
+   "status": "done",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [
+       {
+        "scene": 0,
+        "source": "Internet Archive",
+        "title": "Stock Footage - Bees in the Trees",
+        "author": "Ivan Bridgewater",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "url": "https://archive.org/details/IMB_SF_R23_C9"
+       },
+       {
+        "scene": 1,
+        "source": "Internet Archive",
+        "title": "Shallow Surf",
+        "author": "Don Whitaker",
+        "license": "http://creativecommons.org/licenses/by/3.0/us/",
+        "url": "https://archive.org/details/ShallowSurf"
+       },
+       {
+        "scene": 2,
+        "source": "Internet Archive",
+        "title": "Glenbrook at the Switch",
+        "author": "Kevin Standlee",
+        "license": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "url": "https://archive.org/details/Flickr-27266268371"
+       },
+       {
+        "scene": 3,
+        "source": "Internet Archive",
+        "title": "Stony Brook Falls Hollis",
+        "author": "SRCTV",
+        "license": "see item page",
+        "url": "https://archive.org/details/srctvmev-Stony_Brook_Falls_Hollis"
+       },
+       {
+        "scene": 4,
+        "source": "Internet Archive",
+        "title": "Soyuz 2.1v Rocket Carrier Plesetsk Cosmodrome",
+        "author": "digitalfolklore",
+        "license": "see item page",
+        "url": "https://archive.org/details/soyuz-2.1v-rocket-carrier-plesetsk-cosmodrome"
+       },
+       {
+        "scene": 5,
+        "source": "Internet Archive",
+        "title": "Hummingbird frenzy",
+        "author": "Jalira",
+        "license": "see item page",
+        "url": "https://archive.org/details/youtube-wL58jn-WGW4"
+       },
+       {
+        "scene": 6,
+        "source": "Internet Archive",
+        "title": "Smith Putnam Wind Turbine Operating 1940s",
+        "author": "Unknown",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "https://archive.org/details/smith-putnam-wind-turbine-operating-1940s"
+       },
+       {
+        "scene": 8,
+        "source": "Internet Archive",
+        "title": "Sea Nettle (\"Chrysaora Fuscescens\"), Monterey Bay Aquarium, Monterey, California",
+        "author": "Jim G",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "url": "https://archive.org/details/Flickr-16587977236"
+       },
+       {
+        "scene": 9,
+        "source": "Internet Archive",
+        "title": "Snowfall Henrico 7:30am",
+        "author": "WTVR CBS 6",
+        "license": "see item page",
+        "url": "https://archive.org/details/youtube-GdR6DIbWds4"
+       }
+      ],
+      "retrieval": {
+       "beats": 10,
+       "above": 9,
+       "weak": [
+        "7"
+       ],
+       "reused": 0,
+       "share": 0.9
+      },
+      "watermarks": {
+       "0": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": ""
+       },
+       "1": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": "no watermark"
+       },
+       "2": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": ""
+       },
+       "3": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": ""
+       },
+       "4": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": "no watermark"
+       },
+       "5": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": "no watermark"
+       },
+       "6": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": "no watermark"
+       },
+       "8": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": ""
+       },
+       "9": {
+        "present": false,
+        "confidence": 0.0,
+        "boxes": [],
+        "box": null,
+        "static": false,
+        "location": null,
+        "what": "no watermark"
+       }
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 3.2
+       },
+       {
+        "scene": 1,
+        "start": 3.2,
+        "end": 6.267
+       },
+       {
+        "scene": 2,
+        "start": 6.267,
+        "end": 9.267
+       },
+       {
+        "scene": 3,
+        "start": 9.267,
+        "end": 12.3
+       },
+       {
+        "scene": 4,
+        "start": 12.3,
+        "end": 14.667
+       },
+       {
+        "scene": 5,
+        "start": 14.667,
+        "end": 16.867
+       },
+       {
+        "scene": 6,
+        "start": 16.867,
+        "end": 20.067
+       },
+       {
+        "scene": 7,
+        "start": 20.067,
+        "end": 22.4
+       },
+       {
+        "scene": 8,
+        "start": 22.4,
+        "end": 24.733
+       },
+       {
+        "scene": 9,
+        "start": 24.733,
+        "end": 26.967
+       }
+      ],
+      "sheet": "run-013-v1-sheet.jpg",
+      "poster": "run-013-v1.jpg",
+      "file": "run-013-v1.mp4",
+      "duration": 27.0,
+      "lufs": -15.2,
+      "words": [
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "honey",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "bee",
+         "start": 0.36,
+         "end": 0.6
+        },
+        {
+         "word": "lands",
+         "start": 0.6,
+         "end": 0.92
+        },
+        {
+         "word": "on",
+         "start": 0.92,
+         "end": 1.0
+        },
+        {
+         "word": "a",
+         "start": 1.0,
+         "end": 1.16
+        },
+        {
+         "word": "flower",
+         "start": 1.16,
+         "end": 1.56
+        },
+        {
+         "word": "and",
+         "start": 1.56,
+         "end": 1.76
+        },
+        {
+         "word": "gathers",
+         "start": 1.76,
+         "end": 2.28
+        },
+        {
+         "word": "pollen.",
+         "start": 2.28,
+         "end": 2.859
+        }
+       ],
+       [
+        {
+         "word": "Ocean",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "waves",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "roll",
+         "start": 0.76,
+         "end": 1.04
+        },
+        {
+         "word": "in",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "and",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "break",
+         "start": 1.4,
+         "end": 1.72
+        },
+        {
+         "word": "on",
+         "start": 1.72,
+         "end": 1.8
+        },
+        {
+         "word": "a",
+         "start": 1.8,
+         "end": 1.92
+        },
+        {
+         "word": "sandy",
+         "start": 1.92,
+         "end": 2.32
+        },
+        {
+         "word": "beach.",
+         "start": 2.32,
+         "end": 2.731
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "steam",
+         "start": 0.04,
+         "end": 0.36
+        },
+        {
+         "word": "locomotive",
+         "start": 0.36,
+         "end": 1.04
+        },
+        {
+         "word": "pulls",
+         "start": 1.04,
+         "end": 1.32
+        },
+        {
+         "word": "a",
+         "start": 1.32,
+         "end": 1.44
+        },
+        {
+         "word": "train",
+         "start": 1.44,
+         "end": 1.76
+        },
+        {
+         "word": "along",
+         "start": 1.76,
+         "end": 2.08
+        },
+        {
+         "word": "the",
+         "start": 2.08,
+         "end": 2.24
+        },
+        {
+         "word": "track.",
+         "start": 2.24,
+         "end": 2.645
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "waterfall",
+         "start": 0.04,
+         "end": 0.6
+        },
+        {
+         "word": "pours",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "over",
+         "start": 0.96,
+         "end": 1.2
+        },
+        {
+         "word": "rocks",
+         "start": 1.2,
+         "end": 1.56
+        },
+        {
+         "word": "in",
+         "start": 1.56,
+         "end": 1.68
+        },
+        {
+         "word": "a",
+         "start": 1.68,
+         "end": 1.8
+        },
+        {
+         "word": "green",
+         "start": 1.8,
+         "end": 2.16
+        },
+        {
+         "word": "forest.",
+         "start": 2.16,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "rocket",
+         "start": 0.08,
+         "end": 0.44
+        },
+        {
+         "word": "lifts",
+         "start": 0.44,
+         "end": 0.8
+        },
+        {
+         "word": "off",
+         "start": 0.8,
+         "end": 0.96
+        },
+        {
+         "word": "from",
+         "start": 0.96,
+         "end": 1.08
+        },
+        {
+         "word": "its",
+         "start": 1.08,
+         "end": 1.24
+        },
+        {
+         "word": "launch",
+         "start": 1.24,
+         "end": 1.56
+        },
+        {
+         "word": "pad.",
+         "start": 1.56,
+         "end": 2.005
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "hummingbird",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "hovers",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "while",
+         "start": 1.0,
+         "end": 1.16
+        },
+        {
+         "word": "it",
+         "start": 1.16,
+         "end": 1.32
+        },
+        {
+         "word": "feeds.",
+         "start": 1.32,
+         "end": 1.856
+        }
+       ],
+       [
+        {
+         "word": "Wind",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "turbines",
+         "start": 0.2,
+         "end": 0.66
+        },
+        {
+         "word": "turn",
+         "start": 0.66,
+         "end": 1.12
+        },
+        {
+         "word": "slowly",
+         "start": 1.12,
+         "end": 1.56
+        },
+        {
+         "word": "above",
+         "start": 1.56,
+         "end": 1.88
+        },
+        {
+         "word": "an",
+         "start": 1.88,
+         "end": 2.04
+        },
+        {
+         "word": "open",
+         "start": 2.04,
+         "end": 2.36
+        },
+        {
+         "word": "field.",
+         "start": 2.36,
+         "end": 2.837
+        }
+       ],
+       [
+        {
+         "word": "An",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "elephant",
+         "start": 0.08,
+         "end": 0.6
+        },
+        {
+         "word": "walks",
+         "start": 0.6,
+         "end": 0.88
+        },
+        {
+         "word": "through",
+         "start": 0.88,
+         "end": 1.12
+        },
+        {
+         "word": "dry",
+         "start": 1.12,
+         "end": 1.48
+        },
+        {
+         "word": "grass.",
+         "start": 1.48,
+         "end": 1.984
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "jellyfish",
+         "start": 0.04,
+         "end": 0.64
+        },
+        {
+         "word": "drifts",
+         "start": 0.64,
+         "end": 1.04
+        },
+        {
+         "word": "through",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "dark",
+         "start": 1.24,
+         "end": 1.52
+        },
+        {
+         "word": "water.",
+         "start": 1.52,
+         "end": 1.984
+        }
+       ],
+       [
+        {
+         "word": "Snow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "falls",
+         "start": 0.28,
+         "end": 0.68
+        },
+        {
+         "word": "quietly",
+         "start": 0.68,
+         "end": 1.12
+        },
+        {
+         "word": "on",
+         "start": 1.12,
+         "end": 1.24
+        },
+        {
+         "word": "the",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "trees.",
+         "start": 1.4,
+         "end": 1.899
+        }
+       ]
+      ]
+     }
+    ],
+    "credits": [
+     {
+      "scene": 0,
+      "source": "Internet Archive",
+      "title": "Stock Footage - Bees in the Trees",
+      "author": "Ivan Bridgewater",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "url": "https://archive.org/details/IMB_SF_R23_C9"
+     },
+     {
+      "scene": 1,
+      "source": "Internet Archive",
+      "title": "Shallow Surf",
+      "author": "Don Whitaker",
+      "license": "http://creativecommons.org/licenses/by/3.0/us/",
+      "url": "https://archive.org/details/ShallowSurf"
+     },
+     {
+      "scene": 2,
+      "source": "Internet Archive",
+      "title": "Glenbrook at the Switch",
+      "author": "Kevin Standlee",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "url": "https://archive.org/details/Flickr-27266268371"
+     },
+     {
+      "scene": 3,
+      "source": "Internet Archive",
+      "title": "Stony Brook Falls Hollis",
+      "author": "SRCTV",
+      "license": "see item page",
+      "url": "https://archive.org/details/srctvmev-Stony_Brook_Falls_Hollis"
+     },
+     {
+      "scene": 4,
+      "source": "Internet Archive",
+      "title": "Soyuz 2.1v Rocket Carrier Plesetsk Cosmodrome",
+      "author": "digitalfolklore",
+      "license": "see item page",
+      "url": "https://archive.org/details/soyuz-2.1v-rocket-carrier-plesetsk-cosmodrome"
+     },
+     {
+      "scene": 5,
+      "source": "Internet Archive",
+      "title": "Hummingbird frenzy",
+      "author": "Jalira",
+      "license": "see item page",
+      "url": "https://archive.org/details/youtube-wL58jn-WGW4"
+     },
+     {
+      "scene": 6,
+      "source": "Internet Archive",
+      "title": "Smith Putnam Wind Turbine Operating 1940s",
+      "author": "Unknown",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "url": "https://archive.org/details/smith-putnam-wind-turbine-operating-1940s"
+     },
+     {
+      "scene": 8,
+      "source": "Internet Archive",
+      "title": "Sea Nettle (\"Chrysaora Fuscescens\"), Monterey Bay Aquarium, Monterey, California",
+      "author": "Jim G",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "url": "https://archive.org/details/Flickr-16587977236"
+     },
+     {
+      "scene": 9,
+      "source": "Internet Archive",
+      "title": "Snowfall Henrico 7:30am",
+      "author": "WTVR CBS 6",
+      "license": "see item page",
+      "url": "https://archive.org/details/youtube-GdR6DIbWds4"
+     }
+    ],
+    "poster": "run-013-v1.jpg",
+    "file": "run-013-v1.mp4",
+    "version": "v1",
+    "duration": "27.0 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.2 LUFS"
+   },
+   "finished": "2026-12-10T17:29:09+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-10T17:29:09+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Footage match",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "All script lines accurately reflect the corresponding source facts.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "27.0 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.2 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       7
+      ],
+      "detail": "9 of 10 clips match their shot. Weak: beat 8 \"elephant walking through dry grass\" has no footage (3 clips rejected in a row)"
+     },
+     {
+      "name": "Watermarks",
+      "pass": true,
+      "detail": "No watermark found in the 9 clips"
+     }
+    ],
+    "version": "v1"
+   },
+   "finished": "2026-12-10T17:29:15+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-10T17:29:15+00:00",
+   "status": "done",
+   "output": {
+    "title": "10 Mind-Blowing Nature & Machine Shots! \ud83e\udd2f",
+    "description": "Watch ten incredible, plain shots capturing everything from gentle honey bees and majestic elephants to roaring rockets and steam locomotives. Experience the stunning contrast of nature and machinery in motion.\n\nFootage:\nStock Footage - Bees in the Trees by Ivan Bridgewater (Internet Archive, http://creativecommons.org/licenses/by/3.0/) https://archive.org/details/IMB_SF_R23_C9\nShallow Surf by Don Whitaker (Internet Archive, http://creativecommons.org/licenses/by/3.0/us/) https://archive.org/details/ShallowSurf\nGlenbrook at the Switch by Kevin Standlee (Internet Archive, https://creativecommons.org/licenses/by-nc-sa/2.0/) https://archive.org/details/Flickr-27266268371\nStony Brook Falls Hollis by SRCTV (Internet Archive, see item page) https://archive.org/details/srctvmev-Stony_Brook_Falls_Hollis\nSoyuz 2.1v Rocket Carrier Plesetsk Cosmodrome by digitalfolklore (Internet Archive, see item page) https://archive.org/details/soyuz-2.1v-rocket-carrier-plesetsk-cosmodrome\nHummingbird frenzy by Jalira (Internet Archive, see item page) https://archive.org/details/youtube-wL58jn-WGW4\nSmith Putnam Wind Turbine Operating 1940s by Unknown (Internet Archive, https://creativecommons.org/publicdomain/mark/1.0/) https://archive.org/details/smith-putnam-wind-turbine-operating-1940s\nSea Nettle (\"Chrysaora Fuscescens\"), Monterey Bay Aquarium, Monterey, California by Jim G (Internet Archive, https://creativecommons.org/licenses/by/2.0/) https://archive.org/details/Flickr-16587977236\nSnowfall Henrico 7:30am by WTVR CBS 6 (Internet Archive, see item page) https://archive.org/details/youtube-GdR6DIbWds4",
+    "tags": [
+     "nature",
+     "wildlife",
+     "machines",
+     "shorts",
+     "satisfying",
+     "cinematic"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-10T17:29:47+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-10T16:28:00+00:00",
+   "agent": "you",
+   "msg": "Synthetic brief is waiting for approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-10T16:29:46+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T16:29:47+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T16:30:49+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 10 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T16:30:55+00:00",
+   "agent": "producer",
+   "msg": "Scoring clips with open_clip:ViT-B-32/laion2b_e16; a clip must score 0.26 or more",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:10:02+00:00",
+   "agent": "producer",
+   "msg": "4 candidates could not be read (e.g. oad/bee-year-2022-2023-mrsdownloader/bee-year-2022-2023-mrsdownloader.ia.mp4.\nError opening input files: Server returned 401 Unauthorized (authorization failed))",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:10:02+00:00",
+   "agent": "producer",
+   "msg": "Looked at 120 candidate clips for 10 shots; motion floor 0.0087",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:24:44+00:00",
+   "agent": "producer",
+   "msg": "Shot 8: rejected a watermarked clip (1 in a row): Elephants Reach Tusk Speeds In Racing | Sporting History (Path\u00e9 logo and text, top-right, confidence 1.0)",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:24:49+00:00",
+   "agent": "producer",
+   "msg": "Shot 8: rejected \"The Spider Saga 3\" - shows A close-up view of a dark, textured wall. (confirmation 0.0, needs 0.6), 2 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:24:54+00:00",
+   "agent": "producer",
+   "msg": "Shot 8: rejected \"Japanese Edition of Stephen King's It V.1 | Horror Collectib\" - shows A hand turns the page of a book resting on a carpet. (confirmation 0.0, needs 0.6), 3 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:24:54+00:00",
+   "agent": "producer",
+   "msg": "Shot 8: 3 clips rejected in a row; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:27:36+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 8: elephant walking through dry grass",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:27:36+00:00",
+   "agent": "producer",
+   "msg": "9 of 10 clips match their shot; weak: shots 8",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:27:36+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 9 clips from Internet Archive",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:27:57+00:00",
+   "agent": "producer",
+   "msg": "Watermark check: 9 clips looked at",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:27:57+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (9/10, 10/10, 9/9, 9/9, 8/8, 5/6, 7/8, 6/6, 6/6, 6/6 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:27:57+00:00",
+   "agent": "producer",
+   "msg": "Rendering 10 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:29:09+00:00",
+   "agent": "producer",
+   "msg": "v1 rendered: 27.0 s, -15.2 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:29:09+00:00",
+   "agent": "qa",
+   "msg": "Checking v1",
+   "need": null
+  },
+  {
+   "t": "2026-12-10T17:29:15+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Footage match",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-10T17:29:47+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v1": "run-013-v1.mp4"
+ },
+ "updated": "2026-12-10T17:29:47+00:00",
+ "retrieval": {
+  "0": {
+   "target": "honey bee collecting pollen on a flower",
+   "query": "honey bee flower",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:IMB_SF_R23_C9",
+   "score": 0.3418,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:IMB_SF_R21_C8",
+     "source": "Internet Archive",
+     "title": "Stock Footage - A Bee in the Tree - Slow Motion Clip 3",
+     "url": "https://archive.org/details/IMB_SF_R21_C8",
+     "duration": 89.02,
+     "motion": 0.03551,
+     "score": 0.2675,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2201,
+      0.2611,
+      0.2184,
+      0.2675
+     ],
+     "best_t": 71.22
+    },
+    {
+     "id": "ia:IMB_SF_R21_C4",
+     "source": "Internet Archive",
+     "title": "Stock Footage - A Bee in the Tree - Clip 3",
+     "url": "https://archive.org/details/IMB_SF_R21_C4",
+     "duration": 97.73,
+     "motion": 0.03912,
+     "score": 0.2731,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.1998,
+      0.2731,
+      0.2321,
+      0.2652
+     ],
+     "best_t": 39.09
+    },
+    {
+     "id": "ia:IMB_SF_R23_C1",
+     "source": "Internet Archive",
+     "title": "Stock Footage - Bees in the Trees",
+     "url": "https://archive.org/details/IMB_SF_R23_C1",
+     "duration": 57.29,
+     "motion": 0.08239,
+     "score": 0.3292,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.1889,
+      0.3242,
+      0.2699,
+      0.3292
+     ],
+     "best_t": 45.83
+    },
+    {
+     "id": "ia:IMB_SF_R23_C5",
+     "source": "Internet Archive",
+     "title": "Stock Footage - Bees In The Trees",
+     "url": "https://archive.org/details/IMB_SF_R23_C5",
+     "duration": 89.46,
+     "motion": 0.0269,
+     "score": 0.3099,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.275,
+      0.3099,
+      0.289,
+      0.2767
+     ],
+     "best_t": 35.78
+    },
+    {
+     "id": "ia:IMB_SF_R23_C8",
+     "source": "Internet Archive",
+     "title": "Stock Footage - Bees in the Trees",
+     "url": "https://archive.org/details/IMB_SF_R23_C8",
+     "duration": 68.37,
+     "motion": 0.17092,
+     "score": 0.3331,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2696,
+      0.3331,
+      0.2746,
+      0.3196
+     ],
+     "best_t": 27.35
+    },
+    {
+     "id": "ia:bee-year-2022-2023-mrsdownloader",
+     "source": "Internet Archive",
+     "title": "bee-year-2022-2023-mrsdownloader",
+     "url": "https://archive.org/details/bee-year-2022-2023-mrsdownloader",
+     "duration": 100.31,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "honey bee flower"
+    },
+    {
+     "id": "ia:IMB_SF_R21_C6",
+     "source": "Internet Archive",
+     "title": "Stock Footage - A Bee in the Tree - Clip 5",
+     "url": "https://archive.org/details/IMB_SF_R21_C6",
+     "duration": 91.73,
+     "motion": 0.01053,
+     "score": 0.2856,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.1983,
+      0.2856,
+      0.1853,
+      0.2452
+     ],
+     "best_t": 36.69
+    },
+    {
+     "id": "ia:IMB_SF_R23_C10",
+     "source": "Internet Archive",
+     "title": "Stock Footage - Bees in the Trees",
+     "url": "https://archive.org/details/IMB_SF_R23_C10",
+     "duration": 68.87,
+     "motion": 0.08796,
+     "score": 0.2934,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2283,
+      0.2934,
+      0.2874,
+      0.2456
+     ],
+     "best_t": 27.55
+    },
+    {
+     "id": "ia:IMB_SF_R21_C5",
+     "source": "Internet Archive",
+     "title": "Stock Footage - A Bee in the Tree - Clip 4",
+     "url": "https://archive.org/details/IMB_SF_R21_C5",
+     "duration": 82.12,
+     "motion": 0.16988,
+     "score": 0.2466,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2466,
+      0.2159,
+      0.2452,
+      0.2263
+     ],
+     "best_t": 16.42
+    },
+    {
+     "id": "ia:Flickr-35548031330",
+     "source": "Internet Archive",
+     "title": "Honey Bee in Slow Motion collecting pollen from a crepe myrtle tree in North Geo",
+     "url": "https://archive.org/details/Flickr-35548031330",
+     "duration": 31.33,
+     "motion": 0.02588,
+     "score": 0.2633,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2581,
+      0.2633,
+      0.2421,
+      0.2433
+     ],
+     "best_t": 12.53
+    },
+    {
+     "id": "ia:IMB_SF_R23_C9",
+     "source": "Internet Archive",
+     "title": "Stock Footage - Bees in the Trees",
+     "url": "https://archive.org/details/IMB_SF_R23_C9",
+     "duration": 69.34,
+     "motion": 0.10158,
+     "score": 0.3418,
+     "rejected": null,
+     "query": "honey bee flower",
+     "reframe": {
+      "mode": "fit",
+      "found": "salient",
+      "crop": [
+       3,
+       0,
+       258,
+       240
+      ],
+      "subject": [
+       17,
+       77,
+       248,
+       238
+      ],
+      "source": [
+       320,
+       240
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "2997/100",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.46,
+        "mode": "fit",
+        "found": "salient",
+        "crop": [
+         3,
+         0,
+         258,
+         240
+        ],
+        "hands_kept": 2,
+        "frames": 8,
+        "frames_with_subject": 8,
+        "weak_detection": false,
+        "subject": [
+         17,
+         77,
+         248,
+         238
+        ],
+        "subject_visible": true,
+        "keep": [
+         17,
+         77,
+         248,
+         238
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2718,
+      0.2603,
+      0.2458,
+      0.3418
+     ],
+     "best_t": 55.47,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "no watermark",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 0.9,
+      "raw_score": 0.9,
+      "subject_visible": "clearly",
+      "seen": "A bee sits inside a large white flower near its central reproductive structures.",
+      "things": [
+       "flower",
+       "bee"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A bee flies near the center of a white flower.",
+        "things": [
+         "flower",
+         "bee",
+         "petals"
+        ]
+       },
+       {
+        "score": 0.95,
+        "raw_score": 0.95,
+        "subject_visible": "clearly",
+        "seen": "The bee gets closer to the flower petals.",
+        "things": [
+         "flower",
+         "bee",
+         "petals"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The bee is now on the flower petals.",
+        "things": [
+         "flower",
+         "bee",
+         "petals"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.95
+     }
+    },
+    {
+     "id": "ia:IMB_SF_R23_C6",
+     "source": "Internet Archive",
+     "title": "Stock Footage - Bees in the Trees",
+     "url": "https://archive.org/details/IMB_SF_R23_C6",
+     "duration": 86.85,
+     "motion": 0.17153,
+     "score": 0.3081,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2452,
+      0.3081,
+      0.1352,
+      0.1435
+     ],
+     "best_t": 34.74
+    }
+   ]
+  },
+  "1": {
+   "target": "ocean waves breaking on a sandy beach",
+   "query": "ocean waves beach",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:ShallowSurf",
+   "score": 0.3191,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:youtube-bDxDgue1xEg",
+     "source": "Internet Archive",
+     "title": "Surf turf wars in Ocean Beach 1998",
+     "url": "https://archive.org/details/youtube-bDxDgue1xEg",
+     "duration": 99.95,
+     "motion": 0.01282,
+     "score": 0.1997,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.1997,
+      0.1792,
+      0.069,
+      0.1612
+     ],
+     "best_t": 19.99
+    },
+    {
+     "id": "ia:youtube-DtYEKvNwYwI",
+     "source": "Internet Archive",
+     "title": "Surfers Make an Infinity Wave Pool by Hand",
+     "url": "https://archive.org/details/youtube-DtYEKvNwYwI",
+     "duration": 68.16,
+     "motion": 0.00261,
+     "score": null,
+     "rejected": "static",
+     "query": "ocean waves beach"
+    },
+    {
+     "id": "ia:hctvfl-Hollywood_Florida_s_HomeTown_Beach_Town",
+     "source": "Internet Archive",
+     "title": "Hollywood Florida's HomeTown Beach Town",
+     "url": "https://archive.org/details/hctvfl-Hollywood_Florida_s_HomeTown_Beach_Town",
+     "duration": 30.54,
+     "motion": 0.04244,
+     "score": 0.1578,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.0739,
+      0.1578,
+      0.1118,
+      0.091
+     ],
+     "best_t": 12.22
+    },
+    {
+     "id": "ia:ghostplayers-GP2886",
+     "source": "Internet Archive",
+     "title": "Ghost Players clip 2886",
+     "url": "https://archive.org/details/ghostplayers-GP2886",
+     "duration": 21.75,
+     "motion": 0.02384,
+     "score": 0.2553,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2553,
+      0.247,
+      0.2379,
+      0.2355
+     ],
+     "best_t": 4.35
+    },
+    {
+     "id": "ia:Flickr-5970851034",
+     "source": "Internet Archive",
+     "title": "Waves of China Beach",
+     "url": "https://archive.org/details/Flickr-5970851034",
+     "duration": 93.43,
+     "motion": 0.03048,
+     "score": 0.3075,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2435,
+      0.2653,
+      0.3075,
+      0.2229
+     ],
+     "best_t": 56.06
+    },
+    {
+     "id": "ia:Flickr-13676689933",
+     "source": "Internet Archive",
+     "title": "sydneytocairns_631",
+     "url": "https://archive.org/details/Flickr-13676689933",
+     "duration": 13.25,
+     "motion": 0.0315,
+     "score": 0.2403,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2227,
+      0.239,
+      0.2301,
+      0.2403
+     ],
+     "best_t": 10.6
+    },
+    {
+     "id": "ia:Flickr-32117947865",
+     "source": "Internet Archive",
+     "title": "Playa Cabuyal",
+     "url": "https://archive.org/details/Flickr-32117947865",
+     "duration": 9.15,
+     "motion": 0.01783,
+     "score": 0.3071,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.3071,
+      0.3019,
+      0.2933,
+      0.2847
+     ],
+     "best_t": 1.83
+    },
+    {
+     "id": "ia:Flickr-21536164003",
+     "source": "Internet Archive",
+     "title": "My Drive to the Golden Gate Bridge and the Marin Headlands",
+     "url": "https://archive.org/details/Flickr-21536164003",
+     "duration": 31.53,
+     "motion": 0.04144,
+     "score": 0.2769,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2763,
+      0.2048,
+      0.2769,
+      0.1942
+     ],
+     "best_t": 18.92
+    },
+    {
+     "id": "ia:Flickr-38379811671",
+     "source": "Internet Archive",
+     "title": "Waves on shore",
+     "url": "https://archive.org/details/Flickr-38379811671",
+     "duration": 21.08,
+     "motion": 0.0074,
+     "score": null,
+     "rejected": "static",
+     "query": "ocean waves beach"
+    },
+    {
+     "id": "ia:Flickr-9291003088",
+     "source": "Internet Archive",
+     "title": "Sunset time-lapse",
+     "url": "https://archive.org/details/Flickr-9291003088",
+     "duration": 53.25,
+     "motion": 0.01367,
+     "score": 0.2442,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2102,
+      0.2442,
+      0.2436,
+      0.2331
+     ],
+     "best_t": 21.3
+    },
+    {
+     "id": "ia:ShallowSurf",
+     "source": "Internet Archive",
+     "title": "Shallow Surf",
+     "url": "https://archive.org/details/ShallowSurf",
+     "duration": 34.17,
+     "motion": 0.10197,
+     "score": 0.3191,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "reframe": {
+      "mode": "blur",
+      "found": null,
+      "crop": [
+       112,
+       0,
+       192,
+       240
+      ],
+      "subject": null,
+      "source": [
+       416,
+       240
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "30/1",
+      "subject_visible": false,
+      "keep_visible": false,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.33,
+        "mode": "blur",
+        "found": null,
+        "crop": [
+         112,
+         0,
+         192,
+         240
+        ],
+        "hands_kept": 2,
+        "frames": 8,
+        "frames_with_subject": 0,
+        "weak_detection": false,
+        "subject": null,
+        "subject_visible": false,
+        "keep": null,
+        "keep_visible": false,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3038,
+      0.2911,
+      0.3191,
+      0.2505
+     ],
+     "best_t": 20.5,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 0.8,
+      "raw_score": 0.8,
+      "subject_visible": "clearly",
+      "seen": "Choppy ocean water with white foam churns vigorously.",
+      "things": [
+       "water",
+       "waves",
+       "sea foam"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "Turbulent greenish water churns with white foam at the bottom.",
+        "things": [
+         "water",
+         "foam",
+         "waves"
+        ]
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "Heavy white foam splashes upward across the turbulent water surface.",
+        "things": [
+         "foam",
+         "water",
+         "waves"
+        ]
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "Swirling water patterns flow with scattered white foam throughout.",
+        "things": [
+         "water",
+         "foam",
+         "current"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8
+     }
+    },
+    {
+     "id": "ia:TikTok-6956581681033678081",
+     "source": "Internet Archive",
+     "title": "Simon Wallace-Blakely",
+     "url": "https://archive.org/details/TikTok-6956581681033678081",
+     "duration": 16.11,
+     "motion": 0.04917,
+     "score": 0.2819,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2544,
+      0.2574,
+      0.2819,
+      0.2667
+     ],
+     "best_t": 9.67
+    }
+   ]
+  },
+  "2": {
+   "target": "steam locomotive pulling a train",
+   "query": "steam locomotive",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:Flickr-27266268371",
+   "score": 0.3566,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:taichitucsonmeetyourself2019",
+     "source": "Internet Archive",
+     "title": "Tai Chi @ Tucson Meet Yourself 2019",
+     "url": "https://archive.org/details/taichitucsonmeetyourself2019",
+     "duration": 96.26,
+     "motion": 0.03369,
+     "score": 0.0588,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.0534,
+      0.0588,
+      0.0143,
+      0.04
+     ],
+     "best_t": 38.5
+    },
+    {
+     "id": "ia:CEP515",
+     "source": "Internet Archive",
+     "title": "Steam Train Passes On Horizon",
+     "url": "https://archive.org/details/CEP515",
+     "duration": 8.91,
+     "motion": 0.02731,
+     "score": 0.2497,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.175,
+      0.2497,
+      0.2071,
+      0.1964
+     ],
+     "best_t": 3.56
+    },
+    {
+     "id": "ia:thomas-and-the-warehouse-rescue",
+     "source": "Internet Archive",
+     "title": "Trainbrain06 Archived Collection",
+     "url": "https://archive.org/details/thomas-and-the-warehouse-rescue",
+     "duration": 110.03,
+     "motion": 0.08481,
+     "score": 0.1868,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.1868,
+      0.1323,
+      0.1792
+     ],
+     "best_t": 22.01
+    },
+    {
+     "id": "ia:youtube-W0WzROgLRv4",
+     "source": "Internet Archive",
+     "title": "LNER A1 Peppercorn 60163 Tornado Blasting through Pershore Station 28th June 201",
+     "url": "https://archive.org/details/youtube-W0WzROgLRv4",
+     "duration": 29.22,
+     "motion": 0.05747,
+     "score": 0.2648,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.2648,
+      0.2499,
+      0.2593,
+      0.2268
+     ],
+     "best_t": 5.84
+    },
+    {
+     "id": "ia:ytdown.com-you-tube-train-sim-world-7-find-your-way-releasin-media-4-rw-7-k-1-enof-m-001-1080p",
+     "source": "Internet Archive",
+     "title": "Train Sim World 7 - Find Your Way | Releasing September 15 2026",
+     "url": "https://archive.org/details/ytdown.com-you-tube-train-sim-world-7-find-your-way-releasin-media-4-rw-7-k-1-enof-m-001-1080p",
+     "duration": 79.6,
+     "motion": 0.07945,
+     "score": 0.2518,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.1676,
+      0.1058,
+      0.2518,
+      0.2008
+     ],
+     "best_t": 47.76
+    },
+    {
+     "id": "ia:choo-choo-charles-fight-off-a-sentient-bloodthirsty-train-in-this-upcoming-horror-game",
+     "source": "Internet Archive",
+     "title": "Choo-Choo Charles: Fight Off A Sentient, Bloodthirsty Train In This Upcoming Hor",
+     "url": "https://archive.org/details/choo-choo-charles-fight-off-a-sentient-bloodthirsty-train-in-this-upcoming-horror-game",
+     "duration": 69.01,
+     "motion": 0.00152,
+     "score": null,
+     "rejected": "static",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "ia:Sam_Bass_Day_2013",
+     "source": "Internet Archive",
+     "title": "Sam Bass Day 2013",
+     "url": "https://archive.org/details/Sam_Bass_Day_2013",
+     "duration": 51.92,
+     "motion": 0.0179,
+     "score": 0.1895,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.1321,
+      0.1512,
+      0.1895,
+      0.1616
+     ],
+     "best_t": 31.15
+    },
+    {
+     "id": "ia:Flickr-5786745626",
+     "source": "Internet Archive",
+     "title": "FLYING SCOTSMAN - TURNTABLE - NRM - YORK - 28th MAY 2011",
+     "url": "https://archive.org/details/Flickr-5786745626",
+     "duration": 27.02,
+     "motion": 0.06142,
+     "score": 0.2984,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.265,
+      0.2984,
+      0.2812,
+      0.259
+     ],
+     "best_t": 10.81
+    },
+    {
+     "id": "ia:Flickr-27266268371",
+     "source": "Internet Archive",
+     "title": "Glenbrook at the Switch",
+     "url": "https://archive.org/details/Flickr-27266268371",
+     "duration": 74.59,
+     "motion": 0.05948,
+     "score": 0.3566,
+     "rejected": null,
+     "query": "steam locomotive",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       541,
+       0,
+       608,
+       1080
+      ],
+      "subject": [
+       676,
+       262,
+       917,
+       677
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 2,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.25,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         541,
+         0,
+         608,
+         1080
+        ],
+        "path": [
+         [
+          0.0,
+          541,
+          0
+         ],
+         [
+          0.067,
+          541,
+          0
+         ],
+         [
+          0.6,
+          541,
+          0
+         ],
+         [
+          1.1,
+          532,
+          0
+         ],
+         [
+          1.6,
+          532,
+          0
+         ],
+         [
+          2.133,
+          505,
+          0
+         ],
+         [
+          2.633,
+          495,
+          0
+         ],
+         [
+          3.133,
+          478,
+          0
+         ],
+         [
+          3.245,
+          474,
+          0
+         ]
+        ],
+        "tracked": true,
+        "hands_kept": 1,
+        "frames": 7,
+        "frames_with_subject": 5,
+        "weak_detection": false,
+        "subject": [
+         676,
+         262,
+         917,
+         677
+        ],
+        "subject_visible": true,
+        "keep": [
+         676,
+         294,
+         896,
+         591
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.185,
+      0.3566,
+      0.3376,
+      0.3061
+     ],
+     "best_t": 29.84,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 0.9,
+      "raw_score": 0.9,
+      "subject_visible": "clearly",
+      "seen": "A vintage steam locomotive moves along railroad tracks past trees and a grassy h",
+      "things": [
+       "steam locomotive",
+       "railroad tracks",
+       "trees",
+       "hillside",
+       "grass"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A vintage steam train travels along tracks beside a green embankment.",
+        "things": [
+         "steam train",
+         "railroad tracks",
+         "American flag",
+         "embankment",
+         "trees"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The vintage steam train moves forward on the tracks.",
+        "things": [
+         "steam train",
+         "railroad tracks",
+         "American flag",
+         "embankment",
+         "trees"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The steam train continues its journey along the scenic tracks.",
+        "things": [
+         "steam train",
+         "railroad tracks",
+         "American flag",
+         "embankment",
+         "trees"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0
+     }
+    },
+    {
+     "id": "ia:youtube-QueFFTM6EWk",
+     "source": "Internet Archive",
+     "title": "Soo Line Steam Locomotive Stops at Morton Grove, Illinois",
+     "url": "https://archive.org/details/youtube-QueFFTM6EWk",
+     "duration": 89.29,
+     "motion": 0.05466,
+     "score": 0.3519,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.209,
+      0.1917,
+      0.2543,
+      0.3519
+     ],
+     "best_t": 71.43
+    },
+    {
+     "id": "ia:cosdaz-Heavy_Metal_-_Locomotive_11",
+     "source": "Internet Archive",
+     "title": "Heavy Metal: Locomotive #11",
+     "url": "https://archive.org/details/cosdaz-Heavy_Metal_-_Locomotive_11",
+     "duration": 79.04,
+     "motion": 0.0857,
+     "score": 0.2847,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.2847,
+      0.1317,
+      0.2287,
+      0.2104
+     ],
+     "best_t": 15.81
+    },
+    {
+     "id": "ia:butmMvCaNFXcniQPQ4vM0IUfazAFsI",
+     "source": "Internet Archive",
+     "title": "\u201cTOWNS IN MEXICO\u201d 1950s HOME MOVIE CHOLULA, PUEBLA, TEHUACAN, ORIZABA 4472",
+     "url": "https://archive.org/details/butmMvCaNFXcniQPQ4vM0IUfazAFsI",
+     "duration": 835.39,
+     "motion": 0.0585,
+     "score": 0.1921,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.1402,
+      0.1921,
+      0.1309,
+      0.1538
+     ],
+     "best_t": 334.16
+    }
+   ]
+  },
+  "3": {
+   "target": "waterfall flowing over rocks in a forest",
+   "query": "waterfall",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:srctvmev-Stony_Brook_Falls_Hollis",
+   "score": 0.3286,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:20200722-182642-taughannock-falls-waterfall",
+     "source": "Internet Archive",
+     "title": "Taughannock Falls Waterfall in Trumansburg, NY (2020-07-22)",
+     "url": "https://archive.org/details/20200722-182642-taughannock-falls-waterfall",
+     "duration": 33.37,
+     "motion": 0.0221,
+     "score": 0.2952,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2928,
+      0.2952,
+      0.2819,
+      0.281
+     ],
+     "best_t": 13.35
+    },
+    {
+     "id": "ia:blackstone-river-bikeway-waterfall",
+     "source": "Internet Archive",
+     "title": "Blackstone River Bikeway Waterfall",
+     "url": "https://archive.org/details/blackstone-river-bikeway-waterfall",
+     "duration": 20.44,
+     "motion": 0.06729,
+     "score": 0.2716,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2124,
+      0.2175,
+      0.2716,
+      0.1794
+     ],
+     "best_t": 12.26
+    },
+    {
+     "id": "ia:youtube-GOb_-Mzg4lo",
+     "source": "Internet Archive",
+     "title": "my beautiful boyfriend and the gorgeous kanto lampo in bali, indonesia #bali #wa",
+     "url": "https://archive.org/details/youtube-GOb_-Mzg4lo",
+     "duration": 8.26,
+     "motion": 0.0607,
+     "score": 0.2096,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2062,
+      0.1895,
+      0.2096,
+      0.1953
+     ],
+     "best_t": 4.96
+    },
+    {
+     "id": "ia:youtube-f9gS3Xq4OD4",
+     "source": "Internet Archive",
+     "title": "\"\u00d6xar vi\u00f0 \u00e1na\" - Icelandic Patriotic Song",
+     "url": "https://archive.org/details/youtube-f9gS3Xq4OD4",
+     "duration": 91.09,
+     "motion": 0.002,
+     "score": null,
+     "rejected": "static",
+     "query": "waterfall"
+    },
+    {
+     "id": "ia:youtube-kLIdoc1miP0",
+     "source": "Internet Archive",
+     "title": "How to Find the Three Sisters Waterfall in California",
+     "url": "https://archive.org/details/youtube-kLIdoc1miP0",
+     "duration": 103.2,
+     "motion": 0.05723,
+     "score": 0.2831,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.181,
+      0.1415,
+      0.2348,
+      0.2831
+     ],
+     "best_t": 82.56
+    },
+    {
+     "id": "ia:Popcornarchive-sovietMontage",
+     "source": "Internet Archive",
+     "title": "Soviet Montage",
+     "url": "https://archive.org/details/Popcornarchive-sovietMontage",
+     "duration": 8.71,
+     "motion": 0.0173,
+     "score": 0.2743,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      -0.0046,
+      -0.0135,
+      -0.0038,
+      0.2743
+     ],
+     "best_t": 6.97
+    },
+    {
+     "id": "ia:RichardMaydaAufdemKreuzberg",
+     "source": "Internet Archive",
+     "title": "Auf dem Kreuzberg",
+     "url": "https://archive.org/details/RichardMaydaAufdemKreuzberg",
+     "duration": 18.97,
+     "motion": 0.12515,
+     "score": 0.2816,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2646,
+      0.2816,
+      0.2625,
+      0.258
+     ],
+     "best_t": 7.59
+    },
+    {
+     "id": "ia:discover-lombok-s-waterfall-wonders",
+     "source": "Internet Archive",
+     "title": "Benang Stokel and Benang Kelambu Waterfalls | Rinjani Dawn Adventures",
+     "url": "https://archive.org/details/discover-lombok-s-waterfall-wonders",
+     "duration": 61.63,
+     "motion": 0.05458,
+     "score": 0.2527,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.1929,
+      0.1002,
+      0.1634,
+      0.2527
+     ],
+     "best_t": 49.3
+    },
+    {
+     "id": "ia:TombRaider3_30833",
+     "source": "Internet Archive",
+     "title": "Tomb Raider III (PC) - 3:08:33 - Shaun Friend",
+     "url": "https://archive.org/details/TombRaider3_30833",
+     "duration": 46.67,
+     "motion": 0.02595,
+     "score": 0.1288,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.128,
+      0.1288,
+      0.0234,
+      0.1131
+     ],
+     "best_t": 18.67
+    },
+    {
+     "id": "ia:TikTok-7572593014388968722",
+     "source": "Internet Archive",
+     "title": "Yes you\u2019re right. It\u2019s KLIA 1 \ud83e\udd2d",
+     "url": "https://archive.org/details/TikTok-7572593014388968722",
+     "duration": 14.8,
+     "motion": 0.08321,
+     "score": 0.0544,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.0544,
+      0.0195,
+      0.0178,
+      0.0189
+     ],
+     "best_t": 2.96
+    },
+    {
+     "id": "ia:archiveteam_videobot_twitter_com_902562885766807552",
+     "source": "Internet Archive",
+     "title": "Beautiful waterfall at Mulund station. #MumbaiRains #MumbaiFlooded https://t.co/",
+     "url": "https://archive.org/details/archiveteam_videobot_twitter_com_902562885766807552",
+     "duration": 29.17,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "waterfall"
+    },
+    {
+     "id": "ia:srctvmev-Stony_Brook_Falls_Hollis",
+     "source": "Internet Archive",
+     "title": "Stony Brook Falls Hollis",
+     "url": "https://archive.org/details/srctvmev-Stony_Brook_Falls_Hollis",
+     "duration": 40.37,
+     "motion": 0.09537,
+     "score": 0.3286,
+     "rejected": null,
+     "query": "waterfall",
+     "reframe": {
+      "mode": "blur",
+      "found": null,
+      "crop": [
+       235,
+       0,
+       384,
+       480
+      ],
+      "subject": null,
+      "source": [
+       854,
+       480
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "2997/100",
+      "subject_visible": false,
+      "keep_visible": false,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.29,
+        "mode": "blur",
+        "found": null,
+        "crop": [
+         235,
+         0,
+         384,
+         480
+        ],
+        "hands_kept": 2,
+        "frames": 8,
+        "frames_with_subject": 0,
+        "weak_detection": false,
+        "subject": null,
+        "subject_visible": false,
+        "keep": null,
+        "keep_visible": false,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3113,
+      0.1637,
+      0.2043,
+      0.3286
+     ],
+     "best_t": 32.3,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "subject_visible": "clearly",
+      "seen": "A waterfall flows over dark rocks into a pool of water surrounded by trees.",
+      "things": [
+       "waterfall",
+       "rocks",
+       "trees",
+       "water pool"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A cascading waterfall flows over rocky terrain into a river below.",
+        "things": [
+         "waterfall",
+         "rocks",
+         "trees",
+         "river"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A cascading waterfall flows over rocky terrain into a river below.",
+        "things": [
+         "waterfall",
+         "rocks",
+         "trees",
+         "river"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A cascading waterfall flows over rocky terrain into a river below.",
+        "things": [
+         "waterfall",
+         "rocks",
+         "trees",
+         "river"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0
+     }
+    }
+   ]
+  },
+  "4": {
+   "target": "rocket lifting off from a launch pad",
+   "query": "rocket launch",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:soyuz-2.1v-rocket-carrier-plesetsk-cosmodrome",
+   "score": 0.3187,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:youtube-YL-WYByZP7s",
+     "source": "Internet Archive",
+     "title": "ESCAPADE deployment",
+     "url": "https://archive.org/details/youtube-YL-WYByZP7s",
+     "duration": 75.14,
+     "motion": 0.00162,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    },
+    {
+     "id": "ia:tula-paratroopers-d-20-152mm-october-10th-2023",
+     "source": "Internet Archive",
+     "title": "Tula Paratroopers D 20 152mm October 10th 2023",
+     "url": "https://archive.org/details/tula-paratroopers-d-20-152mm-october-10th-2023",
+     "duration": 76.1,
+     "motion": 0.03721,
+     "score": 0.1341,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.1261,
+      0.1246,
+      0.1341,
+      0.1025
+     ],
+     "best_t": 45.66
+    },
+    {
+     "id": "ia:soyuz-2.1b-november-25th-2023",
+     "source": "Internet Archive",
+     "title": "Soyuz 2.1b November 25th 2023",
+     "url": "https://archive.org/details/soyuz-2.1b-november-25th-2023",
+     "duration": 59.14,
+     "motion": 0.00623,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    },
+    {
+     "id": "ia:soyuz-2.1v-rocket-carrier-plesetsk-cosmodrome",
+     "source": "Internet Archive",
+     "title": "Soyuz 2.1v Rocket Carrier Plesetsk Cosmodrome",
+     "url": "https://archive.org/details/soyuz-2.1v-rocket-carrier-plesetsk-cosmodrome",
+     "duration": 79.94,
+     "motion": 0.00894,
+     "score": 0.3187,
+     "rejected": null,
+     "query": "rocket launch",
+     "reframe": {
+      "mode": "blur",
+      "found": null,
+      "crop": [
+       235,
+       0,
+       384,
+       480
+      ],
+      "subject": null,
+      "source": [
+       854,
+       480
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "24/1",
+      "subject_visible": false,
+      "keep_visible": false,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 2.61,
+        "mode": "blur",
+        "found": null,
+        "crop": [
+         235,
+         0,
+         384,
+         480
+        ],
+        "hands_kept": 2,
+        "frames": 6,
+        "frames_with_subject": 0,
+        "weak_detection": false,
+        "subject": null,
+        "subject_visible": false,
+        "keep": null,
+        "keep_visible": false,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.1495,
+      0.2068,
+      0.2835,
+      0.3187
+     ],
+     "best_t": 63.95,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "subject_visible": "clearly",
+      "seen": "A rocket launches at night amidst a cloud of smoke and bright flames.",
+      "things": [
+       "launch towers",
+       "rocket",
+       "smoke and fire",
+       "launch pad"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A rocket sits on the launch pad at night with smoke billowing from its base.",
+        "things": [
+         "rocket",
+         "launch pad structure",
+         "smoke and fire",
+         "service tower"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The rocket begins to lift off as the plume of smoke and fire grows larger.",
+        "things": [
+         "rocket",
+         "smoke and fire",
+         "launch pad structure",
+         "service tower"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The rocket ascends further into the night sky amidst thick exhaust smoke.",
+        "things": [
+         "rocket",
+         "smoke and fire",
+         "launch pad structure",
+         "service tower"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0
+     }
+    },
+    {
+     "id": "ia:uragan-mlrs-south-donetsk-direction-augusut-11th-2024",
+     "source": "Internet Archive",
+     "title": "Uragan MLRS South Donetsk Direction Augusut 11th 2024",
+     "url": "https://archive.org/details/uragan-mlrs-south-donetsk-direction-augusut-11th-2024",
+     "duration": 36.22,
+     "motion": 0.09909,
+     "score": 0.1833,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.1159,
+      0.1833,
+      0.1258,
+      0.096
+     ],
+     "best_t": 14.49
+    },
+    {
+     "id": "ia:coprca-Rocket_Launch_in_City_Park",
+     "source": "Internet Archive",
+     "title": "Rocket Launch in City Park",
+     "url": "https://archive.org/details/coprca-Rocket_Launch_in_City_Park",
+     "duration": 8.85,
+     "motion": 0.00802,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    },
+    {
+     "id": "ia:hisdtx-Booker_T_Washington_High_School_Rocket_Launch",
+     "source": "Internet Archive",
+     "title": "Booker T Washington High School Rocket Launch",
+     "url": "https://archive.org/details/hisdtx-Booker_T_Washington_High_School_Rocket_Launch",
+     "duration": 60.37,
+     "motion": 0.0013,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    },
+    {
+     "id": "ia:bsuid-Engineering_Rocket_Launch",
+     "source": "Internet Archive",
+     "title": "Engineering Rocket Launch",
+     "url": "https://archive.org/details/bsuid-Engineering_Rocket_Launch",
+     "duration": 30.02,
+     "motion": 0.10409,
+     "score": 0.3073,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.2135,
+      0.1481,
+      0.1486,
+      0.3073
+     ],
+     "best_t": 24.02
+    },
+    {
+     "id": "ia:archiveteam_videobot_twitter_com_859876016243613696",
+     "source": "Internet Archive",
+     "title": "If this isn't the coolest damned angle for a rocket shot then I don't know what ",
+     "url": "https://archive.org/details/archiveteam_videobot_twitter_com_859876016243613696",
+     "duration": 12.69,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rocket launch"
+    },
+    {
+     "id": "ia:sever-group-44th-army-corps-grad-mlrs-june-24th-2025",
+     "source": "Internet Archive",
+     "title": "Sever Group 44th Army Corps Grad MLRS June 24th 2025",
+     "url": "https://archive.org/details/sever-group-44th-army-corps-grad-mlrs-june-24th-2025",
+     "duration": 49.81,
+     "motion": 0.11842,
+     "score": 0.1694,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.0555,
+      0.0959,
+      0.1121,
+      0.1694
+     ],
+     "best_t": 39.85
+    },
+    {
+     "id": "ia:uragan-south-donetsk-direction-august-15th-2024",
+     "source": "Internet Archive",
+     "title": "Uragan South Donetsk Direction August 15th 2024",
+     "url": "https://archive.org/details/uragan-south-donetsk-direction-august-15th-2024",
+     "duration": 28.76,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rocket launch"
+    },
+    {
+     "id": "ia:youtube-qR7mFklwejo",
+     "source": "Internet Archive",
+     "title": "Tension on the Korean Peninsula as US Journalists face charges of Hostile Acts",
+     "url": "https://archive.org/details/youtube-qR7mFklwejo",
+     "duration": 70.43,
+     "motion": 0.00383,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    }
+   ]
+  },
+  "5": {
+   "target": "hummingbird hovering at a feeder",
+   "query": "hummingbird",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:youtube-wL58jn-WGW4",
+   "score": 0.3014,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:Nitwacket-CHAKRYNFORESTSecondLife550",
+     "source": "Internet Archive",
+     "title": "CHAKRYN FOREST - Second Life",
+     "url": "https://archive.org/details/Nitwacket-CHAKRYNFORESTSecondLife550",
+     "duration": 100.37,
+     "motion": 0.03111,
+     "score": 0.1987,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.1168,
+      0.1987,
+      0.1189,
+      0.1514
+     ],
+     "best_t": 40.15
+    },
+    {
+     "id": "ia:TikTok-7069767348848266538",
+     "source": "Internet Archive",
+     "title": "#notmycat #stray #cat comes in to visit us. She\u2019s #pregnant, someone is caring f",
+     "url": "https://archive.org/details/TikTok-7069767348848266538",
+     "duration": 19.92,
+     "motion": 0.04224,
+     "score": 0.2556,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.2556,
+      0.1067,
+      0.1401,
+      0.1346
+     ],
+     "best_t": 3.98
+    },
+    {
+     "id": "ia:youtube-wL58jn-WGW4",
+     "source": "Internet Archive",
+     "title": "Hummingbird frenzy",
+     "url": "https://archive.org/details/youtube-wL58jn-WGW4",
+     "duration": 63.99,
+     "motion": 0.04532,
+     "score": 0.3014,
+     "rejected": null,
+     "query": "hummingbird",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       286,
+       0,
+       270,
+       480
+      ],
+      "subject": [
+       305,
+       205,
+       537,
+       298
+      ],
+      "source": [
+       640,
+       480
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "2997/100",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 2,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 2.46,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         286,
+         0,
+         270,
+         480
+        ],
+        "path": [
+         [
+          0.0,
+          286,
+          0
+         ],
+         [
+          0.067,
+          286,
+          0
+         ],
+         [
+          0.567,
+          286,
+          0
+         ],
+         [
+          1.068,
+          286,
+          0
+         ],
+         [
+          1.568,
+          286,
+          0
+         ],
+         [
+          2.069,
+          286,
+          0
+         ],
+         [
+          2.416,
+          286,
+          0
+         ],
+         [
+          2.456,
+          286,
+          0
+         ]
+        ],
+        "tracked": false,
+        "hands_kept": 1,
+        "frames": 6,
+        "frames_with_subject": 1,
+        "weak_detection": true,
+        "subject": [
+         305,
+         205,
+         537,
+         298
+        ],
+        "subject_visible": true,
+        "keep": [
+         305,
+         219,
+         537,
+         298
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2682,
+      0.3014,
+      0.254,
+      0.2758
+     ],
+     "best_t": 25.6,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "no watermark",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 0.8,
+      "raw_score": 0.8,
+      "subject_visible": "clearly",
+      "seen": "several small birds are gathered around a red bird feeder against a backdrop of ",
+      "things": [
+       "birds",
+       "feeder",
+       "bushes"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A hummingbird drinks from a red feeder surrounded by foliage.",
+        "things": [
+         "red hummingbird feeder",
+         "green foliage",
+         "hummingbird"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "Multiple hummingbirds feed together at the red feeder.",
+        "things": [
+         "red hummingbird feeder",
+         "multiple hummingbirds",
+         "green foliage"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "Two hummingbirds continue feeding at the red feeder amidst green foliage.",
+        "things": [
+         "red hummingbird feeder",
+         "hummingbirds",
+         "green foliage"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0
+     }
+    },
+    {
+     "id": "ia:cogdca-Mosaic_at_Deukmejian_Wilderness_Park_-_The_Breath_of_a_Deukmejian_Day",
+     "source": "Internet Archive",
+     "title": "Mosaic at Deukmejian Wilderness Park - \u201cThe Breath of a Deukmejian Day\u201d",
+     "url": "https://archive.org/details/cogdca-Mosaic_at_Deukmejian_Wilderness_Park_-_The_Breath_of_a_Deukmejian_Day",
+     "duration": 66.25,
+     "motion": 0.08939,
+     "score": 0.1933,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.1488,
+      0.1933,
+      0.1227,
+      0.1516
+     ],
+     "best_t": 26.5
+    },
+    {
+     "id": "ia:cg_0330-What_s_Trending_Mecklenburg_08_07_25",
+     "source": "Internet Archive",
+     "title": "What's Trending Mecklenburg 08/07/25",
+     "url": "https://archive.org/details/cg_0330-What_s_Trending_Mecklenburg_08_07_25",
+     "duration": 87.05,
+     "motion": 0.00272,
+     "score": null,
+     "rejected": "static",
+     "query": "hummingbird"
+    },
+    {
+     "id": "ia:ig2024-01-16-video",
+     "source": "Internet Archive",
+     "title": "amy ray band: 2024-01-16: the troubadour - west hollywood, california (with dar ",
+     "url": "https://archive.org/details/ig2024-01-16-video",
+     "duration": 36.23,
+     "motion": 0.09702,
+     "score": 0.0719,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.0385,
+      0.0719,
+      0.0533,
+      0.0624
+     ],
+     "best_t": 14.49
+    },
+    {
+     "id": "ia:youtube-cELz4X20uvk",
+     "source": "Internet Archive",
+     "title": "Coyotes Sneaking Across Empty Lot",
+     "url": "https://archive.org/details/youtube-cELz4X20uvk",
+     "duration": 82.31,
+     "motion": 0.09473,
+     "score": 0.2002,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.1927,
+      0.188,
+      0.2002,
+      0.1681
+     ],
+     "best_t": 49.39
+    },
+    {
+     "id": "ia:anime-stuff-three_202111",
+     "source": "Internet Archive",
+     "title": "Anime Stuff Three",
+     "url": "https://archive.org/details/anime-stuff-three_202111",
+     "duration": 23.88,
+     "motion": 0.05019,
+     "score": 0.0777,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.0777,
+      0.0181,
+      0.0298,
+      0.0419
+     ],
+     "best_t": 4.78
+    },
+    {
+     "id": "ia:aacpsmd-Tasting_of_the_Rainbow_04_17_-_Beefsteak_Tomatoes",
+     "source": "Internet Archive",
+     "title": "Tasting of the Rainbow 04/17 - Beefsteak Tomatoes",
+     "url": "https://archive.org/details/aacpsmd-Tasting_of_the_Rainbow_04_17_-_Beefsteak_Tomatoes",
+     "duration": 105.58,
+     "motion": 0.03325,
+     "score": 0.1558,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.1437,
+      0.1558,
+      0.0929,
+      0.1192
+     ],
+     "best_t": 42.23
+    },
+    {
+     "id": "ia:youtube-Mo3lBEU_4AA",
+     "source": "Internet Archive",
+     "title": "Samsung Infuse 4G (AT&T) at CES 2011",
+     "url": "https://archive.org/details/youtube-Mo3lBEU_4AA",
+     "duration": 33.58,
+     "motion": 0.02404,
+     "score": 0.0548,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.0342,
+      0.053,
+      0.0548,
+      0.0294
+     ],
+     "best_t": 20.15
+    },
+    {
+     "id": "ia:hummingbird-02-med",
+     "source": "Internet Archive",
+     "title": "oldcgivids channel archive",
+     "url": "https://archive.org/details/hummingbird-02-med",
+     "duration": 21.92,
+     "motion": 0.06278,
+     "score": 0.0665,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.0665,
+      0.0494,
+      0.0602,
+      0.0474
+     ],
+     "best_t": 4.38
+    },
+    {
+     "id": "ia:aacpsmd-Tasting_of_the_Rainbow_05_17_-_Cluster_Tomatoes",
+     "source": "Internet Archive",
+     "title": "Tasting of the Rainbow 05/17 - Cluster Tomatoes",
+     "url": "https://archive.org/details/aacpsmd-Tasting_of_the_Rainbow_05_17_-_Cluster_Tomatoes",
+     "duration": 105.61,
+     "motion": 0.07897,
+     "score": 0.1157,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.0987,
+      0.0636,
+      0.0861,
+      0.1157
+     ],
+     "best_t": 84.49
+    }
+   ]
+  },
+  "6": {
+   "target": "wind turbines rotating in a field",
+   "query": "wind turbine",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:smith-putnam-wind-turbine-operating-1940s",
+   "score": 0.2794,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:hisdtx-Zimbabwe_Students_at_Washington_HS",
+     "source": "Internet Archive",
+     "title": "Zimbabwe Students at Washington HS",
+     "url": "https://archive.org/details/hisdtx-Zimbabwe_Students_at_Washington_HS",
+     "duration": 43.31,
+     "motion": 0.19167,
+     "score": 0.2013,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.0314,
+      0.0957,
+      0.0758,
+      0.2013
+     ],
+     "best_t": 34.65
+    },
+    {
+     "id": "ia:857010-hd-1920-1080-30fps",
+     "source": "Internet Archive",
+     "title": "857010 Hd 1920 1080 30fps",
+     "url": "https://archive.org/details/857010-hd-1920-1080-30fps",
+     "duration": 8.78,
+     "motion": 0.00219,
+     "score": null,
+     "rejected": "static",
+     "query": "wind turbine"
+    },
+    {
+     "id": "ia:youtube-tpkKWq2v0-8",
+     "source": "Internet Archive",
+     "title": "Israeli forces attack Golan Heights protesters against wind turbine project",
+     "url": "https://archive.org/details/youtube-tpkKWq2v0-8",
+     "duration": 58.82,
+     "motion": 0.19858,
+     "score": 0.1547,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.1547,
+      0.062,
+      0.1156,
+      0.0554
+     ],
+     "best_t": 11.76
+    },
+    {
+     "id": "ia:smith-putnam-wind-turbine-operating-1940s",
+     "source": "Internet Archive",
+     "title": "Smith Putnam Wind Turbine Operating 1940s",
+     "url": "https://archive.org/details/smith-putnam-wind-turbine-operating-1940s",
+     "duration": 120.36,
+     "motion": 0.01857,
+     "score": 0.2794,
+     "rejected": null,
+     "query": "wind turbine",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       293,
+       0,
+       270,
+       480
+      ],
+      "subject": [
+       318,
+       81,
+       509,
+       247
+      ],
+      "source": [
+       854,
+       480
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "16/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.44,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         293,
+         0,
+         270,
+         480
+        ],
+        "path": [
+         [
+          0.0,
+          293,
+          0
+         ],
+         [
+          0.063,
+          294,
+          0
+         ],
+         [
+          0.563,
+          300,
+          0
+         ],
+         [
+          1.063,
+          290,
+          0
+         ],
+         [
+          1.563,
+          282,
+          0
+         ],
+         [
+          2.063,
+          277,
+          0
+         ],
+         [
+          2.563,
+          277,
+          0
+         ],
+         [
+          3.063,
+          268,
+          0
+         ],
+         [
+          3.437,
+          261,
+          0
+         ]
+        ],
+        "tracked": true,
+        "hands_kept": 1,
+        "frames": 7,
+        "frames_with_subject": 6,
+        "weak_detection": false,
+        "subject": [
+         318,
+         81,
+         509,
+         247
+        ],
+        "subject_visible": true,
+        "keep": [
+         377,
+         103,
+         479,
+         235
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2582,
+      0.2064,
+      0.2687,
+      0.2794
+     ],
+     "best_t": 96.29,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 0.8,
+      "raw_score": 0.8,
+      "subject_visible": "clearly",
+      "seen": "A vintage wind turbine with two large blades stands atop a hill next to a metal ",
+      "things": [
+       "wind turbine",
+       "lattice tower",
+       "metal structure",
+       "hill",
+       "sky"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A tall metal wind turbine structure stands against an overcast sky.",
+        "things": [
+         "wind turbine tower",
+         "wind turbine blades",
+         "nacelle",
+         "small building",
+         "ground"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The wind turbine blades rotate slightly downwards in the second frame.",
+        "things": [
+         "wind turbine tower",
+         "wind turbine blades",
+         "nacelle",
+         "small building",
+         "ground"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The blades continue rotating downwards and change position in the third frame.",
+        "things": [
+         "wind turbine tower",
+         "wind turbine blades",
+         "nacelle",
+         "small building",
+         "ground"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0
+     }
+    },
+    {
+     "id": "ia:youtube-Nem5unkAQgg",
+     "source": "Internet Archive",
+     "title": "The US has seen 5 years\u2019 worth of clean energy investments",
+     "url": "https://archive.org/details/youtube-Nem5unkAQgg",
+     "duration": 228.31,
+     "motion": 0.01389,
+     "score": 0.213,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.0519,
+      0.213,
+      -0.0039,
+      0.1062
+     ],
+     "best_t": 91.32
+    },
+    {
+     "id": "ia:youtube-nyiR5d0t8-M",
+     "source": "Internet Archive",
+     "title": "Radikale Klimasch\u00fctzer sind eine Gefahr f\u00fcr die Demokratie - Klimaschau 123",
+     "url": "https://archive.org/details/youtube-nyiR5d0t8-M",
+     "duration": 786.74,
+     "motion": 0.00378,
+     "score": null,
+     "rejected": "static",
+     "query": "wind turbine"
+    },
+    {
+     "id": "ia:youtube-n7eMBOaMPMg",
+     "source": "Internet Archive",
+     "title": "The IAT T-Mad Is China\u2019s Version Of The Tesla Cybertruck",
+     "url": "https://archive.org/details/youtube-n7eMBOaMPMg",
+     "duration": 202.12,
+     "motion": 0.04568,
+     "score": 0.1691,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.0198,
+      0.1691,
+      0.0353,
+      0.0351
+     ],
+     "best_t": 80.85
+    },
+    {
+     "id": "ia:youtube-oG0gXy6Er7c",
+     "source": "Internet Archive",
+     "title": "Tesla Giga Shanghai stormed by delivery trucks as production resumes",
+     "url": "https://archive.org/details/youtube-oG0gXy6Er7c",
+     "duration": 227.16,
+     "motion": 0.1062,
+     "score": 0.137,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.0731,
+      0.137,
+      0.058,
+      0.1051
+     ],
+     "best_t": 90.86
+    },
+    {
+     "id": "ia:youtube-pMngtrovjc0",
+     "source": "Internet Archive",
+     "title": "BYD Atto 3 launches in Ireland",
+     "url": "https://archive.org/details/youtube-pMngtrovjc0",
+     "duration": 304.12,
+     "motion": 0.17662,
+     "score": 0.0699,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.0547,
+      0.042,
+      0.0699,
+      0.0549
+     ],
+     "best_t": 182.47
+    },
+    {
+     "id": "ia:youtube-z50hjyg8Hak",
+     "source": "Internet Archive",
+     "title": "We are seeing BYD & Tesla destroy legacy auto - media silent!",
+     "url": "https://archive.org/details/youtube-z50hjyg8Hak",
+     "duration": 679.98,
+     "motion": 0.06741,
+     "score": 0.1226,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.1226,
+      0.0298,
+      0.1098,
+      0.1021
+     ],
+     "best_t": 136.0
+    },
+    {
+     "id": "ia:youtube-GDVdCe2K-Co",
+     "source": "Internet Archive",
+     "title": "The BYD mini-Lamborghini, an EV priced under $10K, is sending shivers through th",
+     "url": "https://archive.org/details/youtube-GDVdCe2K-Co",
+     "duration": 206.05,
+     "motion": 0.0827,
+     "score": 0.1217,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.0685,
+      0.0806,
+      0.1217,
+      0.0561
+     ],
+     "best_t": 123.63
+    },
+    {
+     "id": "ia:youtube-hNW-fv7F1jc",
+     "source": "Internet Archive",
+     "title": "This super-hybrid offshore wind farm just got its first turbine",
+     "url": "https://archive.org/details/youtube-hNW-fv7F1jc",
+     "duration": 192.62,
+     "motion": 0.07381,
+     "score": 0.2574,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.2312,
+      0.2574,
+      0.1861,
+      0.2164
+     ],
+     "best_t": 77.05
+    }
+   ]
+  },
+  "7": {
+   "target": "elephant walking through dry grass",
+   "query": "elephant walking",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "ia:professor-shit-a-horror-of-babylon-episode-clip",
+     "source": "Internet Archive",
+     "title": "Professor Shit | A Horror of Babylon Episode Clip",
+     "url": "https://archive.org/details/professor-shit-a-horror-of-babylon-episode-clip",
+     "duration": 31.35,
+     "motion": 0.00068,
+     "score": null,
+     "rejected": "static",
+     "query": "elephant walking"
+    },
+    {
+     "id": "ia:warner-bros-vs-dc",
+     "source": "Internet Archive",
+     "title": "Warner Bros Vs DC",
+     "url": "https://archive.org/details/warner-bros-vs-dc",
+     "duration": 11.26,
+     "motion": 0.05131,
+     "score": 0.085,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.0694,
+      0.0801,
+      0.0749,
+      0.085
+     ],
+     "best_t": 9.01
+    },
+    {
+     "id": "ia:when-your-younger-brother-is-your-senpai",
+     "source": "Internet Archive",
+     "title": "When Your Younger Brother Is Your Senpai",
+     "url": "https://archive.org/details/when-your-younger-brother-is-your-senpai",
+     "duration": 34.07,
+     "motion": 0.00043,
+     "score": null,
+     "rejected": "static",
+     "query": "elephant walking"
+    },
+    {
+     "id": "ia:king-is-a-bad-bad-man",
+     "source": "Internet Archive",
+     "title": "Stephen King is a Bad, Bad Man",
+     "url": "https://archive.org/details/king-is-a-bad-bad-man",
+     "duration": 10.95,
+     "motion": 0.05801,
+     "score": 0.1537,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.0685,
+      0.1537,
+      0.1386,
+      0.0786
+     ],
+     "best_t": 4.38
+    },
+    {
+     "id": "ia:the-spider-saga-4",
+     "source": "Internet Archive",
+     "title": "The Spider Saga 4",
+     "url": "https://archive.org/details/the-spider-saga-4",
+     "duration": 22.08,
+     "motion": 0.05238,
+     "score": 0.1384,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.1384,
+      0.0991,
+      0.0693,
+      0.1241
+     ],
+     "best_t": 4.42
+    },
+    {
+     "id": "ia:10-horror-novels-to-read-this-halloween",
+     "source": "Internet Archive",
+     "title": "10 Horror Novels to Read This Halloween",
+     "url": "https://archive.org/details/10-horror-novels-to-read-this-halloween",
+     "duration": 41.01,
+     "motion": 0.12324,
+     "score": 0.097,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.0873,
+      0.0967,
+      0.0857,
+      0.097
+     ],
+     "best_t": 32.81
+    },
+    {
+     "id": "ia:stephen-king-is-a-sex-pervert-1",
+     "source": "Internet Archive",
+     "title": "Stephen King Is A Sex Pervert 1",
+     "url": "https://archive.org/details/stephen-king-is-a-sex-pervert-1",
+     "duration": 13.77,
+     "motion": 0.03783,
+     "score": 0.1339,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.1103,
+      0.1339,
+      0.0876,
+      0.0887
+     ],
+     "best_t": 5.51
+    },
+    {
+     "id": "ia:the-spider-saga-3",
+     "source": "Internet Archive",
+     "title": "The Spider Saga 3",
+     "url": "https://archive.org/details/the-spider-saga-3",
+     "duration": 55.91,
+     "motion": 0.01796,
+     "score": 0.1928,
+     "rejected": "not confirmed",
+     "query": "elephant walking",
+     "scores": [
+      0.1707,
+      0.113,
+      0.1287,
+      0.1928
+     ],
+     "best_t": 44.73,
+     "confirm": {
+      "score": 0.0,
+      "raw_score": 0.0,
+      "subject_visible": "no",
+      "seen": "A close-up view of a dark, textured wall.",
+      "things": [
+       "wall"
+      ],
+      "action": "reject"
+     }
+    },
+    {
+     "id": "ia:youtube-HyAQzR4H3FA",
+     "source": "Internet Archive",
+     "title": "Elephants Reach Tusk Speeds In Racing | Sporting History",
+     "url": "https://archive.org/details/youtube-HyAQzR4H3FA",
+     "duration": 36.2,
+     "motion": 0.07641,
+     "score": 0.2525,
+     "rejected": "watermark",
+     "query": "elephant walking",
+     "scores": [
+      -0.016,
+      0.215,
+      0.2525,
+      0.2017
+     ],
+     "best_t": 21.72,
+     "watermark": {
+      "present": true,
+      "confidence": 1.0,
+      "boxes": [
+       [
+        0.784,
+        0.015,
+        0.865,
+        0.245
+       ],
+       [
+        0.784,
+        0.015,
+        0.865,
+        0.245
+       ],
+       [
+        0.784,
+        0.015,
+        0.865,
+        0.245
+       ]
+      ],
+      "box": [
+       0.784,
+       0.015,
+       0.865,
+       0.245
+      ],
+      "static": true,
+      "location": "top-right",
+      "what": "Path\u00e9 logo and text",
+      "action": "reject",
+      "crop": null,
+      "why": "not inside the outer 15%"
+     },
+     "confirm": {
+      "score": 0.9,
+      "raw_score": 0.9,
+      "subject_visible": "clearly",
+      "seen": "A group of people ride elephants walking away along a dirt path outdoors.",
+      "things": [
+       "elephants",
+       "riders",
+       "dirt path",
+       "trees",
+       "building",
+       "fence"
+      ],
+      "action": "ok"
+     }
+    },
+    {
+     "id": "ia:japanese-edition-of-stephen-kings-it-v.-1-horror-collectibles",
+     "source": "Internet Archive",
+     "title": "Japanese Edition of Stephen King's It V.1 | Horror Collectibles",
+     "url": "https://archive.org/details/japanese-edition-of-stephen-kings-it-v.-1-horror-collectibles",
+     "duration": 56.77,
+     "motion": 0.17265,
+     "score": 0.1633,
+     "rejected": "not confirmed",
+     "query": "elephant walking",
+     "scores": [
+      0.0496,
+      0.0748,
+      0.1225,
+      0.1633
+     ],
+     "best_t": 45.42,
+     "confirm": {
+      "score": 0.0,
+      "raw_score": 0.0,
+      "subject_visible": "no",
+      "seen": "A hand turns the page of a book resting on a carpet.",
+      "things": [
+       "book",
+       "carpet"
+      ],
+      "action": "reject"
+     }
+    },
+    {
+     "id": "ia:quick-drops-series",
+     "source": "Internet Archive",
+     "title": "Quick Drops Series",
+     "url": "https://archive.org/details/quick-drops-series",
+     "duration": 105.6,
+     "motion": 0.02614,
+     "score": 0.0624,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.027,
+      0.0473,
+      0.0466,
+      0.0624
+     ],
+     "best_t": 84.48
+    },
+    {
+     "id": "ia:ssstik.io_1693362087260",
+     "source": "Internet Archive",
+     "title": "The Executive Producer Working...For Once",
+     "url": "https://archive.org/details/ssstik.io_1693362087260",
+     "duration": 8.24,
+     "motion": 0.00949,
+     "score": 0.0476,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.0457,
+      0.0305,
+      0.0476,
+      0.0448
+     ],
+     "best_t": 4.94
+    }
+   ],
+   "weak_reason": "quality cap"
+  },
+  "8": {
+   "target": "jellyfish swimming in dark water",
+   "query": "jellyfish",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:Flickr-16587977236",
+   "score": 0.3498,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:spongebob-squarepants-give-jellyfish-fields-a-chance-1440p2k",
+     "source": "Internet Archive",
+     "title": "SpongeBob SquarePants - Give Jellyfish Fields a Chance [1440p 2K]",
+     "url": "https://archive.org/details/spongebob-squarepants-give-jellyfish-fields-a-chance-1440p2k",
+     "duration": 111.13,
+     "motion": 0.04345,
+     "score": 0.1474,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.0673,
+      0.0897,
+      0.1474,
+      0.0476
+     ],
+     "best_t": 66.68
+    },
+    {
+     "id": "ia:youtube-urDtE72Z_kk",
+     "source": "Internet Archive",
+     "title": "jellyfish",
+     "url": "https://archive.org/details/youtube-urDtE72Z_kk",
+     "duration": 76.19,
+     "motion": 0.00203,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    },
+    {
+     "id": "ia:noaa-oe-video-okeanos-explorations-ex2104-gallery-media-redjelly",
+     "source": "Internet Archive",
+     "title": "Red Jellyfish - NOAA Ocean Exploration",
+     "url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2104-gallery-media-redjelly",
+     "duration": 33.54,
+     "motion": 0.01884,
+     "score": 0.3298,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.3167,
+      0.318,
+      0.3261,
+      0.3298
+     ],
+     "best_t": 26.83
+    },
+    {
+     "id": "ia:youtube-cvGAxBAinsA",
+     "source": "Internet Archive",
+     "title": "Surreal jellyfish",
+     "url": "https://archive.org/details/youtube-cvGAxBAinsA",
+     "duration": 47.52,
+     "motion": 0.00659,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    },
+    {
+     "id": "ia:BrilliantCreaturesSeriesTrailerDaVinciLearningIndia",
+     "source": "Internet Archive",
+     "title": "Brilliant Creatures Series Trailer Da Vinci Learning India",
+     "url": "https://archive.org/details/BrilliantCreaturesSeriesTrailerDaVinciLearningIndia",
+     "duration": 45.97,
+     "motion": 0.19412,
+     "score": 0.143,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.0224,
+      0.143,
+      0.1119,
+      0.0812
+     ],
+     "best_t": 18.39
+    },
+    {
+     "id": "ia:1337426430-a6fa8fbca3d1a209b9c0b6d508cce18e",
+     "source": "Internet Archive",
+     "title": "Jellyfish",
+     "url": "https://archive.org/details/1337426430-a6fa8fbca3d1a209b9c0b6d508cce18e",
+     "duration": 13.28,
+     "motion": 0.10103,
+     "score": 0.2169,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.1867,
+      0.199,
+      0.1902,
+      0.2169
+     ],
+     "best_t": 10.62
+    },
+    {
+     "id": "ia:20230905-233753",
+     "source": "Internet Archive",
+     "title": "Spongebob Squarepants 2000s",
+     "url": "https://archive.org/details/20230905-233753",
+     "duration": 35.73,
+     "motion": 0.00149,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    },
+    {
+     "id": "ia:kalimba_20241210",
+     "source": "Internet Archive",
+     "title": "Windows 7 preinstalled images,music and videos",
+     "url": "https://archive.org/details/kalimba_20241210",
+     "duration": 30.14,
+     "motion": 0.0272,
+     "score": 0.0747,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.0697,
+      0.0747,
+      0.0141,
+      0.0314
+     ],
+     "best_t": 12.06
+    },
+    {
+     "id": "ia:Flickr-16587977236",
+     "source": "Internet Archive",
+     "title": "Sea Nettle (\"Chrysaora Fuscescens\"), Monterey Bay Aquarium, Monterey, California",
+     "url": "https://archive.org/details/Flickr-16587977236",
+     "duration": 9.02,
+     "motion": 0.02066,
+     "score": 0.3498,
+     "rejected": null,
+     "query": "jellyfish",
+     "reframe": {
+      "mode": "fit",
+      "found": "object",
+      "crop": [
+       206,
+       0,
+       355,
+       480
+      ],
+      "subject": [
+       225,
+       1,
+       542,
+       169
+      ],
+      "source": [
+       640,
+       480
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "30/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 2.58,
+        "mode": "fit",
+        "found": "object",
+        "crop": [
+         206,
+         0,
+         355,
+         480
+        ],
+        "hands_kept": 2,
+        "frames": 6,
+        "frames_with_subject": 2,
+        "weak_detection": true,
+        "subject": [
+         225,
+         1,
+         542,
+         169
+        ],
+        "subject_visible": true,
+        "keep": [
+         225,
+         1,
+         542,
+         169
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3265,
+      0.3389,
+      0.3254,
+      0.3498
+     ],
+     "best_t": 7.22,
+     "watermark": {
+      "present": false,
+      "confidence": 0.0,
+      "boxes": [],
+      "box": null,
+      "static": false,
+      "location": null,
+      "what": "",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 0.9,
+      "raw_score": 0.9,
+      "subject_visible": "clearly",
+      "seen": "several jellyfish swimming against a solid blue background.",
+      "things": [
+       "jellyfish",
+       "water"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "Two jellyfish swimming in blue water.",
+        "things": [
+         "jellyfish",
+         "water"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The jellyfish drift further apart in the blue water.",
+        "things": [
+         "jellyfish",
+         "water"
+        ]
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The jellyfish continue to drift apart as the top one moves higher.",
+        "things": [
+         "jellyfish",
+         "water"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0
+     }
+    },
+    {
+     "id": "ia:dancing-the-hula",
+     "source": "Internet Archive",
+     "title": "Spongebob Music: Dancing The Hula",
+     "url": "https://archive.org/details/dancing-the-hula",
+     "duration": 94.18,
+     "motion": 0.00062,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    },
+    {
+     "id": "ia:TheJellyfishThatHoldsaKeytoImmortalityTrailer",
+     "source": "Internet Archive",
+     "title": "The Jellyfish That Holds a Key to Immortality (Trailer)",
+     "url": "https://archive.org/details/TheJellyfishThatHoldsaKeytoImmortalityTrailer",
+     "duration": 35.13,
+     "motion": 0.06554,
+     "score": 0.2276,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.1802,
+      0.1415,
+      0.2026,
+      0.2276
+     ],
+     "best_t": 28.1
+    },
+    {
+     "id": "ia:JellyfishIcecreamcookie",
+     "source": "Internet Archive",
+     "title": "Jellyfish icecreamcookie",
+     "url": "https://archive.org/details/JellyfishIcecreamcookie",
+     "duration": 61.09,
+     "motion": 0.00081,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    }
+   ]
+  },
+  "9": {
+   "target": "snow falling on trees",
+   "query": "snowfall",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "ia:youtube-GdR6DIbWds4",
+   "score": 0.3027,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "ia:ccxnewsmn-Help_Snowplows_Work_Faster_in_Robbinsdale",
+     "source": "Internet Archive",
+     "title": "Help Snowplows Work Faster in Robbinsdale",
+     "url": "https://archive.org/details/ccxnewsmn-Help_Snowplows_Work_Faster_in_Robbinsdale",
+     "duration": 74.3,
+     "motion": 0.00109,
+     "score": null,
+     "rejected": "static",
+     "query": "snowfall"
+    },
+    {
+     "id": "ia:youtube--bYx9eUzSOg",
+     "source": "Internet Archive",
+     "title": "Record storms ease California drought",
+     "url": "https://archive.org/details/youtube--bYx9eUzSOg",
+     "duration": 83.37,
+     "motion": 0.00096,
+     "score": null,
+     "rejected": "static",
+     "query": "snowfall"
+    },
+    {
+     "id": "ia:ctv11co-Stay_Safe_Rams_colorado_fortcollins_snow_snowfall_fun_snowday_csu_winter_college_weekend",
+     "source": "Internet Archive",
+     "title": "Stay Safe Rams! #colorado #fortcollins #snow #snowfall #fun #snowday #csu #winte",
+     "url": "https://archive.org/details/ctv11co-Stay_Safe_Rams_colorado_fortcollins_snow_snowfall_fun_snowday_csu_winter_college_weekend",
+     "duration": 11.73,
+     "motion": 0.0805,
+     "score": 0.2408,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.183,
+      0.14,
+      0.1102,
+      0.2408
+     ],
+     "best_t": 9.38
+    },
+    {
+     "id": "ia:youtube-GdR6DIbWds4",
+     "source": "Internet Archive",
+     "title": "Snowfall Henrico 7:30am",
+     "url": "https://archive.org/details/youtube-GdR6DIbWds4",
+     "duration": 32.21,
+     "motion": 0.00869,
+     "score": 0.3027,
+     "rejected": null,
+     "query": "snowfall",
+     "reframe": {
+      "mode": "blur",
+      "found": null,
+      "crop": [
+       235,
+       0,
+       384,
+       480
+      ],
+      "subject": null,
+      "source": [
+       854,
+       480
+      ],
+      "out": [
+       480,
+       854
+      ],
+      "fps": "30/1",
+      "subject_visible": false,
+      "keep_visible": false,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 2.5,
+        "mode": "blur",
+        "found": null,
+        "crop": [
+         235,
+         0,
+         384,
+         480
+        ],
+        "hands_kept": 2,
+        "frames": 6,
+        "frames_with_subject": 0,
+        "weak_detection": false,
+        "subject": null,
+        "subject_visible": false,
+        "keep": null,
+        "keep_visible": false,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3019,
+      0.3017,
+      0.2947,
+      0.3027
+     ],
+     "best_t": 25.77,
+     "watermark": {
+      "error": "Gemini API error 503",
+      "action": "ok",
+      "crop": null
+     },
+     "confirm": {
+      "score": 0.9,
+      "raw_score": 0.9,
+      "subject_visible": "clearly",
+      "seen": "A snow-covered backyard with bare trees, a fence, a lamppost, and a gazebo under",
+      "things": [
+       "trees",
+       "fence",
+       "yard",
+       "lamppost",
+       "gazebo",
+       "shed"
+      ],
+      "action": "ok"
+     },
+     "confirm_cut": {
+      "action": "ok",
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A lamp post stands in a snowy yard with trees and a fence in the background.",
+        "things": [
+         "lamp post",
+         "lawn",
+         "fence",
+         "bushes",
+         "trees"
+        ]
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "Snow falls steadily over a residential yard featuring a lamp post and wooden fen",
+        "things": [
+         "lamp post",
+         "lawn",
+         "fence",
+         "bushes",
+         "trees"
+        ]
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "The snowy backyard scene remains mostly still as light snow continues to fall.",
+        "things": [
+         "lamp post",
+         "lawn",
+         "fence",
+         "bushes",
+         "trees"
+        ]
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9
+     }
+    },
+    {
+     "id": "ia:warrior-cats-complete-map-.lies.",
+     "source": "Internet Archive",
+     "title": "Warrior Cats COMPLETE MAP .:Lies:.",
+     "url": "https://archive.org/details/warrior-cats-complete-map-.lies.",
+     "duration": 41.16,
+     "motion": 0.05799,
+     "score": 0.0908,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.0908,
+      0.0141,
+      0.0508,
+      0.0581
+     ],
+     "best_t": 8.23
+    },
+    {
+     "id": "ia:tiendasdecampana",
+     "source": "Internet Archive",
+     "title": "Tiendas De Campa\u00f1a",
+     "url": "https://archive.org/details/tiendasdecampana",
+     "duration": 109.64,
+     "motion": 0.00244,
+     "score": null,
+     "rejected": "static",
+     "query": "snowfall"
+    },
+    {
+     "id": "ia:youtube-iP26t9aZt2I",
+     "source": "Internet Archive",
+     "title": "Parts of California get a White Christmas after snowfall",
+     "url": "https://archive.org/details/youtube-iP26t9aZt2I",
+     "duration": 51.24,
+     "motion": 0.03766,
+     "score": 0.1969,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.1969,
+      0.1221,
+      0.1416,
+      0.1364
+     ],
+     "best_t": 10.25
+    },
+    {
+     "id": "ia:youtube_WzQaHZ8YGjw_1920x1080_h264",
+     "source": "Internet Archive",
+     "title": "Freshman Halloween || Jerboa III M.A.P. [Part 31/COLLAB]",
+     "url": "https://archive.org/details/youtube_WzQaHZ8YGjw_1920x1080_h264",
+     "duration": 60.14,
+     "motion": 0.00043,
+     "score": null,
+     "rejected": "static",
+     "query": "snowfall"
+    },
+    {
+     "id": "ia:SnowfallOnMountParnassusGreeceToday",
+     "source": "Internet Archive",
+     "title": "Snowfall On Mount Parnassus, Greece Today",
+     "url": "https://archive.org/details/SnowfallOnMountParnassusGreeceToday",
+     "duration": 37.35,
+     "motion": 0.00884,
+     "score": 0.2613,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.2334,
+      0.2613,
+      0.2571,
+      0.2253
+     ],
+     "best_t": 14.94
+    },
+    {
+     "id": "ia:twitter-1360881466582786049",
+     "source": "Internet Archive",
+     "title": "RT - Record-breaking snowfall hits #Moscow, halts traffic, and disrupts air trav",
+     "url": "https://archive.org/details/twitter-1360881466582786049",
+     "duration": 76.8,
+     "motion": 0.03547,
+     "score": 0.2275,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.2275,
+      0.1956,
+      0.1938,
+      0.1556
+     ],
+     "best_t": 15.36
+    },
+    {
+     "id": "ia:gucsnc-GCS_Students_Snow_Fun_2025",
+     "source": "Internet Archive",
+     "title": "GCS Students Snow Fun 2025",
+     "url": "https://archive.org/details/gucsnc-GCS_Students_Snow_Fun_2025",
+     "duration": 101.59,
+     "motion": 0.02124,
+     "score": 0.2403,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.0586,
+      0.1727,
+      0.2403,
+      0.2115
+     ],
+     "best_t": 60.95
+    },
+    {
+     "id": "ia:2206920-sneeuw-deert-hirscher-het-minst",
+     "source": "Internet Archive",
+     "title": "Sneeuw deert Hirscher het minst",
+     "url": "https://archive.org/details/2206920-sneeuw-deert-hirscher-het-minst",
+     "duration": 110.85,
+     "motion": 0.02571,
+     "score": 0.1566,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.1487,
+      0.1533,
+      0.1566,
+      0.1517
+     ],
+     "best_t": 66.51
+    }
+   ]
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v1",
+  "candidates": 120
+ },
+ "watermarks": {
+  "0": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": ""
+  },
+  "1": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "no watermark"
+  },
+  "2": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": ""
+  },
+  "3": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": ""
+  },
+  "4": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "no watermark"
+  },
+  "5": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "no watermark"
+  },
+  "6": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "no watermark"
+  },
+  "8": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": ""
+  },
+  "9": {
+   "present": false,
+   "confidence": 0.0,
+   "boxes": [],
+   "box": null,
+   "static": false,
+   "location": null,
+   "what": "no watermark"
+  }
+ }
+}

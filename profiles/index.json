@@ -1,0 +1,21 @@
+{
+  "default": "cellshock",
+  "profiles": [
+    {
+      "id": "cellshock",
+      "name": "Cell Shock"
+    },
+    {
+      "id": "speaking-english-practice",
+      "name": "Speaking English practice"
+    },
+    {
+      "id": "korean-skincare-routines",
+      "name": "Korean skincare routines"
+    },
+    {
+      "id": "bedwetting-and-potty-training",
+      "name": "Bedwetting and potty training"
+    }
+  ]
+}

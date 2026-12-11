@@ -1,0 +1,158 @@
+{
+ "slug": "high-protein-meal-prep",
+ "name": "High-protein meal prep",
+ "hashtags": [
+  "mealprep",
+  "highprotein",
+  "chickenrecipes",
+  "recipe",
+  "plantbased"
+ ],
+ "source": "derived",
+ "category": "food & drink",
+ "generated_at": 1797003856,
+ "audience": {
+  "creator_followers_sum": 3496036,
+  "playstore_installs_proxy": 5000000,
+  "estimated_total": 8496036
+ },
+ "posting_velocity": {
+  "posts_per_day": 0.013,
+  "by_platform": {
+   "instagram": 0.009,
+   "tiktok": 0.004
+  }
+ },
+ "competition": {
+  "distinct_creators": 14,
+  "median_followers": 12575.0
+ },
+ "sample_count": 35,
+ "top_music": [
+  {
+   "title": "Original audio",
+   "artist": "jalalsamfit",
+   "uses": 2
+  },
+  {
+   "title": "Taste It",
+   "artist": "TELL YOUR STORY music by Ikson™",
+   "uses": 1
+  },
+  {
+   "title": "Taco Tuesday",
+   "artist": "Migos",
+   "uses": 1
+  },
+  {
+   "title": "I'm So Hungry",
+   "artist": "Karter Zaher",
+   "uses": 1
+  },
+  {
+   "title": "Back Pocket",
+   "artist": "Vulfpeck",
+   "uses": 1
+  }
+ ],
+ "samples": [
+  {
+   "url": "https://www.instagram.com/p/DYlF4TKtJT8/",
+   "platform": "instagram",
+   "views": 13881911,
+   "followers": null,
+   "velocity": 2826.204,
+   "score": 2.8262,
+   "title": "Meals for Weight-loss: Ep 3\nChicken Souvlaki Bowl\n\nIf you want all my recipes with macros \nComment “Recipe” and I’ll sen"
+  },
+  {
+   "url": "https://www.instagram.com/p/DW3oIiwjwMr/",
+   "platform": "instagram",
+   "views": 13882594,
+   "followers": null,
+   "velocity": 2340.236,
+   "score": 2.34024,
+   "title": "Whenever I prep like this, my whole week feels sorted.✨\n\n Comment down link for all the chopper and box links 🔗 \n\n#mealp"
+  },
+  {
+   "url": "https://www.instagram.com/p/DgLJo86AhRX/",
+   "platform": "instagram",
+   "views": 30938,
+   "followers": null,
+   "velocity": 81.098,
+   "score": 0.0811,
+   "title": "🎄 Weihnachten ist noch ein bisschen hin – aber genau JETZT kannst du dir den Dezember so viel leichter machen! 😍👇\n\nDenn "
+  },
+  {
+   "url": "https://www.tiktok.com/@taylorlanefit/video/7702131491454864647",
+   "platform": "tiktok",
+   "views": 10600,
+   "followers": 1124,
+   "velocity": 10.281,
+   "score": 0.00915,
+   "title": "what I eat in a day! high protein whole food focus🫶🏼\n\nbanana bark recipe\n- sliced bananas\n- flattened dates\n- drizzle al"
+  },
+  {
+   "url": "https://www.tiktok.com/@kristinmurphy88/video/6965471810804583685",
+   "platform": "tiktok",
+   "views": 399800,
+   "followers": 1386,
+   "velocity": 8.214,
+   "score": 0.00593,
+   "title": "#mealprep #eggfritta #quickandeasy #breakfast recipe"
+  },
+  {
+   "url": "https://www.tiktok.com/@livvyrosefit/video/7704450698099903766",
+   "platform": "tiktok",
+   "views": 8059,
+   "followers": 7676,
+   "velocity": 9.363,
+   "score": 0.00122,
+   "title": "what I ate today, this is what I enjoy and what suits my goals ✅🫡\n\n#wieiad #healthydiet #wholefoods #gymgirl #bodyrecomp"
+  },
+  {
+   "url": "https://www.tiktok.com/@jocelynnlilyy/video/7697324391830490382",
+   "platform": "tiktok",
+   "views": 7600,
+   "followers": 9250,
+   "velocity": 5.664,
+   "score": 0.00061,
+   "title": "What I eat in a day focusing on clean and high protein meals 🌟 focusing on hitting my protein goals from whole foods has"
+  },
+  {
+   "url": "https://www.tiktok.com/@somovrthrainbow/video/6965133591562964230",
+   "platform": "tiktok",
+   "views": 381000,
+   "followers": 15900,
+   "velocity": 7.824,
+   "score": 0.00049,
+   "title": "Trying to create better habits! #food #mealprep #TWDSurvivalChallenge #MaxPlumpJump #healthy #wash"
+  },
+  {
+   "url": "https://www.tiktok.com/@daniellemimoni/video/7709105086865181984",
+   "platform": "tiktok",
+   "views": 3892,
+   "followers": 34900,
+   "velocity": 6.711,
+   "score": 0.00019,
+   "title": "Everything I ate today LOCKED TF IN 🥐🥑✨\n\nHonestly I have felt like a potato recently. With holiday booked for December, "
+  },
+  {
+   "url": "https://www.tiktok.com/@violetwitchel/video/6999089772215995654",
+   "platform": "tiktok",
+   "views": 7200000,
+   "followers": 2800000,
+   "velocity": 154.838,
+   "score": 6e-05,
+   "title": "Drop any college questions in the comments! #backtoschool #lunch #mealprep #healthy"
+  }
+ ],
+ "score": 0.00122,
+ "platform_coverage": {
+  "youtube": 20,
+  "tiktok": 8,
+  "instagram": 7
+ },
+ "coverage_note": "20 samples metadata_partial",
+ "fallback": false
+}

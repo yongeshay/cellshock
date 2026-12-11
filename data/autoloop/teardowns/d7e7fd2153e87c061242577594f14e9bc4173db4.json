@@ -1,0 +1,171 @@
+{
+ "hash": "d7e7fd2153e87c061242577594f14e9bc4173db4",
+ "url": "https://www.tiktok.com/@ariellelorre/video/7711805106655726879",
+ "platform": "tiktok",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:28:32+00:00",
+ "transcript": "[Music] [Music] (music) [Music] (music)",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "[Music]"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "[Music]"
+  },
+  {
+   "start": 27.0,
+   "end": 52.0,
+   "text": "(music)"
+  },
+  {
+   "start": 52.0,
+   "end": 77.0,
+   "text": "[Music]"
+  },
+  {
+   "start": 77.0,
+   "end": 84.892,
+   "text": "(music)"
+  }
+ ],
+ "cuts": {
+  "count": 5,
+  "shots": 6,
+  "pacing_s": 14.149,
+  "per_min": 3.53
+ },
+ "velocity": 1520.847,
+ "velocity_ratio": 1.52085,
+ "audio_trending": true,
+ "music": {
+  "id": null,
+  "title": "original sound",
+  "artist": "Little Den"
+ },
+ "hook": {
+  "text": "[Music]",
+  "visual": "A woman with long, light-brown hair wearing a white waffle-knit bathrobe stands in a warm-lit bathroom with a shower fixture and toiletry bottles in the background. Across the three frames she moves her hands through and over her hair and head in a medium close-up, with her eyes closed in the last frame.",
+  "overlay_text": "41 YEAR OLD NIGHTTIME SKINCARE ROUTINE"
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Women roughly 30-50 who want a glowing, Korean-style complexion and watch for a realistic, age-relatable evening routine. They want proof that glass skin is achievable past their twenties and a simple order of steps to copy.",
+ "structure": {
+  "beats": [
+   "Age-specific text overlay promises a routine made for a 41-year-old",
+   "Calm, cozy bathrobe-and-bathroom opening signals a wind-down ritual",
+   "Hair is pushed back to prep the face for cleansing",
+   "Steps follow in order: cleanse, tone, essence, serum, cream",
+   "Dewy, glowing skin is the final payoff"
+  ],
+  "cta": "none"
+ },
+ "why_viral": "The overlay pairs a precise age with a desirable result, so older viewers instantly feel the video is for them and challenge the idea that glass skin belongs to the young. The warm bathroom, robe and soft music create a relaxing, ASMR-like mood that makes people watch to the end and save it as a routine to copy. Little spoken explanation keeps it frictionless and easy to loop, and the quick step-by-step order gives a clear takeaway.",
+ "reusable_brief": {
+  "angle": "Glass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.",
+  "hook": "Think glass skin is only for twenty-somethings? Your night routine says otherwise.",
+  "beats": [
+   "Challenge the belief that glass skin is for the young",
+   "Cleanse gently to remove the day",
+   "Layer toner and essence for hydration",
+   "Seal with serum and cream",
+   "Finish with the calm glow and a reminder to repeat nightly"
+  ],
+  "scenes": [
+   {
+    "text": "Think glass skin belongs to your twenties? Let's change that tonight.",
+    "shot": {
+     "query": "woman bathrobe bathroom mirror",
+     "alts": [
+      "woman in robe skincare",
+      "woman looking in mirror evening"
+     ],
+     "science": false
+    },
+    "target": "woman in white robe standing at bathroom mirror, warm light",
+    "subject": "woman"
+   },
+   {
+    "text": "Start by washing away the day with a gentle, lukewarm cleanse.",
+    "shot": {
+     "query": "woman washing face sink",
+     "alts": [
+      "face cleansing foam hands",
+      "splashing water on face"
+     ],
+     "science": false
+    },
+    "target": "woman washing her face with foam at a bathroom sink",
+    "subject": "face"
+   },
+   {
+    "text": "Press a hydrating toner into damp skin with your palms.",
+    "shot": {
+     "query": "applying toner palms face",
+     "alts": [
+      "pressing hands on cheeks skincare",
+      "toner bottle cotton pad"
+     ],
+     "science": false
+    },
+    "target": "hands pressing toner into cheeks, dewy skin close-up",
+    "subject": "toner"
+   },
+   {
+    "text": "Layer a light essence, then let each layer sink in.",
+    "shot": {
+     "query": "essence dropper skincare closeup",
+     "alts": [
+      "serum drop pipette",
+      "pouring essence into hand"
+     ],
+     "science": true
+    },
+    "target": "clear essence dropping from a glass dropper into a palm",
+    "subject": "essence"
+   },
+   {
+    "text": "Seal everything in with a soft, creamy moisturizer.",
+    "shot": {
+     "query": "applying moisturizer cream face",
+     "alts": [
+      "face cream jar closeup",
+      "woman smoothing cream cheeks"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing white cream onto her cheek from a jar",
+    "subject": "cream"
+   },
+   {
+    "text": "Wake up to calm, glowing skin. Repeat this every night.",
+    "shot": {
+     "query": "glowing skin woman morning",
+     "alts": [
+      "woman smiling soft light",
+      "woman touching cheek bed"
+     ],
+     "science": false
+    },
+    "target": "woman with dewy glowing skin touching her cheek in soft light",
+    "subject": "skin"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.tiktok.com/@ariellelorre/video/7711805106655726879"
+  ],
+  "why_viral": "Speak directly to an age group that feels overlooked, promise a famous result in simple steps, and wrap it in a calm, cozy nighttime mood that viewers save and replay."
+ },
+ "cost": {
+  "est_usd": 0.029243,
+  "input_tokens": 3674,
+  "output_tokens": 2880,
+  "calls": 3
+ }
+}

@@ -1,0 +1,551 @@
+{
+ "id": "run-025",
+ "profileId": "speaking-english-practice",
+ "floor": "speaking-english-practice",
+ "brand": "Speaking English practice",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "A calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:33:47+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "A calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.",
+     "source": "derived brief",
+     "url": "https://www.tiktok.com/@speakenglish_999/video/7515924662203845910",
+     "date": "2026-12-11",
+     "why": "A low-pressure emotional reframe (mistakes mean progress) paired with a tiny repeatable action, delivered over soothing visuals so beginners feel safe, keep watching to the end, and save it as a daily reminder.",
+     "facts": [
+      "Name the fear of making mistakes when speaking English",
+      "Reframe a mistake as proof you are practicing",
+      "Give one tiny action: repeat the sentence aloud",
+      "Show that small repeats add up day by day",
+      "End with an invitation to say one sentence right now"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "A calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.",
+      "url": "https://www.tiktok.com/@speakenglish_999/video/7515924662203845910"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:47+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:33:47+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "You said it wrong today? Good. Now say it one more time."
+     },
+     {
+      "id": "B",
+      "text": "Afraid to speak English out loud? One small mistake can be your starting point."
+     },
+     {
+      "id": "C",
+      "text": "Made a mistake in English today? That means you were practicing. Say it again."
+     }
+    ],
+    "angle": "A calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.",
+    "recommended": "A"
+   },
+   "finished": "2026-12-11T16:33:48+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:33:48+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "You said it wrong today? Good. Now say it one more time."
+     },
+     {
+      "id": "B",
+      "text": "Afraid to speak English out loud? One small mistake can be your starting point."
+     },
+     {
+      "id": "C",
+      "text": "Made a mistake in English today? That means you were practicing. Say it again."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "You said it wrong today. Good. Now say it one more time.",
+      "shot": {
+       "query": "woman speaking at window sunrise",
+       "alts": [
+        "person talking near window morning",
+        "young woman practicing speech indoors"
+       ],
+       "science": false
+      },
+      "target": "woman quietly beside a bright window at sunrise",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Every learner makes mistakes, and each one means you actually tried.",
+      "shot": {
+       "query": "student writing in notebook",
+       "alts": [
+        "hand erasing pencil notebook",
+        "learner studying at desk"
+       ],
+       "science": false
+      },
+      "target": "student's hand erasing a line and rewriting in a notebook",
+      "subject": "notebook",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Don't wait until it feels perfect. Just repeat the sentence out loud.",
+      "shot": {
+       "query": "man talking to mirror",
+       "alts": [
+        "person practicing speech mirror",
+        "man speaking bathroom mirror"
+       ],
+       "science": false
+      },
+      "target": "man repeating a sentence while looking into a bathroom mirror",
+      "subject": "mirror",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "One more sentence today is already better than silence yesterday.",
+      "shot": {
+       "query": "calendar pages turning",
+       "alts": [
+        "hand marking calendar day",
+        "desk calendar close up"
+       ],
+       "science": false
+      },
+      "target": "hand crossing off a day on a wall calendar",
+      "subject": "calendar",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Small tries stack up quietly, like clouds turning into morning light.",
+      "shot": {
+       "query": "sunrise above clouds timelapse",
+       "alts": [
+        "sun rising over sea of clouds",
+        "golden sky clouds aerial"
+       ],
+       "science": false
+      },
+      "target": "sun rising above a sea of orange clouds",
+      "subject": "sun",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Take a breath, say your sentence once more. Follow Speaking English practice for more.",
+      "shot": {
+       "query": "smiling woman taking deep breath",
+       "alts": [
+        "person smiling outdoors calm",
+        "woman closing eyes smiling"
+       ],
+       "science": false
+      },
+      "target": "smiling woman taking a deep breath outdoors in soft light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 70,
+    "seconds": 27,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "speaking-english-practice",
+     "name": "Speaking English practice",
+     "tagline": "Speaking English practice, explained",
+     "accent": "#5f8bdd",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "You said it wrong today? Good. Now say it one more time.",
+      "shot": {
+       "query": "woman speaking at window sunrise",
+       "alts": [
+        "person talking near window morning",
+        "young woman practicing speech indoors"
+       ],
+       "science": false
+      },
+      "target": "woman quietly beside a bright window at sunrise",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Every learner makes mistakes, and each one means you actually tried.",
+      "shot": {
+       "query": "student writing in notebook",
+       "alts": [
+        "hand erasing pencil notebook",
+        "learner studying at desk"
+       ],
+       "science": false
+      },
+      "target": "student's hand erasing a line and rewriting in a notebook",
+      "subject": "notebook",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Don't wait until it feels perfect. Just repeat the sentence out loud.",
+      "shot": {
+       "query": "man talking to mirror",
+       "alts": [
+        "person practicing speech mirror",
+        "man speaking bathroom mirror"
+       ],
+       "science": false
+      },
+      "target": "man repeating a sentence while looking into a bathroom mirror",
+      "subject": "mirror",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "One more sentence today is already better than silence yesterday.",
+      "shot": {
+       "query": "calendar pages turning",
+       "alts": [
+        "hand marking calendar day",
+        "desk calendar close up"
+       ],
+       "science": false
+      },
+      "target": "hand crossing off a day on a wall calendar",
+      "subject": "calendar",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Small tries stack up quietly, like clouds turning into morning light.",
+      "shot": {
+       "query": "sunrise above clouds timelapse",
+       "alts": [
+        "sun rising over sea of clouds",
+        "golden sky clouds aerial"
+       ],
+       "science": false
+      },
+      "target": "sun rising above a sea of orange clouds",
+      "subject": "sun",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Take a breath, say your sentence once more. Follow Speaking English practice for more.",
+      "shot": {
+       "query": "smiling woman taking deep breath",
+       "alts": [
+        "person smiling outdoors calm",
+        "woman closing eyes smiling"
+       ],
+       "science": false
+      },
+      "target": "smiling woman taking a deep breath outdoors in soft light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:49+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:33:49+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "A",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:33:49+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:33:47+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (A calm, spoken 'one more try' pep talk for English learners. Each scene turns on)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:47+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:48+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:48+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:49+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 6 scenes, about 27 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:49+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook A",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "A calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.",
+  "hook": "You said it wrong today? Good. Now say it one more time.",
+  "beats": [
+   "Name the fear of making mistakes when speaking English",
+   "Reframe a mistake as proof you are practicing",
+   "Give one tiny action: repeat the sentence aloud",
+   "Show that small repeats add up day by day",
+   "End with an invitation to say one sentence right now"
+  ],
+  "scenes": [
+   {
+    "text": "You said it wrong today? Good. Now say it one more time.",
+    "shot": {
+     "query": "woman speaking at window sunrise",
+     "alts": [
+      "person talking near window morning",
+      "young woman practicing speech indoors"
+     ],
+     "science": false
+    },
+    "target": "woman speaking quietly beside a bright window at sunrise",
+    "subject": "woman"
+   },
+   {
+    "text": "Every learner makes mistakes, and every mistake means you actually tried.",
+    "shot": {
+     "query": "student writing in notebook",
+     "alts": [
+      "hand erasing pencil notebook",
+      "learner studying at desk"
+     ],
+     "science": false
+    },
+    "target": "student's hand erasing a line and rewriting in a notebook",
+    "subject": "notebook"
+   },
+   {
+    "text": "Don't wait until it feels perfect. Just repeat the sentence out loud.",
+    "shot": {
+     "query": "man talking to mirror",
+     "alts": [
+      "person practicing speech mirror",
+      "man speaking bathroom mirror"
+     ],
+     "science": false
+    },
+    "target": "man repeating a sentence while looking into a bathroom mirror",
+    "subject": "mirror"
+   },
+   {
+    "text": "One more sentence today is already better than silence yesterday.",
+    "shot": {
+     "query": "calendar pages turning",
+     "alts": [
+      "hand marking calendar day",
+      "desk calendar close up"
+     ],
+     "science": false
+    },
+    "target": "hand crossing off a day on a wall calendar",
+    "subject": "calendar"
+   },
+   {
+    "text": "Small tries stack up quietly, like clouds turning into morning light.",
+    "shot": {
+     "query": "sunrise above clouds timelapse",
+     "alts": [
+      "sun rising over sea of clouds",
+      "golden sky clouds aerial"
+     ],
+     "science": false
+    },
+    "target": "sun rising above a sea of orange clouds",
+    "subject": "sun"
+   },
+   {
+    "text": "So take a breath, smile, and say your sentence one more time.",
+    "shot": {
+     "query": "smiling woman taking deep breath",
+     "alts": [
+      "person smiling outdoors calm",
+      "woman closing eyes smiling"
+     ],
+     "science": false
+    },
+    "target": "smiling woman taking a deep breath outdoors in soft light",
+    "subject": "woman"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.tiktok.com/@speakenglish_999/video/7515924662203845910"
+  ],
+  "why_viral": "A low-pressure emotional reframe (mistakes mean progress) paired with a tiny repeatable action, delivered over soothing visuals so beginners feel safe, keep watching to the end, and save it as a daily reminder."
+ },
+ "niche_report": {
+  "name": "Speaking English practice",
+  "tagline": "Speaking English practice, explained",
+  "audience": "Speaking English practice viewers (about 122,608,700 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:33:49+00:00",
+ "autoloop": {
+  "hash": "e255b2fd1797ef018c571da4a3803be085d45496",
+  "score": 0.578331,
+  "rank": 7,
+  "niche": "speaking-english-practice"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2460,
+  "output_tokens": 296,
+  "web_searches": 0,
+  "est_usd": 0.00788,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2460,
+    "output_tokens": 296,
+    "web_searches": 0,
+    "est_usd": 0.00788
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 578,
+    "output_tokens": 88,
+    "web_searches": 0,
+    "est_usd": 0.002036
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1882,
+    "output_tokens": 208,
+    "web_searches": 0,
+    "est_usd": 0.005844
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

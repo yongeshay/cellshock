@@ -1,0 +1,596 @@
+{
+ "id": "run-021",
+ "profileId": "korean-skincare-routines",
+ "floor": "korean-skincare-routines",
+ "brand": "Korean skincare routines",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Skip the product names. Teach why the ORDER of an evening routine matters: each step prepares the skin for the next, going from thin and watery to rich and sealing.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:33:08+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "Skip the product names. Teach why the ORDER of an evening routine matters: each step prepares the skin for the next, going from thin and watery to rich and sealing.",
+     "source": "derived brief",
+     "url": "https://www.instagram.com/reel/DX9jAwhIkQ1/",
+     "date": "2026-12-11",
+     "why": "Reuse the visible-payoff and numbered-steps mechanism: a clear glowing-skin promise, a short ordered sequence of easy steps, and a calm close-up visual for each step, all framed around one simple rule people can remember and save.",
+     "facts": [
+      "Open with the order problem",
+      "Cleanse so the skin is a clean slate",
+      "Soften with a watery toner",
+      "Layer a light serum while skin is damp",
+      "Finish with a rich cream to seal everything in",
+      "Close on calm glowing skin and a simple rule to remember"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "Skip the product names. Teach why the ORDER of an evening routine matters: each step prepares the skin for the next, going from thin and watery to rich and sealing.",
+      "url": "https://www.instagram.com/reel/DX9jAwhIkQ1/"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:08+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:33:08+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Your evening routine isn't failing because of products. It's failing because of the order."
+     },
+     {
+      "id": "B",
+      "text": "Thin to thick: the one rule that makes every evening skincare step work."
+     },
+     {
+      "id": "C",
+      "text": "Same steps, wrong order, and your skin can't use what you apply."
+     }
+    ],
+    "angle": "Skip the product names. Teach why the ORDER of an evening routine matters: each step prepares the skin for the next, going from thin and watery to rich and sealing.",
+    "recommended": "A"
+   },
+   "finished": "2026-12-11T16:33:10+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:33:10+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Your evening routine isn't failing because of products. It's failing because of the order."
+     },
+     {
+      "id": "B",
+      "text": "Thin to thick: the one rule that makes every evening skincare step work."
+     },
+     {
+      "id": "C",
+      "text": "Same steps, wrong order, and your skin can't use what you apply."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "Your evening routine may not be failing because of products, but because of the order.",
+      "shot": {
+       "query": "woman looking at bathroom mirror",
+       "alts": [
+        "woman skincare vanity night",
+        "girl bathroom mirror evening"
+       ],
+       "science": false
+      },
+      "target": "woman in a bathroom looking at her face in the mirror",
+      "subject": "mirror",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Start with a gentle cleanser, so every next step lands on a clean slate.",
+      "shot": {
+       "query": "woman washing face foam",
+       "alts": [
+        "cleansing foam face close up",
+        "woman rinsing face sink"
+       ],
+       "science": false
+      },
+      "target": "woman massaging white foam cleanser across her cheeks with fingertips",
+      "subject": "foam",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Next, a watery toner softens the skin and prepares it for what follows.",
+      "shot": {
+       "query": "patting toner on cheek",
+       "alts": [
+        "toner cotton pad face",
+        "hand pressing toner skin"
+       ],
+       "science": false
+      },
+      "target": "hand patting clear toner onto a cheek",
+      "subject": "toner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Then a light serum goes on while the skin is still slightly damp.",
+      "shot": {
+       "query": "serum dropper close up",
+       "alts": [
+        "serum drop on fingertips",
+        "woman applying serum face"
+       ],
+       "science": false
+      },
+      "target": "glass dropper releasing a serum drop above a fingertip",
+      "subject": "dropper",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The rule is thin to thick, so nothing heavy blocks the lighter steps.",
+      "shot": {
+       "query": "skincare bottles lined up",
+       "alts": [
+        "skincare products vanity shelf",
+        "cosmetic bottles pastel background"
+       ],
+       "science": false
+      },
+      "target": "row of bottles and jars lined up on a shelf",
+      "subject": "bottles",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Finish with a rich cream to seal everything in.",
+      "shot": {
+       "query": "woman applying face cream",
+       "alts": [
+        "moisturizer jar close up",
+        "cream on cheek smoothing"
+       ],
+       "science": false
+      },
+      "target": "woman smoothing rich cream from a jar onto her cheek",
+      "subject": "cream",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Calm, glowing skin starts with the right order. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "woman waking up smiling",
+       "alts": [
+        "morning light bedroom woman",
+        "glowing skin portrait morning"
+       ],
+       "science": false
+      },
+      "target": "woman waking in bed with soft morning light on her face",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 91,
+    "seconds": 35,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "korean-skincare-routines",
+     "name": "Korean skincare routines",
+     "tagline": "Korean skincare routines, explained",
+     "accent": "#dd925f",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "Your evening routine isn't failing because of products. It's failing because of the order.",
+      "shot": {
+       "query": "woman looking at bathroom mirror",
+       "alts": [
+        "woman skincare vanity night",
+        "girl bathroom mirror evening"
+       ],
+       "science": false
+      },
+      "target": "woman in a bathroom looking at her face in the mirror",
+      "subject": "mirror",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Start with a gentle cleanser, so every next step lands on a clean slate.",
+      "shot": {
+       "query": "woman washing face foam",
+       "alts": [
+        "cleansing foam face close up",
+        "woman rinsing face sink"
+       ],
+       "science": false
+      },
+      "target": "woman massaging white foam cleanser across her cheeks with fingertips",
+      "subject": "foam",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Next, a watery toner softens the skin and prepares it for what follows.",
+      "shot": {
+       "query": "patting toner on cheek",
+       "alts": [
+        "toner cotton pad face",
+        "hand pressing toner skin"
+       ],
+       "science": false
+      },
+      "target": "hand patting clear toner onto a cheek",
+      "subject": "toner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Then a light serum goes on while the skin is still slightly damp.",
+      "shot": {
+       "query": "serum dropper close up",
+       "alts": [
+        "serum drop on fingertips",
+        "woman applying serum face"
+       ],
+       "science": false
+      },
+      "target": "glass dropper releasing a serum drop above a fingertip",
+      "subject": "dropper",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The rule is thin to thick, so nothing heavy blocks the lighter steps.",
+      "shot": {
+       "query": "skincare bottles lined up",
+       "alts": [
+        "skincare products vanity shelf",
+        "cosmetic bottles pastel background"
+       ],
+       "science": false
+      },
+      "target": "row of bottles and jars lined up on a shelf",
+      "subject": "bottles",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Finish with a rich cream to seal everything in.",
+      "shot": {
+       "query": "woman applying face cream",
+       "alts": [
+        "moisturizer jar close up",
+        "cream on cheek smoothing"
+       ],
+       "science": false
+      },
+      "target": "woman smoothing rich cream from a jar onto her cheek",
+      "subject": "cream",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Calm, glowing skin starts with the right order. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "woman waking up smiling",
+       "alts": [
+        "morning light bedroom woman",
+        "glowing skin portrait morning"
+       ],
+       "science": false
+      },
+      "target": "woman waking in bed with soft morning light on her face",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:11+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:33:11+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "A",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:33:11+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:33:08+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (Skip the product names. Teach why the ORDER of an evening routine matters: each )",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:08+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:10+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:10+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:11+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 35 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:11+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook A",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Skip the product names. Teach why the ORDER of an evening routine matters: each step prepares the skin for the next, going from thin and watery to rich and sealing.",
+  "hook": "Your evening routine isn't failing because of products. It's failing because of the order.",
+  "beats": [
+   "Open with the order problem",
+   "Cleanse so the skin is a clean slate",
+   "Soften with a watery toner",
+   "Layer a light serum while skin is damp",
+   "Finish with a rich cream to seal everything in",
+   "Close on calm glowing skin and a simple rule to remember"
+  ],
+  "scenes": [
+   {
+    "text": "Your evening routine isn't failing because of products, it's failing because of the order.",
+    "shot": {
+     "query": "woman looking at bathroom mirror",
+     "alts": [
+      "woman skincare vanity night",
+      "girl bathroom mirror evening"
+     ],
+     "science": false
+    },
+    "target": "woman in a bathroom looking at her face in the mirror",
+    "subject": "mirror"
+   },
+   {
+    "text": "Start with a gentle cleanser, so every next step lands on a clean slate.",
+    "shot": {
+     "query": "woman washing face foam",
+     "alts": [
+      "cleansing foam face close up",
+      "woman rinsing face sink"
+     ],
+     "science": false
+    },
+    "target": "woman massaging white foam cleanser across her cheeks with fingertips",
+    "subject": "foam"
+   },
+   {
+    "text": "Next, a watery toner softens the skin and helps it drink in what follows.",
+    "shot": {
+     "query": "patting toner on cheek",
+     "alts": [
+      "toner cotton pad face",
+      "hand pressing toner skin"
+     ],
+     "science": false
+    },
+    "target": "hand patting clear toner onto a cheek",
+    "subject": "toner"
+   },
+   {
+    "text": "Then a light serum goes on while the skin is still slightly damp.",
+    "shot": {
+     "query": "serum dropper close up",
+     "alts": [
+      "serum drop on fingertips",
+      "woman applying serum face"
+     ],
+     "science": false
+    },
+    "target": "glass dropper releasing a serum drop above a fingertip",
+    "subject": "dropper"
+   },
+   {
+    "text": "Thin to thick is the rule, so nothing heavy blocks the lighter steps.",
+    "shot": {
+     "query": "skincare bottles lined up",
+     "alts": [
+      "skincare products vanity shelf",
+      "cosmetic bottles pastel background"
+     ],
+     "science": false
+    },
+    "target": "row of skincare bottles and jars lined up on a shelf",
+    "subject": "bottles"
+   },
+   {
+    "text": "Seal it all with a rich cream, and let the night do the work.",
+    "shot": {
+     "query": "woman applying face cream",
+     "alts": [
+      "moisturizer jar close up",
+      "cream on cheek smoothing"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing rich cream from a jar onto her cheek",
+    "subject": "cream"
+   },
+   {
+    "text": "Wake up to calm, glowing skin, simply because you got the order right.",
+    "shot": {
+     "query": "woman waking up smiling",
+     "alts": [
+      "morning light bedroom woman",
+      "glowing skin portrait morning"
+     ],
+     "science": false
+    },
+    "target": "woman waking in bed with soft morning light on her face",
+    "subject": "woman"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DX9jAwhIkQ1/"
+  ],
+  "why_viral": "Reuse the visible-payoff and numbered-steps mechanism: a clear glowing-skin promise, a short ordered sequence of easy steps, and a calm close-up visual for each step, all framed around one simple rule people can remember and save."
+ },
+ "niche_report": {
+  "name": "Korean skincare routines",
+  "tagline": "Korean skincare routines, explained",
+  "audience": "Korean skincare routines viewers (about 21,998,600 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:33:11+00:00",
+ "autoloop": {
+  "hash": "584dee23727ae07006f3c4eee1c7cb01c533d5e9",
+  "score": 1.7734789999999998,
+  "rank": 3,
+  "niche": "korean-skincare-routines"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2577,
+  "output_tokens": 336,
+  "web_searches": 0,
+  "est_usd": 0.008514,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2577,
+    "output_tokens": 336,
+    "web_searches": 0,
+    "est_usd": 0.008514
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 590,
+    "output_tokens": 86,
+    "web_searches": 0,
+    "est_usd": 0.00204
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1987,
+    "output_tokens": 250,
+    "web_searches": 0,
+    "est_usd": 0.006474
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

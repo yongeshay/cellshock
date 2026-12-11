@@ -1,0 +1,2 @@
+[{"text": "Teeth are harder than you think.", "header": "ENAMEL", "sub": "hardest tissue", "visual": [{"type": "stat", "text": "5", "label": "on the hardness scale", "cue": "harder"}]},
+ {"text": "Follow along for more.", "header": "MORE", "sub": "next time", "visual": [{"type": "icon", "name": "dna", "cue": 0.1}], "follow_tag": true}]

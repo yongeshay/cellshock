@@ -1,0 +1,204 @@
+{
+ "id": "run-029",
+ "profileId": "bedwetting-and-potty-training",
+ "floor": "bedwetting-and-potty-training",
+ "brand": "Bedwetting and potty training",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Reassure parents that bedwetting after 5 is common and not the child's fault, then give 3 calm, evidence-aligned habits (a routine, smart evening drinking, a no-shame response) plus when to see a pediatrician.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Reassure parents that bedwetting after 5 is common and not the child's fault, then give 3 calm, evidence-aligned habits (a routine, smart evening drinking, a no-shame response) plus when to see a pediatrician.",
+  "hook": "If your child still wets the bed after five, here's what actually helps.",
+  "beats": [
+   "Hook: name the worry and normalize it",
+   "Reassure: it's common and not the child's fault",
+   "Drop the shame: respond calmly",
+   "Habit 1: regular bathroom trips, including one right before bed",
+   "Habit 2: shift drinks earlier in the day",
+   "Habit 3: make nights easy with a protected mattress",
+   "When to ask the pediatrician, then the save/share CTA"
+  ],
+  "scenes": [
+   {
+    "text": "If your child still wets the bed after five, you're not alone.",
+    "shot": {
+     "query": "child sleeping bedroom night",
+     "alts": [
+      "kid asleep in bed",
+      "dim bedroom child blanket"
+     ],
+     "science": false
+    },
+    "target": "a young child sleeping in a bed in a dim bedroom",
+    "subject": "child"
+   },
+   {
+    "text": "It's very common at this age, and it's almost never the child's fault.",
+    "shot": {
+     "query": "parent tucking child blanket",
+     "alts": [
+      "mother covering sleeping kid",
+      "father tucks in son"
+     ],
+     "science": false
+    },
+    "target": "a parent gently pulling a blanket over a sleeping child",
+    "subject": "parent"
+   },
+   {
+    "text": "Shame makes it harder, so keep your reaction calm and kind.",
+    "shot": {
+     "query": "mother hugging child bed",
+     "alts": [
+      "parent comforting kid morning",
+      "dad hugging daughter bedroom"
+     ],
+     "science": false
+    },
+    "target": "a mother hugging a child sitting on a bed",
+    "subject": "mother"
+   },
+   {
+    "text": "Build a routine: regular bathroom trips, and one last visit before bed.",
+    "shot": {
+     "query": "child walking to bathroom",
+     "alts": [
+      "kid toilet bathroom",
+      "child brushing teeth bedtime"
+     ],
+     "science": false
+    },
+    "target": "a child walking into a bright bathroom toward the toilet",
+    "subject": "toilet"
+   },
+   {
+    "text": "Offer most drinks earlier in the day, and fewer right before sleep.",
+    "shot": {
+     "query": "child drinking water glass",
+     "alts": [
+      "kid drinking water kitchen",
+      "girl holding water glass"
+     ],
+     "science": false
+    },
+    "target": "a child drinking from a water glass at a kitchen table",
+    "subject": "water glass"
+   },
+   {
+    "text": "A waterproof mattress protector makes nights easier for everyone.",
+    "shot": {
+     "query": "making bed fresh sheets",
+     "alts": [
+      "parent changing bed sheets",
+      "smoothing bedsheet"
+     ],
+     "science": false
+    },
+    "target": "a parent smoothing a fresh sheet over a child's mattress",
+    "subject": "sheet"
+   },
+   {
+    "text": "If it continues, ask your pediatrician. Save this for a parent who needs it.",
+    "shot": {
+     "query": "pediatrician talking to parent",
+     "alts": [
+      "doctor with child and mother",
+      "pediatric checkup"
+     ],
+     "science": true
+    },
+    "target": "a pediatrician talking with a parent and child in a clinic",
+    "subject": "pediatrician"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.instagram.com/reel/DVRJnaYknyH/"
+  ],
+  "why_viral": "A relatable parental worry opened with reassurance instead of shame, a short list of easy things to try tonight, and a save/share ask that lets parents pass the relief on to others."
+ },
+ "niche_report": {
+  "name": "Bedwetting and potty training",
+  "tagline": "Bedwetting and potty training, explained",
+  "audience": "Bedwetting and potty training viewers (about 9,753,692 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "676bca2a4708a18271a356e37f54ecc90fc862ed",
+  "score": 0.218484,
+  "rank": 11,
+  "niche": "bedwetting-and-potty-training"
+ }
+}

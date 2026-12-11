@@ -1,0 +1,5 @@
+{
+  "cleanUrls": true,
+  "functions": { "api/*.js": { "maxDuration": 20 } },
+  "headers": [{ "source": "/(.*)", "headers": [{ "key": "X-Frame-Options", "value": "DENY" }, { "key": "Referrer-Policy", "value": "same-origin" }] }]
+}

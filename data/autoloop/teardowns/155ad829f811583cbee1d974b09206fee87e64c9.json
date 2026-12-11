@@ -1,0 +1,54 @@
+{
+ "hash": "155ad829f811583cbee1d974b09206fee87e64c9",
+ "url": "https://www.instagram.com/reel/DWMVJdrlcD8/",
+ "platform": "instagram",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:18:18+00:00",
+ "transcript": "Stop saying \"thing\" The thing is, no, the issue is. This thing, no, this factor. The best thing, no, the best aspect. One more thing, no, one more detail. The main thing, no, the key element. A good thing, no, a benefit. A bad thing, no, a drawback. Thing is the most overused word in English. Specific words make you sound intelligent. In a meeting, who sounds sharper? The main thing is quality, or the key element is quality. Replacing thing is the fastest way to sound more intelligent in English. Click the link in my bio to start following the system and learning even more vocabulary.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Stop saying \"thing\""
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "The thing is, no, the issue is. This thing, no, this factor. The best thing, no, the best aspect. One more thing, no, one more detail. The main thing, no, the key element. A good thing, no, a benefit. A bad thing, no, a drawback. Thing is the most overused word in English. Specific words make you sound intelligent."
+  },
+  {
+   "start": 27.0,
+   "end": 46.557,
+   "text": "In a meeting, who sounds sharper? The main thing is quality, or the key element is quality. Replacing thing is the fastest way to sound more intelligent in English. Click the link in my bio to start following the system and learning even more vocabulary."
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 46.557,
+  "per_min": 0.0
+ },
+ "velocity": 183.627,
+ "velocity_ratio": 0.18363,
+ "audio_trending": true,
+ "music": {
+  "id": "26127943526907321",
+  "title": "Original audio",
+  "artist": "speakenglishwithtiffani"
+ },
+ "hook": {
+  "text": "Stop saying \"thing\"",
+  "visual": "A woman with braided hair in a blue sweater sits in front of a microphone, with a blue-lit bookshelf and potted plants behind her. She gestures with her hands and speaks to the camera, moving from a closed-mouth pause to talking mid-sentence in a medium close-up.",
+  "overlay_text": "STOP SAYING \"THING\" saying thing."
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.95, \"audience\": \"Intermediate ESL learners and non-native professionals who want to sound sharper in meetings and conversations. They watch for quick, directly usable vocabulary swaps.\", \"structure\": {\"beats\": [\"Blunt command hook: stop saying a common word\", \"Rapid-fire list of 'weak phrase, no, stronger phrase' swaps\", \"Claim that the word is the most overused in English\", \"Meeting scenario asking who sounds sharper\", \"Side-by-side sentence comparison\", \"Promise that this is the fastest way to sound intelligent\", \"CTA to the link in bio\"]}, \"why_viral\": \"It opens with a prohibition aimed at a word every learner uses daily, which creates instant self-recognition and a little guilt. The 'no, say this instead' rhythm gives seven usable swaps in under 50 seconds, so people save it and rewatch. The meeting comparison ties vocabulary to status, so viewers feel they're gaining a career edge, and the closing question invites comments.\", \"reusable_brief\": {\"angle\": \"Take a different filler that learners overuse, the word 'very', and show how one precise adjective replaces it. Frame it as a way to sound confident at work.\", \"hook\": \"If you keep saying 'very', your English sounds smaller than you are.\", \"beats\": [\"Call out the habit of piling 'very' onto weak adjectives\", \"Swap 1: very tired becomes exhausted\", \"Swap 2: very big becomes enormous\", \"Swap 3: very good becomes excellent\", \"Show a work scene where precise words sound more confident\", \"Ask which swap the viewer will use tomorrow\"], \"scenes\": [{\"voice\": \"If you keep saying very, your English sounds smaller than you are.\", \"shot\": {\"query\": \"person speaking nervously at meeting\", \"alts\": [\"woman talking in office\", \"businessman presenting to colleagues\"], \"science\": false}, \"target\": \"woman speaking to colleagues around a conference table\", \"subject\": \"conference table\"}, {\"voice\": \"Very tired is weak. Say exhausted, and the feeling lands instantly.\", \"shot\": {\"query\": \"tired man rubbing eyes desk\", \"alts\": [\"exhausted worker at laptop\", \"sleepy employee late night office\"], \"science\": false}, \"target\": \"tired man rubbing his eyes at a desk with a laptop\", \"subject\": \"laptop\"}, {\"voice\": \"Very big becomes enormous. One word, and the picture gets clearer.\", \"shot\": {\"query\": \"huge skyscraper looking up\", \"alts\": [\"enormous building city aerial\", \"giant tower low angle\"], \"science\": false}, \"target\": \"camera tilts up along a huge glass skyscraper\", \"subject\": \"skyscraper\"}, {\"voice\": \"Very good becomes excellent. Short, strong, and it sounds sure of itself.\", \"shot\": {\"query\": \"manager smiling thumbs up office\", \"alts\": [\"colleagues high five office\", \"happy team celebrating success\"], \"science\": false}, \"target\": \"smiling manager giving a thumbs up in a bright office\", \"subject\": \"manager\"}, {\"voice\": \"In a meeting, precise words make people trust your opinion faster.\", \"shot\": {\"query\": \"business meeting people listening\", \"alts\": [\"team discussion boardroom\", \"woman presenting t",
+ "cost": {
+  "est_usd": 0.040552,
+  "input_tokens": 4858,
+  "output_tokens": 3814,
+  "calls": 3
+ }
+}

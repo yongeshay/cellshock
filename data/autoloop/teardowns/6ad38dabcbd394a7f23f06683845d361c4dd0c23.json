@@ -1,0 +1,179 @@
+{
+ "hash": "6ad38dabcbd394a7f23f06683845d361c4dd0c23",
+ "url": "https://www.tiktok.com/@skillfulenglish/video/7688883776675466528",
+ "platform": "tiktok",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:23:21+00:00",
+ "transcript": "Excuse me. Is this bus going downtown? Yes, it is. Great. Can I get on? Of course. Come in. How much is a ticket? It's $2. Can I pay with cash? Yes, you can. Here you go. Thank you. Here's your ticket. Do I need to keep it? Yes, keep it with you. Can I sit here? Yes, that seat is free. Should I put my bag here? Keep it on your lap, please. How long does it take? About 15 minutes. Is there a lot of traffic? No, the road is clear. Is my stop near? Yes, it's the next stop. Should I press the button? Yes, press it now, please. Here we are. This is your stop. Thank you for your help. You're welcome. Have a nice day. You too. Goodbye. You're home. Are you tired? Yes, and I'm very hungry. How about a sandwich? Yes, please. Thank you. Did you have a good day? Yes, but the bus was very slow. Was there a lot of traffic? Yes, there were many cars.",
+ "transcript_source": "subs",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.56,
+   "text": "Excuse me. Is this bus going downtown?"
+  },
+  {
+   "start": 2.62,
+   "end": 4.74,
+   "text": "Yes, it is. Great."
+  },
+  {
+   "start": 4.741,
+   "end": 6.501,
+   "text": "Can I get on? Of course."
+  },
+  {
+   "start": 6.502,
+   "end": 8.681,
+   "text": "Come in. How much is a ticket?"
+  },
+  {
+   "start": 8.7,
+   "end": 9.92,
+   "text": "It's $2."
+  },
+  {
+   "start": 11.02,
+   "end": 12.94,
+   "text": "Can I pay with cash? Yes,"
+  },
+  {
+   "start": 12.941,
+   "end": 15.121,
+   "text": "you can. Here you go."
+  },
+  {
+   "start": 15.34,
+   "end": 17.0,
+   "text": "Thank you. Here's your ticket."
+  },
+  {
+   "start": 17.22,
+   "end": 19.3,
+   "text": "Do I need to keep it? Yes,"
+  },
+  {
+   "start": 19.301,
+   "end": 22.001,
+   "text": "keep it with you. Can I sit here?"
+  },
+  {
+   "start": 22.1,
+   "end": 23.88,
+   "text": "Yes, that seat is free."
+  },
+  {
+   "start": 24.1,
+   "end": 27.24,
+   "text": "Should I put my bag here? Keep it on your lap, please."
+  },
+  {
+   "start": 28.22,
+   "end": 30.9,
+   "text": "How long does it take? About 15 minutes."
+  },
+  {
+   "start": 30.901,
+   "end": 32.401,
+   "text": "Is there a lot of traffic?"
+  },
+  {
+   "start": 32.46,
+   "end": 34.2,
+   "text": "No, the road is clear."
+  },
+  {
+   "start": 34.94,
+   "end": 36.9,
+   "text": "Is my stop near? Yes,"
+  },
+  {
+   "start": 36.901,
+   "end": 39.601,
+   "text": "it's the next stop. Should I press the button?"
+  },
+  {
+   "start": 39.7,
+   "end": 41.6,
+   "text": "Yes, press it now, please."
+  },
+  {
+   "start": 42.66,
+   "end": 44.66,
+   "text": "Here we are. This is your stop."
+  },
+  {
+   "start": 44.661,
+   "end": 46.741,
+   "text": "Thank you for your help. You're welcome."
+  },
+  {
+   "start": 46.742,
+   "end": 49.961,
+   "text": "Have a nice day. You too. Goodbye."
+  },
+  {
+   "start": 51.5,
+   "end": 53.42,
+   "text": "You're home. Are you tired?"
+  },
+  {
+   "start": 53.421,
+   "end": 55.341,
+   "text": "Yes, and I'm very hungry."
+  },
+  {
+   "start": 55.342,
+   "end": 57.341,
+   "text": "How about a sandwich? Yes, please."
+  },
+  {
+   "start": 57.342,
+   "end": 59.621,
+   "text": "Thank you. Did you have a good day?"
+  },
+  {
+   "start": 59.622,
+   "end": 61.421,
+   "text": "Yes, but the bus was very slow."
+  },
+  {
+   "start": 61.422,
+   "end": 62.941,
+   "text": "Was there a lot of traffic?"
+  },
+  {
+   "start": 62.942,
+   "end": 64.521,
+   "text": "Yes, there were many cars."
+  }
+ ],
+ "cuts": {
+  "count": 3,
+  "shots": 4,
+  "pacing_s": 16.24,
+  "per_min": 2.77
+ },
+ "velocity": 399.26,
+ "velocity_ratio": 0.00053,
+ "audio_trending": false,
+ "music": {
+  "id": "7688883862810348320",
+  "title": "original sound",
+  "artist": "Skillful English"
+ },
+ "hook": {
+  "text": "Excuse me. Is this bus going downtown?",
+  "visual": "An animated scene shows a smiling boy in a yellow hoodie and backpack standing on a city sidewalk, speaking to a bus driver in a blue uniform seated in the open doorway of a blue city bus. The camera is static and medium-wide, and the boy gestures with an open hand in the final frame.",
+  "overlay_text": "Excuse me, is this bus going downtown?"
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.95, \"audience\": \"Beginner (A1) English learners, many non-native speakers worldwide, who want simple, realistic dialogues they can memorize and reuse. They watch for listening practice, repeating aloud, and gaining confidence in everyday situations like travel.\", \"structure\": {\"beats\": [\"Hook: a learner asks a driver a simple, real-life question at the bus door\", \"Rapid back-and-forth Q&A covering fare, payment, ticket and seat\", \"Travel questions about duration, traffic and the stop\", \"Polite goodbye with set phrases (thank you, you're welcome, have a nice day)\", \"Scene change to home with a new mini-dialogue about the day, using past tense\", \"Ends on a natural question-answer with no explicit CTA\"], \"cta\": \"none\"}, \"why_viral\": \"It drops the viewer into a situation every traveler will face, with a first line that works like a ready-made survival phrase. Short, predictable question-and-answer pairs make it easy to follow, repeat aloud and memorize, so people rewatch and save it. The friendly animated characters keep it low-pressure for beginners, and the title's clear A1 label tells the right audience it's for them. Reusing one familiar scenario across many episodes also builds a habit and a binge-worthy series.\", \"reusable_brief\": {\"angle\": \"One calm, true-to-life travel moment turned into three phrases a beginner can say out loud today: asking if a bus goes where you want to go, with a pause for the viewer to repeat each line.\", \"hook\": \"You are at the bus stop, and you do not know which bus to take. Say this.\", \"beats\": [\"Set the scene: a stop, a bus arrives, you feel unsure\", \"Phrase one: ask if the bus goes to your place\", \"Phrase two: ask the price and how to pay\", \"Phrase three: ask how to know when your stop comes\", \"Repeat-aloud challenge: say all three in order\", \"Gentle close: tomorrow you will be ready for the real bus\"], \"scenes\": [{\"voiceover\": \"You are at a bus stop, and you are not sure which bus to take.\", \"shot\": {\"query\": \"person waiting at bus stop\", \"alts\": [\"commuter bus stop city\", \"woman checking bus stop sign\"], \"science\": false}, \"target\": \"a person standing at a city bus stop as a bus approaches\", \"subject\": \"bus stop\"}, {\"voiceover\": \"First, ask the driver: Excuse me, does this bus go downtown?\", \"shot\": {\"query\": \"bus driver door open\", \"alts\": [\"passenger talking to bus driver\", \"bus doors opening street\"], \"science\": false}, \"target\": \"a bus driver sitting at the open door while a passenger speaks\", \"subject\": \"bus driver\"}, {\"voiceover\": \"Next, ask about the price: How much is a ticket?\", \"shot\": {\"query\": \"paying bus fare coins\", \"alts\": [\"hand giving cash bus\", \"buying bus ticket\"], \"science\": false}, \"target\": \"a hand giving coins to a bus fare box\", \"subject\": \"coins\"}, {\"voiceover\": \"Then find a seat and ask: Can I sit here?\", \"shot\": {\"query\": \"passenger sitting on bus\", \"alts\": [\"bus interior empty seats\", \"person sits by bus window\"], \"science\": false}, \"target\": \"a passenger sitting down o",
+ "cost": {
+  "est_usd": 0.03378,
+  "input_tokens": 4494,
+  "output_tokens": 3088,
+  "calls": 3
+ }
+}

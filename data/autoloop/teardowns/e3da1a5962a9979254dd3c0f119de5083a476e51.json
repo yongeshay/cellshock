@@ -1,0 +1,49 @@
+{
+ "hash": "e3da1a5962a9979254dd3c0f119de5083a476e51",
+ "url": "https://www.tiktok.com/@drvanitarattan/video/6887980428649696513",
+ "platform": "tiktok",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:30:49+00:00",
+ "transcript": "Lil Mama show me I can move Go ahead, put your back into a way Do you think like an eight-nine-two-way? Shake, did you shake that ass girl?",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Lil Mama show me I can move"
+  },
+  {
+   "start": 2.0,
+   "end": 15.082,
+   "text": "Go ahead, put your back into a way Do you think like an eight-nine-two-way? Shake, did you shake that ass girl?"
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 15.082,
+  "per_min": 0.0
+ },
+ "velocity": 2.574,
+ "velocity_ratio": 0.0,
+ "audio_trending": false,
+ "music": {
+  "id": "6795314762898049797",
+  "title": "yike or die remix",
+  "artist": "sydney\u2661\u208a\u02da"
+ },
+ "hook": {
+  "text": "Lil Mama show me I can move",
+  "visual": "A smiling woman with voluminous dark curly hair, wearing a navy and rose-gold geometric-print velvet top and jeans with a belt, stands in a bright living room with a white sofa. Over the first two seconds she moves from a centered, facing-camera pose to raising her arms above her head and then spreading them wide with an excited, open-mouthed laugh, in a medium shot.",
+  "overlay_text": "My 2 fave cleansers for oily skin"
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.35, \"audience\": \"Young women with oily or combination skin who want a quick, low-effort cleanser recommendation. They watch for the product answer and the upbeat trending sound, not for a skincare lesson. The Korean-skincare angle is only implied by the drugstore and dermatologist-brand hashtags.\", \"structure\": {\"beats\": [\"Upbeat trending audio starts and she opens with a big, energetic pose\", \"Text overlay promises a payoff: two favorite cleansers for oily skin\", \"She dances and laughs in one continuous take, with no cuts\", \"Hashtags (brand names, oily skin) carry all the product information\", \"The loop ends on the same energy it started with\"], \"cta\": \"none\"}, \"why_viral\": \"It pairs a clear, specific promise (2 cleansers for oily skin) with a trending sound and a charismatic creator, so it works as a low-friction shareable. The first two seconds are pure energy with no setup, which stops the scroll. The brand hashtags catch search traffic from people looking for product picks. Views are modest for a creator with 1.5M followers, which suggests the dance outweighed the actual skincare value and the payoff was thin.\", \"reusable_brief\": {\"angle\": \"Oily skin needs a gentler two-step cleanse, not a harsher face wash. A calm voice-over walks through the Korean double-cleanse logic in simple steps.\", \"hook\": \"If your skin is oily, stop scrubbing it harder. Cleanse it twice, gently.\", \"beats\": [\"Challenge the harsh-wash habit with a bold opening claim\", \"Step one: an oil cleanser melts away sunscreen and sebum\", \"Step two: a gentle water-based foam cleanser removes what's left\", \"Explain that stripped skin makes more oil to compensate\", \"Show the calm, balanced result after a few weeks\", \"Close with a soft question that invites comments\"], \"scenes\": [{\"voice\": \"If your skin is oily, stop scrubbing harder. Cleanse twice, gently.\", \"shot\": {\"query\": \"woman washing face sink\", \"alts\": [\"girl scrubbing face bathroom\", \"woman face wash mirror\"], \"science\": false}, \"target\": \"woman scrubbing her face at a bathroom sink\", \"subject\": \"woman\"}, {\"voice\": \"First, an oil cleanser melts sunscreen and extra sebum off your skin.\", \"shot\": {\"query\": \"cleansing oil pump hand\", \"alts\": [\"massaging face with oil cleanser\", \"cleansing balm skincare\"], \"science\": false}, \"target\": \"hand pumping cleansing oil from a bottle into palm\", \"subject\": \"cleansing oil\"}, {\"voice\": \"Massage it in slowly, then rinse with warm water until it turns milky.\", \"shot\": {\"query\": \"rinsing face warm water\", \"alts\": [\"splashing water on face\", \"woman massaging face cleanser\"], \"science\": false}, \"target\": \"woman rinsing her face with warm water over a sink\", \"subject\": \"face\"}, {\"voice\": \"Second, a gentle foam cleanser lifts away whatever the oil left behind.\", \"shot\": {\"query\": \"foam cleanser lather hands\", \"alts\": [\"face wash foam palms\", \"facial cleanser lather face\"], \"science\": false}, \"target\": \"hands working white foam cleanser into a lather\", \"subject\": \"foam\"}, {\"voic",
+ "cost": {
+  "est_usd": 0.039745,
+  "input_tokens": 3954,
+  "output_tokens": 3915,
+  "calls": 3
+ }
+}

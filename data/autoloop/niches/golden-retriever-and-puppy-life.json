@@ -1,0 +1,55 @@
+{
+ "slug": "golden-retriever-and-puppy-life",
+ "name": "Golden retriever and puppy life",
+ "hashtags": [
+  "goldenretriever",
+  "puppylife",
+  "puppyoftheday",
+  "dogs"
+ ],
+ "source": "derived",
+ "category": "pets",
+ "generated_at": 1797002092,
+ "audience": {
+  "creator_followers_sum": 0,
+  "playstore_installs_proxy": 1051015,
+  "estimated_total": 1051015
+ },
+ "posting_velocity": {
+  "posts_per_day": 0.011,
+  "by_platform": {
+   "instagram": 0.011
+  }
+ },
+ "competition": {
+  "distinct_creators": 7,
+  "median_followers": null
+ },
+ "sample_count": 23,
+ "top_music": [
+  {
+   "title": "Original audio",
+   "artist": "benny_and_remy",
+   "uses": 1
+  }
+ ],
+ "samples": [
+  {
+   "url": "https://www.instagram.com/p/DHYnmSYppVC/",
+   "platform": "instagram",
+   "views": 25696598,
+   "followers": null,
+   "velocity": 1694.074,
+   "score": 1.69407,
+   "title": "Shadow’s “plop” is the cutest! #goldenretriever #goldenretrieverpuppy #goldenretrievers #puppy #puppiesofinstagram #pupp"
+  }
+ ],
+ "score": 1.694074,
+ "platform_coverage": {
+  "youtube": 16,
+  "tiktok": 0,
+  "instagram": 7
+ },
+ "coverage_note": "tiktok: no samples; 16 samples metadata_partial",
+ "fallback": false
+}

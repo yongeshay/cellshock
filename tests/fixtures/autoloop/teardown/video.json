@@ -1,0 +1,4 @@
+{"hash":"h1","url":"https://example.com/v/1","platform":"youtube","id":"1","niche":"Home Fitness","title":"One trick that saves hours","description":"quick tip","uploader":"u","uploader_id":"UC1",
+ "followers":5000,"views":100000,"likes":9000,"comments_count":3,"upload_ts":1765000000,"duration":3,"width":320,"height":240,"tags":["fitness"],
+ "music":{"id":"m1","title":"Sunny Beat","artist":"DJ X"},"media":"data/autoloop/media/h1.mp4","subs":"data/autoloop/subs/h1.vtt",
+ "comments":[{"text":"love this","likes":5,"author":"a"},{"text":"does it work?","likes":2,"author":"b"},{"text":"lol","likes":1,"author":"c"}],"fetched_at":1765036000,"fetch_error":null}

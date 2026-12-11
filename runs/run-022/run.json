@@ -1,0 +1,551 @@
+{
+ "id": "run-022",
+ "profileId": "korean-skincare-routines",
+ "floor": "korean-skincare-routines",
+ "brand": "Korean skincare routines",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Glass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:33:17+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "Glass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.",
+     "source": "derived brief",
+     "url": "https://www.tiktok.com/@ariellelorre/video/7711805106655726879",
+     "date": "2026-12-11",
+     "why": "Speak directly to an age group that feels overlooked, promise a famous result in simple steps, and wrap it in a calm, cozy nighttime mood that viewers save and replay.",
+     "facts": [
+      "Challenge the belief that glass skin is for the young",
+      "Cleanse gently to remove the day",
+      "Layer toner and essence for hydration",
+      "Seal with serum and cream",
+      "Finish with the calm glow and a reminder to repeat nightly"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "Glass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.",
+      "url": "https://www.tiktok.com/@ariellelorre/video/7711805106655726879"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:17+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:33:17+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Think glass skin is only for twenty-somethings? Your night routine says otherwise."
+     },
+     {
+      "id": "B",
+      "text": "Glass skin after 40 doesn't need ten products, just five calm steps."
+     },
+     {
+      "id": "C",
+      "text": "Tonight, wind down with five simple steps that layer hydration into your skin."
+     }
+    ],
+    "angle": "Glass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.",
+    "recommended": "A"
+   },
+   "finished": "2026-12-11T16:33:18+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:33:18+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Think glass skin is only for twenty-somethings? Your night routine says otherwise."
+     },
+     {
+      "id": "B",
+      "text": "Glass skin after 40 doesn't need ten products, just five calm steps."
+     },
+     {
+      "id": "C",
+      "text": "Tonight, wind down with five simple steps that layer hydration into your skin."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "Many people think glass skin belongs to your twenties. It does not.",
+      "shot": {
+       "query": "woman bathrobe bathroom mirror",
+       "alts": [
+        "woman in robe skincare",
+        "woman looking in mirror evening"
+       ],
+       "science": false
+      },
+      "target": "woman in white robe standing at bathroom mirror warm light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Start by washing away the day with a gentle cleanse.",
+      "shot": {
+       "query": "woman washing face sink",
+       "alts": [
+        "face cleansing foam hands",
+        "splashing water on face"
+       ],
+       "science": false
+      },
+      "target": "woman washing her face with foam at a bathroom sink",
+      "subject": "face",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Press a hydrating toner into damp skin with your palms.",
+      "shot": {
+       "query": "applying toner palms face",
+       "alts": [
+        "pressing hands on cheeks skincare",
+        "toner bottle cotton pad"
+       ],
+       "science": false
+      },
+      "target": "hands pressing toner into cheeks dewy skin close-up",
+      "subject": "toner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Layer a light essence, and let each layer sink in.",
+      "shot": {
+       "query": "essence dropper skincare closeup",
+       "alts": [
+        "serum drop pipette",
+        "pouring essence into hand"
+       ],
+       "science": true
+      },
+      "target": "clear essence dropping from a glass dropper into a palm",
+      "subject": "essence",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Seal it all in with a serum and a soft cream.",
+      "shot": {
+       "query": "applying moisturizer cream face",
+       "alts": [
+        "face cream jar closeup",
+        "woman smoothing cream cheeks"
+       ],
+       "science": false
+      },
+      "target": "woman smoothing white cream onto her cheek from a jar",
+      "subject": "cream",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Repeat this each night. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "glowing skin woman morning",
+       "alts": [
+        "woman smiling soft light",
+        "woman touching cheek bed"
+       ],
+       "science": false
+      },
+      "target": "woman with dewy glowing skin touching her cheek in soft light",
+      "subject": "skin",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 63,
+    "seconds": 24,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "korean-skincare-routines",
+     "name": "Korean skincare routines",
+     "tagline": "Korean skincare routines, explained",
+     "accent": "#dd925f",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "Think glass skin is only for twenty-somethings? Your night routine says otherwise.",
+      "shot": {
+       "query": "woman bathrobe bathroom mirror",
+       "alts": [
+        "woman in robe skincare",
+        "woman looking in mirror evening"
+       ],
+       "science": false
+      },
+      "target": "woman in white robe standing at bathroom mirror warm light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Start by washing away the day with a gentle cleanse.",
+      "shot": {
+       "query": "woman washing face sink",
+       "alts": [
+        "face cleansing foam hands",
+        "splashing water on face"
+       ],
+       "science": false
+      },
+      "target": "woman washing her face with foam at a bathroom sink",
+      "subject": "face",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Press a hydrating toner into damp skin with your palms.",
+      "shot": {
+       "query": "applying toner palms face",
+       "alts": [
+        "pressing hands on cheeks skincare",
+        "toner bottle cotton pad"
+       ],
+       "science": false
+      },
+      "target": "hands pressing toner into cheeks dewy skin close-up",
+      "subject": "toner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Layer a light essence, and let each layer sink in.",
+      "shot": {
+       "query": "essence dropper skincare closeup",
+       "alts": [
+        "serum drop pipette",
+        "pouring essence into hand"
+       ],
+       "science": true
+      },
+      "target": "clear essence dropping from a glass dropper into a palm",
+      "subject": "essence",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Seal it all in with a serum and a soft cream.",
+      "shot": {
+       "query": "applying moisturizer cream face",
+       "alts": [
+        "face cream jar closeup",
+        "woman smoothing cream cheeks"
+       ],
+       "science": false
+      },
+      "target": "woman smoothing white cream onto her cheek from a jar",
+      "subject": "cream",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Repeat this each night. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "glowing skin woman morning",
+       "alts": [
+        "woman smiling soft light",
+        "woman touching cheek bed"
+       ],
+       "science": false
+      },
+      "target": "woman with dewy glowing skin touching her cheek in soft light",
+      "subject": "skin",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:20+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:33:20+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "A",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:33:20+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:33:17+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (Glass skin after 40 is about a simple, calm order of steps and layering hydratio)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:17+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:18+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:18+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:20+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 6 scenes, about 24 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:20+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook A",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Glass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.",
+  "hook": "Think glass skin is only for twenty-somethings? Your night routine says otherwise.",
+  "beats": [
+   "Challenge the belief that glass skin is for the young",
+   "Cleanse gently to remove the day",
+   "Layer toner and essence for hydration",
+   "Seal with serum and cream",
+   "Finish with the calm glow and a reminder to repeat nightly"
+  ],
+  "scenes": [
+   {
+    "text": "Think glass skin belongs to your twenties? Let's change that tonight.",
+    "shot": {
+     "query": "woman bathrobe bathroom mirror",
+     "alts": [
+      "woman in robe skincare",
+      "woman looking in mirror evening"
+     ],
+     "science": false
+    },
+    "target": "woman in white robe standing at bathroom mirror, warm light",
+    "subject": "woman"
+   },
+   {
+    "text": "Start by washing away the day with a gentle, lukewarm cleanse.",
+    "shot": {
+     "query": "woman washing face sink",
+     "alts": [
+      "face cleansing foam hands",
+      "splashing water on face"
+     ],
+     "science": false
+    },
+    "target": "woman washing her face with foam at a bathroom sink",
+    "subject": "face"
+   },
+   {
+    "text": "Press a hydrating toner into damp skin with your palms.",
+    "shot": {
+     "query": "applying toner palms face",
+     "alts": [
+      "pressing hands on cheeks skincare",
+      "toner bottle cotton pad"
+     ],
+     "science": false
+    },
+    "target": "hands pressing toner into cheeks, dewy skin close-up",
+    "subject": "toner"
+   },
+   {
+    "text": "Layer a light essence, then let each layer sink in.",
+    "shot": {
+     "query": "essence dropper skincare closeup",
+     "alts": [
+      "serum drop pipette",
+      "pouring essence into hand"
+     ],
+     "science": true
+    },
+    "target": "clear essence dropping from a glass dropper into a palm",
+    "subject": "essence"
+   },
+   {
+    "text": "Seal everything in with a soft, creamy moisturizer.",
+    "shot": {
+     "query": "applying moisturizer cream face",
+     "alts": [
+      "face cream jar closeup",
+      "woman smoothing cream cheeks"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing white cream onto her cheek from a jar",
+    "subject": "cream"
+   },
+   {
+    "text": "Wake up to calm, glowing skin. Repeat this every night.",
+    "shot": {
+     "query": "glowing skin woman morning",
+     "alts": [
+      "woman smiling soft light",
+      "woman touching cheek bed"
+     ],
+     "science": false
+    },
+    "target": "woman with dewy glowing skin touching her cheek in soft light",
+    "subject": "skin"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.tiktok.com/@ariellelorre/video/7711805106655726879"
+  ],
+  "why_viral": "Speak directly to an age group that feels overlooked, promise a famous result in simple steps, and wrap it in a calm, cozy nighttime mood that viewers save and replay."
+ },
+ "niche_report": {
+  "name": "Korean skincare routines",
+  "tagline": "Korean skincare routines, explained",
+  "audience": "Korean skincare routines viewers (about 21,998,600 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:33:20+00:00",
+ "autoloop": {
+  "hash": "d7e7fd2153e87c061242577594f14e9bc4173db4",
+  "score": 1.368765,
+  "rank": 4,
+  "niche": "korean-skincare-routines"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2437,
+  "output_tokens": 281,
+  "web_searches": 0,
+  "est_usd": 0.007684,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2437,
+    "output_tokens": 281,
+    "web_searches": 0,
+    "est_usd": 0.007684
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 562,
+    "output_tokens": 91,
+    "web_searches": 0,
+    "est_usd": 0.002034
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1875,
+    "output_tokens": 190,
+    "web_searches": 0,
+    "est_usd": 0.00565
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

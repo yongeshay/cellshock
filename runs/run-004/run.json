@@ -1,0 +1,1627 @@
+{
+ "id": "run-004",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-08T18:35:18+00:00",
+ "topic": "snakebite pill",
+ "settings": {
+  "brand": {
+   "id": "bio",
+   "name": "Cell Shock",
+   "tagline": "biotech that sounds made up",
+   "accent": "#5eead4",
+   "colors": {
+    "teal": "#5eead4",
+    "lime": "#bef264",
+    "pink": "#f472b6",
+    "sky": "#7dd3fc",
+    "white": "#f0f8fa"
+   },
+   "bg": [
+    "#081226",
+    "#041e2c"
+   ],
+   "rules": "Explain real, recent biotech news so anyone can follow. No 'cure', 'miracle' or 'breakthrough'. Name the journal. Say what it is not. 30-45 seconds."
+  },
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "grabber",
+   "sources": "youtube",
+   "youtube_license": "any",
+   "max_clip": 5,
+   "candidates": 5
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "ambient",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.07
+  },
+  "render": {
+   "format": "footage",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "status": "done",
+   "output": {
+    "picked": {
+     "title": "A pill that could treat snakebites: varespladib",
+     "source": "PharmaVoice; Stars and Stripes; Toxins (MDPI) 2026",
+     "url": "https://www.pharmavoice.com/news/biotech-snakebite-pill-us-military-department-of-defense-ophirex/809420/",
+     "date": "2026-09-22",
+     "why": "Very visual, surprising, real",
+     "facts": [
+      "Ophirex (California) is developing varespladib, the first pill to treat snakebites (PharmaVoice, Jan 2026)",
+      "It inhibits toxins found in the venom of more than 95% of venomous snake species",
+      "Antivenom is expensive, often needs refrigeration and carries a significant risk of severe allergic reactions including anaphylaxis",
+      "Varespladib is a pill and requires no refrigeration (Stars and Stripes)",
+      "The U.S. Department of Defense is a major source of funding",
+      "Snakebites kill 80,000-138,000 people a year",
+      "Its phase 2 trial missed its primary endpoint; varespladib was given on average 7.3 hours after the bite (Sept 2026)",
+      "Animal studies are underway to determine the effective dose (Stars and Stripes, June 2026)"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "PharmaVoice: A biotech's snakebite pill is drawing the US military's interest",
+      "url": "https://www.pharmavoice.com/news/biotech-snakebite-pill-us-military-department-of-defense-ophirex/809420/"
+     },
+     {
+      "title": "Stars and Stripes: varespladib animal studies",
+      "url": "https://www.stripes.com/theaters/us/2026-06-30/varespladib-ophirex-snakebite-fda-animal-studies-22124082.html"
+     },
+     {
+      "title": "Toxins 2026: military-biotech partnership",
+      "url": "https://doi.org/10.3390/toxins18040180"
+     }
+    ]
+   }
+  },
+  "ideas": {
+   "agent": "ideas",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A snake strikes in a fraction of a second."
+     }
+    ],
+    "angle": "A pill could replace a century-old treatment"
+   }
+  },
+  "script": {
+   "agent": "writer",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A snake strikes in a fraction of a second."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "A snake strikes in a fraction of a second.",
+      "shot": {
+       "query": "snake strike slow motion",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Every year, snakebites kill somewhere between eighty thousand and one hundred thirty-eight thousand people.",
+      "shot": {
+       "query": "farmer working rice field",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The main treatment, antivenom, has barely changed in over a century.",
+      "shot": {
+       "query": "antivenom vials laboratory",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It has to stay cold, it's expensive, and it can trigger dangerous allergic reactions.",
+      "shot": {
+       "query": "medicine vials refrigerator",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "So a California biotech called Ophirex is testing something different.",
+      "shot": {
+       "query": "scientist working laboratory bench",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A pill.",
+      "shot": {
+       "query": "white pill close up",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It's called varespladib, and it blocks a toxin found in the venom of over ninety-five percent of venomous snakes.",
+      "shot": {
+       "query": "snake venom extraction fangs",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It doesn't need a fridge, so it could be carried in a pocket, a hiker's pack, or a soldier's kit.",
+      "shot": {
+       "query": "hiker backpack forest trail",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "That's why the U.S. military is helping fund it.",
+      "shot": {
+       "query": "soldiers jungle training",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "In its first big human trial, the pill was given hours after the bite, and it missed its main goal.",
+      "shot": {
+       "query": "hospital emergency room",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Now researchers are testing how well it works when it's given fast.",
+      "shot": {
+       "query": "researcher looking into microscope",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Follow Cell Shock for more.",
+      "shot": {
+       "query": "cobra hood close up",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "final": [
+     {
+      "text": "A snake strikes in a fraction of a second.",
+      "shot": {
+       "query": "snake strike slow motion",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Every year, snakebites kill somewhere between eighty thousand and one hundred thirty-eight thousand people.",
+      "shot": {
+       "query": "farmer working rice field",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "The main treatment, antivenom, has barely changed in over a century.",
+      "shot": {
+       "query": "antivenom vials laboratory",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It has to stay cold, it's expensive, and it can trigger dangerous allergic reactions.",
+      "shot": {
+       "query": "medicine vials refrigerator",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "So a California biotech called Ophirex is testing something different.",
+      "shot": {
+       "query": "scientist working laboratory bench",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A pill.",
+      "shot": {
+       "query": "white pill close up",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It's called varespladib, and it blocks a toxin found in the venom of over ninety-five percent of venomous snakes.",
+      "shot": {
+       "query": "snake venom extraction fangs",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "It doesn't need a fridge, so it could be carried in a pocket, a hiker's pack, or a soldier's kit.",
+      "shot": {
+       "query": "hiker backpack forest trail",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "That's why the U.S. military is helping fund it.",
+      "shot": {
+       "query": "soldiers jungle training",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "In its first big human trial, the pill was given hours after the bite, and it missed its main goal.",
+      "shot": {
+       "query": "hospital emergency room",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Now researchers are testing how well it works when it's given fast.",
+      "shot": {
+       "query": "researcher looking into microscope",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Follow Cell Shock for more.",
+      "shot": {
+       "query": "cobra hood close up",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 145,
+    "seconds": 45,
+    "format": "footage"
+   }
+  },
+  "approval": {
+   "agent": "you",
+   "status": "approved",
+   "output": {
+    "choice": "A",
+    "note": "Auto-approved for the style test",
+    "by": "auto"
+   }
+  },
+  "render": {
+   "agent": "producer",
+   "status": "done",
+   "need": "kaggle",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "grabber",
+        "sources": "youtube",
+        "youtube_license": "any",
+        "max_clip": 5,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "ambient",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.07
+       },
+       "render": {
+        "format": "footage",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "Style test: calm real footage",
+      "status": "done",
+      "credits": [
+       {
+        "scene": 0,
+        "source": "YouTube",
+        "title": "Full speed snake strikes - then in slow motion",
+        "author": "Evans EvoMorph Lab",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=s9Eev3Ev1mU"
+       },
+       {
+        "scene": 1,
+        "source": "YouTube",
+        "title": "RICE FIELDS with DJI Mavic MiniSe cinematic",
+        "author": "NiceShotsPH",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=lC9NNYFzU68"
+       },
+       {
+        "scene": 2,
+        "source": "YouTube",
+        "title": "Inside the Snake Farm Harvesting Venom for Medicine (Full Process)",
+        "author": "Loop Slime",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=KhD5YWUcutw"
+       },
+       {
+        "scene": 3,
+        "source": "YouTube",
+        "title": "Insulin Cooler Travel Case TSA Approved Refrigerated Medicine Cooler LINK BELOW",
+        "author": "Hamilton at Home",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=MVuBrtH136Y"
+       },
+       {
+        "scene": 4,
+        "source": "YouTube",
+        "title": "Laboratory bench",
+        "author": "Sandy",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=ppWlKnrzCkg"
+       },
+       {
+        "scene": 5,
+        "source": "YouTube",
+        "title": "Extreme closeup man face taking white pill,",
+        "author": "Oleh Slepchenko",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=CZgDtmyOvFw"
+       },
+       {
+        "scene": 6,
+        "source": "YouTube",
+        "title": "People MANUALLY Extract Snake Venom From Fangs",
+        "author": "TheHUB",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=XwchprG49YQ"
+       },
+       {
+        "scene": 7,
+        "source": "YouTube",
+        "title": "Best Thru-Hiking Backpacks for 2027 (20,000 Trail Miles of Experience)",
+        "author": "Quadzilla Hikes and Revolutionary Dirtbag Podcast",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=zUR_QnEZPWw"
+       },
+       {
+        "scene": 8,
+        "source": "YouTube",
+        "title": "Welcome to the jungle: The British Army's brutal Belize jungle training",
+        "author": "BFBS Forces News",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=YlNObLJv6B8"
+       },
+       {
+        "scene": 9,
+        "source": "YouTube",
+        "title": "In The Heart Of... The Emergency Department",
+        "author": "",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=vNfSm_y7X8A"
+       },
+       {
+        "scene": 10,
+        "source": "YouTube",
+        "title": "Automated microscope gives scientists a look inside live cell populations",
+        "author": "EPFL",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=_VRfi5aTVHg"
+       },
+       {
+        "scene": 11,
+        "source": "YouTube",
+        "title": "Close shots of a hooded Cobra!",
+        "author": "WildFilmsIndia",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=OChqUEHV94Q"
+       },
+       {
+        "scene": 12,
+        "source": "YouTube",
+        "title": "Western Diamondback Rattlesnake wakes up suddenly!",
+        "author": "Pachuco'sArt/The Desert Whisperer",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=qRW1-q1SU5U"
+       },
+       {
+        "scene": 13,
+        "source": "YouTube",
+        "title": "How Pharmaceutical Tablet are Manufactured ?",
+        "author": "pharmbuddy",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=g3sg9ovsgyM"
+       },
+       {
+        "scene": 14,
+        "source": "YouTube",
+        "title": "Setting up an intravenous Infusion",
+        "author": "UCL Clinical Skills",
+        "license": "used with credit",
+        "url": "https://www.youtube.com/watch?v=HxT7E14euZ8"
+       }
+      ],
+      "poster": "run-004-v1.jpg",
+      "file": "run-004-v1.mp4",
+      "duration": 51.3,
+      "lufs": -14.6,
+      "words": [
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "snake",
+         "start": 0.04,
+         "end": 0.44
+        },
+        {
+         "word": "strikes",
+         "start": 0.44,
+         "end": 0.8
+        },
+        {
+         "word": "in",
+         "start": 0.8,
+         "end": 0.92
+        },
+        {
+         "word": "a",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "fraction",
+         "start": 1.04,
+         "end": 1.4
+        },
+        {
+         "word": "of",
+         "start": 1.4,
+         "end": 1.52
+        },
+        {
+         "word": "a",
+         "start": 1.52,
+         "end": 1.64
+        },
+        {
+         "word": "second.",
+         "start": 1.64,
+         "end": 2.133
+        }
+       ],
+       [
+        {
+         "word": "Every",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "year,",
+         "start": 0.28,
+         "end": 0.78
+        },
+        {
+         "word": "snakebites",
+         "start": 0.78,
+         "end": 1.28
+        },
+        {
+         "word": "kill",
+         "start": 1.28,
+         "end": 1.56
+        },
+        {
+         "word": "somewhere",
+         "start": 1.56,
+         "end": 1.96
+        },
+        {
+         "word": "between",
+         "start": 1.96,
+         "end": 2.28
+        },
+        {
+         "word": "eighty",
+         "start": 2.28,
+         "end": 2.68
+        },
+        {
+         "word": "thousand",
+         "start": 2.68,
+         "end": 3.2
+        },
+        {
+         "word": "and",
+         "start": 3.2,
+         "end": 3.44
+        },
+        {
+         "word": "one",
+         "start": 3.44,
+         "end": 3.64
+        },
+        {
+         "word": "hundred",
+         "start": 3.64,
+         "end": 4.14
+        },
+        {
+         "word": "thirty-eight",
+         "start": 4.14,
+         "end": 4.64
+        },
+        {
+         "word": "thousand",
+         "start": 4.64,
+         "end": 5.12
+        },
+        {
+         "word": "people.",
+         "start": 5.12,
+         "end": 5.504
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "main",
+         "start": 0.04,
+         "end": 0.36
+        },
+        {
+         "word": "treatment,",
+         "start": 0.36,
+         "end": 1.06
+        },
+        {
+         "word": "antivenom,",
+         "start": 1.06,
+         "end": 1.76
+        },
+        {
+         "word": "has",
+         "start": 1.76,
+         "end": 2.04
+        },
+        {
+         "word": "barely",
+         "start": 2.04,
+         "end": 2.48
+        },
+        {
+         "word": "changed",
+         "start": 2.48,
+         "end": 2.92
+        },
+        {
+         "word": "in",
+         "start": 2.92,
+         "end": 3.12
+        },
+        {
+         "word": "over",
+         "start": 3.12,
+         "end": 3.32
+        },
+        {
+         "word": "a",
+         "start": 3.32,
+         "end": 3.48
+        },
+        {
+         "word": "century.",
+         "start": 3.48,
+         "end": 4.096
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "has",
+         "start": 0.12,
+         "end": 0.28
+        },
+        {
+         "word": "to",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "stay",
+         "start": 0.44,
+         "end": 0.76
+        },
+        {
+         "word": "cold,",
+         "start": 0.76,
+         "end": 1.28
+        },
+        {
+         "word": "it's",
+         "start": 1.28,
+         "end": 1.64
+        },
+        {
+         "word": "expensive,",
+         "start": 1.64,
+         "end": 2.44
+        },
+        {
+         "word": "and",
+         "start": 2.44,
+         "end": 2.72
+        },
+        {
+         "word": "it",
+         "start": 2.72,
+         "end": 2.88
+        },
+        {
+         "word": "can",
+         "start": 2.88,
+         "end": 3.04
+        },
+        {
+         "word": "trigger",
+         "start": 3.04,
+         "end": 3.44
+        },
+        {
+         "word": "dangerous",
+         "start": 3.44,
+         "end": 4.02
+        },
+        {
+         "word": "allergic",
+         "start": 4.02,
+         "end": 4.6
+        },
+        {
+         "word": "reactions.",
+         "start": 4.6,
+         "end": 5.355
+        }
+       ],
+       [
+        {
+         "word": "So",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "a",
+         "start": 0.04,
+         "end": 0.2
+        },
+        {
+         "word": "California",
+         "start": 0.2,
+         "end": 0.86
+        },
+        {
+         "word": "biotech",
+         "start": 0.86,
+         "end": 1.52
+        },
+        {
+         "word": "called",
+         "start": 1.52,
+         "end": 2.06
+        },
+        {
+         "word": "Ophirex",
+         "start": 2.06,
+         "end": 2.6
+        },
+        {
+         "word": "is",
+         "start": 2.6,
+         "end": 2.84
+        },
+        {
+         "word": "testing",
+         "start": 2.84,
+         "end": 3.36
+        },
+        {
+         "word": "something",
+         "start": 3.36,
+         "end": 3.72
+        },
+        {
+         "word": "different.",
+         "start": 3.72,
+         "end": 4.288
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "pill.",
+         "start": 0.12,
+         "end": 0.768
+        }
+       ],
+       [
+        {
+         "word": "It's",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "called",
+         "start": 0.16,
+         "end": 0.74
+        },
+        {
+         "word": "varespladib,",
+         "start": 0.74,
+         "end": 1.32
+        },
+        {
+         "word": "and",
+         "start": 1.32,
+         "end": 1.48
+        },
+        {
+         "word": "it",
+         "start": 1.48,
+         "end": 1.64
+        },
+        {
+         "word": "blocks",
+         "start": 1.64,
+         "end": 2.04
+        },
+        {
+         "word": "a",
+         "start": 2.04,
+         "end": 2.4
+        },
+        {
+         "word": "toxin",
+         "start": 2.4,
+         "end": 2.76
+        },
+        {
+         "word": "found",
+         "start": 2.76,
+         "end": 3.04
+        },
+        {
+         "word": "in",
+         "start": 3.04,
+         "end": 3.16
+        },
+        {
+         "word": "the",
+         "start": 3.16,
+         "end": 3.24
+        },
+        {
+         "word": "venom",
+         "start": 3.24,
+         "end": 3.64
+        },
+        {
+         "word": "of",
+         "start": 3.64,
+         "end": 3.8
+        },
+        {
+         "word": "over",
+         "start": 3.8,
+         "end": 4.24
+        },
+        {
+         "word": "ninety-five",
+         "start": 4.24,
+         "end": 4.68
+        },
+        {
+         "word": "percent",
+         "start": 4.68,
+         "end": 5.12
+        },
+        {
+         "word": "of",
+         "start": 5.12,
+         "end": 5.24
+        },
+        {
+         "word": "venomous",
+         "start": 5.24,
+         "end": 5.72
+        },
+        {
+         "word": "snakes.",
+         "start": 5.72,
+         "end": 6.208
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "doesn't",
+         "start": 0.04,
+         "end": 0.32
+        },
+        {
+         "word": "need",
+         "start": 0.32,
+         "end": 0.52
+        },
+        {
+         "word": "a",
+         "start": 0.52,
+         "end": 0.8
+        },
+        {
+         "word": "fridge,",
+         "start": 0.8,
+         "end": 1.08
+        },
+        {
+         "word": "so",
+         "start": 1.08,
+         "end": 1.24
+        },
+        {
+         "word": "it",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "could",
+         "start": 1.4,
+         "end": 1.52
+        },
+        {
+         "word": "be",
+         "start": 1.52,
+         "end": 1.68
+        },
+        {
+         "word": "carried",
+         "start": 1.68,
+         "end": 2.0
+        },
+        {
+         "word": "in",
+         "start": 2.0,
+         "end": 2.12
+        },
+        {
+         "word": "a",
+         "start": 2.12,
+         "end": 2.28
+        },
+        {
+         "word": "pocket,",
+         "start": 2.28,
+         "end": 2.68
+        },
+        {
+         "word": "a",
+         "start": 2.68,
+         "end": 3.02
+        },
+        {
+         "word": "hiker's",
+         "start": 3.02,
+         "end": 3.36
+        },
+        {
+         "word": "pack,",
+         "start": 3.36,
+         "end": 3.64
+        },
+        {
+         "word": "or",
+         "start": 3.64,
+         "end": 3.8
+        },
+        {
+         "word": "a",
+         "start": 3.8,
+         "end": 3.92
+        },
+        {
+         "word": "soldier's",
+         "start": 3.92,
+         "end": 4.56
+        },
+        {
+         "word": "kit.",
+         "start": 4.56,
+         "end": 4.885
+        }
+       ],
+       [
+        {
+         "word": "That's",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "why",
+         "start": 0.2,
+         "end": 0.4
+        },
+        {
+         "word": "the",
+         "start": 0.4,
+         "end": 0.82
+        },
+        {
+         "word": "U.S.",
+         "start": 0.82,
+         "end": 1.24
+        },
+        {
+         "word": "military",
+         "start": 1.24,
+         "end": 1.96
+        },
+        {
+         "word": "is",
+         "start": 1.96,
+         "end": 2.12
+        },
+        {
+         "word": "helping",
+         "start": 2.12,
+         "end": 2.52
+        },
+        {
+         "word": "fund",
+         "start": 2.52,
+         "end": 2.8
+        },
+        {
+         "word": "it.",
+         "start": 2.8,
+         "end": 3.008
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "its",
+         "start": 0.04,
+         "end": 0.32
+        },
+        {
+         "word": "first",
+         "start": 0.32,
+         "end": 0.6
+        },
+        {
+         "word": "big",
+         "start": 0.6,
+         "end": 0.88
+        },
+        {
+         "word": "human",
+         "start": 0.88,
+         "end": 1.24
+        },
+        {
+         "word": "trial,",
+         "start": 1.24,
+         "end": 1.68
+        },
+        {
+         "word": "the",
+         "start": 1.68,
+         "end": 1.88
+        },
+        {
+         "word": "pill",
+         "start": 1.88,
+         "end": 2.2
+        },
+        {
+         "word": "was",
+         "start": 2.2,
+         "end": 2.4
+        },
+        {
+         "word": "given",
+         "start": 2.4,
+         "end": 2.76
+        },
+        {
+         "word": "hours",
+         "start": 2.76,
+         "end": 3.24
+        },
+        {
+         "word": "after",
+         "start": 3.24,
+         "end": 3.48
+        },
+        {
+         "word": "the",
+         "start": 3.48,
+         "end": 3.64
+        },
+        {
+         "word": "bite,",
+         "start": 3.64,
+         "end": 4.04
+        },
+        {
+         "word": "and",
+         "start": 4.04,
+         "end": 4.24
+        },
+        {
+         "word": "it",
+         "start": 4.24,
+         "end": 4.44
+        },
+        {
+         "word": "missed",
+         "start": 4.44,
+         "end": 4.8
+        },
+        {
+         "word": "its",
+         "start": 4.8,
+         "end": 5.08
+        },
+        {
+         "word": "main",
+         "start": 5.08,
+         "end": 5.36
+        },
+        {
+         "word": "goal.",
+         "start": 5.36,
+         "end": 5.781
+        }
+       ],
+       [
+        {
+         "word": "Now",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "researchers",
+         "start": 0.2,
+         "end": 0.92
+        },
+        {
+         "word": "are",
+         "start": 0.92,
+         "end": 1.08
+        },
+        {
+         "word": "testing",
+         "start": 1.08,
+         "end": 1.48
+        },
+        {
+         "word": "how",
+         "start": 1.48,
+         "end": 1.68
+        },
+        {
+         "word": "well",
+         "start": 1.68,
+         "end": 1.88
+        },
+        {
+         "word": "it",
+         "start": 1.88,
+         "end": 2.04
+        },
+        {
+         "word": "works",
+         "start": 2.04,
+         "end": 2.32
+        },
+        {
+         "word": "when",
+         "start": 2.32,
+         "end": 2.44
+        },
+        {
+         "word": "it's",
+         "start": 2.44,
+         "end": 2.68
+        },
+        {
+         "word": "given",
+         "start": 2.68,
+         "end": 3.0
+        },
+        {
+         "word": "fast.",
+         "start": 3.0,
+         "end": 3.456
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "more.",
+         "start": 1.2,
+         "end": 1.579
+        }
+       ]
+      ]
+     }
+    ],
+    "thumbs": [],
+    "art": [],
+    "art_options": [],
+    "clips": [
+     "clip-00.mp4",
+     "clip-01.mp4",
+     "clip-02.mp4",
+     "clip-03.mp4",
+     "clip-04.mp4",
+     "clip-05.mp4",
+     "clip-06.mp4",
+     "clip-07.mp4",
+     "clip-08.mp4",
+     "clip-09.mp4",
+     "clip-10.mp4",
+     "clip-11.mp4",
+     "clip-12.mp4",
+     "clip-13.mp4",
+     "clip-14.mp4"
+    ],
+    "credits": [
+     {
+      "scene": 0,
+      "source": "YouTube",
+      "title": "Full speed snake strikes - then in slow motion",
+      "author": "Evans EvoMorph Lab",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=s9Eev3Ev1mU"
+     },
+     {
+      "scene": 1,
+      "source": "YouTube",
+      "title": "RICE FIELDS with DJI Mavic MiniSe cinematic",
+      "author": "NiceShotsPH",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=lC9NNYFzU68"
+     },
+     {
+      "scene": 2,
+      "source": "YouTube",
+      "title": "Inside the Snake Farm Harvesting Venom for Medicine (Full Process)",
+      "author": "Loop Slime",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=KhD5YWUcutw"
+     },
+     {
+      "scene": 3,
+      "source": "YouTube",
+      "title": "Insulin Cooler Travel Case TSA Approved Refrigerated Medicine Cooler LINK BELOW",
+      "author": "Hamilton at Home",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=MVuBrtH136Y"
+     },
+     {
+      "scene": 4,
+      "source": "YouTube",
+      "title": "Laboratory bench",
+      "author": "Sandy",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=ppWlKnrzCkg"
+     },
+     {
+      "scene": 5,
+      "source": "YouTube",
+      "title": "Extreme closeup man face taking white pill,",
+      "author": "Oleh Slepchenko",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=CZgDtmyOvFw"
+     },
+     {
+      "scene": 6,
+      "source": "YouTube",
+      "title": "People MANUALLY Extract Snake Venom From Fangs",
+      "author": "TheHUB",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=XwchprG49YQ"
+     },
+     {
+      "scene": 7,
+      "source": "YouTube",
+      "title": "Best Thru-Hiking Backpacks for 2027 (20,000 Trail Miles of Experience)",
+      "author": "Quadzilla Hikes and Revolutionary Dirtbag Podcast",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=zUR_QnEZPWw"
+     },
+     {
+      "scene": 8,
+      "source": "YouTube",
+      "title": "Welcome to the jungle: The British Army's brutal Belize jungle training",
+      "author": "BFBS Forces News",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=YlNObLJv6B8"
+     },
+     {
+      "scene": 9,
+      "source": "YouTube",
+      "title": "In The Heart Of... The Emergency Department",
+      "author": "",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=vNfSm_y7X8A"
+     },
+     {
+      "scene": 10,
+      "source": "YouTube",
+      "title": "Automated microscope gives scientists a look inside live cell populations",
+      "author": "EPFL",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=_VRfi5aTVHg"
+     },
+     {
+      "scene": 11,
+      "source": "YouTube",
+      "title": "Close shots of a hooded Cobra!",
+      "author": "WildFilmsIndia",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=OChqUEHV94Q"
+     },
+     {
+      "scene": 12,
+      "source": "YouTube",
+      "title": "Western Diamondback Rattlesnake wakes up suddenly!",
+      "author": "Pachuco'sArt/The Desert Whisperer",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=qRW1-q1SU5U"
+     },
+     {
+      "scene": 13,
+      "source": "YouTube",
+      "title": "How Pharmaceutical Tablet are Manufactured ?",
+      "author": "pharmbuddy",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=g3sg9ovsgyM"
+     },
+     {
+      "scene": 14,
+      "source": "YouTube",
+      "title": "Setting up an intravenous Infusion",
+      "author": "UCL Clinical Skills",
+      "license": "used with credit",
+      "url": "https://www.youtube.com/watch?v=HxT7E14euZ8"
+     }
+    ],
+    "poster": "run-004-v1.jpg",
+    "file": "run-004-v1.mp4",
+    "version": "v1",
+    "duration": "51.3 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: ambient, loudness -14.6 LUFS"
+   },
+   "finished": "2026-12-08T18:56:03+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-08T18:56:03+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Passed.",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "All claims in the script are fully supported by the source facts.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "51.3 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-14.6 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     }
+    ],
+    "version": "v1"
+   },
+   "finished": "2026-12-08T18:56:28+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-08T18:56:28+00:00",
+   "status": "done",
+   "output": {
+    "title": "Could a Simple Pill Replace Snake Antivenom?",
+    "description": "Snakebites kill tens of thousands of people each year, yet standard antivenoms remain expensive and require refrigeration. Scientists are developing varespladib, a portable pill designed to block toxins found in over 95% of venomous snakes. If early-treatment trials succeed, it could provide a life-saving tool that fits directly in a hiker's pocket.\n\nSources:\nPharmaVoice: A biotech's snakebite pill is drawing the US military's interest: https://www.pharmavoice.com/news/biotech-snakebite-pill-us-military-department-of-defense-ophirex/809420/\nStars and Stripes: varespladib animal studies: https://www.stripes.com/theaters/us/2026-06-30/varespladib-ophirex-snakebite-fda-animal-studies-22124082.html\nToxins 2026: military-biotech partnership: https://doi.org/10.3390/toxins18040180\n\nFootage:\nFull speed snake strikes - then in slow motion by Evans EvoMorph Lab (YouTube, used with credit) https://www.youtube.com/watch?v=s9Eev3Ev1mU\nRICE FIELDS with DJI Mavic MiniSe cinematic by NiceShotsPH (YouTube, used with credit) https://www.youtube.com/watch?v=lC9NNYFzU68\nInside the Snake Farm Harvesting Venom for Medicine (Full Process) by Loop Slime (YouTube, used with credit) https://www.youtube.com/watch?v=KhD5YWUcutw\nInsulin Cooler Travel Case TSA Approved Refrigerated Medicine Cooler LINK BELOW by Hamilton at Home (YouTube, used with credit) https://www.youtube.com/watch?v=MVuBrtH136Y\nLaboratory bench by Sandy (YouTube, used with credit) https://www.youtube.com/watch?v=ppWlKnrzCkg\nExtreme closeup man face taking white pill, by Oleh Slepchenko (YouTube, used with credit) https://www.youtube.com/watch?v=CZgDtmyOvFw\nPeople MANUALLY Extract Snake Venom From Fangs by TheHUB (YouTube, used with credit) https://www.youtube.com/watch?v=XwchprG49YQ\nBest Thru-Hiking Backpacks for 2027 (20,000 Trail Miles of Experience) by Quadzilla Hikes and Revolutionary Dirtbag Podcast (YouTube, used with credit) https://www.youtube.com/watch?v=zUR_QnEZPWw\nWelcome to the jungle: The British Army's brutal Belize jungle training by BFBS Forces News (YouTube, used with credit) https://www.youtube.com/watch?v=YlNObLJv6B8\nIn The Heart Of... The Emergency Department by unknown (YouTube, used with credit) https://www.youtube.com/watch?v=vNfSm_y7X8A\nAutomated microscope gives scientists a look inside live cell populations by EPFL (YouTube, used with credit) https://www.youtube.com/watch?v=_VRfi5aTVHg\nClose shots of a hooded Cobra! by WildFilmsIndia (YouTube, used with credit) https://www.youtube.com/watch?v=OChqUEHV94Q\nWestern Diamondback Rattlesnake wakes up suddenly! by Pachuco'sArt/The Desert Whisperer (YouTube, used with credit) https://www.youtube.com/watch?v=qRW1-q1SU5U\nHow Pharmaceutical Tablet are Manufactured ? by pharmbuddy (YouTube, used with credit) https://www.youtube.com/watch?v=g3sg9ovsgyM\nSetting up an intravenous Infusion by UCL Clinical Skills (YouTube, used with credit) https://www.youtube.com/watch?v=HxT7E14euZ8",
+    "tags": [
+     "snakebite",
+     "antivenom",
+     "medicine",
+     "biotech",
+     "science",
+     "snakes"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-08T19:03:00+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-08T18:35:18+00:00",
+   "agent": "scout",
+   "msg": "Picked: a pill that could treat snakebites (varespladib)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:35:18+00:00",
+   "agent": "you",
+   "msg": "Hook auto-approved for the style test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:35:18+00:00",
+   "agent": "producer",
+   "msg": "Asked the grabber on your PC for 15 clips (footage pool for the style test)",
+   "need": "grabber"
+  },
+  {
+   "t": "2026-12-08T18:53:37+00:00",
+   "agent": "producer",
+   "msg": "Kaggle finished; picking the best images and rendering",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:53:41+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:54:18+00:00",
+   "agent": "producer",
+   "msg": "Footage from your PC: 15 clips",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:54:18+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (9/9, 12/14, 10/11, 13/14, 8/10, 2/2, 15/19, 18/20, 8/9, 20/20, 12/12, 4/5 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:54:18+00:00",
+   "agent": "producer",
+   "msg": "Rendering 12 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:56:03+00:00",
+   "agent": "producer",
+   "msg": "v1 rendered: 51.3 s, -14.6 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:56:03+00:00",
+   "agent": "qa",
+   "msg": "Checking v1",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T18:56:28+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T19:03:00+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v1": "run-004-v1.mp4"
+ },
+ "updated": "2026-12-08T19:03:00+00:00"
+}

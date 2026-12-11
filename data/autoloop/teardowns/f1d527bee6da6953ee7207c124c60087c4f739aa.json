@@ -1,0 +1,165 @@
+{
+ "hash": "f1d527bee6da6953ee7207c124c60087c4f739aa",
+ "url": "https://www.instagram.com/reel/Dd4lg4wPE_X/",
+ "platform": "instagram",
+ "niche": "bedwetting-and-potty-training",
+ "created_at": "2026-12-11T16:31:59+00:00",
+ "transcript": "If you have a child who's still... Let's the bed. I want to show you this because I had no idea something like this existed. It's a bed wedding alarm designed to help your child learn to wake up when they need to use the bathroom. A little sensor clips inside the front of their cotton underwear between the legs and when it detects wetness, it immediately signals the receiver and the alarm goes off. You can choose sound, vibration, or both. And it comes with a little dry night diary and the stickers to celebrate their progress. We even tested it beforehand so we knew exactly what to expect when the alarm went off.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "If you have a child who's still..."
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "Let's the bed. I want to show you this because I had no idea something like this existed. It's a bed wedding alarm designed to help your child learn to wake up when they need to use the bathroom. A little sensor clips inside the front of their cotton underwear between the legs and when it detects wetness, it immediately signals the receiver and the alarm goes off. You can choose sound, vibration, or both. And it comes with"
+  },
+  {
+   "start": 27.0,
+   "end": 35.454,
+   "text": "a little dry night diary and the stickers to celebrate their progress. We even tested it beforehand so we knew exactly what to expect when the alarm went off."
+  }
+ ],
+ "cuts": {
+  "count": 2,
+  "shots": 3,
+  "pacing_s": 11.818,
+  "per_min": 3.38
+ },
+ "velocity": 264.098,
+ "velocity_ratio": 0.2641,
+ "audio_trending": true,
+ "music": {
+  "id": "28437282672561169",
+  "title": "Original audio",
+  "artist": "thebravestbean"
+ },
+ "hook": {
+  "text": "If you have a child who's still...",
+  "visual": "{\"visual\": \"A smiling young girl in pink rainbow-print pajamas, a pink puffy headband, and a beaded necklace sits on a navy bed with a space-themed comforter, with a teddy bear and pillows behind her. An adult's hands, wearing gold bracelets, fasten a black wristband or wearable device onto the girl's wrist, moving from the foot area to the wrist across the three frames. The camera is steady at a",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Parents of school-age kids who still wet the bed. They feel worried and tired of laundry, and they want a gentle, practical fix that doesn't shame the child. They watch because the video says a solution exists and shows it working on a real child.",
+ "structure": {
+  "beats": [
+   "Half-finished hook names the problem: a child who still wets the bed",
+   "Personal discovery: 'I had no idea this existed'",
+   "Names the product and its purpose: teaching the child to wake up",
+   "Quick demo of how it works: sensor in underwear, receiver alarm",
+   "Options: sound, vibration or both",
+   "Extras: dry night diary and reward stickers",
+   "Reassurance: tested beforehand so there are no surprises"
+  ],
+  "cta": "Caption directs viewers to the brand site with a discount code and affiliate link"
+ },
+ "why_viral": "The hook names a private, stressful problem in one breath, so the right parents stop scrolling. The 'I had no idea this existed' framing makes it feel like a discovery, not an ad. A smiling child on screen and a hands-on demo make the fix look gentle and doable. The close, 'we tested it first', lowers fear of trying it, which is the main barrier for parents.",
+ "reusable_brief": {
+  "angle": "Reframe bedwetting as a signal the sleeping brain hasn't learned yet, not a behavior problem. Present gentle alarm training, with a practice run and rewards, as a way to teach that signal.",
+  "hook": "Your child isn't lazy, and they aren't doing it on purpose.",
+  "beats": [
+   "Name the tired-parent pain of wet sheets",
+   "Reframe: it's not a choice or laziness",
+   "Explain the brain-bladder signal in simple words",
+   "Introduce the alarm as a teaching tool",
+   "Practice in daytime so it isn't scary",
+   "Celebrate dry mornings with small rewards",
+   "Close with patience and kindness"
+  ],
+  "scenes": [
+   {
+    "text": "Your child isn't lazy, and they aren't wetting the bed on purpose.",
+    "shot": {
+     "query": "parent stripping wet bed sheets",
+     "alts": [
+      "mother changing bedsheets morning",
+      "laundry basket bedroom sheets"
+     ],
+     "science": false
+    },
+    "target": "tired parent pulling sheets off a child's bed in morning light",
+    "subject": "sheets"
+   },
+   {
+    "text": "Most of the time, their sleeping body just hasn't learned the signal yet.",
+    "shot": {
+     "query": "child sleeping peacefully bed night",
+     "alts": [
+      "kid asleep nightlight bedroom",
+      "boy sleeping under blanket"
+     ],
+     "science": false
+    },
+    "target": "young child sleeping under a blanket with a soft night light glowing",
+    "subject": "child"
+   },
+   {
+    "text": "The bladder sends a message, but a deep-sleeping brain doesn't always answer.",
+    "shot": {
+     "query": "brain neurons animation signals",
+     "alts": [
+      "brain activity glowing synapses",
+      "neural network firing animation"
+     ],
+     "science": true
+    },
+    "target": "glowing brain with neurons firing signals along pathways",
+    "subject": "brain"
+   },
+   {
+    "text": "A bedwetting alarm helps teach that connection by waking them at the first drops.",
+    "shot": {
+     "query": "small device nightstand bedroom night",
+     "alts": [
+      "bedside alarm lamp dark room",
+      "nightstand glowing light child bed"
+     ],
+     "science": false
+    },
+    "target": "small glowing device on a nightstand beside a child's bed at night",
+    "subject": "nightstand"
+   },
+   {
+    "text": "Try it together in daylight, so the sound never feels like a scary surprise.",
+    "shot": {
+     "query": "parent talking to child bedroom",
+     "alts": [
+      "mother explaining to kid sitting bed",
+      "father and daughter chatting bed"
+     ],
+     "science": false
+    },
+    "target": "parent sitting on a bed explaining something calmly to a smiling child",
+    "subject": "parent"
+   },
+   {
+    "text": "Add a sticker chart, and every dry morning becomes a small celebration.",
+    "shot": {
+     "query": "child placing stickers on chart",
+     "alts": [
+      "kid sticker reward chart",
+      "hand putting star sticker calendar"
+     ],
+     "science": false
+    },
+    "target": "child's hand pressing a star sticker onto a colorful chart",
+    "subject": "stickers"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.instagram.com/reel/Dd4lg4wPE_X/"
+  ],
+  "why_viral": "Name a private pain, reframe it as nothing to be ashamed of, then show a calm, doable fix. Parents save and share it because it takes the shame away and gives them one clear next step."
+ },
+ "cost": {
+  "est_usd": 0.045929,
+  "input_tokens": 4628,
+  "output_tokens": 4429,
+  "calls": 3
+ }
+}

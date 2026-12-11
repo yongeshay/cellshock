@@ -1,0 +1,61 @@
+{
+ "generated_at": 1797001973,
+ "tag": "fitness",
+ "platforms": {
+  "youtube": {
+   "list": {
+    "ok": true,
+    "reason": null,
+    "stderr_tail": null,
+    "count": 3
+   },
+   "metadata": {
+    "ok": false,
+    "reason": "exit 1",
+    "stderr_tail": "#how-do-i-pass-cookies-to-yt-dlp for how to manually pass cookies. Also see https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies for tips on effectively exporting YouTube cookies"
+   },
+   "download": {
+    "ok": false,
+    "reason": "exit 1, no media file",
+    "stderr_tail": "#how-do-i-pass-cookies-to-yt-dlp for how to manually pass cookies. Also see https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies for tips on effectively exporting YouTube cookies",
+    "bytes": 0
+   }
+  },
+  "tiktok": {
+   "list": {
+    "ok": false,
+    "reason": "listing returned no entries",
+    "stderr_tail": "ERROR: No working app info is available",
+    "count": 0
+   },
+   "metadata": {
+    "ok": false,
+    "reason": "skipped: no item to test",
+    "stderr_tail": null
+   },
+   "download": {
+    "ok": false,
+    "reason": "skipped: no item to test",
+    "stderr_tail": null
+   }
+  },
+  "instagram": {
+   "list": {
+    "ok": true,
+    "reason": null,
+    "stderr_tail": null,
+    "count": 3
+   },
+   "metadata": {
+    "ok": true,
+    "reason": null,
+    "stderr_tail": null
+   },
+   "download": {
+    "ok": false,
+    "reason": "not attempted for instagram",
+    "stderr_tail": null
+   }
+  }
+ }
+}

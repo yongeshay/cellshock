@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060d1c">
+<title>Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='%23081226' stroke='%235eead4' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23bef264'/%3E%3C/svg%3E">
+<style>
+/* Studio: the control room for the AI video team.
+   Night-navy studio; teal is "go", lime is "done", pink is "needs you". Space Grotesk headings, Inter body. */
+:root{color-scheme:dark;--bg:#060d1c;--bg2:#0a1528;--panel:rgba(14,28,52,.86);--card:#0e1d36;--card2:#132745;--line:rgba(140,200,230,.16);--line2:rgba(140,200,230,.3);
+ --ink:#eef7fb;--quiet:#94a9bf;--dim:#61748a;--teal:#5eead4;--lime:#bef264;--pink:#f472b6;--sky:#7dd3fc;--amber:#fbbf24;--red:#fb7185;--r:16px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;background:radial-gradient(1200px 600px at 80% -10%,rgba(94,234,212,.08),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(244,114,182,.06),transparent 60%),var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--teal)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+
+/* ---------- controls ---------- */
+.btn{text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--line2);border-radius:12px;padding:9px 14px;min-height:42px;white-space:nowrap;transition:transform .12s,background .2s,border-color .2s}
+.btn:hover{border-color:var(--teal)}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--teal);border-color:var(--teal);color:#04201c;font-weight:600}
+.btn.primary:hover{background:#7ff3df}
+.btn.ghost{background:none;border-color:transparent}
+.btn.danger{border-color:rgba(251,113,133,.5);color:var(--red)}
+.btn.sm{min-height:34px;padding:6px 11px;font-size:13px;border-radius:10px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.field{display:grid;gap:6px;margin-bottom:12px}
+.field label{font-size:13px;color:var(--quiet);font-weight:500}
+.field small{color:var(--dim);font-size:12px}
+input[type=text],input[type=password],input[type=number],select,textarea{width:100%;background:#07111f;border:1px solid var(--line2);border-radius:11px;padding:10px 12px;min-height:42px}
+textarea{min-height:76px;resize:vertical;line-height:1.45}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--quiet) 50%),linear-gradient(135deg,var(--quiet) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(94,234,212,.15)}
+input[type=color]{width:46px;height:42px;padding:3px;border-radius:10px;border:1px solid var(--line2);background:#07111f}
+.switch{display:inline-flex;align-items:center;gap:10px;cursor:pointer}
+.switch input{appearance:none;width:44px;height:26px;border-radius:99px;background:#22344f;position:relative;transition:background .2s;margin:0}
+.switch input::after{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch input:checked{background:var(--teal)}.switch input:checked::after{transform:translateX(18px)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;border-radius:99px;padding:3px 9px;white-space:nowrap;border:1px solid var(--line2);color:var(--quiet)}
+.pill::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.9}
+.pill.done,.pill.approved,.pill.success{color:var(--lime);border-color:rgba(190,242,100,.4)}
+.pill.working,.pill.in_progress{color:var(--teal);border-color:rgba(94,234,212,.45)}
+.pill.working::before,.pill.in_progress::before,.pill.queued::before,.pill.pending::before{animation:blink 1.1s infinite}
+.pill.waiting,.pill.need{color:var(--pink);border-color:rgba(244,114,182,.5)}
+.pill.failed,.pill.failure{color:var(--red);border-color:rgba(251,113,133,.5)}
+.pill.pending{color:var(--amber);border-color:rgba(251,191,36,.4)}
+.pill.parked,.pill.cancelled{color:var(--amber);border-color:rgba(251,191,36,.4)}
+.pill.queued,.pill.pending,.pill.todo{color:var(--quiet)}
+@keyframes blink{50%{opacity:.25}}
+.chip{display:inline-block;font-size:12px;border-radius:99px;padding:3px 10px;background:#13284a;color:#cfe3ee;margin:0 6px 6px 0}
+.muted{color:var(--quiet)}.dim{color:var(--dim)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:99;background:#102542;border:1px solid var(--teal);border-radius:12px;padding:11px 16px;box-shadow:0 14px 40px rgba(0,0,0,.5);animation:up .25s ease both;max-width:calc(100vw - 32px)}
+.toast.err{border-color:var(--red)}
+@keyframes up{from{opacity:0;transform:translate(-50%,10px)}}
+.spin{width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.2);border-top-color:var(--teal);animation:rot .8s linear infinite;display:inline-block}
+@keyframes rot{to{transform:rotate(360deg)}}
+
+/* ---------- login ---------- */
+#login{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:24px;background:radial-gradient(700px 500px at 50% 30%,rgba(94,234,212,.12),transparent 70%),var(--bg)}
+#login form{width:min(380px,100%);text-align:center}
+#login .logo{width:84px;height:84px;margin:0 auto 14px;display:block;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+#login h1{font-size:30px;margin:0 0 4px}
+#login p{color:var(--quiet);margin:0 0 22px}
+#login .err{color:var(--red);font-size:14px;min-height:22px;margin-top:10px}
+
+/* ---------- shell ---------- */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px max(14px,2.6vw);background:rgba(6,13,28,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px/1 'Space Grotesk',sans-serif;margin-right:8px;text-decoration:none;color:var(--ink)}
+.brand svg{width:30px;height:30px}
+.brand small{display:block;font:500 11px/1.2 Inter;color:var(--quiet);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+.tabs{display:flex;gap:2px;background:#0b1830;border:1px solid var(--line);border-radius:12px;padding:3px}
+.tabs a{text-decoration:none;color:var(--quiet);padding:7px 13px;border-radius:9px;font-size:14px;font-weight:500;white-space:nowrap;position:relative}
+.tabs a[aria-current=page]{background:var(--card2);color:var(--ink)}
+.tabs a .dot{position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--pink);box-shadow:0 0 8px var(--pink)}
+.top .grow{flex:1}
+.top .who{display:flex;gap:8px;align-items:center}
+.jobs{display:flex;gap:8px;overflow-x:auto;padding:8px max(14px,2.6vw);border-bottom:1px solid var(--line);scrollbar-width:none;background:rgba(8,18,36,.6)}
+.jobs::-webkit-scrollbar{display:none}
+.job{flex:none;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--quiet);background:#0b1830;border:1px solid var(--line);border-radius:99px;padding:4px 11px 4px 9px;text-decoration:none;white-space:nowrap}
+.job b{color:var(--ink);font-weight:500}
+.job i{width:8px;height:8px;border-radius:50%;background:var(--dim);flex:none}
+.job.in_progress i{background:var(--teal);box-shadow:0 0 8px var(--teal);animation:blink 1s infinite}
+.job.queued i,.job.waiting i,.job.pending i{background:var(--amber);animation:blink 1.4s infinite}
+.job.success i{background:var(--lime)}.job.failure i{background:var(--red)}.job.cancelled i{background:var(--amber)}
+main{padding:22px max(14px,2.6vw) 80px;max-width:1500px;margin:0 auto}
+.head{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.head h1{font-size:clamp(26px,3.4vw,40px);line-height:1.05;margin:0}
+.head p{margin:6px 0 0;color:var(--quiet);max-width:70ch}
+.fade{animation:fin .35s ease both}@keyframes fin{from{opacity:0;transform:translateY(6px)}}
+#makeBtn .short{display:none}
+@media(max-width:760px){#makeBtn .long{display:none}#makeBtn .short{display:inline}.brand{font-size:16px}#refreshBtn{display:none}.savebar #saveState{display:none}.brand small{display:none}.top{flex-wrap:wrap}.tabs{order:3;width:100%;justify-content:space-between}.tabs a{flex:1;text-align:center;padding:7px 6px}.top .grow{display:none}.top .who{margin-left:auto}}
+
+/* ---------- office ---------- */
+.office{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+@media(max-width:1000px){.office{grid-template-columns:1fr}}
+.track{position:relative;height:6px;border-radius:99px;background:#11233f;margin:4px 0 20px;overflow:visible}
+.track .fill{position:absolute;inset:0 auto 0 0;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--lime));transition:width .8s}
+.track .bot{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;transition:left .8s;filter:drop-shadow(0 0 8px rgba(94,234,212,.6))}
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;align-content:start}
+.room{position:relative;border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,#0f2141,#0b1830);overflow:hidden;min-height:0;display:flex;flex-direction:column}
+.room.on{border-color:rgba(94,234,212,.55);box-shadow:0 0 0 1px rgba(94,234,212,.25),0 18px 50px rgba(94,234,212,.08)}
+.room.need{border-color:rgba(244,114,182,.6);box-shadow:0 0 0 1px rgba(244,114,182,.25)}
+.room .floor{position:relative;height:150px;background:
+ linear-gradient(transparent 62%,rgba(94,234,212,.05) 62%),
+ repeating-linear-gradient(90deg,rgba(140,200,230,.06) 0 1px,transparent 1px 34px),
+ linear-gradient(180deg,#132b52 0 62%,#0d1d39 62%)}
+.room .floor::after{content:'';position:absolute;left:0;right:0;top:62%;height:1px;background:linear-gradient(90deg,transparent,var(--rc,var(--teal)),transparent);opacity:.5}
+.room .sign{position:absolute;left:12px;top:10px;font:600 11px/1 'Space Grotesk',Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--rc,var(--teal));opacity:.9}
+.room .screen{position:absolute;right:12px;top:12px;width:70px;height:40px;border-radius:6px;background:#06101f;border:1px solid var(--line2);overflow:hidden}
+.room .screen::after{content:'';position:absolute;inset:6px;background:repeating-linear-gradient(180deg,var(--rc,var(--teal)) 0 2px,transparent 2px 7px);opacity:.35}
+.room.on .screen::after{animation:scan 1.4s linear infinite;opacity:.7}
+@keyframes scan{to{background-position:0 14px}}
+.bots{position:absolute;left:0;right:0;bottom:6px;display:flex;justify-content:center;gap:10px}
+.bot2{position:relative;width:58px;height:70px;background:none;border:0;padding:0}
+.bot2 svg{width:58px;height:58px;display:block;transition:transform .2s}
+.bot2:hover svg{transform:translateY(-3px) scale(1.05)}
+.bot2::after{content:'';position:absolute;left:6px;right:6px;bottom:4px;height:12px;border-radius:4px;background:#22406b;box-shadow:inset 0 2px 0 #2d5286}
+.bot2.work svg{animation:bob 1.1s ease-in-out infinite}
+.bot2.wait svg{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.bot2 .zz{position:absolute;top:-4px;right:-2px;font-size:11px;color:var(--dim)}
+.bubble{position:absolute;left:10px;right:90px;top:28px;font-size:12px;line-height:1.3;background:#f1fbff;color:#0b1830;border-radius:10px;padding:6px 9px;box-shadow:0 6px 20px rgba(0,0,0,.35);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-height:calc(2.6em + 12px);animation:fin .4s ease both}
+.room .info{padding:12px 14px 14px;display:grid;gap:4px;flex:1;align-content:start}
+.room .info b{font:600 16px/1.2 'Space Grotesk',Inter,system-ui,sans-serif}
+.room .info span:not(.pill){font-size:13px;color:var(--quiet)}
+.room .info .pill{justify-self:start;margin-top:4px}
+.feed{display:grid;gap:12px;align-content:start}
+.feed .card h3{margin:0 0 10px;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.events{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-height:56vh;overflow:auto}
+.events li{display:grid;grid-template-columns:28px 1fr;gap:9px;font-size:13px;color:var(--quiet);animation:fin .3s ease both}
+.events li svg{width:28px;height:28px}
+.events li b{color:var(--ink);font-weight:600}
+.events li time{display:block;color:var(--dim);font-size:11.5px}
+.events li.need b{color:var(--pink)}
+.roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.roster button{display:flex;gap:8px;align-items:center;text-align:left;background:#0b1830;border:1px solid var(--line);border-radius:12px;padding:7px}
+.roster svg{width:34px;height:34px;flex:none}
+.roster b{display:block;font-size:13px}.roster small{display:block;font-size:11.5px;color:var(--quiet);line-height:1.2}
+
+/* ---------- drawer / modal ---------- */
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(2,6,14,.6);backdrop-filter:blur(3px);display:grid;place-items:center;padding:16px;animation:fin .2s ease both}
+.modal{width:min(620px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#0c1a31;border:1px solid var(--line2);border-radius:20px;padding:20px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.modal h2{margin:0 0 4px;font-size:22px;display:flex;align-items:center;gap:10px}
+.modal .sub{color:var(--quiet);margin:0 0 16px}
+.modal .acts{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.x{margin-left:auto;background:none;border:0;font-size:24px;line-height:1;color:var(--quiet);padding:2px 6px}
+.agentsheet .head2{display:flex;gap:14px;align-items:center;margin-bottom:8px}
+.agentsheet .head2 svg{width:72px;height:72px;flex:none}
+.agentsheet .quote{font-style:italic;margin:6px 0 12px}
+.agentsheet h4{font:600 12px/1 Inter;color:var(--teal);text-transform:uppercase;letter-spacing:.08em;margin:16px 0 8px}
+.agentsheet ul{margin:0;padding-left:18px;font-size:14px;color:var(--quiet)}
+
+/* ---------- videos list ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.vcard{display:flex;flex-direction:column;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:0;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s,border-color .2s}
+.vcard:hover{transform:translateY(-2px);border-color:var(--line2)}
+.vcard .art{position:relative;aspect-ratio:16/9;background:radial-gradient(circle at 30% 30%,rgba(94,234,212,.35),transparent 55%),radial-gradient(circle at 75% 70%,rgba(244,114,182,.3),transparent 50%),#0c1c38;display:grid;place-items:center;overflow:hidden}
+.vcard .art video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.vcard .art .num{font:700 44px/1 'Space Grotesk',Inter,system-ui,sans-serif;color:rgba(255,255,255,.9);text-shadow:0 4px 24px rgba(0,0,0,.6);position:relative}
+.vcard .body{padding:12px 14px 14px;display:grid;gap:6px}
+.vcard b{font:600 16px/1.25 'Space Grotesk',Inter,system-ui,sans-serif}
+.vcard .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--quiet)}
+.steps-mini{display:flex;gap:3px}.steps-mini i{flex:1;height:4px;border-radius:2px;background:#1b3156}
+.steps-mini i.done{background:var(--lime)}.steps-mini i.working{background:var(--teal);animation:blink 1s infinite}.steps-mini i.waiting{background:var(--pink)}.steps-mini i.failed{background:var(--red)}.steps-mini i.pending{background:var(--amber);animation:blink 1.4s infinite}.steps-mini i.parked{background:var(--amber)}
+.empty{text-align:center;padding:60px 20px;color:var(--quiet)}
+.empty svg{width:90px;height:90px;margin-bottom:10px}
+
+/* ---------- follow a video ---------- */
+.rev{display:grid;grid-template-columns:290px minmax(0,1fr);gap:20px;align-items:start}
+.rev .side{position:sticky;top:76px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.steps a{display:grid;grid-template-columns:38px 1fr auto;gap:10px;align-items:center;text-decoration:none;color:inherit;border:1px solid transparent;border-radius:13px;padding:7px 8px;min-height:54px;position:relative}
+.steps a:hover{background:rgba(255,255,255,.03)}
+.steps a[aria-current=true]{background:var(--card);border-color:var(--line2)}
+.steps svg{width:38px;height:38px}
+.steps b{display:block;font-size:14px;font-weight:600}.steps small{display:block;color:var(--quiet);font-size:12px}
+.steps li:not(:last-child) a::after{content:'';position:absolute;left:26px;top:48px;height:14px;width:2px;background:#1b3156}
+.stagehead{display:flex;gap:14px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.stagehead svg{width:60px;height:60px;flex:none}
+.stagehead h2{margin:0;font-size:clamp(22px,2.6vw,30px);line-height:1.1}
+.stagehead .acts{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.sec{margin:20px 0 8px;font:600 12px/1 Inter;color:var(--teal);text-transform:uppercase;letter-spacing:.09em}
+.cost{margin:6px 0 0;font-size:13px;color:var(--quiet)}.cost summary{cursor:pointer;width:max-content}.cost table{margin-top:6px;border-collapse:collapse;font-size:12.5px}.cost td{padding:2px 14px 2px 0}.cost td:last-child{text-align:right}
+.kv{display:grid;grid-template-columns:minmax(110px,180px) 1fr;gap:6px 14px;font-size:14px}
+.kv dt{color:var(--quiet)}.kv dd{margin:0}
+.items{display:grid;gap:10px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.item.pick{border-color:var(--teal);box-shadow:0 0 0 1px rgba(94,234,212,.25)}
+.item h4{margin:0 0 4px;font:600 15px/1.3 'Space Grotesk',Inter,system-ui,sans-serif}
+.item p{margin:4px 0;color:#cbdde8;font-size:14px}
+.item ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:#cbdde8}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{color:var(--quiet);font-weight:500;font-size:12.5px}
+.tbl td.n{text-align:right;white-space:nowrap}
+.para{max-width:75ch;color:#d6e6ef}
+.check{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}
+.check .ok{color:var(--lime)}.check .no{color:var(--red)}
+.check b{font-weight:600}.check span{display:block;color:var(--quiet);font-size:13.5px}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:13.5px;color:var(--quiet)}
+.timeline li{display:grid;grid-template-columns:70px 1fr;gap:10px}
+.timeline time{color:var(--dim)}
+.verdict{font:600 18px/1.3 'Space Grotesk',Inter,system-ui,sans-serif;margin:0 0 10px}
+@media(max-width:860px){.rev{grid-template-columns:1fr}.rev .side{position:static}.steps{grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);overflow-x:auto;padding-bottom:6px}.steps a{grid-template-columns:30px 1fr;min-height:50px}.steps a .pill{display:none}.steps svg{width:30px;height:30px}.steps li a::after{display:none}}
+
+/* approval */
+.hooks{display:grid;gap:10px}
+.hook{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;transition:border-color .2s,background .2s}
+.hook:has(input:checked){border-color:var(--teal);background:#0f2a3f}
+.hook input{accent-color:var(--teal);width:20px;height:20px;margin-top:2px}
+.hook b{font:700 15px 'Space Grotesk',Inter,system-ui,sans-serif;color:var(--teal);margin-right:6px}
+.hook small{display:block;color:var(--quiet);margin-top:3px}
+.scene-edit{display:grid;grid-template-columns:34px 1fr;gap:10px;margin-bottom:10px}
+.scene-edit .n{width:30px;height:30px;border-radius:9px;background:#13284a;display:grid;place-items:center;font:600 13px 'Space Grotesk',Inter,system-ui,sans-serif;color:var(--teal);margin-top:6px}
+.scene-edit textarea{min-height:58px}
+.scene-edit small{display:block;color:var(--dim);font-size:12px;margin-top:3px}
+.banner{display:flex;gap:12px;align-items:center;background:linear-gradient(90deg,rgba(244,114,182,.16),rgba(244,114,182,.04));border:1px solid rgba(244,114,182,.45);border-radius:14px;padding:12px 14px;margin-bottom:16px}
+.banner.ok{background:linear-gradient(90deg,rgba(190,242,100,.12),rgba(190,242,100,.03));border-color:rgba(190,242,100,.4)}
+.banner.info{background:linear-gradient(90deg,rgba(94,234,212,.12),rgba(94,234,212,.03));border-color:rgba(94,234,212,.4)}
+
+/* render / versions */
+.vtabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.vtabs button{background:#0b1830;border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:13.5px}
+.vtabs button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#04201c;font-weight:600}
+.player{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}
+.player.compare{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.player{grid-template-columns:1fr}}
+.vid{position:relative;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line2);box-shadow:0 20px 60px rgba(0,0,0,.45);width:100%;max-width:360px;aspect-ratio:9/16;margin:0 auto}
+.player.compare .vid{width:100%;max-width:340px}
+.vid video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+.vid .cap{position:absolute;left:10px;top:10px;font-size:12px;background:rgba(0,0,0,.6);border-radius:8px;padding:3px 8px}
+.vid .miss{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--quiet);font-size:13px;padding:20px}
+.stars{display:inline-flex;gap:2px}
+.stars button{background:none;border:0;padding:2px;font-size:20px;line-height:1;color:#2a3f61;transition:transform .1s,color .1s}
+.stars button.on{color:var(--amber)}
+.stars button:hover{transform:scale(1.2)}
+.rate-row{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px}.arts img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
+.rate-row .n{font:600 13px 'Space Grotesk',Inter,system-ui,sans-serif;color:var(--teal)}
+.rate-row span{font-size:13.5px;color:#cbdde8;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* settings */
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.scard h3{margin:0 0 2px;font-size:17px;display:flex;align-items:center;gap:10px}
+.scard h3 .ico{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#13284a;font-size:16px}
+.scard .desc{color:var(--quiet);font-size:13px;margin:0 0 12px;min-height:20px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.savebar{position:sticky;bottom:14px;margin-top:18px;display:flex;gap:10px;justify-content:flex-end;align-items:center;background:rgba(10,21,40,.92);backdrop-filter:blur(10px);border:1px solid var(--line2);border-radius:14px;padding:10px 12px}
+
+/* ---------- factory: the live conveyor ---------- */
+.fab{position:relative;background:linear-gradient(180deg,#0a1730,#081226);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-bottom:18px}
+.fab .belt{position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.fab .inner{position:relative}
+.fab .rail{position:absolute;left:0;right:0;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);
+ background:repeating-linear-gradient(90deg,rgba(94,234,212,.07) 0 26px,rgba(94,234,212,.015) 26px 52px),#071224}
+.fab.moving .rail{animation:beltx 1.6s linear infinite}
+@keyframes beltx{to{background-position:52px 0}}
+.fab .rail::after{content:"";position:absolute;inset:auto 0 -7px 0;height:6px;background:repeating-linear-gradient(90deg,#1b3150 0 10px,transparent 10px 22px);opacity:.8}
+.fab .stn{position:absolute;display:grid;justify-items:center;align-content:start;gap:4px;text-align:center}
+.fab .stn .av{width:50px;height:50px;position:relative}
+.fab .stn .av svg{width:100%;height:100%;display:block}
+.fab .stn.busy .av{animation:bob 1.1s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.fab .stn b{font:600 13px/1.15 'Space Grotesk',sans-serif}
+.fab .stn small{color:var(--dim);font-size:11.5px;line-height:1.2}
+.fab .stn .cnt{position:absolute;top:-4px;right:-10px;background:var(--card2);border:1px solid var(--line2);border-radius:99px;font-size:11px;padding:0 6px;color:var(--quiet)}
+.fab .stn .say{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);width:max-content;max-width:190px;background:#f4f2ff;color:#17112f;font-size:11.5px;line-height:1.3;padding:6px 9px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.4);z-index:3;animation:pop .35s ease both}
+.fab .stn .say::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#f4f2ff}
+@keyframes pop{from{opacity:0;transform:translate(-50%,6px) scale(.9)}}
+.fab .stn.done-shelf b{color:var(--lime)}
+.fab .stn:first-child .say,.fab .stn[data-s=research] .say{left:0;transform:none;animation:none}.fab .stn[data-s=research] .say::after{left:24px}
+.fab .stn[data-s=package] .say,.fab .stn[data-s=done] .say{left:auto;right:0;transform:none;animation:none}.fab .stn[data-s=package] .say::after{left:auto;right:20px}
+@media(max-width:760px){.fab .stn .say{display:none}.fab .stn .av{width:42px;height:42px}}
+.fcard{position:absolute;left:0;top:0;width:var(--w);transition:transform 1.2s cubic-bezier(.45,.05,.2,1),box-shadow .3s;background:var(--card);border:1px solid var(--line2);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;padding:0;z-index:2}
+.fcard:hover{border-color:var(--teal)}
+.fcard .th{position:relative;height:var(--th);background:#050b16;overflow:hidden}
+.fcard .th img,.fcard .th video{width:100%;height:100%;object-fit:cover;display:block}
+.fcard .ph{position:absolute;inset:0;display:grid;place-items:center;padding:10px;text-align:center;font:600 12.5px/1.25 'Space Grotesk',sans-serif;color:#dff;background:radial-gradient(120% 80% at 30% 20%,rgba(94,234,212,.35),transparent 60%),radial-gradient(100% 70% at 80% 90%,rgba(244,114,182,.28),transparent 60%),#0b1a33}
+.fcard .chip{position:absolute;left:6px;top:6px;font-size:10.5px;font-weight:600;padding:2px 7px;border-radius:99px;background:rgba(6,13,28,.82);border:1px solid var(--line2);color:var(--quiet);backdrop-filter:blur(4px)}
+.fcard .need{position:absolute;right:6px;top:6px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:99px;background:var(--amber);color:#2b1d00}
+.fcard .play{position:absolute;right:6px;bottom:6px;width:26px;height:26px;border-radius:50%;background:rgba(6,13,28,.8);display:grid;place-items:center;font-size:11px;color:var(--lime)}
+.fcard .tx{padding:7px 8px 8px;display:grid;gap:3px}
+.fcard .tx b{font-size:11.5px;color:var(--quiet);font-weight:600}
+.fcard .tx span{font-size:12px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fcard .tx em{font-style:normal;font-size:11px;color:var(--dim);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fcard .pg{height:4px;border-radius:4px;background:#13233d;overflow:hidden}.fcard .pg i{display:block;height:100%;background:var(--teal);border-radius:4px}
+.fcard.working{box-shadow:0 0 0 1px rgba(94,234,212,.6),0 0 22px rgba(94,234,212,.35);animation:glow 1.6s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 1px rgba(94,234,212,.9),0 0 34px rgba(94,234,212,.55)}}
+.fcard.waiting{border-color:var(--amber);box-shadow:0 0 0 1px rgba(251,191,36,.6),0 0 26px rgba(251,191,36,.35)}
+.fcard.waiting .chip{color:var(--amber)}
+.fcard.kaggle .chip{color:var(--sky)}
+.fcard.failed{border-color:var(--red);box-shadow:0 0 0 1px rgba(251,113,133,.5)}
+.fcard.failed .chip,.fcard.failed .tx em{color:var(--red)}
+.fcard.done .pg i{background:var(--lime)}
+.fab .emptyb{position:absolute;left:50%;transform:translateX(-50%);color:var(--quiet);font-size:14px;text-align:center;width:90%}
+.ticker{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.ticker li{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 10px;animation:up2 .35s ease both}
+.ticker li.need{border-color:rgba(251,191,36,.5)}
+.ticker svg{width:30px;height:30px;display:block}
+.ticker b{font-weight:600;margin-right:4px}
+.ticker time{color:var(--dim);font-size:12px;white-space:nowrap}
+.ticker .rid{color:var(--teal);font-size:12px;margin-right:6px;text-decoration:none}
+@keyframes up2{from{opacity:0;transform:translateY(6px)}}
+</style>
+</head>
+<body>
+
+<!-- ============ login ============ -->
+<section id="login" hidden>
+  <form id="loginForm" autocomplete="on">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#081226" stroke="#5eead4" stroke-width="5"/><circle cx="32" cy="32" r="9" fill="#bef264"/><circle cx="46" cy="18" r="4" fill="#f472b6"/></svg>
+    <h1>Studio</h1>
+    <p>Your AI video team, one login away.</p>
+    <div class="field"><input type="password" id="pw" placeholder="Studio password" autocomplete="current-password" required aria-label="Studio password"></div>
+    <button class="btn primary" style="width:100%;justify-content:center" type="submit" id="loginBtn">Open the studio</button>
+    <div class="err" id="loginErr" role="alert"></div>
+  </form>
+</section>
+
+<!-- ============ app shell ============ -->
+<div id="app" hidden>
+  <header class="top">
+    <a class="brand" href="#/factory"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#081226" stroke="#5eead4" stroke-width="5"/><circle cx="32" cy="32" r="9" fill="#bef264"/><circle cx="46" cy="18" r="4" fill="#f472b6"/></svg><span><span id="brandName">Studio</span><small>AI video team</small></span></a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#/factory" data-v="factory">Factory</a>
+      <a href="#/office" data-v="office">Office</a>
+      <a href="#/videos" data-v="videos">Videos</a>
+      <a href="#/settings" data-v="settings">Settings</a>
+    </nav>
+    <div class="grow"></div>
+    <div class="who">
+      <button class="btn sm ghost" id="refreshBtn" title="Refresh now" aria-label="Refresh">↻</button>
+      <button class="btn primary" id="makeBtn">＋ <span class="long">Make a video</span><span class="short">New video</span></button>
+    </div>
+  </header>
+  <div class="jobs" id="jobs" hidden aria-label="Live jobs"></div>
+  <main id="main"></main>
+</div>
+<div id="layer"></div>
+
+<script>
+(() => {
+// =====================================================================
+// Data: the cast, the stages, helpers
+// =====================================================================
+const AGENTS = [
+ {id:'director',nick:'Atlas',role:'Director',col:'#a884ff',acc:'headset',line:'Keeps every step on schedule and on budget.'},
+ {id:'scout',nick:'Pip',role:'Trend Scout',col:'#6ee7ff',acc:'goggles',line:'Always first to spot what is new in biotech.'},
+ {id:'format',nick:'Dex',role:'Format Analyst',col:'#7dd3fc',acc:'glasses',line:'Takes winning videos apart to see why they work.'},
+ {id:'brand',nick:'Iris',role:'Brand Strategist',col:'#ff7ad9',acc:'beret',line:'Guards the channel voice and look.'},
+ {id:'ideas',nick:'Nova',role:'Idea Scorer',col:'#ffd24d',acc:'star',line:'Fifty ideas before breakfast; keeps the best three.'},
+ {id:'writer',nick:'Quill',role:'Scriptwriter',col:'#f0abfc',acc:'feather',line:'Writes every hook three ways and keeps the sharpest.'},
+ {id:'you',nick:'You',role:'Approver',col:'#f472b6',acc:'none',line:'Nothing gets made without your OK.'},
+ {id:'producer',nick:'Reel',role:'Producer',col:'#fb923c',acc:'cap',line:'Turns approved scripts into finished videos.'},
+ {id:'qa',nick:'Vera',role:'QA / Compliance',col:'#bef264',acc:'visor',line:'Checks every frame, fact and label before anything ships.'},
+ {id:'publisher',nick:'Dash',role:'Publisher',col:'#60a5fa',acc:'cap',line:'Has never missed a posting slot.'},
+ {id:'community',nick:'Echo',role:'Community Manager',col:'#f472b6',acc:'headset',line:'Answers fans in the brand voice; sends tricky ones to you.'},
+ {id:'analyst',nick:'Tally',role:'Analyst',col:'#34d399',acc:'glasses',line:'Turns the numbers into next week’s better ideas.'},
+];
+const A = Object.fromEntries(AGENTS.map(a => [a.id, a]));
+// Every stage a run can have, in order. Core stages always show; extras only if present.
+const STAGES = [
+ {id:'research',name:'Research',agent:'scout',core:true,room:'lab'},
+ {id:'format',name:'Format',agent:'format',room:'lab'},
+ {id:'brand',name:'Brand check',agent:'brand',room:'writers'},
+ {id:'ideas',name:'Ideas & hooks',agent:'ideas',core:true,room:'writers'},
+ {id:'script',name:'Script',agent:'writer',core:true,room:'writers'},
+ {id:'approval',name:'Your approval',agent:'you',core:true,room:'gate'},
+ {id:'render',name:'Render',agent:'producer',core:true,room:'studio'},
+ {id:'qa',name:'Quality check',agent:'qa',core:true,room:'edit'},
+ {id:'package',name:'Upload package',agent:'publisher',core:true,room:'dock'},
+];
+const ROOMS = [
+ {id:'lab',name:'Research Lab',sub:'Finds this week’s real biotech news',agents:['scout','format'],col:'#6ee7ff'},
+ {id:'writers',name:"Writers' Room",sub:'Ideas, hooks and the script',agents:['brand','ideas','writer'],col:'#f0abfc'},
+ {id:'gate',name:'Your approval',sub:'Nothing is made without your OK',agents:['you'],col:'#f472b6'},
+ {id:'studio',name:'Film Studio',sub:'Voice, art, captions, music',agents:['producer'],col:'#fb923c'},
+ {id:'edit',name:'Edit Bay',sub:'Facts, sync, loudness, rights, AI label',agents:['qa'],col:'#bef264'},
+ {id:'dock',name:'Shipping Dock',sub:'Title, description, tags, schedule',agents:['publisher'],col:'#60a5fa'},
+ {id:'control',name:'Control Room',sub:'Runs the floor; numbers once posting starts',agents:['director','analyst'],col:'#a884ff'},
+ {id:'mail',name:'Mailroom',sub:'Comment replies, after accounts are set up',agents:['community'],col:'#f472b6'},
+];
+const DONE = new Set(['done','approved']);
+const ACTIVE = new Set(['working','queued','pending']);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = (s, el = document) => el.querySelector(s);
+const num = id => id ? '#' + String(parseInt(id.split('-')[1], 10)) : '';
+const human = k => String(k).replace(/_/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/^./, c => c.toUpperCase());
+function ago(iso) {
+  if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000;
+  if (s < 60) return 'just now'; if (s < 3600) return Math.round(s / 60) + ' min ago';
+  if (s < 86400) return Math.round(s / 3600) + ' h ago'; return new Date(iso).toLocaleDateString([], {month:'short', day:'numeric'});
+}
+const clock = iso => iso ? new Date(iso).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'}) : '';
+const statusWord = s => ({pending:'Waiting',done:'Done',approved:'Approved',working:'Working',queued:'Queued',waiting:'Needs you',failed:'Failed',parked:'Parked',todo:'Not started',in_progress:'Running',success:'Done',failure:'Failed',cancelled:'Cancelled'}[s] || human(s || 'todo'));
+
+// Robot avatar, drawn from the cast list (same characters as Mission Control).
+function avatar(a) {
+  a = a || {col:'#94a9bf', acc:'none', nick:'?'}; const c = a.col, acc = a.acc;
+  if (a.id === 'you') return `<svg viewBox="0 0 64 64" role="img" aria-label="You"><circle cx="32" cy="32" r="31" fill="${c}" fill-opacity=".18"/><circle cx="32" cy="25" r="11" fill="none" stroke="${c}" stroke-width="3.5"/><path d="M13 55c3-11 11-16 19-16s16 5 19 16" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round"/></svg>`;
+  const extra = {
+    headset:`<path d="M14 33a18 18 0 0 1 36 0" fill="none" stroke="#2a2250" stroke-width="4"/><rect x="10" y="30" width="7" height="12" rx="3" fill="${c}"/><rect x="47" y="30" width="7" height="12" rx="3" fill="${c}"/><path d="M50 42q0 8-9 9" fill="none" stroke="#2a2250" stroke-width="2.5"/>`,
+    goggles:`<rect x="18" y="28" width="12" height="9" rx="4" fill="none" stroke="${c}" stroke-width="3"/><rect x="34" y="28" width="12" height="9" rx="4" fill="none" stroke="${c}" stroke-width="3"/>`,
+    glasses:`<circle cx="25" cy="33" r="6" fill="none" stroke="#2a2250" stroke-width="2.5"/><circle cx="39" cy="33" r="6" fill="none" stroke="#2a2250" stroke-width="2.5"/><path d="M31 33h2" stroke="#2a2250" stroke-width="2.5"/>`,
+    beret:`<ellipse cx="30" cy="16" rx="17" ry="6" fill="${c}"/><circle cx="30" cy="10" r="2.5" fill="${c}"/>`,
+    star:`<path d="M32 3l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="${c}"/>`,
+    feather:`<path d="M47 22c8-10 12-16 12-16s-2 10-10 18" fill="${c}" stroke="#2a2250" stroke-width="1.5"/>`,
+    cap:`<path d="M15 21a17 10 0 0 1 34 0z" fill="${c}"/><rect x="40" y="18" width="16" height="4" rx="2" fill="${c}"/>`,
+    visor:`<rect x="14" y="27" width="36" height="5" rx="2.5" fill="${c}" opacity=".9"/>`,
+    none:''}[acc] || '';
+  const antenna = ['star','beret','cap'].includes(acc) ? '' : `<path d="M32 18V9" stroke="#e8e5fb" stroke-width="2.5"/><circle cx="32" cy="7" r="3" fill="${c}"/>`;
+  return `<svg viewBox="0 0 64 64" role="img" aria-label="${esc(a.nick)}"><circle cx="32" cy="32" r="31" fill="${c}" fill-opacity=".18"/><rect x="18" y="47" width="28" height="20" rx="9" fill="${c}"/>${antenna}<rect x="13" y="16" width="38" height="32" rx="14" fill="#f4f2ff"/><rect x="18" y="24" width="28" height="16" rx="8" fill="#17112f"/><circle cx="26" cy="32" r="3" fill="#6ee7ff"/><circle cx="38" cy="32" r="3" fill="#6ee7ff"/>${extra}</svg>`;
+}
+
+// =====================================================================
+// State + API
+// =====================================================================
+const S = { runs: [], run: null, jobs: [], providers: null, settings: null, ratingsBusy: false, profiles: null, profileId: null };
+async function api(path, opts = {}) {
+  const r = await fetch('/api/' + path, { credentials: 'same-origin', ...opts,
+    headers: { ...(opts.body ? { 'Content-Type': 'application/json' } : {}) },
+    body: opts.body ? JSON.stringify(opts.body) : undefined });
+  let data = null; try { data = await r.json(); } catch {}
+  if (r.status === 401 && path !== 'login') { showLogin(); throw new Error('Please log in'); }
+  if (!r.ok) throw new Error((data && data.error) || `Request failed (${r.status})`);
+  return data;
+}
+function toast(msg, err) {
+  const t = document.createElement('div'); t.className = 'toast' + (err ? ' err' : ''); t.textContent = msg; t.role = 'status';
+  document.body.append(t); setTimeout(() => t.remove(), err ? 6000 : 3200);
+}
+// Media lives in private GitHub Releases (tag = run id). Always go through /api/media, which redirects to a signed URL.
+function mediaSrc(run, v) {
+  if (!v) return '';
+  const name = typeof v === 'string' ? v : (v.file || String(v.url || (run.media || {})[v.name] || '').split(/[?#]/)[0].split('/').pop());
+  return name ? `/api/media?run=${encodeURIComponent(run.id)}&name=${encodeURIComponent(decodeURIComponent(name.split('/').pop()))}` : '';
+}
+
+// ---- run helpers ----
+// Model cost of a run: run.cost is written by the engine (engine/usage.py): {calls, input_tokens, output_tokens, web_searches, est_usd, by_model, by_stage}.
+const usd = n => '$' + (Number(n) || 0).toFixed((Number(n) || 0) < 1 ? 3 : 2);
+function costBox(run) {
+  const c = run && run.cost; if (!c || !c.calls) return '';
+  const rows = Object.entries(c.by_model || {}).map(([m, r]) => `<tr><td>${esc(m)}</td><td>${r.calls} calls</td><td>${Number(r.input_tokens || 0).toLocaleString()} in / ${Number(r.output_tokens || 0).toLocaleString()} out${r.web_searches ? ' · ' + r.web_searches + ' searches' : ''}</td><td>${usd(r.est_usd)}</td></tr>`).join('');
+  const tip = Object.entries(c.by_model || {}).map(([m, r]) => `${m}: ${usd(r.est_usd)} (${r.calls} calls)`).join('\n');
+  return `<details class="cost"><summary title="${esc(tip)}">Model cost: ${usd(c.est_usd)} · ${c.calls} calls</summary><table>${rows}</table></details>`;
+}
+const st = (run, id) => run && run.stages && run.stages[id];
+const out = (run, id) => (st(run, id) && st(run, id).output) || {};
+function stageStatus(run, id) {
+  const s = st(run, id); if (s) return s.status === 'waiting' && id !== 'approval' ? 'pending' : (s.status || 'working');
+  if (id === 'approval' && DONE.has((st(run, 'script') || {}).status)) return 'waiting';
+  return 'todo';
+}
+const stagesOf = run => STAGES.filter(s => s.core || st(run, s.id));
+function runSummary(run) {
+  const list = stagesOf(run); let cur = null;
+  for (const s of list) { const x = stageStatus(run, s.id); if (!DONE.has(x)) { cur = { ...s, status: x === 'todo' ? 'queued' : x }; break; } }
+  return cur || { ...list[list.length - 1], status: 'done' };
+}
+const agentOf = (run, id) => A[(st(run, id) || {}).agent] || A[(STAGES.find(s => s.id === id) || {}).agent];
+function isActive() {
+  if (S.pendingRun) return true;
+  if (S.jobs.some(j => j.status !== 'completed')) return true;
+  if (S.runs.some(r => ['working','queued'].includes(r.status))) return true;
+  return !!(S.run && stagesOf(S.run).some(s => ACTIVE.has(stageStatus(S.run, s.id))));
+}
+
+// =====================================================================
+// Login
+// =====================================================================
+function showLogin() { $('#app').hidden = true; $('#login').hidden = false; setTimeout(() => $('#pw').focus(), 50); }
+$('#loginForm').onsubmit = async e => {
+  e.preventDefault(); $('#loginErr').textContent = ''; $('#loginBtn').disabled = true;
+  try { await api('login', { method: 'POST', body: { password: $('#pw').value } }); $('#login').hidden = true; boot(); }
+  catch (err) { $('#loginErr').textContent = err.message; }
+  finally { $('#loginBtn').disabled = false; }
+};
+
+// =====================================================================
+// Router
+// =====================================================================
+function parseHash() { const p = (location.hash.replace(/^#\/?/, '') || 'factory').split('/'); return { view: p[0], id: p[1], stage: p[2] }; }
+async function render() {
+  const r = parseHash();
+  document.querySelectorAll('.tabs a').forEach(a => a.setAttribute('aria-current', (a.dataset.v === r.view || (r.view === 'run' && a.dataset.v === 'videos')) ? 'page' : 'false'));
+  const needDot = S.runs.some(x => x.need);
+  const vt = $('.tabs a[data-v=videos]'); vt.querySelector('.dot')?.remove(); if (needDot) vt.insertAdjacentHTML('beforeend', '<i class="dot" title="A video needs you"></i>');
+  const main = $('#main');
+  try {
+    if (r.view === 'videos') main.innerHTML = viewVideos();
+    else if (r.view === 'run') await viewRun(main, r.id, r.stage);
+    else if (r.view === 'settings') await viewSettings(main);
+    else if (r.view === 'office') await viewOffice(main);
+    else viewFactory(main);
+  } catch (e) { main.innerHTML = `<div class="empty"><h2>Something went wrong</h2><p>${esc(e.message)}</p></div>`; }
+}
+addEventListener('hashchange', () => { window.scrollTo(0, 0); render(); });
+
+// =====================================================================
+// Jobs strip + refresh loop
+// =====================================================================
+function drawJobs() {
+  const el = $('#jobs'); const list = S.jobs.slice(0, 8);
+  el.hidden = !list.length;
+  el.innerHTML = list.map(j => {
+    const s = j.status === 'completed' ? (j.conclusion || 'success') : j.status;
+    return `<a class="job ${esc(s)}" href="${esc(j.url)}" target="_blank" rel="noopener" title="${esc(statusWord(s))} · open on GitHub"><i></i><b>${esc(j.title)}</b>${esc(statusWord(s))} · ${esc(ago(j.updated || j.created))}</a>`;
+  }).join('');
+}
+async function loadLists() {
+  const [runs, jobs] = await Promise.all([api('runs').catch(e => (toast(e.message, 1), S.runs)), api('jobs').catch(() => S.jobs)]);
+  S.runs = runs || []; S.jobs = jobs || []; drawJobs();
+  if (!S.profiles) ensureProfiles().catch(() => {});
+}
+let timer = null;
+function schedule() {
+  clearTimeout(timer);
+  const fac = parseHash().view === 'factory';
+  const busy = isActive() || S.runs.some(r => ['working', 'queued', 'waiting', 'kaggle', 'pending'].includes(r.stageStatus || r.status));
+  timer = setTimeout(tick, fac ? (busy ? 10000 : 30000) : (isActive() ? 20000 : 90000));
+}
+async function tick() {
+  if (document.hidden || $('.scrim') || document.activeElement?.matches('textarea,input')) return schedule();
+  try {
+    await loadLists();
+    const r = parseHash();
+    if (r.view === 'run' || r.view === 'office' || r.view === 'factory' || !r.view) { await render(); }
+    else if (r.view === 'videos') render();
+  } catch {}
+  schedule();
+}
+$('#refreshBtn').onclick = async () => { $('#refreshBtn').innerHTML = '<span class="spin"></span>'; try { await loadLists(); await render(); } finally { $('#refreshBtn').textContent = '↻'; } };
+document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
+
+// =====================================================================
+// Office: rooms with the agents at their desks, driven by a real run
+// =====================================================================
+async function loadRun(id) {
+  if (!id) return null;
+  const run = await api('run?id=' + encodeURIComponent(id)); S.run = run; return run;
+}
+function agentState(run, aid) {
+  if (!run) return 'idle';
+  const mine = STAGES.filter(s => (st(run, s.id) ? st(run, s.id).agent : s.agent) === aid);
+  for (const s of mine) { const x = stageStatus(run, s.id); if (x === 'working' || x === 'queued') return 'work'; if (x === 'waiting') return 'wait'; }
+  if (aid === 'director' && runSummary(run).status !== 'done') return 'work';
+  return 'idle';
+}
+function lastEvent(run, aid) { const e = (run && run.events || []).filter(e => e.agent === aid); return e[e.length - 1]; }
+async function viewOffice(main) {
+  const pick = S.officeRun || (S.runs[0] && S.runs[0].id);
+  let run = null; if (pick) { try { run = (S.run && S.run.id === pick && S._officeFresh) ? S.run : await loadRun(pick); } catch (e) { toast(e.message, 1); } }
+  S._officeFresh = false;
+  const sum = run ? runSummary(run) : null;
+  const list = run ? stagesOf(run) : STAGES.filter(s => s.core);
+  const doneN = run ? list.filter(s => DONE.has(stageStatus(run, s.id))).length : 0;
+  const pct = run ? Math.round(doneN / list.length * 100) : 0;
+  const curRoom = sum && sum.status !== 'done' ? sum.room : null;
+  const title = run ? (out(run, 'package').title || out(run, 'script').title || run.topic || 'Video ' + num(run.id)) : 'No videos yet';
+  main.innerHTML = `
+  <div class="head fade"><div>
+    <h1>${run ? (sum.status === 'done' ? 'Video ' + num(run.id) + ' is finished' : sum.status === 'waiting' && sum.id === 'approval' ? 'Script ' + num(run.id) + ' is waiting for you' : 'The team is on video ' + num(run.id)) : 'The office is quiet'}</h1>
+    <p>${run ? esc(title) + ' · ' + doneN + ' of ' + list.length + ' steps done' : 'Press “Make a video” and the team gets to work: research, script, your approval, render, checks, package.'}</p></div>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      ${S.runs.length > 1 ? `<select id="officePick" aria-label="Which video" style="width:auto">${S.runs.map(r => `<option value="${r.id}" ${r.id === pick ? 'selected' : ''}>Video ${num(r.id)}${r.title ? ' · ' + esc(r.title.slice(0, 40)) : ''}</option>`).join('')}</select>` : ''}
+      ${run ? `<a class="btn ${sum.status === 'waiting' ? 'primary' : ''}" href="#/run/${run.id}/${sum.status === 'done' ? 'render' : sum.id}">${sum.status === 'waiting' && sum.id === 'approval' ? 'Review the script →' : 'Follow video ' + num(run.id) + ' →'}</a>` : ''}
+    </div></div>
+  ${run ? `<div class="track" aria-label="${pct}% done"><div class="fill" style="width:${pct}%"></div><div class="bot" style="left:${Math.max(2, Math.min(98, pct))}%">${avatar(A.director)}</div></div>` : ''}
+  <div class="office fade">
+    <div class="rooms">${ROOMS.map(rm => {
+      const states = rm.agents.map(a => agentState(run, a));
+      const on = states.includes('work') || rm.id === curRoom; const need = states.includes('wait');
+      const roomStages = STAGES.filter(s => s.room === rm.id && (!run || s.core || st(run, s.id)));
+      const rs = run && roomStages.length ? roomStages.map(s => stageStatus(run, s.id)) : [];
+      const pill = !run || !rs.length ? '' : rs.includes('failed') ? 'failed' : rs.includes('waiting') ? 'waiting' : rs.includes('pending') ? 'pending' : rs.some(x => ACTIVE.has(x)) ? 'working' : rs.every(x => DONE.has(x)) ? 'done' : rs.includes('parked') ? 'parked' : 'todo';
+      const talker = rm.agents.map(a => lastEvent(run, a)).filter(Boolean).sort((a, b) => a.t < b.t ? 1 : -1)[0];
+      return `<article class="room ${on ? 'on' : ''} ${need ? 'need' : ''}" style="--rc:${rm.col}">
+        <div class="floor"><span class="sign">${esc(rm.name)}</span><span class="screen"></span>
+          ${talker && on ? `<div class="bubble">${esc(talker.msg)}</div>` : ''}
+          <div class="bots">${rm.agents.map((a, i) => `<button class="bot2 ${states[i]}" data-agent="${a}" aria-label="${esc(A[a].nick)}, ${esc(A[a].role)}">${avatar(A[a])}${states[i] === 'idle' ? '<span class="zz">z</span>' : ''}</button>`).join('')}</div></div>
+        <div class="info"><b>${esc(rm.name)}</b><span>${esc(rm.sub)}</span>${pill ? `<span class="pill ${pill}">${statusWord(pill)}</span>` : ''}</div>
+      </article>`; }).join('')}</div>
+    <aside class="feed">
+      <div class="card"><h3>Live activity ${run ? `<span class="pill ${sum.status}">${statusWord(sum.status)}</span>` : ''}</h3>
+        <ol class="events">${run && run.events.length ? run.events.slice(-14).reverse().map(e => `<li class="${e.need ? 'need' : ''}">${avatar(A[e.agent])}<div><b>${esc((A[e.agent] || {nick: e.agent}).nick)}</b> ${esc(e.msg)}<time>${esc(clock(e.t))} · ${esc(ago(e.t))}</time></div></li>`).join('') : '<li style="display:block">No activity yet.</li>'}</ol></div>
+      <div class="card"><h3>The team <span class="dim" style="font:500 12px Inter">${AGENTS.length} staff</span></h3>
+        <div class="roster">${AGENTS.map(a => `<button data-agent="${a.id}">${avatar(a)}<span><b>${esc(a.nick)}</b><small>${esc(a.role)}</small></span></button>`).join('')}</div></div>
+    </aside>
+  </div>`;
+  $('#officePick')?.addEventListener('change', e => { S.officeRun = e.target.value; render(); });
+  main.querySelectorAll('[data-agent]').forEach(b => b.onclick = () => openAgent(b.dataset.agent, run));
+}
+
+// =====================================================================
+// Factory: every real video rides a conveyor through the stations
+// =====================================================================
+const STATIONS = [
+ {id:'research',name:'Research',agent:'scout'},
+ {id:'ideas',name:'Ideas',agent:'ideas'},
+ {id:'script',name:'Script',agent:'writer'},
+ {id:'approval',name:'Your approval',agent:'you'},
+ {id:'art',name:'Art + voice',agent:'producer',sub:'Kaggle GPUs'},
+ {id:'render',name:'Render',agent:'producer'},
+ {id:'qa',name:'QA',agent:'qa'},
+ {id:'package',name:'Package',agent:'publisher'},
+ {id:'done',name:'Done',agent:'director',sub:'Finished videos'},
+];
+const SIDX = Object.fromEntries(STATIONS.map((s, i) => [s.id, i]));
+const FAB = { cards: new Map() };
+const chipText = r => ({working:'Working',queued:'Queued',waiting:r.station === 'approval' ? 'Needs you' : 'Waiting',kaggle:'GPU queue',failed:'Failed',parked:'Parked',done:'Done',approved:'Done'}[r.stageStatus] || statusWord(r.stageStatus));
+function thumbOf(r) { const n = r.poster || r.thumb || r.art0; return n ? mediaSrc({ id: r.id }, n) : ''; }
+function stationOf(r) { return r.station && SIDX[r.station] !== undefined ? r.station : 'research'; }
+function cardHtml(r) {
+  const t = thumbOf(r), title = r.title || r.topic || 'Finding a story…';
+  const extra = r.stageStatus === 'kaggle' ? `Waiting for Kaggle GPUs${r.pendingSince ? ' since ' + clock(r.pendingSince) : ''}`
+    : r.stageStatus === 'failed' ? (r.lastEvent ? r.lastEvent.msg : 'Stopped') : r.stageStatus === 'working' && r.lastEvent ? r.lastEvent.msg : '';
+  return `<div class="th">${t ? `<img src="${esc(t)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:this.dataset.t}))" data-t="${esc(title)}">` : `<div class="ph">${esc(title)}</div>`}
+      ${r.station === 'approval' && r.stageStatus === 'waiting' ? '<span class="need">Needs you</span>' : `<span class="chip">${esc(chipText(r))}</span>`}${r.station === 'done' && r.latestFile ? '<span class="play" aria-hidden="true">▶</span>' : ''}</div>
+    <div class="tx"><b>Video ${esc(num(r.id))}</b><span>${esc(title)}</span>${extra ? `<em>${esc(extra)}</em>` : ''}
+      <div class="pg" aria-label="${r.progress || 0} of ${r.total || 8} steps"><i style="width:${Math.round((r.progress || 0) / (r.total || 8) * 100)}%"></i></div></div>`;
+}
+function fabLayout() {
+  const fab = $('#fab'); if (!fab) return;
+  const belt = $('.belt', fab), inner = $('.inner', fab), mobile = matchMedia('(max-width:760px)').matches;
+  const N = STATIONS.length, groups = STATIONS.map(() => []);
+  for (const r of S.runs) groups[SIDX[stationOf(r)]].push(r);
+  const maxStack = Math.max(1, ...groups.map(g => g.length));
+  let W, H;
+  if (!mobile) {
+    const colW = Math.max(132, belt.clientWidth / N), cw = Math.min(colW - 14, 158), th = Math.round(cw * 0.95), ch = th + 104, top = 158;
+    W = colW * N; H = top + 16 + maxStack * (ch + 14) + 14;
+    STATIONS.forEach((s, i) => { const el = $(`.stn[data-s="${s.id}"]`, fab); el.style.cssText = `left:${i * colW}px;top:66px;width:${colW}px`; });
+    const rail = $('.rail', fab); rail.style.cssText = `top:${top}px;height:${H - top - 8}px`;
+    for (const [id, el] of FAB.cards) {
+      const r = S.runs.find(x => x.id === id); if (!r) continue;
+      const c = SIDX[stationOf(r)], k = groups[c].indexOf(r);
+      el.style.setProperty('--w', cw + 'px'); el.style.setProperty('--th', th + 'px');
+      el.style.transform = `translate(${c * colW + (colW - cw) / 2}px,${top + 16 + k * (ch + 14)}px)`;
+    }
+    $('.emptyb', fab) && ($('.emptyb', fab).style.top = (top + 60) + 'px');
+  } else {
+    const cw = 108, th = 104, ch = th + 88, label = 96, rowH = ch + 26;
+    W = Math.max(belt.clientWidth, label + 14 + maxStack * (cw + 10)); H = N * rowH + 20;
+    STATIONS.forEach((s, i) => { const el = $(`.stn[data-s="${s.id}"]`, fab); el.style.cssText = `left:4px;top:${i * rowH + 40}px;width:${label - 8}px`; });
+    const rail = $('.rail', fab); rail.style.cssText = `top:0;left:${label}px;right:0;height:${H}px;border-top:0;border-bottom:0;border-left:1px solid var(--line2)`;
+    for (const [id, el] of FAB.cards) {
+      const r = S.runs.find(x => x.id === id); if (!r) continue;
+      const c = SIDX[stationOf(r)], k = groups[c].indexOf(r);
+      el.style.setProperty('--w', cw + 'px'); el.style.setProperty('--th', th + 'px');
+      el.style.transform = `translate(${label + 10 + k * (cw + 10)}px,${c * rowH + 14}px)`;
+    }
+    $('.emptyb', fab) && ($('.emptyb', fab).style.top = '40px');
+  }
+  inner.style.width = W + 'px'; inner.style.height = H + 'px';
+}
+function viewFactory(main) {
+  let fab = $('#fab', main);
+  if (!fab) {
+    FAB.cards.clear();
+    main.innerHTML = `
+    <div class="head fade"><div><h1>The factory floor</h1><p id="fabSub"></p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#/office">Office view</a><a class="btn" href="#/videos">All videos</a></div></div>
+    <section class="fab" id="fab" aria-label="Video conveyor"><div class="belt"><div class="inner"><div class="rail"></div>
+      ${STATIONS.map(s => `<div class="stn ${s.id === 'done' ? 'done-shelf' : ''}" data-s="${s.id}"><div class="av">${s.id === 'done' ? '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#bef264" fill-opacity=".16"/><rect x="14" y="36" width="36" height="5" rx="2" fill="#bef264"/><rect x="18" y="20" width="9" height="16" rx="2" fill="#5eead4"/><rect x="29" y="16" width="9" height="20" rx="2" fill="#f472b6"/><rect x="40" y="23" width="7" height="13" rx="2" fill="#7dd3fc"/></svg>' : avatar(A[s.agent])}<span class="cnt" hidden></span></div><b>${esc(s.name)}</b><small>${esc(s.sub || (A[s.agent] || {}).nick || '')}</small></div>`).join('')}
+      <div class="emptyb" hidden>No videos on the belt yet. Press <b>Make a video</b> and watch it travel through the team.</div>
+    </div></div></section>
+    <div class="card"><h3>Live from the floor</h3><ol class="ticker" id="ticker"></ol></div>`;
+    fab = $('#fab', main);
+    if (!FAB.ro) { FAB.ro = new ResizeObserver(() => fabLayout()); }
+    FAB.ro.disconnect(); FAB.ro.observe($('.belt', fab));
+  }
+  const runs = S.runs;
+  // cards keyed by run id: existing ones are updated in place so they slide to their new station
+  const inner = $('.inner', fab);
+  for (const [id, el] of FAB.cards) if (!runs.find(r => r.id === id)) { el.remove(); FAB.cards.delete(id); }
+  for (const r of runs) {
+    let el = FAB.cards.get(r.id); const key = JSON.stringify([r.station, r.stageStatus, r.title, r.poster, r.thumb, r.art0, r.progress, r.lastEvent && r.lastEvent.t, r.pendingSince]);
+    if (!el) {
+      el = document.createElement('button'); el.type = 'button'; el.className = 'fcard'; inner.append(el); FAB.cards.set(r.id, el);
+      const c = SIDX[stationOf(r)]; el.style.transition = 'none'; requestAnimationFrame(() => requestAnimationFrame(() => el.style.transition = ''));
+      el.dataset.first = '1'; void c;
+      el.addEventListener('mouseenter', () => playDone(el, true)); el.addEventListener('mouseleave', () => playDone(el, false));
+      el.addEventListener('click', e => {
+        const rr = S.runs.find(x => x.id === el.dataset.id); if (!rr) return;
+        if (rr.station === 'done' && matchMedia('(hover:none)').matches && !el.querySelector('video')) { e.preventDefault(); return playDone(el, true); }
+        const target = rr.station === 'done' ? 'render' : rr.station === 'art' ? 'render' : rr.station;
+        location.hash = `#/run/${rr.id}/${target}`;
+      });
+    }
+    el.dataset.id = r.id;
+    if (el.dataset.key !== key) { el.dataset.key = key; el.className = `fcard ${r.stageStatus === 'approved' ? 'done' : r.stageStatus}`; el.innerHTML = cardHtml(r);
+      el.setAttribute('aria-label', `Video ${num(r.id)}, ${r.title || ''}, at ${STATIONS[SIDX[stationOf(r)]].name}: ${chipText(r)}`); }
+  }
+  // stations: counts, busy agents, latest real line from each working agent
+  STATIONS.forEach(s => {
+    const here = runs.filter(r => stationOf(r) === s.id), el = $(`.stn[data-s="${s.id}"]`, fab);
+    const busy = here.some(r => ['working', 'kaggle'].includes(r.stageStatus));
+    el.classList.toggle('busy', busy);
+    const cnt = $('.cnt', el); cnt.hidden = here.length < 2; cnt.textContent = here.length;
+    $('.say', el)?.remove();
+    if (busy && s.id !== 'done') {
+      const evs = here.flatMap(r => (r.events || []).filter(e => e.agent === s.agent)).sort((a, b) => a.t < b.t ? 1 : -1);
+      const line = evs[0] || here[0].lastEvent;
+      if (line) $('.av', el).insertAdjacentHTML('beforeend', `<div class="say">${esc(line.msg.length > 90 ? line.msg.slice(0, 88) + '…' : line.msg)}</div>`);
+    }
+  });
+  fab.classList.toggle('moving', runs.some(r => ['working', 'kaggle', 'queued'].includes(r.stageStatus)));
+  $('.emptyb', fab).hidden = runs.length > 0;
+  const working = runs.filter(r => r.stageStatus === 'working').length, need = runs.filter(r => r.station === 'approval' && r.stageStatus === 'waiting').length, done = runs.filter(r => r.station === 'done').length;
+  $('#fabSub').textContent = runs.length ? `${runs.length} video${runs.length > 1 ? 's' : ''} · ${working} being worked on · ${need} waiting for you · ${done} finished. Updates live.` : 'Every video you start rides this belt, station by station.';
+  // ticker: newest real events across all runs
+  const evs = runs.flatMap(r => (r.events || []).map(e => ({ ...e, run: r.id }))).sort((a, b) => a.t < b.t ? 1 : -1).slice(0, 8);
+  $('#ticker').innerHTML = evs.length ? evs.map(e => `<li class="${e.need ? 'need' : ''}">${avatar(A[e.agent])}<div><a class="rid" href="#/run/${esc(e.run)}">${esc(num(e.run))}</a><b>${esc((A[e.agent] || {nick: e.agent}).nick)}</b>${esc(e.msg)}</div><time>${esc(clock(e.t))}</time></li>`).join('') : '<li style="display:block;color:var(--quiet)">Nothing yet.</li>';
+  fabLayout();
+}
+function playDone(el, on) {
+  const r = S.runs.find(x => x.id === el.dataset.id); if (!r || r.station !== 'done' || !r.latestFile) return;
+  const th = $('.th', el); const v = th.querySelector('video');
+  if (on && !v) { const vid = document.createElement('video'); Object.assign(vid, { muted: true, loop: true, playsInline: true, autoplay: true, src: mediaSrc({ id: r.id }, r.latestFile) }); vid.setAttribute('muted', ''); vid.style.cssText = 'position:absolute;inset:0'; th.append(vid); vid.play().catch(() => {}); }
+  if (!on && v) v.remove();
+}
+function openAgent(aid, run) {
+  const a = A[aid]; const ev = (run && run.events || []).filter(e => e.agent === aid).slice(-6).reverse();
+  const mine = STAGES.filter(s => (st(run, s.id) ? st(run, s.id).agent : s.agent) === aid);
+  const now = !run ? 'Waiting for the first video' : mine.length ? mine.map(s => `${s.name}: ${statusWord(stageStatus(run, s.id))}`).join(' · ') : ({director: 'Running video ' + num(run.id), community: 'Starts once videos are posted', analyst: 'Starts once videos are posted'}[aid] || 'Waiting');
+  modal(`<div class="agentsheet"><div class="head2">${avatar(a)}<div><h2 style="margin:0">${esc(a.nick)}</h2><div class="muted">${esc(a.role)}</div></div><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="quote">“${esc(a.line)}”</div>
+    <h4>Doing now</h4><div>${esc(now)}</div>
+    <h4>Latest</h4><ul>${ev.length ? ev.map(e => `<li>${esc(clock(e.t))} · ${esc(e.msg)}</li>`).join('') : '<li>Nothing yet</li>'}</ul>
+    ${run && mine.length ? `<div class="acts" style="justify-content:flex-start;margin-top:16px">${mine.filter(s => st(run, s.id) || s.id === 'approval').map(s => `<a class="btn sm" href="#/run/${run.id}/${s.id}" data-close>See ${esc(s.name.toLowerCase())} →</a>`).join('')}</div>` : ''}</div>`);
+}
+
+// =====================================================================
+// Videos list
+// =====================================================================
+function viewVideos() {
+  if (!S.runs.length) return `<div class="empty fade">${avatar(A.producer)}<h2>No videos yet</h2><p>Press “Make a video” and the team will research, write and send you a script to approve.</p><button class="btn primary" onclick="document.getElementById('makeBtn').click()">＋ Make a video</button></div>`;
+  S.runs.forEach(r => { if (r.status === 'waiting' && !r.need) r.status = 'pending'; });
+  return `<div class="head fade"><div><h1>Videos</h1><p>Every video the team has made, newest first. Open one to follow it step by step.</p></div></div>
+  <div class="grid fade">${S.runs.map(r => {
+    const steps = STAGES.filter(s => s.core);
+    const idx = steps.findIndex(s => s.id === r.stage);
+    return `<a class="vcard" href="#/run/${r.id}/${r.need ? 'approval' : r.status === 'done' ? 'render' : (r.stage || 'research')}">
+      <div class="art"><span class="num">${num(r.id)}</span></div>
+      <div class="body"><b>${esc(r.title || r.topic || 'Finding a story…')}</b>
+        <div class="steps-mini">${steps.map((s, i) => `<i class="${r.status === 'done' || i < idx ? 'done' : i === idx ? esc(r.status) : ''}"></i>`).join('')}</div>
+        <div class="row"><span class="pill ${r.need ? 'need' : esc(r.status)}">${r.need ? 'Needs you' : statusWord(r.status)}</span>${esc(r.brand || '')} · ${esc(ago(r.updated))}</div></div></a>`; }).join('')}</div>`;
+}
+
+// =====================================================================
+// Follow a video: stage list + the selected stage's work
+// =====================================================================
+async function viewRun(main, id, stageId) {
+  let run = S.run && S.run.id === id ? S.run : null;
+  if (!run || S._needRun !== false) {
+    if (!run) main.innerHTML = '<div class="empty"><span class="spin"></span></div>';
+    try { run = await loadRun(id); S.pendingRun = null; }
+    catch (e) {
+      if (!/not found/i.test(e.message)) throw e;
+      S.pendingRun = id; main.dataset.at = '';
+      main.innerHTML = `<div class="empty fade">${avatar(A.scout)}<h2>Video ${num(id)} is starting</h2><p>GitHub is spinning up the engine, and then Pip starts reading this week’s biotech news.<br>This page updates by itself.</p><span class="spin"></span></div>`;
+      return;
+    }
+  }
+  const list = stagesOf(run);
+  const sum = runSummary(run);
+  stageId = stageId && list.some(s => s.id === stageId) ? stageId : sum.id;
+  const sdef = STAGES.find(s => s.id === stageId);
+  const title = out(run, 'package').title || out(run, 'script').title || run.topic || 'Video ' + num(run.id);
+  const keepScroll = main.dataset.at === id + '/' + stageId ? window.scrollY : 0;
+  // Don't clobber an approval form or a playing video on auto-refresh.
+  if (main.dataset.at === id + '/' + stageId && (main.querySelector('video:not([paused])') && [...main.querySelectorAll('video')].some(v => !v.paused))) return;
+  main.dataset.at = id + '/' + stageId;
+  main.innerHTML = `
+  <div class="head fade"><div><div class="muted" style="font-size:13px"><a href="#/videos" style="text-decoration:none">← Videos</a> · Video ${num(run.id)} · ${esc(run.brand || '')}</div>
+    <h1>${esc(title)}</h1>${run.topic ? `<p>Your topic: ${esc(run.topic)}</p>` : ''}${costBox(run)}</div>
+    <span class="pill ${sum.status}">${sum.status === 'done' ? 'Finished' : sum.name + ': ' + statusWord(sum.status)}</span></div>
+  <div class="rev">
+    <div class="side"><ol class="steps">${list.map(s => { const x = stageStatus(run, s.id); const a = agentOf(run, s.id);
+      return `<li><a href="#/run/${run.id}/${s.id}" aria-current="${s.id === stageId}">${avatar(a)}<span><b>${esc(s.name)}</b><small>${esc(a ? a.nick : '')}</small></span><span class="pill ${x}">${statusWord(x)}</span></a></li>`; }).join('')}</ol></div>
+    <section class="stage fade" id="stageView"></section>
+  </div>`;
+  const view = $('#stageView');
+  const s = st(run, stageId) || {}; const a = agentOf(run, stageId); const x = stageStatus(run, stageId);
+  const redoAs = { research: 'research', ideas: 'script', script: 'script', format: 'script', brand: 'script' }[stageId];
+  const redoable = redoAs && st(run, stageId);
+  view.innerHTML = `<div class="stagehead">${avatar(a)}<div><h2>${esc(sdef.name)}</h2><div class="muted" style="font-size:13.5px">${esc(a ? a.nick + ' · ' + a.role : '')}${s.finished ? ' · finished ' + esc(ago(s.finished)) : s.started ? ' · started ' + esc(ago(s.started)) : ''}</div></div>
+    <div class="acts"><span class="pill ${x}">${statusWord(x)}</span>${redoable ? `<button class="btn sm" id="redoStage">Redo this step</button>` : ''}${stageId === 'render' && st(run, 'render') ? `<button class="btn sm primary" id="redoRender">Redo render with…</button>` : ''}</div></div>
+    <div id="stageBody"></div>
+    ${stageEvents(run, stageId)}`;
+  const body = $('#stageBody');
+  if (stageId === 'approval') drawApproval(body, run);
+  else if (stageId === 'render') drawRender(body, run);
+  else if (!st(run, stageId)) body.innerHTML = waitingText(run, stageId);
+  else body.innerHTML = (x === 'working' || x === 'queued' ? `<div class="banner info"><span class="spin"></span><div>${esc(a.nick)} is on it. This page updates by itself.</div></div>` : '') + (x === 'failed' ? `<div class="banner"><b>✗</b><div>This step failed. ${esc((s.output || {}).error || 'Check the job on GitHub, then press “Redo this step”.')}</div></div>` : '') + renderOutput(stageId, s.output || {}, run);
+  $('#redoStage')?.addEventListener('click', () => redoDialog(run, redoAs));
+  $('#redoRender')?.addEventListener('click', () => redoRenderDialog(run));
+  if (keepScroll) window.scrollTo(0, keepScroll);
+}
+function waitingText(run, id) {
+  const prev = stagesOf(run)[stagesOf(run).findIndex(s => s.id === id) - 1];
+  const a = agentOf(run, id);
+  return `<div class="banner info">${avatar(a).replace('<svg', '<svg style="width:34px;height:34px;flex:none"')}<div>${esc(a.nick)} starts this once ${prev ? esc(prev.name.toLowerCase()) : 'the run'} is done.</div></div>`;
+}
+function stageEvents(run, id) {
+  const aid = (st(run, id) || {}).agent || (STAGES.find(s => s.id === id) || {}).agent;
+  const ev = (run.events || []).filter(e => e.agent === aid || (id === 'approval' && e.agent === 'you'));
+  if (!ev.length) return '';
+  return `<div class="sec">Log</div><ol class="timeline">${ev.slice(-12).map(e => `<li><time>${esc(clock(e.t))}</time><span>${esc(e.msg)}</span></li>`).join('')}</ol>`;
+}
+
+// ---- generic + specialised viewers for stage outputs ----
+const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
+function link(u, t) { return /^https?:\/\//.test(u || '') ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || u)}</a>` : esc(t || u); }
+function renderOutput(stageId, o, run) {
+  const used = new Set(); let h = '';
+  const take = k => { used.add(k); return o[k]; };
+  const lead = ['summary', 'verdict', 'note', 'why', 'angle', 'promise', 'basis'].filter(k => typeof o[k] === 'string');
+  lead.forEach(k => { const v = take(k); h += k === 'verdict' ? `<p class="verdict">${esc(v)}</p>` : `<p class="para">${k === 'why' ? '<b>Why this one:</b> ' : ''}${esc(v)}</p>`; });
+  if (o.picked) { const p = take('picked'); h += `<div class="sec">Picked story</div>${storyCard(p, true)}`; }
+  if (o.title && stageId !== 'package') h += `<div class="sec">Title</div><p class="para" style="font:600 18px 'Space Grotesk',Inter,system-ui,sans-serif">${esc(take('title'))}</p>`;
+  if (Array.isArray(o.checks)) h += `<div class="sec">Checks</div>` + take('checks').map(c => `<div class="check"><span class="${c.pass ? 'ok' : 'no'}">${c.pass ? '✓' : '✗'}</span><div><b>${esc(c.name)}</b><span>${esc(c.detail || '')}</span></div></div>`).join('');
+  if (Array.isArray(o.hooks)) { const chosen = out(run, 'approval').choice || out(run, 'approval').hook; h += `<div class="sec">Hooks</div><div class="items">` + take('hooks').map(k => `<div class="item ${k.id === chosen ? 'pick' : ''}"><h4>${esc(k.id)}${k.id === chosen ? ' · your pick' : ''}</h4><p>${esc(k.text)}</p>${k.note ? `<p class="dim">${esc(k.note)}</p>` : ''}</div>`).join('') + '</div>'; }
+  if (Array.isArray(o.scenes)) h += `<div class="sec">Scenes</div>` + scenesTable(take('scenes'));
+  for (const k of ['stories', 'candidates']) if (Array.isArray(o[k])) { const pick = o.pick || (o.picked || {}).id; h += `<div class="sec">${k === 'stories' ? 'Stories found' : 'Candidates'}</div><div class="items">` + take(k).map(s => storyCard(s, s.id && s.id === pick)).join('') + '</div>'; }
+  if (Array.isArray(o.ideas)) { const pick = o.pick; h += `<div class="sec">Ideas, scored</div>` + table(take('ideas'), pick); }
+  if (Array.isArray(o.claims)) h += `<div class="sec">Claims and sources</div><div class="items">` + take('claims').map(c => typeof c === 'string' ? `<div class="item"><p>${esc(c)}</p></div>` : `<div class="item"><p>${c.id ? `<b>${esc(c.id)}</b> · ` : ''}${esc(c.text || c.claim || '')}</p>${c.source || c.url ? `<p class="dim">${link(c.url || c.source, c.source || c.url)}</p>` : ''}</div>`).join('') + '</div>';
+  if (stageId === 'package') {
+    if (o.title) h += `<div class="sec">Title</div><p class="para" style="font:600 18px 'Space Grotesk',Inter,system-ui,sans-serif">${esc(take('title'))}</p>`;
+    if (o.description) h += `<div class="sec">Description</div><div class="item"><p style="white-space:pre-wrap">${esc(take('description')).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')}</p><button class="btn sm" data-copy="${esc(o.description)}">Copy</button></div>`;
+  }
+  if (Array.isArray(o.tags)) h += `<div class="sec">Tags</div><div>${take('tags').map(t => `<span class="chip">#${esc(t)}</span>`).join('')}</div>`;
+  for (const k of ['sources', 'feeds']) if (Array.isArray(o[k])) h += `<div class="sec">${human(k)}</div><ul class="para">${take(k).map(s => `<li>${typeof s === 'string' ? link(s, s) : link(s.url, s.title || s.url)}</li>`).join('')}</ul>`;
+  // everything else, generically
+  for (const [k, v] of Object.entries(o)) { if (used.has(k) || v === null || v === '' || k === 'pick') continue; h += `<div class="sec">${esc(human(k))}</div>` + generic(v); }
+  setTimeout(() => document.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => { navigator.clipboard?.writeText(b.dataset.copy); toast('Copied'); }), 0);
+  return h || '<p class="muted">No details for this step.</p>';
+}
+function storyCard(s, pick) {
+  if (typeof s === 'string') return `<div class="item"><p>${esc(s)}</p></div>`;
+  const meta = [s.date, s.journal, s.who, s.source].filter(Boolean).map(esc).join(' · ');
+  return `<div class="item ${pick ? 'pick' : ''}"><h4>${esc(s.title || s.id || '')}${pick ? ' · picked' : ''}</h4>${meta ? `<p class="dim">${meta}</p>` : ''}${s.why ? `<p>${esc(s.why)}</p>` : ''}${s.score !== undefined ? `<p class="dim">Score: ${esc(s.score)}</p>` : ''}${Array.isArray(s.facts) ? `<ul>${s.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}${s.url ? `<p>${link(s.url, 'Source ↗')}</p>` : ''}${Array.isArray(s.sources) ? `<p>${s.sources.map(x => link(x.url || x, x.title || 'Source ↗')).join(' · ')}</p>` : ''}</div>`;
+}
+function scenesTable(sc) {
+  return `<table class="tbl"><thead><tr><th>#</th><th>Spoken</th><th>On screen</th></tr></thead><tbody>${sc.map((s, i) => {
+    const said = s.voice || s.text || s.line || ''; const screen = s.screen || s.art || (s.overlays ? s.overlays.map(o => o.text || (o.items || []).map(x => x.text).join(', ') || o.type).filter(Boolean).join(' · ') : '');
+    return `<tr><td class="n">${esc(s.n || i + 1)}</td><td>${s.beat ? `<b>${esc(s.beat)}</b><br>` : ''}${esc(said)}</td><td class="muted">${esc(screen)}</td></tr>`; }).join('')}</tbody></table>`;
+}
+function table(rows, pick) {
+  if (!rows.length) return '<p class="muted">None</p>';
+  if (!rows.every(isObj)) return `<ul class="para">${rows.map(r => `<li>${esc(isObj(r) ? JSON.stringify(r) : r)}</li>`).join('')}</ul>`;
+  const keys = [...new Set(rows.flatMap(r => Object.keys(r)))].filter(k => rows.every(r => !isObj(r[k]) && !Array.isArray(r[k]))).slice(0, 7);
+  return `<div style="overflow-x:auto"><table class="tbl"><thead><tr>${keys.map(k => `<th>${esc(human(k))}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr style="${pick && (r.id === pick) ? 'background:rgba(94,234,212,.08)' : ''}">${keys.map(k => `<td class="${typeof r[k] === 'number' ? 'n' : ''}">${esc(r[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+function generic(v) {
+  if (Array.isArray(v)) return v.every(x => !isObj(x)) ? (v.length > 6 || v.some(x => String(x).length > 40) ? `<ul class="para">${v.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<div>${v.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>`) : table(v);
+  if (isObj(v)) return `<dl class="kv">${Object.entries(v).map(([k, x]) => `<dt>${esc(human(k))}</dt><dd>${isObj(x) || Array.isArray(x) ? generic(x) : /^#[0-9a-f]{6}$/i.test(String(x)) ? `<span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:${esc(x)};vertical-align:-2px;margin-right:6px"></span>${esc(x)}` : /^https?:/.test(String(x)) ? link(x) : esc(x)}</dd>`).join('')}</dl>`;
+  return `<p class="para">${esc(v)}</p>`;
+}
+
+// ---- approval ----
+function drawApproval(body, run) {
+  const sc = out(run, 'script'); const ap = st(run, 'approval'); const x = stageStatus(run, 'approval');
+  if (!st(run, 'script') || !DONE.has(st(run, 'script').status)) { body.innerHTML = waitingText(run, 'approval'); return; }
+  if (ap && x !== 'waiting') {
+    const o = ap.output || {};
+    body.innerHTML = `<div class="banner ${x === 'parked' ? '' : 'ok'}"><b style="font-size:20px">${x === 'parked' ? '⏸' : '✓'}</b><div>${x === 'parked' ? 'You parked this video.' : `You approved it with hook <b>${esc(o.choice || o.hook || '?')}</b>.`}${o.note ? '<br><span class="muted">' + esc(o.note) + '</span>' : ''}</div></div>` +
+      (Array.isArray(sc.hooks) ? `<div class="sec">Hooks</div><div class="items">${sc.hooks.map(k => `<div class="item ${k.id === (o.choice || o.hook) ? 'pick' : ''}"><h4>${esc(k.id)}</h4><p>${esc(k.text)}</p></div>`).join('')}</div>` : '') +
+      (x === 'parked' ? `<div class="acts" style="margin-top:14px"><button class="btn primary" id="unpark">Review it again</button></div>` : '');
+    $('#unpark')?.addEventListener('click', () => { run.stages.approval.status = 'waiting'; drawApproval(body, run); });
+    return;
+  }
+  const hooks = sc.hooks || []; const scenes = sc.scenes || [];
+  const hookPick = sc.recommended || (hooks[0] || {}).id;
+  body.innerHTML = `<div class="banner">${avatar(A.writer).replace('<svg', '<svg style="width:38px;height:38px;flex:none"')}<div><b>Quill’s script is ready.</b> Pick a hook, fix any line you like, then approve. Nothing is rendered until you do.</div></div>
+  <form id="apForm">
+    <div class="sec">1 · Pick the opening hook</div>
+    <div class="hooks">${hooks.map(k => `<label class="hook"><input type="radio" name="hook" value="${esc(k.id)}" ${k.id === hookPick ? 'checked' : ''}><span><b>${esc(k.id)}</b>${esc(k.text)}${k.note ? `<small>${esc(k.note)}</small>` : ''}</span></label>`).join('') || '<p class="muted">No hooks in this script.</p>'}</div>
+    <div class="sec">2 · Check the lines (edit anything)</div>
+    ${scenes.map((s, i) => { const said = s.voice || s.text || ''; const isHook = /your chosen hook/i.test(said) || (i === 0 && !said);
+      return `<div class="scene-edit"><span class="n">${i + 1}</span><div>${isHook ? `<div class="item" style="padding:10px 12px"><span class="muted">Scene 1 uses the hook you pick above.</span></div>` : `<textarea name="s${i}" data-orig="${esc(said)}" aria-label="Scene ${i + 1} line">${esc(said)}</textarea>`}<small>${esc([s.beat, s.screen || s.art].filter(Boolean).join(' · '))}</small></div></div>`; }).join('')}
+    <div class="sec">3 · Anything else for the team?</div>
+    <div class="field"><textarea name="note" placeholder="Optional, e.g. “make the ending punchier”"></textarea></div>
+    <div class="acts" style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn primary" type="submit">✓ Approve and render</button>
+      <button class="btn" type="button" id="parkBtn">Park this video</button>
+      <button class="btn ghost" type="button" id="rewriteBtn">Ask Quill for a rewrite</button>
+    </div>
+  </form>`;
+  const f = $('#apForm');
+  f.onsubmit = async e => {
+    e.preventDefault(); const choice = (f.hook && (f.hook.value || (f.querySelector('input[name=hook]:checked') || {}).value));
+    if (hooks.length && !choice) return toast('Pick a hook first', 1);
+    const edits = {}; f.querySelectorAll('textarea[data-orig]').forEach(t => { if (t.value.trim() !== t.dataset.orig.trim()) edits[t.name.slice(1)] = t.value.trim(); });
+    const btn = f.querySelector('[type=submit]'); btn.disabled = true; btn.innerHTML = '<span class="spin"></span> Sending to Reel…';
+    try { await api('approve', { method: 'POST', body: { id: run.id, choice: choice || 'A', note: f.note.value.trim(), edits } });
+      toast('Approved. Reel is starting the render.'); S._needRun = true; await loadLists(); location.hash = `#/run/${run.id}/render`; render(); }
+    catch (err) { toast(err.message, 1); btn.disabled = false; btn.textContent = '✓ Approve and render'; }
+  };
+  $('#parkBtn').onclick = async () => { try { await api('approve', { method: 'POST', body: { id: run.id, park: true, note: f.note.value.trim() } }); toast('Parked'); await loadLists(); render(); } catch (err) { toast(err.message, 1); } };
+  $('#rewriteBtn').onclick = () => redoDialog(run, 'script', f.note.value.trim());
+}
+
+// ---- render: versions, player, compare, ratings ----
+function versionsOf(run) {
+  const r = out(run, 'render'); let v = Array.isArray(r.versions) && r.versions.length ? r.versions.slice() : (r.file ? [{ name: (r.version || 'v1').split(' ')[0], file: r.file }] : []);
+  Object.entries(run.media || {}).forEach(([name, url]) => { if (!v.some(x => x.name === name)) v.push({ name, url }); });
+  return v;
+}
+function drawRender(body, run) {
+  const r = st(run, 'render'); const x = stageStatus(run, 'render');
+  if (!r) { body.innerHTML = waitingText(run, 'render'); return; }
+  const vs = versionsOf(run); const o = r.output || {};
+  S.ver = vs.some(v => v.name === S.ver) ? S.ver : (vs[vs.length - 1] || {}).name;
+  const cur = vs.find(v => v.name === S.ver) || {};
+  const banner = x === 'working' || x === 'queued' ? `<div class="banner info"><span class="spin"></span><div>Reel is rendering${o.progress ? ': ' + esc(o.progress) : ''}. This page updates by itself.</div></div>` : (x === 'waiting' || o.pending) ? `<div class="banner info"><span class="spin"></span><div style="flex:1">Waiting for Kaggle GPUs${o.pending && o.pending.since ? ' since ' + esc(clock(o.pending.since)) + ' (' + esc(ago(o.pending.since)) + ')' : ''}${o.pending && o.pending.version ? ' for ' + esc(o.pending.version) : ''}${o.pending && o.pending.jobs ? ' · ' + esc(Array.isArray(o.pending.jobs) ? o.pending.jobs.length + ' job' + (o.pending.jobs.length === 1 ? '' : 's') : o.pending.jobs) : ''}. Checked every 15 minutes.</div><button class="btn sm" id="pollBtn">Check Kaggle now</button></div>` : x === 'failed' ? `<div class="banner"><b>✗</b><div>The render failed. ${esc(o.error || 'Check the job on GitHub, then try “Redo render with…”.')}</div></div>` : '';
+  const scenes = sceneList(run, o, cur);
+  const myRatings = ((run.ratings || {})[S.ver]) || {};
+  const rated = Object.values(myRatings); const avg = rated.length ? (rated.reduce((a, b) => a + b, 0) / rated.length).toFixed(1) : null;
+  body.innerHTML = banner + (vs.length ? `
+    <div class="vtabs" role="group" aria-label="Versions">${vs.map(v => `<button data-v="${esc(v.name)}" aria-pressed="${v.name === S.ver}">${esc(v.name)}</button>`).join('')}
+      ${vs.length > 1 ? `<button id="cmpBtn" aria-pressed="${!!S.compare}">⇆ Compare</button>` : ''}</div>
+    <div class="player ${S.compare && vs.length > 1 ? 'compare' : ''}">
+      ${S.compare && vs.length > 1 ? [S.cmpA || vs[0].name, S.cmpB || S.ver].map((n, k) => `<div><select class="cmpSel" data-k="${k}" style="margin-bottom:8px">${vs.map(v => `<option ${v.name === n ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select>${videoBox(run, vs.find(v => v.name === n), n)}</div>`).join('')
+      : `${videoBox(run, cur, cur.name)}
+      <div>
+        ${cur.what ? `<p class="para">${esc(cur.what)}</p>` : ''}
+        <dl class="kv">${[['Length', typeof cur.duration === 'number' ? cur.duration.toFixed(1) + ' s' : (cur.duration || o.duration)], ['Loudness', cur.lufs !== undefined ? cur.lufs + ' LUFS' : null], ['Status', cur.status && cur.status !== 'done' ? statusWord(cur.status) : null], ['Voice', (cur.settings && cur.settings.voice && cur.settings.voice.provider) || o.voice], ['Visuals', o.visuals], ['Audio', o.audio], ['Render time', o.renderTime]].filter(p => p[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(isObj(v) ? JSON.stringify(v) : v)}</dd>`).join('')}</dl>
+        <div class="sec">Rate each scene of ${esc(cur.name || '')} ${avg ? `<span class="dim" style="text-transform:none;letter-spacing:0">· average ${avg} ★</span>` : ''}</div>
+        <p class="dim" style="margin:0 0 6px;font-size:13px">Vera learns your taste from these.</p>
+        ${scenes.map((s, i) => `<div class="rate-row"><span class="n">${i + 1}</span><span title="${esc(s)}">${esc(s)}</span><span class="stars" data-scene="${i}">${[1, 2, 3, 4, 5].map(n => `<button aria-label="${n} stars" class="${(myRatings[i] || 0) >= n ? 'on' : ''}" data-n="${n}">★</button>`).join('')}</span></div>`).join('')}
+        ${cur.url || cur.file ? `<p style="margin-top:14px"><a class="btn sm" href="${esc(mediaSrc(run, cur))}" download>⬇ Download ${esc(cur.name)}</a></p>` : ''}
+        ${Array.isArray(cur.art || o.art) && (cur.art || o.art).length ? `<div class="sec">Art used</div><div class="arts">${(cur.art || o.art).map(n => `<a href="${esc(mediaSrc(run, n))}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(mediaSrc(run, n))}" alt="${esc(n)}" onerror="this.parentElement.remove()"></a>`).join('')}</div>` : ''}
+      </div>`}
+    </div>` : '<p class="muted">No video file yet.</p>');
+  $('#pollBtn')?.addEventListener('click', async e => { e.target.disabled = true; try { await api('poll', { method: 'POST', body: { id: run.id } }); toast('Checking Kaggle now'); await loadLists(); drawJobs(); } catch (err) { toast(err.message, 1); e.target.disabled = false; } });
+  body.querySelectorAll('.vtabs [data-v]').forEach(b => b.onclick = () => { S.ver = b.dataset.v; S.compare = false; drawRender(body, run); });
+  $('#cmpBtn')?.addEventListener('click', () => { S.compare = !S.compare; if (S.compare) { S.cmpA = S.cmpA || vs[Math.max(0, vs.length - 2)].name; S.cmpB = S.cmpB || vs[vs.length - 1].name; } drawRender(body, run); });
+  body.querySelectorAll('.cmpSel').forEach(s => s.onchange = () => { S[s.dataset.k === '0' ? 'cmpA' : 'cmpB'] = s.value; drawRender(body, run); });
+  if (S.compare) { // play both together
+    const vids = body.querySelectorAll('video');
+    vids.forEach(v => v.addEventListener('play', () => vids.forEach(o => { if (o !== v && o.paused) { o.currentTime = v.currentTime; o.play().catch(() => {}); } })));
+  }
+  body.querySelectorAll('.stars button').forEach(b => b.onclick = async () => {
+    const scene = b.parentElement.dataset.scene, n = +b.dataset.n; const ver = S.ver;
+    const prev = (run.ratings = run.ratings || {}, run.ratings[ver] = run.ratings[ver] || {}, run.ratings[ver][scene]);
+    const stars = prev === n ? 0 : n; if (stars) run.ratings[ver][scene] = stars; else delete run.ratings[ver][scene];
+    [...b.parentElement.children].forEach(x => x.classList.toggle('on', +x.dataset.n <= stars));
+    try { const res = await api('rate', { method: 'POST', body: { id: run.id, version: ver, scene, stars } }); run.ratings = res.ratings || run.ratings; }
+    catch (err) { toast(err.message, 1); }
+  });
+}
+function videoBox(run, v, label) {
+  const src = v ? mediaSrc(run, v) : '';
+  return `<div class="vid">${src ? `<video src="${esc(src)}#t=0.4" controls playsinline preload="metadata" onerror="this.outerHTML='<div class=miss>Video not reachable yet.<br>It appears once the render is uploaded.</div>'"></video>` : '<div class="miss">No file for this version</div>'}${label ? `<span class="cap">${esc(label)}</span>` : ''}</div>`;
+}
+function sceneList(run, o, v) {
+  if (v && Array.isArray(v.words) && v.words.length) return v.words.map((w, i) => Array.isArray(w) ? w.map(x => isObj(x) ? x.word : x).join(' ') : (isObj(w) && w.text) || 'Scene ' + (i + 1));
+  const sc = (Array.isArray(o.scenes) && o.scenes.length ? o.scenes : out(run, 'script').scenes) || [];
+  const hookId = out(run, 'approval').choice || out(run, 'approval').hook; const hook = (out(run, 'script').hooks || []).find(h => h.id === hookId);
+  const list = sc.map((s, i) => typeof s === 'string' ? s : (/your chosen hook/i.test(s.voice || '') && hook ? hook.text : (s.voice || s.text || s.beat || s.name || 'Scene ' + (i + 1))));
+  return list.length ? list : Array.from({ length: 6 }, (_, i) => 'Scene ' + (i + 1));
+}
+
+// ---- dialogs ----
+function modal(html, onOpen) {
+  const sc = document.createElement('div'); sc.className = 'scrim'; sc.innerHTML = `<div class="modal" role="dialog" aria-modal="true">${html}</div>`;
+  $('#layer').append(sc);
+  const close = () => { sc.remove(); document.removeEventListener('keydown', onKey); };
+  const onKey = e => { if (e.key === 'Escape') close(); };
+  document.addEventListener('keydown', onKey);
+  sc.addEventListener('click', e => { if (e.target === sc || e.target.closest('[data-close]')) close(); });
+  setTimeout(() => (sc.querySelector('textarea,input,select') || sc.querySelector('button'))?.focus(), 30);
+  onOpen && onOpen(sc, close);
+  return close;
+}
+$('#makeBtn').onclick = async () => { try { await ensureProfiles(); } catch (err) { toast(err.message, 1); } modal(`<h2>${avatar(A.director).replace('<svg', '<svg style="width:40px;height:40px"')} Make a video<button class="x" data-close aria-label="Close">×</button></h2>
+  <p class="sub">Pip finds a real, recent story for the channel, Quill writes it, and you approve the script before anything is rendered.</p>
+  <form id="mkForm"><div class="field"><label for="mkProfile">Profile</label><select id="mkProfile">${profileOptions(S.profileId)}</select></div><div class="field"><label for="topic">Topic (optional)</label><textarea id="topic" placeholder="Leave empty to let Pip pick this week’s best story, or paste a paper, link or idea"></textarea><small>Uses the models in Settings.</small></div>
+  <div class="acts"><button type="button" class="btn ghost" data-close>Cancel</button><button class="btn primary" type="submit">Start</button></div></form>`, (sc, close) => {
+  sc.querySelector('#mkForm').onsubmit = async e => {
+    e.preventDefault(); const b = e.target.querySelector('[type=submit]'); b.disabled = true; b.innerHTML = '<span class="spin"></span> Starting…';
+    try { const r = await api('start', { method: 'POST', body: { topic: sc.querySelector('#topic').value.trim(), profileId: sc.querySelector('#mkProfile').value || S.profileId } });
+      close(); toast(`Video ${num(r.id)} started. Pip is reading the news.`); await loadLists(); location.hash = `#/run/${r.id}/research`; }
+    catch (err) { toast(err.message, 1); b.disabled = false; b.textContent = 'Start'; }
+  };
+}); };
+function redoDialog(run, stage, note = '') {
+  const name = { research: 'start over with new research', script: 'rewrite the script' }[stage] || stage;
+  modal(`<h2>Redo: ${esc(name)}<button class="x" data-close aria-label="Close">×</button></h2><p class="sub">${stage === 'research' ? 'Pip looks for a story again, and everything after it is redone.' : 'Quill writes a new script with your note. You approve it again before anything renders.'}</p>
+    <form><div class="field"><label>What should change?</label><textarea name="note" placeholder="e.g. “find a story about gene editing instead”">${esc(note)}</textarea></div>
+    <div class="acts"><button type="button" class="btn ghost" data-close>Cancel</button><button class="btn primary" type="submit">Redo</button></div></form>`, (sc, close) => {
+    sc.querySelector('form').onsubmit = async e => {
+      e.preventDefault(); try { await api('redo', { method: 'POST', body: { id: run.id, stage, note: e.target.note.value.trim() } }); close(); toast('Sent. The team is on it.'); S._needRun = true; await loadLists(); render(); } catch (err) { toast(err.message, 1); }
+    };
+  });
+}
+// ---- profiles: who the channel is (profiles/*.json). New runs use S.profileId (the index default unless changed).
+async function ensureProfiles(force) {
+  if (S.profiles && !force) return;
+  const r = await api('settings?kind=profiles'); S.profiles = r.profiles || [];
+  if (!S.profileId || !S.profiles.some(p => p.id === S.profileId)) S.profileId = r.default || (S.profiles[0] || {}).id || null;
+  const cur = S.profiles.find(p => p.id === S.profileId); const bn = document.getElementById('brandName');
+  if (bn && cur) bn.textContent = cur.name + ' Studio';
+}
+function profileOptions(sel) { return (S.profiles || []).map(p => `<option value="${esc(p.id)}" ${p.id === sel ? 'selected' : ''}>${esc(p.name)}</option>`).join(''); }
+function profileCard(p) {
+  p = p || {}; const v = typeof p.voice === 'object' ? JSON.stringify(p.voice) : (p.voice || '');
+  return `<div class="card scard" style="grid-column:1/-1" id="profCard"><h3><span class="ico">✦</span>Profile</h3><p class="desc">Who the channel is. New videos use the selected profile; Quill and Vera follow its rules.</p>
+    <div class="row2"><div class="field"><label>Profile</label><select id="profSel">${profileOptions(p.id)}</select></div>
+    <div class="field"><label>&nbsp;</label><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="profNew">New</button><button class="btn" type="button" id="profDup">Duplicate</button><button class="btn" type="button" id="profRen">Rename</button><button class="btn" type="button" id="profDel">Delete</button><button class="btn primary" type="button" id="profSave">Save profile</button></div></div></div>
+    <div class="row2"><div class="field"><label>Channel name</label><input type="text" data-p="name" value="${esc(p.name || '')}"></div>
+    <div class="field"><label>Tagline</label><input type="text" data-p="tagline" value="${esc(p.tagline || '')}"></div></div>
+    <div class="row2"><div class="field"><label>Niche</label><input type="text" data-p="niche" value="${esc(p.niche || '')}"></div>
+    <div class="field"><label>Audience</label><input type="text" data-p="audience" value="${esc(p.audience || '')}"></div></div>
+    <div class="row2"><div class="field"><label>Accent colour</label><div style="display:flex;gap:10px;align-items:center"><input type="color" data-p="accent" value="${esc(p.accent || '#5eead4')}"><span class="dim">Captions and highlights in the video</span></div></div>
+    <div class="field"><label>Voice</label><input type="text" data-p="voice" value="${esc(v)}" placeholder="e.g. af_heart"></div></div>
+    <div class="field"><label>Clip match threshold</label><input type="number" data-p="clip_threshold" min="0" max="1" step="0.01" value="${p.clip_threshold == null ? '' : esc(p.clip_threshold)}" placeholder="Blank uses the calibrated default"></div>
+    <div class="field"><label>Rules for the writers (one per line)</label><textarea data-p="rules" rows="4">${esc((p.rules || []).join('\n'))}</textarea></div>
+    <div class="field"><label>Banned words (one per line)</label><textarea data-p="banned" rows="2">${esc((p.banned || []).join('\n'))}</textarea></div></div>`;
+}
+function readProfile(card, base) {
+  const p = { ...base };
+  card.querySelectorAll('[data-p]').forEach(el => { const k = el.dataset.p;
+    p[k] = (k === 'rules' || k === 'banned') ? el.value.split('\n').map(x => x.trim()).filter(Boolean) : k === 'clip_threshold' ? (el.value.trim() === '' ? null : el.value.trim()) : el.value.trim(); });
+  if (/^\s*\{/.test(p.voice || '')) { try { p.voice = JSON.parse(p.voice); } catch {} }
+  return p;
+}
+function wireProfileCard(main) {
+  const card = $('#profCard'); if (!card) return;
+  const cur = () => S.profiles.find(p => p.id === S.profileId) || {};
+  const redraw = () => { card.outerHTML = profileCard(cur()); wireProfileCard(main); };
+  const busy = async (fn, msg) => { try { await fn(); toast(msg); } catch (err) { toast(err.message, 1); } };
+  $('#profSel').onchange = e => busy(async () => {
+    S.profileId = e.target.value; await api('settings', { method: 'POST', body: { action: 'select', id: S.profileId } });
+    await ensureProfiles(true); redraw(); }, 'New videos will use this profile');
+  $('#profSave').onclick = () => busy(async () => {
+    await api('settings', { method: 'POST', body: { action: 'save', profile: readProfile(card, cur()) } }); await ensureProfiles(true); redraw(); }, 'Profile saved');
+  $('#profDup').onclick = () => { const name = prompt('Name for the copy', (cur().name || 'Profile') + ' copy'); if (!name) return;
+    busy(async () => { const r = await api('settings', { method: 'POST', body: { action: 'duplicate', from: S.profileId, name } });
+      S.profileId = r.profile.id; await api('settings', { method: 'POST', body: { action: 'select', id: S.profileId } }); await ensureProfiles(true); redraw(); }, 'Profile duplicated'); };
+  $('#profRen').onclick = () => { const name = prompt('New name for this profile', cur().name || ''); if (!name || !name.trim()) return;
+    busy(async () => { await api('settings', { method: 'POST', body: { action: 'rename', id: S.profileId, name } }); await ensureProfiles(true); redraw(); }, 'Profile renamed'); };
+  $('#profDel').onclick = () => { if (!confirm(`Delete the profile "${cur().name || S.profileId}"? Videos already made keep working and use the default profile.`)) return;
+    busy(async () => { const id = S.profileId, other = (S.profiles.find(p => p.id !== id) || {}).id;
+      if (!other) throw new Error('That is the last profile, so it cannot be deleted.');
+      // the shown profile is the default, which the server will not delete: make another one the default first, undo if the delete fails
+      await api('settings', { method: 'POST', body: { action: 'select', id: other } });
+      try { await api('settings', { method: 'POST', body: { action: 'delete', id } }); }
+      catch (err) { await api('settings', { method: 'POST', body: { action: 'select', id } }).catch(() => {}); throw err; }
+      S.profileId = null; await ensureProfiles(true); redraw(); }, 'Profile deleted'); };
+  $('#profNew').onclick = () => { const name = prompt('New profile name'); if (!name) return;
+    busy(async () => { const r = await api('settings', { method: 'POST', body: { action: 'create', profile: { name, accent: '#5eead4', rules: [], banned: [] } } });
+      S.profileId = r.profile.id; await api('settings', { method: 'POST', body: { action: 'select', id: S.profileId } }); await ensureProfiles(true); redraw(); }, 'Profile created'); };
+}
+async function ensureConfig() {
+  if (!S.providers) S.providers = await api('providers');
+  if (!S.settings) S.settings = (await api('settings')).data || {};
+}
+const KINDS = [
+  {id:'brain',name:'Agent brain',ico:'🧠',desc:'Writes research and scripts'},
+  {id:'voice',name:'Voice',ico:'🎙',desc:'Narration'},
+  {id:'images',name:'Images',ico:'🖼',desc:'Art behind each scene'},
+  {id:'clips',name:'Video clips',ico:'🎞',desc:'Moving shots'},
+  {id:'music',name:'Music',ico:'🎵',desc:'Background bed'}];
+// One provider picker + its option fields. Returns HTML; read back with readKind().
+function kindFields(kind, cur, prefix = '') {
+  const provs = (S.providers || {})[kind] || [];
+  const sel = (cur && cur.provider) || (provs[0] || {}).name;
+  const p = provs.find(x => x.name === sel) || { options: {} };
+  const opts = p.options || {};
+  return `<div class="field"><label>Model</label><select data-kind="${kind}" data-role="provider">${provs.map(x => `<option value="${esc(x.name)}" ${x.name === sel ? 'selected' : ''}>${esc(x.label || x.name)}</option>`).join('')}${!provs.some(x => x.name === sel) && sel ? `<option selected value="${esc(sel)}">${esc(sel)}</option>` : ''}</select><small>${esc(p.description || '')}</small></div>
+  ${Object.entries(opts).map(([k, o]) => { const v = cur && cur[k] !== undefined ? cur[k] : o.default; const id = prefix + kind + '_' + k;
+    if (o.type === 'bool') return `<div class="field"><label class="switch"><input type="checkbox" data-kind="${kind}" data-opt="${k}" ${v ? 'checked' : ''}> ${esc(o.label || human(k))}</label></div>`;
+    if (o.type === 'select' || Array.isArray(o.choices)) return `<div class="field"><label for="${id}">${esc(o.label || human(k))}</label><select id="${id}" data-kind="${kind}" data-opt="${k}">${(o.choices || []).map(c => { const cv = isObj(c) ? c.value : c, cl = isObj(c) ? c.label : c; return `<option value="${esc(cv)}" ${String(cv) === String(v) ? 'selected' : ''}>${esc(cl)}</option>`; }).join('')}</select>${o.help ? `<small>${esc(o.help)}</small>` : ''}</div>`;
+    if (o.type === 'number') return `<div class="field"><label for="${id}">${esc(o.label || human(k))} <span class="dim" data-out="${id}">${esc(v ?? '')}</span></label><input type="${o.min !== undefined && o.max !== undefined ? 'range' : 'number'}" id="${id}" data-kind="${kind}" data-opt="${k}" data-num="1" ${['min', 'max', 'step'].map(a => o[a] !== undefined ? `${a}="${o[a]}"` : '').join(' ')} value="${esc(v ?? '')}" oninput="(document.querySelector('[data-out=${id}]')||{}).textContent=this.value" style="accent-color:var(--teal)">${o.help ? `<small>${esc(o.help)}</small>` : ''}</div>`;
+    return `<div class="field"><label for="${id}">${esc(o.label || human(k))}</label>${o.type === 'long' || String(v || '').length > 60 ? `<textarea id="${id}" data-kind="${kind}" data-opt="${k}">${esc(v ?? '')}</textarea>` : `<input type="text" id="${id}" data-kind="${kind}" data-opt="${k}" value="${esc(v ?? '')}">`}${o.help ? `<small>${esc(o.help)}</small>` : ''}</div>`; }).join('')}`;
+}
+function readKind(root, kind, base = {}) {
+  const outv = { ...base };
+  const p = root.querySelector(`[data-kind="${kind}"][data-role=provider]`); if (p) outv.provider = p.value;
+  root.querySelectorAll(`[data-kind="${kind}"][data-opt]`).forEach(el => { outv[el.dataset.opt] = el.type === 'checkbox' ? el.checked : el.dataset.num ? (el.value === '' ? null : Number(el.value)) : el.value; });
+  return outv;
+}
+function wireProviderSwaps(root, getCur) {
+  root.addEventListener('change', e => {
+    const el = e.target; if (el.dataset.role !== 'provider') return;
+    const kind = el.dataset.kind; const box = el.closest('[data-box]');
+    box.innerHTML = kindFields(kind, { ...getCur(kind), provider: el.value }, box.dataset.prefix || '');
+  });
+}
+async function redoRenderDialog(run) {
+  try { await ensureConfig(); } catch (e) { return toast(e.message, 1); }
+  const base = { ...(S.settings || {}), ...(run.settings || {}) };
+  modal(`<h2>${avatar(A.producer).replace('<svg', '<svg style="width:40px;height:40px"')} Redo render with…<button class="x" data-close aria-label="Close">×</button></h2>
+    <p class="sub">Reel makes a new version you can compare with the others. The script stays the same.</p>
+    <form id="rrForm">${KINDS.filter(k => k.id !== 'brain').map(k => `<div class="card" style="margin-bottom:10px;padding:12px 14px"><h3 style="margin:0 0 8px;font-size:15px">${k.ico} ${k.name}</h3><div data-box data-prefix="rr_">${kindFields(k.id, base[k.id] || {}, 'rr_')}</div></div>`).join('')}
+    <div class="field"><label>Note for Reel (optional)</label><textarea name="note" placeholder="e.g. “brighter art, slower voice”"></textarea></div>
+    <div class="acts"><button type="button" class="btn ghost" data-close>Cancel</button><button class="btn primary" type="submit">Render new version</button></div></form>`, (sc, close) => {
+    const f = sc.querySelector('#rrForm');
+    wireProviderSwaps(f, k => base[k] || {});
+    f.onsubmit = async e => {
+      e.preventDefault(); const settings = {}; KINDS.filter(k => k.id !== 'brain').forEach(k => settings[k.id] = readKind(f, k.id));
+      const b = f.querySelector('[type=submit]'); b.disabled = true; b.innerHTML = '<span class="spin"></span> Sending…';
+      try { await api('redo', { method: 'POST', body: { id: run.id, stage: 'render', note: f.note.value.trim(), settings } }); close(); toast('Reel is rendering a new version.'); S._needRun = true; await loadLists(); render(); }
+      catch (err) { toast(err.message, 1); b.disabled = false; b.textContent = 'Render new version'; }
+    };
+  });
+}
+
+// =====================================================================
+// Settings
+// =====================================================================
+async function viewSettings(main) {
+  main.innerHTML = '<div class="empty"><span class="spin"></span></div>';
+  S.providers = null; S.settings = null; await Promise.all([ensureConfig(), ensureProfiles(true)]);
+  const cfg = S.settings; const r = cfg.render || {};
+  main.innerHTML = `<div class="head fade"><div><h1>Settings</h1><p>Pick the model for each job. New models added to the engine show up here automatically. Changes apply to the next video, or use “Redo render with…” on an existing one.</p></div></div>
+  ${S.providers._fallback ? `<div class="banner info"><b>ℹ</b><div>Showing the built-in model list. The engine’s <code>providers.json</code> isn’t in the repo yet.</div></div>` : ''}
+  <form id="setForm" class="fade">
+    <div class="sgrid">
+      ${KINDS.map(k => `<div class="card scard"><h3><span class="ico">${k.ico}</span>${k.name}</h3><p class="desc">${k.desc}</p><div data-box>${kindFields(k.id, cfg[k.id] || {})}</div></div>`).join('')}
+      <div class="card scard"><h3><span class="ico">🎬</span>Render</h3><p class="desc">How every video is finished</p>
+        <div class="row2"><div class="field"><label>Frame rate</label><select data-k="render.fps">${[24, 30, 60].map(n => `<option ${+r.fps === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+        <div class="field"><label>Loudness (LUFS)</label><input type="number" data-k="render.loudness" data-num="1" value="${esc(r.loudness ?? -14)}" step="1"></div></div>
+        <div class="field"><label>Captions</label><select data-k="render.captions">${['kinetic', 'simple', 'none'].map(n => `<option ${r.captions === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+        <div class="field"><label class="switch"><input type="checkbox" data-k="render.sfx" ${r.sfx !== false ? 'checked' : ''}> Sound effects on cue words</label></div></div>
+      ${profileCard(S.profiles.find(p => p.id === S.profileId))}
+    </div>
+    <div class="savebar"><span class="dim" id="saveState" style="margin-right:auto;font-size:13px">Saved to studio.yaml in GitHub</span><button class="btn" type="button" id="resetBtn">Undo changes</button><button class="btn primary" type="submit">Save settings</button></div>
+  </form>`;
+  const f = $('#setForm');
+  wireProviderSwaps(f, k => cfg[k] || {});
+  wireProfileCard(main);
+  f.addEventListener('input', e => { if (!e.target.closest('#profCard')) $('#saveState').textContent = 'Unsaved changes'; });
+  $('#resetBtn').onclick = () => viewSettings(main);
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const data = JSON.parse(JSON.stringify(cfg));
+    KINDS.forEach(k => data[k.id] = readKind(f, k.id, data[k.id] || {}));
+    f.querySelectorAll('[data-k]').forEach(el => { const [a, k] = el.dataset.k.split('.'); data[a] = data[a] || {};
+      data[a][k] = el.type === 'checkbox' ? el.checked : el.dataset.num || (a === 'render' && k === 'fps') ? Number(el.value) : el.value; });
+    const btn = f.querySelector('[type=submit]'); btn.disabled = true; btn.innerHTML = '<span class="spin"></span> Saving…';
+    try { const res = await api('settings', { method: 'PUT', body: { data } }); S.settings = res.data; $('#saveState').textContent = 'Saved ✓'; toast('Settings saved'); }
+    catch (err) { toast(err.message, 1); }
+    finally { btn.disabled = false; btn.textContent = 'Save settings'; }
+  };
+}
+
+// =====================================================================
+// Boot
+// =====================================================================
+async function boot() {
+  $('#app').hidden = false;
+  $('#main').innerHTML = '<div class="empty"><span class="spin"></span></div>';
+  await loadLists();
+  await render(); schedule();
+}
+(async () => {
+  try { const r = await api('login'); if (r.authed) boot(); else showLogin(); }
+  catch { showLogin(); }
+})();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+{
+ "hash": "676bca2a4708a18271a356e37f54ecc90fc862ed",
+ "url": "https://www.instagram.com/reel/DVRJnaYknyH/",
+ "platform": "instagram",
+ "niche": "bedwetting-and-potty-training",
+ "created_at": "2026-12-11T16:21:47+00:00",
+ "transcript": "I hate to say this. But if your trial is about 5 and still works the bed, don't forget to save this real. A retained reflex could be the one possible reason. Chest hugs, floor walks like this. Snow angels while lying on the floor and balls courts can work on reflex integration. Include this four moments in your choice day. routine and then see the magic. Also, there's one magic ingredient which you should include in that daily diet which is mentioned in the caption.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "I hate to say this."
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "But if your trial is about 5 and still works the bed, don't forget to save this real. A retained reflex could be the one possible reason. Chest hugs, floor walks like this. Snow angels while lying on the floor and balls courts can work on reflex integration. Include this four moments in your choice day."
+  },
+  {
+   "start": 27.0,
+   "end": 36.825,
+   "text": "routine and then see the magic. Also, there's one magic ingredient which you should include in that daily diet which is mentioned in the caption."
+  }
+ ],
+ "cuts": {
+  "count": 5,
+  "shots": 6,
+  "pacing_s": 6.138,
+  "per_min": 8.15
+ },
+ "velocity": 242.756,
+ "velocity_ratio": 0.24276,
+ "audio_trending": false,
+ "music": {
+  "id": "759445523644985",
+  "title": "Kalale",
+  "artist": "Keethan, Sony Mohan"
+ },
+ "hook": {
+  "text": "I hate to say this.",
+  "visual": "A woman with long dark hair, wearing a white t-shirt with a floral graphic, speaks to the camera in a room with a dark wall panel and a door. A picture-in-picture inset in the lower half shows a child's bare legs in grey shorts on a bed with a dark wet stain and a blue blanket, with framing that stays the same across all three frames.",
+  "overlay_text": "Kids / Bed Wetting ?? / I / I hate to say this,"
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Parents of school-age children (about 5 to 10) who still wet the bed at night. They feel worried, guilty or embarrassed and want a quick, non-punishing fix they can try at home. They save and share posts that promise the child isn't broken.",
+ "structure": {
+  "beats": [
+   "Blunt reassurance-style hook ('I hate to say this') over a shot of a wet bed",
+   "Reframes the problem with a single cause (a retained reflex)",
+   "Quick demo of 4 simple movements, shown one after another",
+   "Promises a 'magic' daily-diet ingredient, with the details held back in the caption",
+   "Save-this CTA"
+  ],
+  "cta": "Save this reel and share it with parents who might need it; check the caption for the 'magic ingredient'."
+ },
+ "why_viral": "It opens on a real parental pain point, bedwetting past age 5, with a wet-bed visual that stops the scroll. Then it offers a single hidden cause and an easy, cheap, doable-today fix, which gives the parent hope and relief from guilt. The curiosity gap ('magic ingredient in the caption') and the save/share ask turn that hope into engagement. The effect is strongest with an audience that feels isolated and is looking for something actionable.",
+ "reusable_brief": {
+  "angle": "Reassure parents that bedwetting after 5 is common and not the child's fault, then give 3 calm, evidence-aligned habits (a routine, smart evening drinking, a no-shame response) plus when to see a pediatrician.",
+  "hook": "If your child still wets the bed after five, here's what actually helps.",
+  "beats": [
+   "Hook: name the worry and normalize it",
+   "Reassure: it's common and not the child's fault",
+   "Drop the shame: respond calmly",
+   "Habit 1: regular bathroom trips, including one right before bed",
+   "Habit 2: shift drinks earlier in the day",
+   "Habit 3: make nights easy with a protected mattress",
+   "When to ask the pediatrician, then the save/share CTA"
+  ],
+  "scenes": [
+   {
+    "text": "If your child still wets the bed after five, you're not alone.",
+    "shot": {
+     "query": "child sleeping bedroom night",
+     "alts": [
+      "kid asleep in bed",
+      "dim bedroom child blanket"
+     ],
+     "science": false
+    },
+    "target": "a young child sleeping in a bed in a dim bedroom",
+    "subject": "child"
+   },
+   {
+    "text": "It's very common at this age, and it's almost never the child's fault.",
+    "shot": {
+     "query": "parent tucking child blanket",
+     "alts": [
+      "mother covering sleeping kid",
+      "father tucks in son"
+     ],
+     "science": false
+    },
+    "target": "a parent gently pulling a blanket over a sleeping child",
+    "subject": "parent"
+   },
+   {
+    "text": "Shame makes it harder, so keep your reaction calm and kind.",
+    "shot": {
+     "query": "mother hugging child bed",
+     "alts": [
+      "parent comforting kid morning",
+      "dad hugging daughter bedroom"
+     ],
+     "science": false
+    },
+    "target": "a mother hugging a child sitting on a bed",
+    "subject": "mother"
+   },
+   {
+    "text": "Build a routine: regular bathroom trips, and one last visit before bed.",
+    "shot": {
+     "query": "child walking to bathroom",
+     "alts": [
+      "kid toilet bathroom",
+      "child brushing teeth bedtime"
+     ],
+     "science": false
+    },
+    "target": "a child walking into a bright bathroom toward the toilet",
+    "subject": "toilet"
+   },
+   {
+    "text": "Offer most drinks earlier in the day, and fewer right before sleep.",
+    "shot": {
+     "query": "child drinking water glass",
+     "alts": [
+      "kid drinking water kitchen",
+      "girl holding water glass"
+     ],
+     "science": false
+    },
+    "target": "a child drinking from a water glass at a kitchen table",
+    "subject": "water glass"
+   },
+   {
+    "text": "A waterproof mattress protector makes nights easier for everyone.",
+    "shot": {
+     "query": "making bed fresh sheets",
+     "alts": [
+      "parent changing bed sheets",
+      "smoothing bedsheet"
+     ],
+     "science": false
+    },
+    "target": "a parent smoothing a fresh sheet over a child's mattress",
+    "subject": "sheet"
+   },
+   {
+    "text": "If it continues, ask your pediatrician. Save this for a parent who needs it.",
+    "shot": {
+     "query": "pediatrician talking to parent",
+     "alts": [
+      "doctor with child and mother",
+      "pediatric checkup"
+     ],
+     "science": true
+    },
+    "target": "a pediatrician talking with a parent and child in a clinic",
+    "subject": "pediatrician"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.instagram.com/reel/DVRJnaYknyH/"
+  ],
+  "why_viral": "A relatable parental worry opened with reassurance instead of shame, a short list of easy things to try tonight, and a save/share ask that lets parents pass the relief on to others."
+ },
+ "cost": {
+  "est_usd": 0.058532,
+  "input_tokens": 4990,
+  "output_tokens": 5616,
+  "calls": 3
+ }
+}

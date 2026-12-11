@@ -1,0 +1,57 @@
+# Studio settings. Studio edits this file; you can also edit it by hand.
+# Channel identity (name, tagline, accent, rules, banned words, voice) lives in profiles/, not here.
+
+brain:
+  provider: claude          # claude (text and vision) | gemini | openai_compat (kept for switching back; nothing uses them by default)
+  research_model: claude-sonnet-5-5   # research (news, facts)
+  writer_model: claude-sonnet-5-5     # hooks, script, upload package
+  factcheck_model: claude-sonnet-5-5  # Vera's fact checks
+  classify_model: claude-haiku-5-5    # watermark, subject, cut-clip description, judge, yes/no and scoring calls (never Opus)
+  web_search: false         # true lets Pip search the web (Anthropic web search, max 5 per call, $10 per 1,000); false reads the research feeds below and checks facts against exact quotes
+
+research:
+  # News feeds Pip reads (used when the brain has no web search). Add or remove freely.
+  feeds:
+    - https://phys.org/rss-feed/biology-news/biotechnology/
+    - https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml
+    - https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml
+    - https://www.sciencedaily.com/rss/plants_animals/genetics.xml
+    - https://www.nature.com/subjects/biotechnology.rss
+    - https://www.genengnews.com/feed/
+
+voice:
+  provider: kokoro          # kokoro | piper | kaggle_chatterbox
+  voice: af_heart
+  speed: 1.05
+
+footage:
+  provider: none         # grabber (your PC: YouTube, Reddit, TikTok) | stock (free libraries: Internet Archive, Pexels, Pixabay, Wikimedia) | none
+  sources: pexels, pixabay, mixkit, archive, youtube, reddit, tiktok   # stock uses the first three in order; the grabber on your PC uses the last three
+  youtube_license: any      # any | creative_commons
+  max_clip: 4
+  candidates: 12            # candidate clips scored per shot
+
+images:
+  provider: kaggle_sdxl     # kaggle_sdxl | kaggle_flux | none
+  style: "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail"
+  options: 2
+
+clips:
+  provider: none            # none | kaggle_wan
+
+music:
+  provider: library         # library (AI-made tracks) | ambient | synth | none
+  track: lofi
+  tone: warm
+  mood: curious
+  bpm: 96
+  beat: true
+  level: 0.15
+
+render:
+  format: infographic       # infographic (animated data style) | footage (real clips) | explainer (AI art + overlays)
+  theme: light              # light | dark (infographic)
+  fps: 30
+  captions: minimal         # minimal (one word, small white) | kinetic (bouncy 3-word)
+  sfx: false
+  loudness: -14

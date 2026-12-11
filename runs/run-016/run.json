@@ -1,0 +1,5061 @@
+{
+ "id": "run-016",
+ "profileId": "cellshock",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-11T00:19:33+00:00",
+ "topic": "Synthetic 10-beat brief (clip retrieval test)",
+ "settings": {
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T00:19:33+00:00",
+   "status": "done",
+   "output": {
+    "picked": {
+     "title": "Synthetic brief: ten plain shots",
+     "source": "test",
+     "url": "",
+     "facts": [
+      "honey bee collecting pollen on a flower",
+      "ocean waves breaking on a sandy beach",
+      "steam locomotive pulling a train",
+      "waterfall flowing over rocks in a forest",
+      "rocket lifting off from a launch pad",
+      "hummingbird hovering at a feeder",
+      "wind turbines rotating in a field",
+      "elephant walking through dry grass",
+      "jellyfish swimming in dark water",
+      "snow falling on trees"
+     ]
+    },
+    "candidates": [],
+    "sources": []
+   },
+   "finished": "2026-12-11T00:19:33+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T00:19:33+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A honey bee lands on a flower and gathers pollen."
+     }
+    ],
+    "angle": "retrieval test"
+   },
+   "finished": "2026-12-11T00:19:33+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T00:19:33+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A honey bee lands on a flower and gathers pollen."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "A honey bee lands on a flower and gathers pollen.",
+      "target": "honey bee collecting pollen on a flower",
+      "subject": "bee",
+      "shot": {
+       "query": "honey bee flower",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Ocean waves roll in and break on a sandy beach.",
+      "target": "ocean waves breaking on a sandy beach",
+      "subject": "waves",
+      "shot": {
+       "query": "ocean waves beach",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A steam locomotive pulls a train along the track.",
+      "target": "steam locomotive pulling a train",
+      "subject": "locomotive",
+      "shot": {
+       "query": "steam locomotive",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A waterfall pours over rocks in a green forest.",
+      "target": "waterfall flowing over rocks in a forest",
+      "subject": "waterfall",
+      "shot": {
+       "query": "waterfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A rocket lifts off from its launch pad.",
+      "target": "rocket lifting off from a launch pad",
+      "subject": "rocket",
+      "shot": {
+       "query": "rocket launch",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A hummingbird hovers while it feeds.",
+      "target": "hummingbird hovering at a feeder",
+      "subject": "hummingbird",
+      "shot": {
+       "query": "hummingbird",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Wind turbines turn slowly above an open field.",
+      "target": "wind turbines rotating in a field",
+      "subject": "turbines",
+      "shot": {
+       "query": "wind turbine",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "An elephant walks through dry grass.",
+      "target": "elephant walking through dry grass",
+      "subject": "elephant",
+      "shot": {
+       "query": "elephant walking",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A jellyfish drifts through dark water.",
+      "target": "jellyfish swimming in dark water",
+      "subject": "jellyfish",
+      "shot": {
+       "query": "jellyfish",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Snow falls quietly on the trees.",
+      "target": "snow falling on trees",
+      "subject": "snow",
+      "shot": {
+       "query": "snowfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 78,
+    "seconds": 30,
+    "format": "footage",
+    "final": [
+     {
+      "text": "A honey bee lands on a flower and gathers pollen.",
+      "target": "honey bee collecting pollen on a flower",
+      "subject": "bee",
+      "shot": {
+       "query": "honey bee flower",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Ocean waves roll in and break on a sandy beach.",
+      "target": "ocean waves breaking on a sandy beach",
+      "subject": "waves",
+      "shot": {
+       "query": "ocean waves beach",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A steam locomotive pulls a train along the track.",
+      "target": "steam locomotive pulling a train",
+      "subject": "locomotive",
+      "shot": {
+       "query": "steam locomotive",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A waterfall pours over rocks in a green forest.",
+      "target": "waterfall flowing over rocks in a forest",
+      "subject": "waterfall",
+      "shot": {
+       "query": "waterfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A rocket lifts off from its launch pad.",
+      "target": "rocket lifting off from a launch pad",
+      "subject": "rocket",
+      "shot": {
+       "query": "rocket launch",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A hummingbird hovers while it feeds.",
+      "target": "hummingbird hovering at a feeder",
+      "subject": "hummingbird",
+      "shot": {
+       "query": "hummingbird",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Wind turbines turn slowly above an open field.",
+      "target": "wind turbines rotating in a field",
+      "subject": "turbines",
+      "shot": {
+       "query": "wind turbine",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "An elephant walks through dry grass.",
+      "target": "elephant walking through dry grass",
+      "subject": "elephant",
+      "shot": {
+       "query": "elephant walking",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "A jellyfish drifts through dark water.",
+      "target": "jellyfish swimming in dark water",
+      "subject": "jellyfish",
+      "shot": {
+       "query": "jellyfish",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Snow falls quietly on the trees.",
+      "target": "snow falling on trees",
+      "subject": "snow",
+      "shot": {
+       "query": "snowfall",
+       "alts": [],
+       "science": false
+      },
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T00:24:25+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T00:19:33+00:00",
+   "status": "approved",
+   "output": {
+    "choice": null,
+    "note": "",
+    "by": "you"
+   },
+   "finished": "2026-12-11T00:24:25+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-11T00:24:25+00:00",
+   "status": "done",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [
+       {
+        "scene": 0,
+        "source": "Pixabay",
+        "title": "bee, flower, animal, honey, flora, bloom, pollen, petals, pollinator, insect, garden, nectar, leaves, wildlife, plant, nature",
+        "author": "SkyScapeDrone",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-237328/"
+       },
+       {
+        "scene": 1,
+        "source": "Pixabay",
+        "title": "ocean, sea, wave, beach, shoreline, aerial, top-down, surf, foam, sand, water, coast, breaking-wave, white, turquoise, wet-sand, nature, motion, seascape, coastline",
+        "author": "javlemus",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-24216/"
+       },
+       {
+        "scene": 2,
+        "source": "Pixabay",
+        "title": "train, steam locomotive, railway, railroad, steam, smoke, aerial view, drone, countryside, green field, rural landscape, road, rail track, vintage train, transportation, travel, hill, forest, sunlight, village, motion",
+        "author": "AndyWolares",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-163900/"
+       },
+       {
+        "scene": 3,
+        "source": "Pixabay",
+        "title": "waterfall, rocks, moss, fall, nature",
+        "author": "Melody-Motion-Market",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-203768/"
+       },
+       {
+        "scene": 4,
+        "source": "Pixabay",
+        "title": "space-shuttle, launch, rocket, spacecraft, liftoff, propulsion, rocket-engine, exhaust, flame, smoke, smoke-plume, booster, spaceflight, astronautics, exploration, launchpad, Florida, Cape-Canaveral, spectator, American-flag",
+        "author": "NASA-Imagery",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-229/"
+       },
+       {
+        "scene": 5,
+        "source": "Pixabay",
+        "title": "hummingbird, bird, feeder, bird feeder, hummingbird feeder, landing, perched, wildlife, nature, close-up, beak, wing, feather, nectar, red, green, garden, outdoor, blurred background, selective focus, feeding",
+        "author": "ZacharyCrespin",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-110462/"
+       },
+       {
+        "scene": 6,
+        "source": "Pixabay",
+        "title": "wind turbine, wind farm, renewable energy, wind power, electricity, clean energy, storm cloud, cloudy sky, dramatic sky, wind, rotation, turbine blade, tower, horizon, countryside, overcast, gray, landscape, power generation, sustainability",
+        "author": "Ditscha",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-112957/"
+       },
+       {
+        "scene": 7,
+        "source": "Pixabay",
+        "title": "elephant, African elephant, wildlife, mammal, tusk, trunk, walking, road crossing, dirt road, savanna, scrubland, bushland, landscape, safari, South Africa, nature, wild animal, daylight, blue sky, dry landscape, herbivore",
+        "author": "gavinllo",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-126210/"
+       },
+       {
+        "scene": 8,
+        "source": "Pixabay",
+        "title": "jellyfish, tentacles, nature, ocean, sea, underwater, aquarium, creature, marine, Gdynia, Pomeranian Voivodeship, Poland",
+        "author": "_marioosh",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-264272/"
+       },
+       {
+        "scene": 9,
+        "source": "Pixabay",
+        "title": "trees, forest, snow, snowfall, winter",
+        "author": "MAKY_OREL",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-139825/"
+       }
+      ],
+      "retrieval": {
+       "beats": 10,
+       "above": 10,
+       "weak": [],
+       "reused": 0,
+       "share": 1.0
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 3.2
+       },
+       {
+        "scene": 1,
+        "start": 3.2,
+        "end": 6.267
+       },
+       {
+        "scene": 2,
+        "start": 6.267,
+        "end": 9.267
+       },
+       {
+        "scene": 3,
+        "start": 9.267,
+        "end": 12.3
+       },
+       {
+        "scene": 4,
+        "start": 12.3,
+        "end": 14.667
+       },
+       {
+        "scene": 5,
+        "start": 14.667,
+        "end": 16.867
+       },
+       {
+        "scene": 6,
+        "start": 16.867,
+        "end": 20.067
+       },
+       {
+        "scene": 7,
+        "start": 20.067,
+        "end": 22.4
+       },
+       {
+        "scene": 8,
+        "start": 22.4,
+        "end": 24.733
+       },
+       {
+        "scene": 9,
+        "start": 24.733,
+        "end": 26.967
+       }
+      ],
+      "sheet": "run-016-v1-sheet.jpg",
+      "poster": "run-016-v1.jpg",
+      "file": "run-016-v1.mp4",
+      "duration": 27.0,
+      "lufs": -15.2,
+      "words": [
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "honey",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "bee",
+         "start": 0.36,
+         "end": 0.6
+        },
+        {
+         "word": "lands",
+         "start": 0.6,
+         "end": 0.92
+        },
+        {
+         "word": "on",
+         "start": 0.92,
+         "end": 1.0
+        },
+        {
+         "word": "a",
+         "start": 1.0,
+         "end": 1.16
+        },
+        {
+         "word": "flower",
+         "start": 1.16,
+         "end": 1.56
+        },
+        {
+         "word": "and",
+         "start": 1.56,
+         "end": 1.76
+        },
+        {
+         "word": "gathers",
+         "start": 1.76,
+         "end": 2.28
+        },
+        {
+         "word": "pollen.",
+         "start": 2.28,
+         "end": 2.859
+        }
+       ],
+       [
+        {
+         "word": "Ocean",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "waves",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "roll",
+         "start": 0.76,
+         "end": 1.04
+        },
+        {
+         "word": "in",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "and",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "break",
+         "start": 1.4,
+         "end": 1.72
+        },
+        {
+         "word": "on",
+         "start": 1.72,
+         "end": 1.8
+        },
+        {
+         "word": "a",
+         "start": 1.8,
+         "end": 1.92
+        },
+        {
+         "word": "sandy",
+         "start": 1.92,
+         "end": 2.32
+        },
+        {
+         "word": "beach.",
+         "start": 2.32,
+         "end": 2.731
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "steam",
+         "start": 0.04,
+         "end": 0.36
+        },
+        {
+         "word": "locomotive",
+         "start": 0.36,
+         "end": 1.04
+        },
+        {
+         "word": "pulls",
+         "start": 1.04,
+         "end": 1.32
+        },
+        {
+         "word": "a",
+         "start": 1.32,
+         "end": 1.44
+        },
+        {
+         "word": "train",
+         "start": 1.44,
+         "end": 1.76
+        },
+        {
+         "word": "along",
+         "start": 1.76,
+         "end": 2.08
+        },
+        {
+         "word": "the",
+         "start": 2.08,
+         "end": 2.24
+        },
+        {
+         "word": "track.",
+         "start": 2.24,
+         "end": 2.645
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "waterfall",
+         "start": 0.04,
+         "end": 0.6
+        },
+        {
+         "word": "pours",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "over",
+         "start": 0.96,
+         "end": 1.2
+        },
+        {
+         "word": "rocks",
+         "start": 1.2,
+         "end": 1.56
+        },
+        {
+         "word": "in",
+         "start": 1.56,
+         "end": 1.68
+        },
+        {
+         "word": "a",
+         "start": 1.68,
+         "end": 1.8
+        },
+        {
+         "word": "green",
+         "start": 1.8,
+         "end": 2.16
+        },
+        {
+         "word": "forest.",
+         "start": 2.16,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "rocket",
+         "start": 0.08,
+         "end": 0.44
+        },
+        {
+         "word": "lifts",
+         "start": 0.44,
+         "end": 0.8
+        },
+        {
+         "word": "off",
+         "start": 0.8,
+         "end": 0.96
+        },
+        {
+         "word": "from",
+         "start": 0.96,
+         "end": 1.08
+        },
+        {
+         "word": "its",
+         "start": 1.08,
+         "end": 1.24
+        },
+        {
+         "word": "launch",
+         "start": 1.24,
+         "end": 1.56
+        },
+        {
+         "word": "pad.",
+         "start": 1.56,
+         "end": 2.005
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "hummingbird",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "hovers",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "while",
+         "start": 1.0,
+         "end": 1.16
+        },
+        {
+         "word": "it",
+         "start": 1.16,
+         "end": 1.32
+        },
+        {
+         "word": "feeds.",
+         "start": 1.32,
+         "end": 1.856
+        }
+       ],
+       [
+        {
+         "word": "Wind",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "turbines",
+         "start": 0.2,
+         "end": 0.66
+        },
+        {
+         "word": "turn",
+         "start": 0.66,
+         "end": 1.12
+        },
+        {
+         "word": "slowly",
+         "start": 1.12,
+         "end": 1.56
+        },
+        {
+         "word": "above",
+         "start": 1.56,
+         "end": 1.88
+        },
+        {
+         "word": "an",
+         "start": 1.88,
+         "end": 2.04
+        },
+        {
+         "word": "open",
+         "start": 2.04,
+         "end": 2.36
+        },
+        {
+         "word": "field.",
+         "start": 2.36,
+         "end": 2.837
+        }
+       ],
+       [
+        {
+         "word": "An",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "elephant",
+         "start": 0.08,
+         "end": 0.6
+        },
+        {
+         "word": "walks",
+         "start": 0.6,
+         "end": 0.88
+        },
+        {
+         "word": "through",
+         "start": 0.88,
+         "end": 1.12
+        },
+        {
+         "word": "dry",
+         "start": 1.12,
+         "end": 1.48
+        },
+        {
+         "word": "grass.",
+         "start": 1.48,
+         "end": 1.984
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "jellyfish",
+         "start": 0.04,
+         "end": 0.64
+        },
+        {
+         "word": "drifts",
+         "start": 0.64,
+         "end": 1.04
+        },
+        {
+         "word": "through",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "dark",
+         "start": 1.24,
+         "end": 1.52
+        },
+        {
+         "word": "water.",
+         "start": 1.52,
+         "end": 1.984
+        }
+       ],
+       [
+        {
+         "word": "Snow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "falls",
+         "start": 0.28,
+         "end": 0.68
+        },
+        {
+         "word": "quietly",
+         "start": 0.68,
+         "end": 1.12
+        },
+        {
+         "word": "on",
+         "start": 1.12,
+         "end": 1.24
+        },
+        {
+         "word": "the",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "trees.",
+         "start": 1.4,
+         "end": 1.899
+        }
+       ]
+      ]
+     }
+    ],
+    "credits": [
+     {
+      "scene": 0,
+      "source": "Pixabay",
+      "title": "bee, flower, animal, honey, flora, bloom, pollen, petals, pollinator, insect, garden, nectar, leaves, wildlife, plant, nature",
+      "author": "SkyScapeDrone",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-237328/"
+     },
+     {
+      "scene": 1,
+      "source": "Pixabay",
+      "title": "ocean, sea, wave, beach, shoreline, aerial, top-down, surf, foam, sand, water, coast, breaking-wave, white, turquoise, wet-sand, nature, motion, seascape, coastline",
+      "author": "javlemus",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-24216/"
+     },
+     {
+      "scene": 2,
+      "source": "Pixabay",
+      "title": "train, steam locomotive, railway, railroad, steam, smoke, aerial view, drone, countryside, green field, rural landscape, road, rail track, vintage train, transportation, travel, hill, forest, sunlight, village, motion",
+      "author": "AndyWolares",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-163900/"
+     },
+     {
+      "scene": 3,
+      "source": "Pixabay",
+      "title": "waterfall, rocks, moss, fall, nature",
+      "author": "Melody-Motion-Market",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-203768/"
+     },
+     {
+      "scene": 4,
+      "source": "Pixabay",
+      "title": "space-shuttle, launch, rocket, spacecraft, liftoff, propulsion, rocket-engine, exhaust, flame, smoke, smoke-plume, booster, spaceflight, astronautics, exploration, launchpad, Florida, Cape-Canaveral, spectator, American-flag",
+      "author": "NASA-Imagery",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-229/"
+     },
+     {
+      "scene": 5,
+      "source": "Pixabay",
+      "title": "hummingbird, bird, feeder, bird feeder, hummingbird feeder, landing, perched, wildlife, nature, close-up, beak, wing, feather, nectar, red, green, garden, outdoor, blurred background, selective focus, feeding",
+      "author": "ZacharyCrespin",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-110462/"
+     },
+     {
+      "scene": 6,
+      "source": "Pixabay",
+      "title": "wind turbine, wind farm, renewable energy, wind power, electricity, clean energy, storm cloud, cloudy sky, dramatic sky, wind, rotation, turbine blade, tower, horizon, countryside, overcast, gray, landscape, power generation, sustainability",
+      "author": "Ditscha",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-112957/"
+     },
+     {
+      "scene": 7,
+      "source": "Pixabay",
+      "title": "elephant, African elephant, wildlife, mammal, tusk, trunk, walking, road crossing, dirt road, savanna, scrubland, bushland, landscape, safari, South Africa, nature, wild animal, daylight, blue sky, dry landscape, herbivore",
+      "author": "gavinllo",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-126210/"
+     },
+     {
+      "scene": 8,
+      "source": "Pixabay",
+      "title": "jellyfish, tentacles, nature, ocean, sea, underwater, aquarium, creature, marine, Gdynia, Pomeranian Voivodeship, Poland",
+      "author": "_marioosh",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-264272/"
+     },
+     {
+      "scene": 9,
+      "source": "Pixabay",
+      "title": "trees, forest, snow, snowfall, winter",
+      "author": "MAKY_OREL",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-139825/"
+     }
+    ],
+    "poster": "run-016-v1.jpg",
+    "file": "run-016-v1.mp4",
+    "version": "v1",
+    "duration": "27.0 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.2 LUFS"
+   },
+   "finished": "2026-12-11T00:26:29+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T00:26:29+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Facts match the sources",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "Could not run: Gemini: the daily free quota of every model is used up",
+      "pass": false
+     },
+     {
+      "name": "Length",
+      "detail": "27.0 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.2 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "pass": true,
+      "detail": "All 10 clips match their shot (score at or above the threshold); no clip used twice"
+     },
+     {
+      "name": "Watermarks",
+      "pass": true,
+      "detail": "No watermark found in the 10 clips"
+     }
+    ],
+    "version": "v1"
+   },
+   "finished": "2026-12-11T00:26:30+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T00:26:30+00:00",
+   "status": "failed",
+   "finished": "2026-12-11T00:26:30+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T00:19:33+00:00",
+   "agent": "you",
+   "msg": "Synthetic brief is waiting for approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T00:24:25+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:24:25+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 10 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "4 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x644c6563acc0] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0056",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "2 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x5eff8c82bcc0] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0148",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "5 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x58b111d0dcc0] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0067",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "5 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x5c2f1872bcc0] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0094",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0051",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "1 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x648ddc2e5cc0] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0054",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "2 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x57b446b2ccc0] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0038",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "1 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x58869ade4cc0] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0173",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0131",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "1 candidates could not be read (e.g. read with error: Invalid argument\n[out#0/image2 @ 0x58adc501ee40] Nothing was written into output file, because at least one of its streams received no packets.)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0037",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Shot 10: rejected \"snowfall, winter, snow, conifer, spruce, forest, fog, mounta\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A large snowy pine tree stands prominently against a foggy winter backdrop.; The scene remains unchanged as snow blankets the evergreen forest.; The serene snowy landscape persists with no visible changes.), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Footage from 10 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "10 of 10 clips match their shot",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 10 clips from Pixabay",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (9/10, 10/10, 9/9, 9/9, 8/8, 5/6, 7/8, 6/6, 6/6, 6/6 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:25:26+00:00",
+   "agent": "producer",
+   "msg": "Rendering 10 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:26:29+00:00",
+   "agent": "producer",
+   "msg": "v1 rendered: 27.0 s, -15.2 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:26:29+00:00",
+   "agent": "qa",
+   "msg": "Checking v1",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T00:26:30+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T00:26:30+00:00",
+   "agent": "publisher",
+   "msg": "Could not write the package: Gemini: the daily free quota of every model is used up",
+   "need": "you"
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v1": "run-016-v1.mp4"
+ },
+ "updated": "2026-12-11T00:26:30+00:00",
+ "retrieval": {
+  "0": {
+   "target": "honey bee collecting pollen on a flower",
+   "query": "honey bee flower",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:237328",
+   "score": 0.3308,
+   "best_score": 0.3308,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:237328",
+     "source": "Pixabay",
+     "title": "bee, flower, animal, honey, flora, bloom, pollen, petals, pollinator, insect, ga",
+     "url": "https://pixabay.com/videos/id-237328/",
+     "duration": 19.0,
+     "motion": 0.01028,
+     "score": 0.3308,
+     "rejected": null,
+     "query": "honey bee flower",
+     "reframe": {
+      "mode": "crop",
+      "found": "animal",
+      "crop": [
+       0,
+       0,
+       1080,
+       1920
+      ],
+      "subject": [
+       48,
+       123,
+       972,
+       1074
+      ],
+      "source": [
+       1080,
+       1920
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.35,
+        "mode": "crop",
+        "found": "animal",
+        "crop": [
+         0,
+         0,
+         1080,
+         1920
+        ],
+        "path": [
+         [
+          0.0,
+          0,
+          0
+         ],
+         [
+          0.073,
+          0,
+          0
+         ],
+         [
+          0.573,
+          0,
+          0
+         ],
+         [
+          1.073,
+          0,
+          0
+         ],
+         [
+          1.573,
+          0,
+          0
+         ],
+         [
+          2.073,
+          0,
+          0
+         ],
+         [
+          2.573,
+          0,
+          0
+         ],
+         [
+          3.073,
+          0,
+          0
+         ],
+         [
+          3.573,
+          0,
+          0
+         ],
+         [
+          4.106,
+          0,
+          0
+         ],
+         [
+          4.606,
+          0,
+          0
+         ],
+         [
+          5.106,
+          0,
+          0
+         ],
+         [
+          5.306,
+          0,
+          0
+         ],
+         [
+          5.346,
+          0,
+          0
+         ]
+        ],
+        "tracked": false,
+        "hands_kept": 2,
+        "frames": 12,
+        "frames_with_subject": 5,
+        "weak_detection": true,
+        "subject": [
+         48,
+         123,
+         972,
+         1074
+        ],
+        "subject_visible": true,
+        "keep": [
+         48,
+         123,
+         972,
+         1074
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3265,
+      0.3306,
+      0.3308,
+      0.3254
+     ],
+     "best_t": 11.4,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A close-up of a honeybee feeding on a purple flower with a yellow center against",
+        "things": [
+         "honeybee",
+         "purple flower with yellow center",
+         "blurred green background",
+         "blurred flower in background",
+         "green stem"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A close-up of a honeybee feeding on a purple flower with a yellow center against",
+        "things": [
+         "honeybee",
+         "purple flower with yellow center",
+         "blurred green background",
+         "blurred flower in background",
+         "green stem"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A close-up of a honeybee feeding on a purple flower with a yellow center against",
+        "things": [
+         "honeybee",
+         "purple flower with yellow center",
+         "blurred green background",
+         "blurred flower in background",
+         "green stem"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "openai_compat",
+      "judge_provider": "claude"
+     }
+    },
+    {
+     "id": "pb:237327",
+     "source": "Pixabay",
+     "title": "bee, flower, animal, honey, flora, bloom, pollen, petals, pollinator, insect, ga",
+     "url": "https://pixabay.com/videos/id-237327/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "honey bee flower"
+    },
+    {
+     "id": "pb:237324",
+     "source": "Pixabay",
+     "title": "bee, flower, animal, honey, flora, bloom, pollen, petals, pollinator, insect, ga",
+     "url": "https://pixabay.com/videos/id-237324/",
+     "duration": 6.0,
+     "motion": 0.03448,
+     "score": 0.3099,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.305,
+      0.3099,
+      0.3045,
+      0.305
+     ],
+     "best_t": 2.4
+    },
+    {
+     "id": "pb:153896",
+     "source": "Pixabay",
+     "title": "bee, flowers, honey, bug, animal, fly, beautiful wallpaper, wing, spring, nature",
+     "url": "https://pixabay.com/videos/id-153896/",
+     "duration": 24.0,
+     "motion": 0.00441,
+     "score": null,
+     "rejected": "static",
+     "query": "honey bee flower"
+    },
+    {
+     "id": "pb:153899",
+     "source": "Pixabay",
+     "title": "bee, flowers, honey, bug, animal, fly, wing, spring, nature, park, garden, botan",
+     "url": "https://pixabay.com/videos/id-153899/",
+     "duration": 30.0,
+     "motion": 0.00358,
+     "score": null,
+     "rejected": "static",
+     "query": "honey bee flower"
+    },
+    {
+     "id": "pb:153897",
+     "source": "Pixabay",
+     "title": "bee, flowers, honey, bug, animal, fly, wing, spring, nature, beautiful wallpaper",
+     "url": "https://pixabay.com/videos/id-153897/",
+     "duration": 34.0,
+     "motion": 0.0075,
+     "score": 0.2559,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2559,
+      0.2271,
+      0.2241,
+      0.2103
+     ],
+     "best_t": 6.8
+    },
+    {
+     "id": "pb:259224",
+     "source": "Pixabay",
+     "title": "ai generated, bee, flower, honey, field of flowers, nectar, summer, nature",
+     "url": "https://pixabay.com/videos/id-259224/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "honey bee flower"
+    },
+    {
+     "id": "pb:147453",
+     "source": "Pixabay",
+     "title": "bee, flowers, collect, honey, calendula",
+     "url": "https://pixabay.com/videos/id-147453/",
+     "duration": 25.0,
+     "motion": 0.01786,
+     "score": 0.3169,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.3063,
+      0.2986,
+      0.3099,
+      0.3169
+     ],
+     "best_t": 20.0
+    },
+    {
+     "id": "pb:30470",
+     "source": "Pixabay",
+     "title": "bee, honey bee, insect, lavender, flower, pollen, nectar, pollination, pollinato",
+     "url": "https://pixabay.com/videos/id-30470/",
+     "duration": 6.0,
+     "motion": 0.01388,
+     "score": 0.2889,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.2889,
+      0.281,
+      0.2767,
+      0.2803
+     ],
+     "best_t": 1.2
+    },
+    {
+     "id": "pb:213638",
+     "source": "Pixabay",
+     "title": "bee, nectar, insect, ball leek, ornamental onion, violet, flower, honey bee, blo",
+     "url": "https://pixabay.com/videos/id-213638/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "honey bee flower"
+    },
+    {
+     "id": "pb:4293",
+     "source": "Pixabay",
+     "title": "bumblebee, garden, nature, summer, flowers, bug, spring, flower, bee, bloom, bee",
+     "url": "https://pixabay.com/videos/id-4293/",
+     "duration": 35.0,
+     "motion": 0.02777,
+     "score": 0.3084,
+     "rejected": null,
+     "query": "honey bee flower",
+     "scores": [
+      0.3084,
+      0.2998,
+      0.3011,
+      0.3042
+     ],
+     "best_t": 7.0
+    },
+    {
+     "id": "pb:221951",
+     "source": "Pixabay",
+     "title": "flower, ball leek, violet, bee, honey bee, nectar, ornamental onion, insect, blo",
+     "url": "https://pixabay.com/videos/id-221951/",
+     "duration": 34.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "honey bee flower"
+    }
+   ]
+  },
+  "1": {
+   "target": "ocean waves breaking on a sandy beach",
+   "query": "ocean waves beach",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:24216",
+   "score": 0.3532,
+   "best_score": 0.3532,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:263305",
+     "source": "Pixabay",
+     "title": "sea, beach, waves",
+     "url": "https://pixabay.com/videos/id-263305/",
+     "duration": 43.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "ocean waves beach"
+    },
+    {
+     "id": "pb:24216",
+     "source": "Pixabay",
+     "title": "ocean, sea, wave, beach, shoreline, aerial, top-down, surf, foam, sand, water, c",
+     "url": "https://pixabay.com/videos/id-24216/",
+     "duration": 31.0,
+     "motion": 0.01723,
+     "score": 0.3532,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "reframe": {
+      "mode": "blur",
+      "found": null,
+      "crop": [
+       528,
+       0,
+       864,
+       1080
+      ],
+      "subject": null,
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": false,
+      "keep_visible": false,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.35,
+        "mode": "blur",
+        "found": null,
+        "crop": [
+         528,
+         0,
+         864,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 12,
+        "frames_with_subject": 0,
+        "weak_detection": false,
+        "subject": null,
+        "subject_visible": false,
+        "keep": null,
+        "keep_visible": false,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3182,
+      0.3288,
+      0.3111,
+      0.3532
+     ],
+     "best_t": 24.8,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "An aerial top-down view shows ocean waves washing over a sandy shoreline.",
+        "things": [
+         "ocean water",
+         "white sea foam",
+         "sandy beach",
+         "rocks"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "Ocean waves retreat and push white foam further onto the sandy beach.",
+        "things": [
+         "ocean water",
+         "foamy waves",
+         "sandy beach",
+         "wet sand"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A long line of white sea foam forms as waves break along the shore.",
+        "things": [
+         "ocean water",
+         "breaking waves",
+         "sandy beach",
+         "rocks"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "gemini",
+      "judge_provider": "gemini"
+     }
+    },
+    {
+     "id": "pb:22183",
+     "source": "Pixabay",
+     "title": "ocean, sea, wave, shoreline, beach, sunset, seascape, coast, water, seafoam, san",
+     "url": "https://pixabay.com/videos/id-22183/",
+     "duration": 31.0,
+     "motion": 0.01751,
+     "score": 0.325,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2978,
+      0.325,
+      0.3134,
+      0.2935
+     ],
+     "best_t": 12.4
+    },
+    {
+     "id": "pb:338904",
+     "source": "Pixabay",
+     "title": "beach, nature, sea, sand, ocean, water, seascape, seashore, coast, landscape, ae",
+     "url": "https://pixabay.com/videos/id-338904/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "ocean waves beach"
+    },
+    {
+     "id": "pb:65560",
+     "source": "Pixabay",
+     "title": "ocean, wave, beach, shoreline, sea, water, turquoise, sea-foam, surf, sand, coas",
+     "url": "https://pixabay.com/videos/id-65560/",
+     "duration": 23.0,
+     "motion": 0.01489,
+     "score": 0.3359,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.3359,
+      0.334,
+      0.3342,
+      0.3329
+     ],
+     "best_t": 4.6
+    },
+    {
+     "id": "pb:28268",
+     "source": "Pixabay",
+     "title": "ocean, wave, rock, sea stack, beach, coastline, Oregon, Indian Beach, Pacific Oc",
+     "url": "https://pixabay.com/videos/id-28268/",
+     "duration": 25.0,
+     "motion": 0.01926,
+     "score": 0.3075,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.3075,
+      0.2997,
+      0.2911,
+      0.2823
+     ],
+     "best_t": 5.0
+    },
+    {
+     "id": "pb:20451",
+     "source": "Pixabay",
+     "title": "ocean, wave, rock, beach, sea, coast, seascape, surf, foam, spray, sunset, golde",
+     "url": "https://pixabay.com/videos/id-20451/",
+     "duration": 43.0,
+     "motion": 0.02216,
+     "score": 0.2843,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.2843,
+      0.2677,
+      0.2657,
+      0.2836
+     ],
+     "best_t": 8.6
+    },
+    {
+     "id": "pb:176303",
+     "source": "Pixabay",
+     "title": "sea, ocean, waves, beach, sand, water, summer, nature",
+     "url": "https://pixabay.com/videos/id-176303/",
+     "duration": 19.0,
+     "motion": 0.01001,
+     "score": null,
+     "rejected": "static",
+     "query": "ocean waves beach"
+    },
+    {
+     "id": "pb:111263",
+     "source": "Pixabay",
+     "title": "beach, ocean, wave, water, sand, aerial, drone, coastline, surf, seafoam, shorel",
+     "url": "https://pixabay.com/videos/id-111263/",
+     "duration": 22.0,
+     "motion": 0.03247,
+     "score": 0.3091,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.305,
+      0.2609,
+      0.3091,
+      0.2529
+     ],
+     "best_t": 13.2
+    },
+    {
+     "id": "pb:138588",
+     "source": "Pixabay",
+     "title": "ocean, sea, beach, wave, shoreline, surf, seafoam, sunset, twilight, horizon, wa",
+     "url": "https://pixabay.com/videos/id-138588/",
+     "duration": 29.0,
+     "motion": 0.01456,
+     "score": null,
+     "rejected": "static",
+     "query": "ocean waves beach"
+    },
+    {
+     "id": "pb:275633",
+     "source": "Pixabay",
+     "title": "sea, wave, beach, sunset, ocean, sunrise, sunlight, seascape, shore, coastline, ",
+     "url": "https://pixabay.com/videos/id-275633/",
+     "duration": 54.0,
+     "motion": 0.03667,
+     "score": 0.2646,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.263,
+      0.2461,
+      0.2646,
+      0.2609
+     ],
+     "best_t": 32.4
+    },
+    {
+     "id": "pb:198488",
+     "source": "Pixabay",
+     "title": "beach, coast, ocean, wave, coastal, coastline, horizon, island, paradise, peacef",
+     "url": "https://pixabay.com/videos/id-198488/",
+     "duration": 60.0,
+     "motion": 0.01898,
+     "score": 0.3392,
+     "rejected": null,
+     "query": "ocean waves beach",
+     "scores": [
+      0.3197,
+      0.312,
+      0.3392,
+      0.2914
+     ],
+     "best_t": 36.0
+    }
+   ]
+  },
+  "2": {
+   "target": "steam locomotive pulling a train",
+   "query": "steam locomotive",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:163900",
+   "score": 0.34,
+   "best_score": 0.34,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:78875",
+     "source": "Pixabay",
+     "title": "steam locomotive, train, railway, railroad track, snow, winter, frost, forest, e",
+     "url": "https://pixabay.com/videos/id-78875/",
+     "duration": 6.0,
+     "motion": 0.00591,
+     "score": null,
+     "rejected": "static",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "pb:78871",
+     "source": "Pixabay",
+     "title": "steam locomotive, train, railway, railway track, forest, autumn, foliage, smoke,",
+     "url": "https://pixabay.com/videos/id-78871/",
+     "duration": 6.0,
+     "motion": 0.00122,
+     "score": null,
+     "rejected": "static",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "pb:370036",
+     "source": "Pixabay",
+     "title": "ai generated, steam locomotive, steam train, train, locomotive, railway, vintage",
+     "url": "https://pixabay.com/videos/id-370036/",
+     "duration": 12.0,
+     "motion": 0.01321,
+     "score": 0.3364,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.3226,
+      0.3222,
+      0.3197,
+      0.3364
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:144704",
+     "source": "Pixabay",
+     "title": "train, steam locomotive, snow, winter, forest, conifer, railway, smoke, steam tr",
+     "url": "https://pixabay.com/videos/id-144704/",
+     "duration": 7.0,
+     "motion": 0.04861,
+     "score": 0.2967,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.2877,
+      0.2783,
+      0.2868,
+      0.2967
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:318892",
+     "source": "Pixabay",
+     "title": "steam, train, locomotive, steampunk, travel, railroad, rail, classic, retro, vin",
+     "url": "https://pixabay.com/videos/id-318892/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "pb:296570",
+     "source": "Pixabay",
+     "title": "steampunk, train, magnetic, industrial, futuristic, retro, rail, transport, loco",
+     "url": "https://pixabay.com/videos/id-296570/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "pb:303506",
+     "source": "Pixabay",
+     "title": "train, steam, retro, vintage, locomotive, coast, sea, mediterranean, railway, sm",
+     "url": "https://pixabay.com/videos/id-303506/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "pb:326726",
+     "source": "Pixabay",
+     "title": "steampunk, train, locomotive, railway, industrial, futuristic, technology, engin",
+     "url": "https://pixabay.com/videos/id-326726/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "pb:337105",
+     "source": "Pixabay",
+     "title": "train, steam train, railway, mountain, alps, switzerland, austria, travel, lands",
+     "url": "https://pixabay.com/videos/id-337105/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "steam locomotive"
+    },
+    {
+     "id": "pb:57046",
+     "source": "Pixabay",
+     "title": "steam locomotive, train, railway, winter, snow, snowfall, snowflake, pine tree, ",
+     "url": "https://pixabay.com/videos/id-57046/",
+     "duration": 30.0,
+     "motion": 0.00993,
+     "score": 0.274,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.2702,
+      0.274,
+      0.2676,
+      0.269
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:14345",
+     "source": "Pixabay",
+     "title": "steam locomotive, train, railway, railroad track, passenger train, railcar, stea",
+     "url": "https://pixabay.com/videos/id-14345/",
+     "duration": 57.0,
+     "motion": 0.02713,
+     "score": 0.3101,
+     "rejected": null,
+     "query": "steam locomotive",
+     "scores": [
+      0.2231,
+      0.3101,
+      0.177,
+      0.2976
+     ],
+     "best_t": 22.8
+    },
+    {
+     "id": "pb:163900",
+     "source": "Pixabay",
+     "title": "train, steam locomotive, railway, railroad, steam, smoke, aerial view, drone, co",
+     "url": "https://pixabay.com/videos/id-163900/",
+     "duration": 14.0,
+     "motion": 0.01094,
+     "score": 0.34,
+     "rejected": null,
+     "query": "steam locomotive",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       956,
+       0,
+       608,
+       1080
+      ],
+      "subject": [
+       1129,
+       125,
+       1482,
+       699
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.96,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         956,
+         0,
+         608,
+         1080
+        ],
+        "path": [
+         [
+          0.0,
+          956,
+          0
+         ],
+         [
+          0.05,
+          957,
+          0
+         ],
+         [
+          0.57,
+          969,
+          0
+         ],
+         [
+          1.09,
+          969,
+          0
+         ],
+         [
+          1.61,
+          990,
+          0
+         ],
+         [
+          2.13,
+          1004,
+          0
+         ],
+         [
+          2.65,
+          1004,
+          0
+         ],
+         [
+          3.17,
+          1004,
+          0
+         ],
+         [
+          3.69,
+          1004,
+          0
+         ],
+         [
+          4.21,
+          1004,
+          0
+         ],
+         [
+          4.73,
+          1004,
+          0
+         ],
+         [
+          4.922,
+          1004,
+          0
+         ],
+         [
+          4.962,
+          1004,
+          0
+         ]
+        ],
+        "tracked": true,
+        "hands_kept": 1,
+        "frames": 11,
+        "frames_with_subject": 3,
+        "weak_detection": true,
+        "subject": [
+         1129,
+         125,
+         1482,
+         699
+        ],
+        "subject_visible": true,
+        "keep": [
+         1129,
+         125,
+         1346,
+         429
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3184,
+      0.34,
+      0.3338,
+      0.3125
+     ],
+     "best_t": 5.6,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "A steam train moves along tracks next to a road and small building.",
+        "things": [
+         "train",
+         "smoke",
+         "tracks",
+         "road",
+         "building",
+         "trees",
+         "hills"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "The steam train continues along the tracks, emitting thick smoke.",
+        "things": [
+         "train",
+         "smoke",
+         "tracks",
+         "road",
+         "building",
+         "trees",
+         "hills"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "The steam train moves further along the tracks past a building.",
+        "things": [
+         "train",
+         "smoke",
+         "tracks",
+         "road",
+         "building",
+         "trees",
+         "hills"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.85,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "gemini",
+      "judge_provider": "claude"
+     }
+    }
+   ]
+  },
+  "3": {
+   "target": "waterfall flowing over rocks in a forest",
+   "query": "waterfall",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:203768",
+   "score": 0.3286,
+   "best_score": 0.3286,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:228847",
+     "source": "Pixabay",
+     "title": "waterfall, mountain stream, flow, stone, moss, forest, nature, japan",
+     "url": "https://pixabay.com/videos/id-228847/",
+     "duration": 20.0,
+     "motion": 0.00681,
+     "score": null,
+     "rejected": "static",
+     "query": "waterfall"
+    },
+    {
+     "id": "pb:174695",
+     "source": "Pixabay",
+     "title": "waterfall, river, cascade, nature, cliff, rock, moss, spray, mist, flowing water",
+     "url": "https://pixabay.com/videos/id-174695/",
+     "duration": 22.0,
+     "motion": 0.01223,
+     "score": 0.267,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2569,
+      0.2593,
+      0.2556,
+      0.267
+     ],
+     "best_t": 17.6
+    },
+    {
+     "id": "pb:192576",
+     "source": "Pixabay",
+     "title": "ai generated, waterfall, cliff, river, nature",
+     "url": "https://pixabay.com/videos/id-192576/",
+     "duration": 7.0,
+     "motion": 0.01328,
+     "score": 0.2273,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2185,
+      0.2229,
+      0.2031,
+      0.2273
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:203768",
+     "source": "Pixabay",
+     "title": "waterfall, rocks, moss, fall, nature",
+     "url": "https://pixabay.com/videos/id-203768/",
+     "duration": 42.0,
+     "motion": 0.01761,
+     "score": 0.3286,
+     "rejected": null,
+     "query": "waterfall",
+     "reframe": {
+      "mode": "blur",
+      "found": null,
+      "crop": [
+       0,
+       0,
+       1080,
+       1920
+      ],
+      "subject": null,
+      "source": [
+       1080,
+       1920
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30/1",
+      "subject_visible": false,
+      "keep_visible": false,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.96,
+        "mode": "blur",
+        "found": null,
+        "crop": [
+         0,
+         0,
+         1080,
+         1920
+        ],
+        "hands_kept": 2,
+        "frames": 11,
+        "frames_with_subject": 0,
+        "weak_detection": false,
+        "subject": null,
+        "subject_visible": false,
+        "keep": null,
+        "keep_visible": false,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3286,
+      0.3211,
+      0.3247,
+      0.3276
+     ],
+     "best_t": 8.4,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A multi-tiered waterfall cascading over mossy rocks in a lush forest.",
+        "things": [
+         "waterfall",
+         "rocks",
+         "moss",
+         "vegetation"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A multi-tiered waterfall cascading over mossy rocks in a lush forest.",
+        "things": [
+         "waterfall",
+         "rocks",
+         "moss",
+         "vegetation"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A multi-tiered waterfall cascading over mossy rocks in a lush forest.",
+        "things": [
+         "waterfall",
+         "rocks",
+         "moss",
+         "vegetation"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "gemini",
+      "judge_provider": "gemini"
+     }
+    },
+    {
+     "id": "pb:220160",
+     "source": "Pixabay",
+     "title": "waterfall, water, nature, landscape",
+     "url": "https://pixabay.com/videos/id-220160/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "waterfall"
+    },
+    {
+     "id": "pb:385408",
+     "source": "Pixabay",
+     "title": "ezaro waterfall, ezaro, waterfall, galicia, xallas river, dumbr\u00eda, costa da mort",
+     "url": "https://pixabay.com/videos/id-385408/",
+     "duration": 38.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "waterfall"
+    },
+    {
+     "id": "pb:208297",
+     "source": "Pixabay",
+     "title": "waterfall, water, travel, outdoors, mountain, nature, landscape",
+     "url": "https://pixabay.com/videos/id-208297/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "waterfall"
+    },
+    {
+     "id": "pb:226955",
+     "source": "Pixabay",
+     "title": "waterfall, stream, rocks, water, trees, nature",
+     "url": "https://pixabay.com/videos/id-226955/",
+     "duration": 10.0,
+     "motion": 0.01183,
+     "score": 0.2951,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2951,
+      0.288,
+      0.2904,
+      0.2762
+     ],
+     "best_t": 2.0
+    },
+    {
+     "id": "pb:208314",
+     "source": "Pixabay",
+     "title": "waterfall, trees, forest, autumn, water, drone, dji, flight, nature",
+     "url": "https://pixabay.com/videos/id-208314/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "waterfall"
+    },
+    {
+     "id": "pb:378156",
+     "source": "Pixabay",
+     "title": "landscape, waterfall, water flow, plant, natural",
+     "url": "https://pixabay.com/videos/id-378156/",
+     "duration": 78.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "waterfall"
+    },
+    {
+     "id": "pb:246856",
+     "source": "Pixabay",
+     "title": "waterfall, rainbow, river, nature, outdoors, landscape, scenic",
+     "url": "https://pixabay.com/videos/id-246856/",
+     "duration": 30.0,
+     "motion": 0.0088,
+     "score": null,
+     "rejected": "static",
+     "query": "waterfall"
+    },
+    {
+     "id": "pb:358693",
+     "source": "Pixabay",
+     "title": "water, falls, waterfall, rivers, river, nature, landscape, forest, green",
+     "url": "https://pixabay.com/videos/id-358693/",
+     "duration": 35.0,
+     "motion": 0.03877,
+     "score": 0.2954,
+     "rejected": null,
+     "query": "waterfall",
+     "scores": [
+      0.2925,
+      0.2954,
+      0.2942,
+      0.293
+     ],
+     "best_t": 14.0
+    }
+   ]
+  },
+  "4": {
+   "target": "rocket lifting off from a launch pad",
+   "query": "rocket launch",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:229",
+   "score": 0.3545,
+   "best_score": 0.3545,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:197498",
+     "source": "Pixabay",
+     "title": "ai generated, rocket, space, spaceship, galaxy, universe, science, launch, nasa,",
+     "url": "https://pixabay.com/videos/id-197498/",
+     "duration": 6.0,
+     "motion": 0.01123,
+     "score": 0.3351,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.3266,
+      0.3301,
+      0.3351,
+      0.3318
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:3",
+     "source": "Pixabay",
+     "title": "spaceflight, rocket, launch, spacecraft, crew capsule, moon mission, Earth, orbi",
+     "url": "https://pixabay.com/videos/id-3/",
+     "duration": 143.0,
+     "motion": 0.00447,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    },
+    {
+     "id": "pb:236",
+     "source": "Pixabay",
+     "title": "rocket launch, thrusters, nasa, space ship, rocket, space travel, power, space, ",
+     "url": "https://pixabay.com/videos/id-236/",
+     "duration": 57.0,
+     "motion": 0.00315,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    },
+    {
+     "id": "pb:233",
+     "source": "Pixabay",
+     "title": "space shuttle, rocket, launch, liftoff, spaceflight, spacecraft, solid rocket bo",
+     "url": "https://pixabay.com/videos/id-233/",
+     "duration": 34.0,
+     "motion": 0.0108,
+     "score": 0.3493,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.3493,
+      0.3468,
+      0.3474,
+      0.2509
+     ],
+     "best_t": 6.8
+    },
+    {
+     "id": "pb:223",
+     "source": "Pixabay",
+     "title": "space-shuttle, rocket, launch, liftoff, spacecraft, booster, rocket-engine, exha",
+     "url": "https://pixabay.com/videos/id-223/",
+     "duration": 51.0,
+     "motion": 0.01151,
+     "score": 0.3378,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.3279,
+      0.3378,
+      0.3213,
+      0.2964
+     ],
+     "best_t": 20.4
+    },
+    {
+     "id": "pb:23882",
+     "source": "Pixabay",
+     "title": "space shuttle, spacecraft, rocket, launch, ascent, blue flame, exhaust trail, pr",
+     "url": "https://pixabay.com/videos/id-23882/",
+     "duration": 30.0,
+     "motion": 0.00347,
+     "score": null,
+     "rejected": "static",
+     "query": "rocket launch"
+    },
+    {
+     "id": "pb:8",
+     "source": "Pixabay",
+     "title": "rocket, launch, spacecraft, night, sky, flame, exhaust, plume, propulsion, lifto",
+     "url": "https://pixabay.com/videos/id-8/",
+     "duration": 16.0,
+     "motion": 0.00798,
+     "score": 0.3158,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.3054,
+      0.3081,
+      0.3158,
+      0.2905
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:224",
+     "source": "Pixabay",
+     "title": "space-shuttle, rocket-launch, nighttime, liftoff, launch-pad, spacecraft, booste",
+     "url": "https://pixabay.com/videos/id-224/",
+     "duration": 40.0,
+     "motion": 0.07527,
+     "score": 0.3401,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.3219,
+      0.3398,
+      0.1163,
+      0.3401
+     ],
+     "best_t": 32.0
+    },
+    {
+     "id": "pb:228",
+     "source": "Pixabay",
+     "title": "rocket launch, cape caneveral, nasa, space shuttle, endeavor, atlantis, discover",
+     "url": "https://pixabay.com/videos/id-228/",
+     "duration": 61.0,
+     "motion": 0.01264,
+     "score": 0.344,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.336,
+      0.344,
+      0.2839,
+      0.3081
+     ],
+     "best_t": 24.4
+    },
+    {
+     "id": "pb:229",
+     "source": "Pixabay",
+     "title": "space-shuttle, launch, rocket, spacecraft, liftoff, propulsion, rocket-engine, e",
+     "url": "https://pixabay.com/videos/id-229/",
+     "duration": 62.0,
+     "motion": 0.00979,
+     "score": 0.3545,
+     "rejected": null,
+     "query": "rocket launch",
+     "reframe": {
+      "mode": "fit",
+      "found": "salient",
+      "crop": [
+       404,
+       0,
+       1516,
+       1080
+      ],
+      "subject": [
+       553,
+       261,
+       1907,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "24/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 1.46,
+        "mode": "crop",
+        "found": "salient",
+        "crop": [
+         791,
+         0,
+         608,
+         1080
+        ],
+        "path": [
+         [
+          0.0,
+          791,
+          0
+         ],
+         [
+          0.083,
+          791,
+          0
+         ],
+         [
+          0.625,
+          791,
+          0
+         ],
+         [
+          1.125,
+          791,
+          0
+         ],
+         [
+          1.418,
+          791,
+          0
+         ],
+         [
+          1.458,
+          791,
+          0
+         ]
+        ],
+        "tracked": false,
+        "hands_kept": 2,
+        "frames": 4,
+        "frames_with_subject": 4,
+        "weak_detection": false,
+        "subject": [
+         853,
+         311,
+         1337,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         853,
+         311,
+         1337,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       },
+       {
+        "start": 1.46,
+        "end": 4.58,
+        "mode": "fit",
+        "found": "salient",
+        "crop": [
+         404,
+         0,
+         1516,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 7,
+        "frames_with_subject": 7,
+        "weak_detection": false,
+        "subject": [
+         553,
+         261,
+         1907,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         553,
+         261,
+         1907,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3523,
+      0.3545,
+      0.305,
+      0.3088
+     ],
+     "best_t": 24.8,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A space shuttle ascends into the sky with twin fiery exhaust plumes trailing beh",
+        "things": [
+         "exhaust plume",
+         "space shuttle",
+         "sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "A rocket launches in the distance over a coastal landscape, leaving a rising col",
+        "things": [
+         "rocket smoke plume",
+         "landscape",
+         "ocean",
+         "road",
+         "sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 1.0,
+        "raw_score": 1.0,
+        "subject_visible": "clearly",
+        "seen": "The rocket climbs higher into the blue sky above the coastal launch facility.",
+        "things": [
+         "rocket smoke plume",
+         "landscape",
+         "ocean",
+         "road",
+         "sky"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 1.0,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "gemini",
+      "judge_provider": "gemini"
+     }
+    },
+    {
+     "id": "pb:235",
+     "source": "Pixabay",
+     "title": "rocket, thrusters, nasa, space shuttle, endeavor, atlantis, discovery, space shi",
+     "url": "https://pixabay.com/videos/id-235/",
+     "duration": 63.0,
+     "motion": 0.00747,
+     "score": 0.3454,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.3454,
+      0.3323,
+      0.2778,
+      0.2977
+     ],
+     "best_t": 12.6
+    },
+    {
+     "id": "pb:232",
+     "source": "Pixabay",
+     "title": "rocket launch, cape caneveral, nasa, space ship, space travel, power, space, exp",
+     "url": "https://pixabay.com/videos/id-232/",
+     "duration": 38.0,
+     "motion": 0.03969,
+     "score": 0.3394,
+     "rejected": null,
+     "query": "rocket launch",
+     "scores": [
+      0.3394,
+      0.3092,
+      0.3208,
+      0.2541
+     ],
+     "best_t": 7.6
+    }
+   ]
+  },
+  "5": {
+   "target": "hummingbird hovering at a feeder",
+   "query": "hummingbird",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:110462",
+   "score": 0.3608,
+   "best_score": 0.3608,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:227759",
+     "source": "Pixabay",
+     "title": "ai generated, hummingbird, bird, bill, animal, wildlife, ornithology, avian, fea",
+     "url": "https://pixabay.com/videos/id-227759/",
+     "duration": 10.0,
+     "motion": 0.02876,
+     "score": 0.3075,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.307,
+      0.2982,
+      0.3075,
+      0.3052
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:263456",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, nature, animal, wildlife, plumage, avian, ornithology, wings",
+     "url": "https://pixabay.com/videos/id-263456/",
+     "duration": 16.0,
+     "motion": 0.01577,
+     "score": 0.3247,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.3194,
+      0.3247,
+      0.3089,
+      0.294
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:110462",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, feeder, bird feeder, hummingbird feeder, landing, perched, wi",
+     "url": "https://pixabay.com/videos/id-110462/",
+     "duration": 17.0,
+     "motion": 0.0114,
+     "score": 0.3608,
+     "rejected": null,
+     "query": "hummingbird",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       672,
+       0,
+       608,
+       1080
+      ],
+      "subject": [
+       519,
+       348,
+       1240,
+       1024
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.81,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         672,
+         0,
+         608,
+         1080
+        ],
+        "path": [
+         [
+          0.0,
+          672,
+          0
+         ],
+         [
+          0.05,
+          670,
+          0
+         ],
+         [
+          0.55,
+          649,
+          0
+         ],
+         [
+          1.05,
+          627,
+          0
+         ],
+         [
+          1.55,
+          585,
+          0
+         ],
+         [
+          2.05,
+          542,
+          0
+         ],
+         [
+          2.55,
+          499,
+          0
+         ],
+         [
+          3.05,
+          465,
+          0
+         ],
+         [
+          3.55,
+          446,
+          0
+         ],
+         [
+          3.768,
+          428,
+          0
+         ],
+         [
+          3.808,
+          425,
+          0
+         ]
+        ],
+        "tracked": true,
+        "hands_kept": 1,
+        "frames": 9,
+        "frames_with_subject": 2,
+        "weak_detection": true,
+        "subject": [
+         519,
+         348,
+         1240,
+         1024
+        ],
+        "subject_visible": true,
+        "keep": [
+         710,
+         348,
+         1240,
+         780
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3586,
+      0.3608,
+      0.3578,
+      0.3554
+     ],
+     "best_t": 6.8,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "A hummingbird drinks from a red and yellow feeder against a blurred green backgr",
+        "things": [
+         "hummingbird",
+         "red and yellow hummingbird feeder",
+         "blurred green background"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "A hummingbird perches on a red feeder with its long beak extended to the right.",
+        "things": [
+         "hummingbird",
+         "red hummingbird feeder",
+         "blurred green background"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "A hummingbird perches on a red feeder looking to the right against a blurred gre",
+        "things": [
+         "hummingbird",
+         "red hummingbird feeder",
+         "blurred green background"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "openai_compat",
+      "judge_provider": "claude"
+     }
+    },
+    {
+     "id": "pb:221904",
+     "source": "Pixabay",
+     "title": "hummingbird hawk moth, insect, beetle, nature",
+     "url": "https://pixabay.com/videos/id-221904/",
+     "duration": 40.0,
+     "motion": 0.00311,
+     "score": null,
+     "rejected": "static",
+     "query": "hummingbird"
+    },
+    {
+     "id": "pb:180811",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, beak, feathers, plumage, flower, tree, cute, nature",
+     "url": "https://pixabay.com/videos/id-180811/",
+     "duration": 25.0,
+     "motion": 0.00564,
+     "score": 0.317,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.3152,
+      0.317,
+      0.3101,
+      0.3119
+     ],
+     "best_t": 10.0
+    },
+    {
+     "id": "pb:16281",
+     "source": "Pixabay",
+     "title": "bird, hummingbird, colombia",
+     "url": "https://pixabay.com/videos/id-16281/",
+     "duration": 10.0,
+     "motion": 0.00189,
+     "score": null,
+     "rejected": "static",
+     "query": "hummingbird"
+    },
+    {
+     "id": "pb:263460",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, nature, animal, wildlife, beak, avian, plumage, feathers, bir",
+     "url": "https://pixabay.com/videos/id-263460/",
+     "duration": 18.0,
+     "motion": 0.00916,
+     "score": 0.2584,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.2372,
+      0.2472,
+      0.2584,
+      0.2421
+     ],
+     "best_t": 10.8
+    },
+    {
+     "id": "pb:56128",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, beak, feather, wildlife, nature, animal, perched, plumage, ru",
+     "url": "https://pixabay.com/videos/id-56128/",
+     "duration": 12.0,
+     "motion": 0.01596,
+     "score": 0.3175,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.3094,
+      0.3175,
+      0.3132,
+      0.2833
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:374658",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, nature, wildlife, animal, wings, flying, rain, raining, wet, ",
+     "url": "https://pixabay.com/videos/id-374658/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hummingbird"
+    },
+    {
+     "id": "pb:263434",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, nature, animal, wildlife, feathers, birdwatching, wings, perc",
+     "url": "https://pixabay.com/videos/id-263434/",
+     "duration": 7.0,
+     "motion": 0.00593,
+     "score": 0.2805,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.2797,
+      0.2805,
+      0.278,
+      0.2782
+     ],
+     "best_t": 2.8
+    },
+    {
+     "id": "pb:84863",
+     "source": "Pixabay",
+     "title": "hummingbird, bird, rain, rainfall, perched, branch, twig, wildlife, nature, feat",
+     "url": "https://pixabay.com/videos/id-84863/",
+     "duration": 16.0,
+     "motion": 0.00541,
+     "score": 0.2929,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.2715,
+      0.2862,
+      0.2678,
+      0.2929
+     ],
+     "best_t": 12.8
+    },
+    {
+     "id": "pb:263462",
+     "source": "Pixabay",
+     "title": "hummingbird, nature, bird, animal, wildlife, plumage, ornithology, birdwatching",
+     "url": "https://pixabay.com/videos/id-263462/",
+     "duration": 18.0,
+     "motion": 0.01419,
+     "score": 0.3491,
+     "rejected": null,
+     "query": "hummingbird",
+     "scores": [
+      0.3251,
+      0.3491,
+      0.3452,
+      0.3327
+     ],
+     "best_t": 7.2
+    }
+   ]
+  },
+  "6": {
+   "target": "wind turbines rotating in a field",
+   "query": "wind turbine",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:112957",
+   "score": 0.3461,
+   "best_score": 0.3461,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:274403",
+     "source": "Pixabay",
+     "title": "road, wind turbine, fog, plateau, early morning, wind power generation, motorcyc",
+     "url": "https://pixabay.com/videos/id-274403/",
+     "duration": 14.0,
+     "motion": 0.00373,
+     "score": null,
+     "rejected": "static",
+     "query": "wind turbine"
+    },
+    {
+     "id": "pb:171180",
+     "source": "Pixabay",
+     "title": "wind turbine, wind farm, renewable energy, wind power, electricity, clean energy",
+     "url": "https://pixabay.com/videos/id-171180/",
+     "duration": 21.0,
+     "motion": 0.00315,
+     "score": null,
+     "rejected": "static",
+     "query": "wind turbine"
+    },
+    {
+     "id": "pb:180969",
+     "source": "Pixabay",
+     "title": "wind turbine, wind farm, renewable energy, wind power, aerial view, drone footag",
+     "url": "https://pixabay.com/videos/id-180969/",
+     "duration": 20.0,
+     "motion": 0.00473,
+     "score": 0.3417,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.3364,
+      0.3265,
+      0.3417,
+      0.3399
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:47905",
+     "source": "Pixabay",
+     "title": "wind turbine, wind farm, renewable energy, wind power, clean energy, aerial, dro",
+     "url": "https://pixabay.com/videos/id-47905/",
+     "duration": 38.0,
+     "motion": 0.00378,
+     "score": 0.3085,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.3019,
+      0.2942,
+      0.3069,
+      0.3085
+     ],
+     "best_t": 30.4
+    },
+    {
+     "id": "pb:112957",
+     "source": "Pixabay",
+     "title": "wind turbine, wind farm, renewable energy, wind power, electricity, clean energy",
+     "url": "https://pixabay.com/videos/id-112957/",
+     "duration": 10.0,
+     "motion": 0.00722,
+     "score": 0.3461,
+     "rejected": null,
+     "query": "wind turbine",
+     "reframe": {
+      "mode": "fit",
+      "found": "salient",
+      "crop": [
+       845,
+       0,
+       710,
+       1080
+      ],
+      "subject": [
+       883,
+       261,
+       1517,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.58,
+        "mode": "fit",
+        "found": "salient",
+        "crop": [
+         845,
+         0,
+         710,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 10,
+        "frames_with_subject": 10,
+        "weak_detection": false,
+        "subject": [
+         883,
+         261,
+         1517,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         883,
+         261,
+         1517,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3461,
+      0.3325,
+      0.3378,
+      0.3387
+     ],
+     "best_t": 2.0,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A large white wind turbine dominates the center against a dark cloudy sky over a",
+        "things": [
+         "large wind turbine in foreground",
+         "dark storm clouds",
+         "flat brown field",
+         "distant wind turbines"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A large white wind turbine dominates the center against a dark cloudy sky over a",
+        "things": [
+         "large wind turbine in foreground",
+         "dark storm clouds",
+         "flat brown field",
+         "distant wind turbines"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A large white wind turbine dominates the center against a dark cloudy sky over a",
+        "things": [
+         "large wind turbine in foreground",
+         "dark storm clouds",
+         "flat brown field",
+         "distant wind turbines"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "openai_compat",
+      "judge_provider": "claude"
+     }
+    },
+    {
+     "id": "pb:11051",
+     "source": "Pixabay",
+     "title": "wind turbine, shadow, aerial view, farmland, field, crop, landscape, road, green",
+     "url": "https://pixabay.com/videos/id-11051/",
+     "duration": 10.0,
+     "motion": 0.01592,
+     "score": 0.2525,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.2357,
+      0.2472,
+      0.2525,
+      0.2507
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:282086",
+     "source": "Pixabay",
+     "title": "tulips, flowers, wind turbine, pink color, agricultural field, agriculture, sust",
+     "url": "https://pixabay.com/videos/id-282086/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "wind turbine"
+    },
+    {
+     "id": "pb:3641",
+     "source": "Pixabay",
+     "title": "wind turbine, wind farm, wind energy, renewable energy, clean energy, electricit",
+     "url": "https://pixabay.com/videos/id-3641/",
+     "duration": 4.0,
+     "motion": 0.00536,
+     "score": 0.329,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.3091,
+      0.329,
+      0.3276,
+      0.3241
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:84625",
+     "source": "Pixabay",
+     "title": "wind turbine, wind energy, renewable energy, wind farm, aerial view, drone, farm",
+     "url": "https://pixabay.com/videos/id-84625/",
+     "duration": 14.0,
+     "motion": 0.00588,
+     "score": 0.3369,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.3293,
+      0.3266,
+      0.329,
+      0.3369
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:209180",
+     "source": "Pixabay",
+     "title": "windmill, clouds, 4k, energy, wind power, wind energy, wind turbine, power gener",
+     "url": "https://pixabay.com/videos/id-209180/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "wind turbine"
+    },
+    {
+     "id": "pb:3000",
+     "source": "Pixabay",
+     "title": "wind turbine, wind farm, renewable energy, wildflower, poppy, meadow, field, win",
+     "url": "https://pixabay.com/videos/id-3000/",
+     "duration": 14.0,
+     "motion": 0.01841,
+     "score": 0.3459,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.3308,
+      0.3459,
+      0.3395,
+      0.3352
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:215988",
+     "source": "Pixabay",
+     "title": "windmill, wind, rotation, energy, heaven, clouds, zoom, telephoto lens, energy t",
+     "url": "https://pixabay.com/videos/id-215988/",
+     "duration": 11.0,
+     "motion": 0.04554,
+     "score": 0.3264,
+     "rejected": null,
+     "query": "wind turbine",
+     "scores": [
+      0.3168,
+      0.3063,
+      0.3264,
+      0.2641
+     ],
+     "best_t": 6.6
+    }
+   ]
+  },
+  "7": {
+   "target": "elephant walking through dry grass",
+   "query": "elephant walking",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:126210",
+   "score": 0.3639,
+   "best_score": 0.3639,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:302978",
+     "source": "Pixabay",
+     "title": "elephant, rainbow, walking, nature, animals, backgrounds, wallpaper, colorful, f",
+     "url": "https://pixabay.com/videos/id-302978/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "elephant walking"
+    },
+    {
+     "id": "pb:126215",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, herd, calf, wildlife, mammal, safari, walking, savan",
+     "url": "https://pixabay.com/videos/id-126215/",
+     "duration": 9.0,
+     "motion": 0.0511,
+     "score": 0.3054,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.2936,
+      0.2926,
+      0.2853,
+      0.3054
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:126210",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, wildlife, mammal, tusk, trunk, walking, road crossin",
+     "url": "https://pixabay.com/videos/id-126210/",
+     "duration": 13.0,
+     "motion": 0.02996,
+     "score": 0.3639,
+     "rejected": null,
+     "query": "elephant walking",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       537,
+       0,
+       608,
+       1080
+      ],
+      "subject": [
+       449,
+       464,
+       1104,
+       856
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.81,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         537,
+         0,
+         608,
+         1080
+        ],
+        "path": [
+         [
+          0.0,
+          537,
+          0
+         ],
+         [
+          0.05,
+          529,
+          0
+         ],
+         [
+          0.55,
+          444,
+          0
+         ],
+         [
+          1.05,
+          516,
+          0
+         ],
+         [
+          1.55,
+          488,
+          0
+         ],
+         [
+          2.05,
+          479,
+          0
+         ],
+         [
+          2.55,
+          456,
+          0
+         ],
+         [
+          3.05,
+          439,
+          0
+         ],
+         [
+          3.55,
+          439,
+          0
+         ],
+         [
+          3.768,
+          439,
+          0
+         ],
+         [
+          3.808,
+          439,
+          0
+         ]
+        ],
+        "tracked": true,
+        "hands_kept": 2,
+        "frames": 9,
+        "frames_with_subject": 9,
+        "weak_detection": false,
+        "subject": [
+         449,
+         464,
+         1104,
+         856
+        ],
+        "subject_visible": true,
+        "keep": [
+         509,
+         464,
+         1043,
+         694
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3535,
+      0.3639,
+      0.3399,
+      0.3355
+     ],
+     "best_t": 5.2,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "An elephant walks to the right through low shrubs beside a dirt road with hills ",
+        "things": [
+         "elephant",
+         "shrubs",
+         "dirt road",
+         "hills",
+         "sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "An elephant walks to the right across dry ground and shrubs with hills and blue ",
+        "things": [
+         "elephant",
+         "shrubs",
+         "dirt road",
+         "hills",
+         "sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "An elephant walks to the right across dry ground beside shrubs and a dirt road u",
+        "things": [
+         "elephant",
+         "shrubs",
+         "dirt road",
+         "hills",
+         "sky"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "openai_compat",
+      "judge_provider": "claude"
+     }
+    },
+    {
+     "id": "pb:134765",
+     "source": "Pixabay",
+     "title": "African elephant, elephant, elephant calf, herd, family, wildlife, safari, Botsw",
+     "url": "https://pixabay.com/videos/id-134765/",
+     "duration": 10.0,
+     "motion": 0.01726,
+     "score": 0.2899,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.28,
+      0.2722,
+      0.2718,
+      0.2899
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:126216",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, elephant calf, herd, wildlife, safari, savanna, walk",
+     "url": "https://pixabay.com/videos/id-126216/",
+     "duration": 9.0,
+     "motion": 0.06491,
+     "score": 0.2824,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.2824,
+      0.2806,
+      0.2794,
+      0.2821
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:76607",
+     "source": "Pixabay",
+     "title": "elephant, Asian elephant, herd, trunk, walking, feeding, grass, foliage, wildlif",
+     "url": "https://pixabay.com/videos/id-76607/",
+     "duration": 9.0,
+     "motion": 0.04773,
+     "score": 0.2714,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.2366,
+      0.2279,
+      0.2512,
+      0.2714
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:126214",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, herd, juvenile, watering hole, water, drinking, wild",
+     "url": "https://pixabay.com/videos/id-126214/",
+     "duration": 30.0,
+     "motion": 0.0188,
+     "score": 0.2459,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.2315,
+      0.2252,
+      0.2459,
+      0.2432
+     ],
+     "best_t": 18.0
+    },
+    {
+     "id": "pb:258583",
+     "source": "Pixabay",
+     "title": "elephants, animals, baby, young, walking, nature, wildlife, wild, africa, namibi",
+     "url": "https://pixabay.com/videos/id-258583/",
+     "duration": 18.0,
+     "motion": 0.02699,
+     "score": 0.3005,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.2971,
+      0.3005,
+      0.29,
+      0.2821
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:134761",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, elephant calf, herd, family, tusk, wildlife, nature,",
+     "url": "https://pixabay.com/videos/id-134761/",
+     "duration": 31.0,
+     "motion": 0.0415,
+     "score": 0.2982,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.1766,
+      0.2693,
+      0.2666,
+      0.2982
+     ],
+     "best_t": 24.8
+    },
+    {
+     "id": "pb:31773",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, wildlife, savanna, grassland, safari, nature, wild a",
+     "url": "https://pixabay.com/videos/id-31773/",
+     "duration": 11.0,
+     "motion": 0.01572,
+     "score": null,
+     "rejected": "static",
+     "query": "elephant walking"
+    },
+    {
+     "id": "pb:126212",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, herd, wildlife, safari, waterhole, drinking, walking",
+     "url": "https://pixabay.com/videos/id-126212/",
+     "duration": 14.0,
+     "motion": 0.02666,
+     "score": 0.2435,
+     "rejected": null,
+     "query": "elephant walking",
+     "scores": [
+      0.2396,
+      0.2421,
+      0.2368,
+      0.2435
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:81782",
+     "source": "Pixabay",
+     "title": "elephant, African elephant, wildlife, mammal, tusk, trunk, drinking, river, wate",
+     "url": "https://pixabay.com/videos/id-81782/",
+     "duration": 7.0,
+     "motion": 0.0057,
+     "score": null,
+     "rejected": "static",
+     "query": "elephant walking"
+    }
+   ]
+  },
+  "8": {
+   "target": "jellyfish swimming in dark water",
+   "query": "jellyfish",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:264272",
+   "score": 0.3738,
+   "best_score": 0.3738,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:264272",
+     "source": "Pixabay",
+     "title": "jellyfish, tentacles, nature, ocean, sea, underwater, aquarium, creature, marine",
+     "url": "https://pixabay.com/videos/id-264272/",
+     "duration": 30.0,
+     "motion": 0.0167,
+     "score": 0.3738,
+     "rejected": null,
+     "query": "jellyfish",
+     "reframe": {
+      "mode": "crop",
+      "found": "animal",
+      "crop": [
+       0,
+       0,
+       1080,
+       1920
+      ],
+      "subject": [
+       0,
+       393,
+       1055,
+       1895
+      ],
+      "source": [
+       1080,
+       1920
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "60000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.81,
+        "mode": "crop",
+        "found": "animal",
+        "crop": [
+         0,
+         0,
+         1080,
+         1920
+        ],
+        "path": [
+         [
+          0.0,
+          0,
+          0
+         ],
+         [
+          0.064,
+          0,
+          0
+         ],
+         [
+          0.565,
+          0,
+          0
+         ],
+         [
+          1.065,
+          0,
+          0
+         ],
+         [
+          1.566,
+          0,
+          0
+         ],
+         [
+          2.066,
+          0,
+          0
+         ],
+         [
+          2.567,
+          0,
+          0
+         ],
+         [
+          3.067,
+          0,
+          0
+         ],
+         [
+          3.568,
+          0,
+          0
+         ],
+         [
+          3.768,
+          0,
+          0
+         ],
+         [
+          3.808,
+          0,
+          0
+         ]
+        ],
+        "tracked": false,
+        "hands_kept": 2,
+        "frames": 9,
+        "frames_with_subject": 5,
+        "weak_detection": false,
+        "subject": [
+         0,
+         393,
+         1055,
+         1895
+        ],
+        "subject_visible": true,
+        "keep": [
+         0,
+         393,
+         1055,
+         1895
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3626,
+      0.3738,
+      0.3563,
+      0.3706
+     ],
+     "best_t": 12.0,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "Three glowing blue jellyfish with trailing tentacles are clustered in dark blue ",
+        "things": [
+         "three glowing blue jellyfish",
+         "dark blue water"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "Three glowing blue jellyfish drift together in dark blue water with tentacles in",
+        "things": [
+         "three glowing blue jellyfish",
+         "dark blue water"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "Three glowing blue jellyfish float in dark blue water, one bell clearly visible ",
+        "things": [
+         "three glowing blue jellyfish",
+         "dark blue water"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "openai_compat",
+      "judge_provider": "claude"
+     }
+    },
+    {
+     "id": "pb:242125",
+     "source": "Pixabay",
+     "title": "jellyfish, sea, aqua, underwater, nature",
+     "url": "https://pixabay.com/videos/id-242125/",
+     "duration": 16.0,
+     "motion": 0.00986,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    },
+    {
+     "id": "pb:147384",
+     "source": "Pixabay",
+     "title": "jellyfish, fish, aquarium, sea, ocean, underwater, water",
+     "url": "https://pixabay.com/videos/id-147384/",
+     "duration": 14.0,
+     "motion": 0.04722,
+     "score": 0.321,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.3171,
+      0.2927,
+      0.321,
+      0.2776
+     ],
+     "best_t": 8.4
+    },
+    {
+     "id": "pb:213616",
+     "source": "Pixabay",
+     "title": "jellyfish, aquarium, exhibition, beautiful, water, magical",
+     "url": "https://pixabay.com/videos/id-213616/",
+     "duration": 14.0,
+     "motion": 0.01269,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    },
+    {
+     "id": "pb:26818",
+     "source": "Pixabay",
+     "title": "jellyfish, spotted jellyfish, marine life, underwater, tentacle, bell, aquarium,",
+     "url": "https://pixabay.com/videos/id-26818/",
+     "duration": 16.0,
+     "motion": 0.03348,
+     "score": 0.351,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.351,
+      0.3217,
+      0.3231,
+      0.3488
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:110877",
+     "source": "Pixabay",
+     "title": "jellyfish, aquarium, underwater, marine life, tentacle, swimming, drifting, tran",
+     "url": "https://pixabay.com/videos/id-110877/",
+     "duration": 9.0,
+     "motion": 0.01501,
+     "score": 0.367,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.3627,
+      0.3603,
+      0.3485,
+      0.367
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:10480",
+     "source": "Pixabay",
+     "title": "jellyfish, aquarium, blue, aquatic, underwater, tentacle, translucent, swimming,",
+     "url": "https://pixabay.com/videos/id-10480/",
+     "duration": 112.0,
+     "motion": 0.04111,
+     "score": 0.373,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.3655,
+      0.3426,
+      0.3221,
+      0.373
+     ],
+     "best_t": 89.6
+    },
+    {
+     "id": "pb:137572",
+     "source": "Pixabay",
+     "title": "jellyfish, moon jellyfish, aquarium, marine life, underwater, aquatic, ocean, se",
+     "url": "https://pixabay.com/videos/id-137572/",
+     "duration": 32.0,
+     "motion": 0.04797,
+     "score": 0.3511,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.3511,
+      0.335,
+      0.3303,
+      0.3436
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:236706",
+     "source": "Pixabay",
+     "title": "jellyfish, aquatic creatures, underwater, nature",
+     "url": "https://pixabay.com/videos/id-236706/",
+     "duration": 16.0,
+     "motion": 0.03356,
+     "score": 0.3575,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.3575,
+      0.3186,
+      0.3284,
+      0.3396
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:213511",
+     "source": "Pixabay",
+     "title": "jellyfish, medusa, underwater, ocean, sea, waves",
+     "url": "https://pixabay.com/videos/id-213511/",
+     "duration": 9.0,
+     "motion": 0.015,
+     "score": 0.3654,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.3654,
+      0.3604,
+      0.3467,
+      0.3595
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:240239",
+     "source": "Pixabay",
+     "title": "jellyfish, sea creature, animal",
+     "url": "https://pixabay.com/videos/id-240239/",
+     "duration": 47.0,
+     "motion": 0.00257,
+     "score": null,
+     "rejected": "static",
+     "query": "jellyfish"
+    },
+    {
+     "id": "pb:908",
+     "source": "Pixabay",
+     "title": "scuba diver, scuba diving, underwater, shipwreck, seal, jellyfish, fish, starfis",
+     "url": "https://pixabay.com/videos/id-908/",
+     "duration": 77.0,
+     "motion": 0.01975,
+     "score": 0.3,
+     "rejected": null,
+     "query": "jellyfish",
+     "scores": [
+      0.222,
+      0.2568,
+      0.3,
+      0.2355
+     ],
+     "best_t": 46.2
+    }
+   ]
+  },
+  "9": {
+   "target": "snow falling on trees",
+   "query": "snowfall",
+   "retry_query": null,
+   "threshold": 0.26,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:139825",
+   "score": 0.348,
+   "best_score": 0.3557,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:139825",
+     "source": "Pixabay",
+     "title": "trees, forest, snow, snowfall, winter",
+     "url": "https://pixabay.com/videos/id-139825/",
+     "duration": 9.0,
+     "motion": 0.00495,
+     "score": 0.348,
+     "rejected": null,
+     "query": "snowfall",
+     "reframe": {
+      "mode": "blur",
+      "found": null,
+      "crop": [
+       0,
+       0,
+       1080,
+       1920
+      ],
+      "subject": null,
+      "source": [
+       1080,
+       1920
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": false,
+      "keep_visible": false,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.81,
+        "mode": "blur",
+        "found": null,
+        "crop": [
+         0,
+         0,
+         1080,
+         1920
+        ],
+        "hands_kept": 2,
+        "frames": 9,
+        "frames_with_subject": 0,
+        "weak_detection": false,
+        "subject": null,
+        "subject_visible": false,
+        "keep": null,
+        "keep_visible": false,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3361,
+      0.3327,
+      0.3464,
+      0.348
+     ],
+     "best_t": 7.2,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.55,
+        "subject_visible": "clearly",
+        "seen": "A snowy forest road runs between tall bare trees whose branches are heavy with s",
+        "things": [
+         "snow-covered bare trees",
+         "snowy dirt road",
+         "tire tracks and footprints in snow",
+         "undergrowth bushes",
+         "overcast sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.55,
+        "subject_visible": "clearly",
+        "seen": "The same snowy forest road is framed by snow-laden trees under a pale, overcast ",
+        "things": [
+         "snow-covered bare trees",
+         "snowy dirt road",
+         "tire tracks in snow",
+         "undergrowth bushes",
+         "overcast sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.55,
+        "subject_visible": "clearly",
+        "seen": "A snow-covered forest lane recedes into the distance between tall, frosted trees",
+        "things": [
+         "snow-covered bare trees",
+         "snowy dirt road",
+         "tire tracks and footprints in snow",
+         "undergrowth bushes",
+         "overcast sky"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude"
+     }
+    },
+    {
+     "id": "pb:197525",
+     "source": "Pixabay",
+     "title": "sea, coast, japan sea, wave, snowfall, wind, winter, stormy weather, rock, japan",
+     "url": "https://pixabay.com/videos/id-197525/",
+     "duration": 37.0,
+     "motion": 0.00353,
+     "score": null,
+     "rejected": "static",
+     "query": "snowfall"
+    },
+    {
+     "id": "pb:142579",
+     "source": "Pixabay",
+     "title": "pine, conifer, evergreen, forest, winter, snow, snowfall, snow-covered, tree, br",
+     "url": "https://pixabay.com/videos/id-142579/",
+     "duration": 45.0,
+     "motion": 0.00698,
+     "score": 0.3472,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.3472,
+      0.3468,
+      0.3456,
+      0.3458
+     ],
+     "best_t": 9.0
+    },
+    {
+     "id": "pb:197564",
+     "source": "Pixabay",
+     "title": "bridge, wooden bridge, historic monuments, sightseeing, kintai bridge, sunset, s",
+     "url": "https://pixabay.com/videos/id-197564/",
+     "duration": 24.0,
+     "motion": 0.02642,
+     "score": 0.1052,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.0897,
+      0.1052,
+      0.059,
+      0.0986
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:6310",
+     "source": "Pixabay",
+     "title": "snowflake, snowfall, winter, Christmas, holiday, animation, motion-graphic, blac",
+     "url": "https://pixabay.com/videos/id-6310/",
+     "duration": 33.0,
+     "motion": 0.00618,
+     "score": 0.276,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.2328,
+      0.276,
+      0.2452,
+      0.2686
+     ],
+     "best_t": 13.2
+    },
+    {
+     "id": "pb:29314",
+     "source": "Pixabay",
+     "title": "snowfall, winter, snow, conifer, spruce, forest, fog, mountain mist, snow-covere",
+     "url": "https://pixabay.com/videos/id-29314/",
+     "duration": 50.0,
+     "motion": 0.00371,
+     "score": 0.3557,
+     "rejected": "not confirmed after cut",
+     "query": "snowfall",
+     "reframe": {
+      "mode": "fit",
+      "found": "salient",
+      "crop": [
+       441,
+       0,
+       978,
+       1080
+      ],
+      "subject": [
+       493,
+       142,
+       1367,
+       988
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 3.81,
+        "mode": "fit",
+        "found": "salient",
+        "crop": [
+         441,
+         0,
+         978,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 8,
+        "frames_with_subject": 8,
+        "weak_detection": false,
+        "subject": [
+         493,
+         142,
+         1367,
+         988
+        ],
+        "subject_visible": true,
+        "keep": [
+         493,
+         142,
+         1367,
+         988
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3499,
+      0.3557,
+      0.3458,
+      0.3551
+     ],
+     "best_t": 20.0,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.5,
+        "raw_score": 0.5,
+        "subject_visible": "partly",
+        "seen": "A large snowy pine tree stands prominently against a foggy winter backdrop.",
+        "things": [
+         "large snow-covered evergreen tree",
+         "smaller snow-covered evergreen tree",
+         "distant snowy forest",
+         "foggy sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.5,
+        "raw_score": 0.5,
+        "subject_visible": "partly",
+        "seen": "The scene remains unchanged as snow blankets the evergreen forest.",
+        "things": [
+         "large snow-covered evergreen tree",
+         "smaller snow-covered evergreen tree",
+         "distant snowy forest",
+         "foggy sky"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.5,
+        "raw_score": 0.5,
+        "subject_visible": "partly",
+        "seen": "The serene snowy landscape persists with no visible changes.",
+        "things": [
+         "large snow-covered evergreen tree",
+         "smaller snow-covered evergreen tree",
+         "distant snowy forest",
+         "foggy sky"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.5,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "gemini",
+      "judge_provider": "claude"
+     }
+    },
+    {
+     "id": "pb:327388",
+     "source": "Pixabay",
+     "title": "snow scene, mountain village, heavy snowfall area, traditional house, gassho-zuk",
+     "url": "https://pixabay.com/videos/id-327388/",
+     "duration": 19.0,
+     "motion": 0.00362,
+     "score": null,
+     "rejected": "static",
+     "query": "snowfall"
+    },
+    {
+     "id": "pb:205614",
+     "source": "Pixabay",
+     "title": "mountain village, church, snowfall, snowflakes, snow, snowy, blowing snow",
+     "url": "https://pixabay.com/videos/id-205614/",
+     "duration": 58.0,
+     "motion": 0.01103,
+     "score": 0.2891,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.2768,
+      0.2808,
+      0.2732,
+      0.2891
+     ],
+     "best_t": 46.4
+    },
+    {
+     "id": "pb:266009",
+     "source": "Pixabay",
+     "title": "winter, snow, snowfall, heavy snowfall area, shirakawa-go, traditional house, ja",
+     "url": "https://pixabay.com/videos/id-266009/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "snowfall"
+    },
+    {
+     "id": "pb:143090",
+     "source": "Pixabay",
+     "title": "cabin, hut, trees, forest, woods, snow, snowfall, winter",
+     "url": "https://pixabay.com/videos/id-143090/",
+     "duration": 46.0,
+     "motion": 0.02036,
+     "score": 0.2796,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.2689,
+      0.2695,
+      0.278,
+      0.2796
+     ],
+     "best_t": 36.8
+    },
+    {
+     "id": "pb:140842",
+     "source": "Pixabay",
+     "title": "snow, snowfall, snowflake, winter, green-screen, chroma-key, overlay, particle, ",
+     "url": "https://pixabay.com/videos/id-140842/",
+     "duration": 18.0,
+     "motion": 0.01783,
+     "score": 0.2201,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.2201,
+      0.2013,
+      0.1717,
+      0.2112
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:199739",
+     "source": "Pixabay",
+     "title": "snow, road, trees, winter, cold, frost, snowflakes, snowfall, nature",
+     "url": "https://pixabay.com/videos/id-199739/",
+     "duration": 20.0,
+     "motion": 0.05649,
+     "score": 0.3279,
+     "rejected": null,
+     "query": "snowfall",
+     "scores": [
+      0.3206,
+      0.3279,
+      0.3249,
+      0.3204
+     ],
+     "best_t": 8.0
+    }
+   ]
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v1",
+  "candidates": 120
+ }
+}

@@ -1,0 +1,88 @@
+name: autoloop
+run-name: "autoloop · ${{ inputs.niches_count }} niches · ${{ inputs.reels }} reels"
+# One full autonomous loop: niches -> ingest -> teardown -> briefs -> script each reel -> dispatch stage.yml (render) per reel. No human input.
+# Start it from the Actions tab (or `gh workflow run autoloop.yml --ref <branch>`); it dispatches renders on the same ref.
+on:
+  workflow_dispatch:
+    inputs:
+      niches_count: {description: "How many top niches to ingest", required: false, default: "3"}
+      per_platform: {description: "Videos per niche per platform", required: false, default: "5"}
+      top: {description: "How many briefs to rank", required: false, default: "25"}
+      reels: {description: "How many reels to script and render", required: false, default: "12"}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: autoloop
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      MODELS_DIR: ${{ github.workspace }}/.models
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - name: Restore static ffmpeg
+        uses: actions/cache@v4
+        with: {path: .ffmpeg, key: ffmpeg-static-linux64-gpl-v1}
+      - name: Install ffmpeg
+        # A static GPL build (libx264, mjpeg, image2pipe, drawbox, noise) from a GitHub release, cached under a fixed key and put on PATH. apt only when the download fails.
+        run: |
+          BIN="$GITHUB_WORKSPACE/.ffmpeg/bin"
+          if [ ! -x "$BIN/ffmpeg" ] || [ ! -x "$BIN/ffprobe" ]; then
+            T=$(mktemp -d)
+            if curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 15 --max-time 150 -o "$T/ff.tar.xz" \
+                 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
+               && tar -xJf "$T/ff.tar.xz" -C "$T" --wildcards --strip-components=2 '*/bin/ffmpeg' '*/bin/ffprobe' \
+               && "$T/ffmpeg" -hide_banner -encoders 2>/dev/null | grep -q libx264 && "$T/ffprobe" -version >/dev/null; then
+              mkdir -p "$BIN" && mv "$T/ffmpeg" "$T/ffprobe" "$BIN/"   # only a working build is ever cached
+            else
+              echo "::warning::static ffmpeg download failed; using apt-get"
+            fi
+            rm -rf "$T"
+          fi
+          if [ -x "$BIN/ffmpeg" ]; then echo "$BIN" >> "$GITHUB_PATH"
+          else timeout 180 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq ffmpeg; fi
+      - uses: actions/cache@v4
+        id: models
+        with: {path: .models, key: "models-${{ hashFiles('engine/models.py') }}"}
+      - run: pip install -q -r requirements.txt
+      - name: Newest yt-dlp
+        # the sites change often; yt-dlp is an unpinned dependency anyway
+        run: pip install -q -U yt-dlp
+      - name: Fetch models (only when the model list changed)
+        if: steps.models.outputs.cache-hit != 'true'
+        run: python -m engine.models
+      - name: Model budget for this job
+        # the loop process may not spend more than what the ledger has left (MODEL_BUDGET_USD, enforced before every call by engine/providers/brain/claude.py)
+        run: |
+          B=$(python -c "from engine.autoloop import budget; print(max(0.0, budget.status()['spend_left_usd']))")
+          echo "MODEL_BUDGET_USD=$B" >> "$GITHUB_ENV"; echo "model budget for the loop: $B"
+      - name: Run the loop
+        # --save commits and pushes after every phase and before every render dispatch (the render job checks the ref out, so the run has to be on it)
+        run: >
+          python -m engine.autoloop.loop --autonomous --dispatch --save
+          --niches-count "${{ inputs.niches_count }}" --per-platform "${{ inputs.per_platform }}" --top "${{ inputs.top }}" --reels "${{ inputs.reels }}"
+      - name: Save loop data
+        if: always()
+        run: bash .github/save.sh "autoloop final"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: autoloop-log
+          path: |
+            data/autoloop/loop_log.jsonl
+            data/autoloop/coverage.json
+          retention-days: 14
+          if-no-files-found: ignore

@@ -1,0 +1,55 @@
+{
+ "slug": "everyday-english-speaking",
+ "name": "Everyday English speaking",
+ "hashtags": [
+  "learnenglish",
+  "englishspeaking",
+  "englishgrammar",
+  "eslteacher"
+ ],
+ "source": "derived",
+ "category": "education / language learning",
+ "generated_at": 1797002092,
+ "audience": {
+  "creator_followers_sum": 0,
+  "playstore_installs_proxy": 120000000,
+  "estimated_total": 120000000
+ },
+ "posting_velocity": {
+  "posts_per_day": 0.029,
+  "by_platform": {
+   "instagram": 0.029
+  }
+ },
+ "competition": {
+  "distinct_creators": 5,
+  "median_followers": null
+ },
+ "sample_count": 20,
+ "top_music": [
+  {
+   "title": "Original audio",
+   "artist": "_theenglishatelier_",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "toodles_kidstv_1",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "snackenglishpodcast",
+   "uses": 1
+  }
+ ],
+ "samples": [],
+ "score": 0.0,
+ "platform_coverage": {
+  "youtube": 15,
+  "tiktok": 0,
+  "instagram": 5
+ },
+ "coverage_note": "tiktok: no samples; 15 samples metadata_partial",
+ "fallback": false
+}

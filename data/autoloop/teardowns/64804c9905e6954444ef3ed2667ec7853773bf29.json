@@ -1,0 +1,183 @@
+{
+ "hash": "64804c9905e6954444ef3ed2667ec7853773bf29",
+ "url": "https://www.instagram.com/reel/DKsfsk8Rxs9/",
+ "platform": "instagram",
+ "niche": "savings-and-wealth-building",
+ "created_at": "2026-12-11T15:28:49+00:00",
+ "transcript": "here's my monthly budget breakdown is a 26 year year old living in Nashville. My salary is $6,072 after taxes. I spend $2,300 a month in rent. I know that's an insane amount of money, but my rent does include some utilities. So the only thing that I have to pay outside of that is $30 for Wi-Fi and $100 for electric. I budget $400 a month for groceries, $100 for gas, $24 for renters insurance, and $96 for pet insurance and Bellas Vat. And the one side I budget $400 for food and drinks. $400 for shopping, $170 for fitness, $100 for household and pet items, $100 for subscriptions, and $250 for miscellaneous items. I became debt free in 2023, so nothing on the debt payment side, which frees up so much room in my budget. That leaves $2,300 for my savings and investing goals. Saving a ton of money to move right now, so my goal is $1,000 into that account, $300 for travel, $200 for the holidays, which leaves $800. that I'm aiming to invest this month. My high-old savings account lets me set up buckets for each of my saving schools and then I automate it so that I don't have to remember to save for all of my goals every single month. The budget and savings tools that I use are on my profile.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "here's my monthly budget breakdown is a 26 year"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "year old living in Nashville. My salary is $6,072 after taxes. I spend $2,300 a month in rent. I know that's an insane amount of money, but my rent does include some utilities. So the only thing that I have to pay outside of that is $30 for Wi-Fi and $100 for electric. I budget $400 a month for groceries, $100 for gas, $24 for renters insurance, and $96 for pet insurance and Bellas Vat. And the one side I budget $400 for food and drinks."
+  },
+  {
+   "start": 27.0,
+   "end": 52.0,
+   "text": "$400 for shopping, $170 for fitness, $100 for household and pet items, $100 for subscriptions, and $250 for miscellaneous items. I became debt free in 2023, so nothing on the debt payment side, which frees up so much room in my budget. That leaves $2,300 for my savings and investing goals. Saving a ton of money to move right now, so my goal is $1,000 into that account, $300 for travel, $200 for the holidays, which leaves $800."
+  },
+  {
+   "start": 52.0,
+   "end": 63.411,
+   "text": "that I'm aiming to invest this month. My high-old savings account lets me set up buckets for each of my saving schools and then I automate it so that I don't have to remember to save for all of my goals every single month. The budget and savings tools that I use are on my profile."
+  }
+ ],
+ "cuts": {
+  "count": 4,
+  "shots": 5,
+  "pacing_s": 12.682,
+  "per_min": 3.78
+ },
+ "velocity": 93.252,
+ "velocity_ratio": 0.09325,
+ "audio_trending": true,
+ "music": {
+  "id": "1694234277866928",
+  "title": "Original audio",
+  "artist": "itserinconfortini"
+ },
+ "hook": {
+  "text": "here's my monthly budget breakdown is a 26 year",
+  "visual": "{\"visual\": \"A woman with long brown hair, wearing a yellow ribbed short-sleeve top and blue-and-white striped shorts, moves from standing beside a white desk to sitting on a boucle chair in front of a monitor. A golden retriever with a red toy sits near the desk, and a lamp and olive tree frame the scene; the framing shifts from a close, back-facing view to a wider side view, and by the third fram",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Women in their 20s and early 30s who want a real-number reference for their own budget. They compare their rent, savings and spending to a peer's, and want to see how someone debt-free splits take-home pay into saving and investing.",
+ "structure": {
+  "beats": [
+   "Hook: age, city and 'monthly budget breakdown' promise",
+   "Take-home pay stated as the anchor number",
+   "Fixed costs: rent and utilities with a quick justification",
+   "Everyday costs: groceries, gas, insurance, pet",
+   "Lifestyle costs: food, shopping, fitness, subscriptions, miscellaneous",
+   "Debt-free note that explains the spare room",
+   "Leftover cash split into savings buckets and investing",
+   "Automation tip, then comment-for-tools CTA"
+  ],
+  "cta": "Comment the keyword 'budget' to get the budgeting and savings tools sent to you, plus a pointer to the profile link"
+ },
+ "why_viral": "It gives complete, specific dollar figures from a relatable peer, so viewers compare themselves to her line by line and keep watching to the end. Naming the high rent upfront builds trust and defuses criticism. The reveal that debt-free life leaves a big savings chunk gives the video a payoff. The keyword-comment CTA drives comments, which boosts reach.",
+ "reusable_brief": {
+  "angle": "Show the one-sentence budgeting rule behind the numbers: pay your future self first by automating savings buckets on payday, so spending only happens with what's left.",
+  "hook": "Your paycheck lands, and within ten minutes every dollar already has a job.",
+  "beats": [
+   "Open on payday and the promise that money gets assigned before it's spent",
+   "Cover the fixed bills that come out first",
+   "Set a modest cap for everyday spending",
+   "Move savings into named buckets automatically",
+   "Show the leftover going to investing",
+   "Close by telling viewers to automate one bucket today"
+  ],
+  "scenes": [
+   {
+    "text": "Your paycheck lands, and within ten minutes every dollar already has a job.",
+    "shot": {
+     "query": "woman checking phone morning kitchen",
+     "alts": [
+      "person reading banking app",
+      "smartphone notification coffee table"
+     ],
+     "science": false
+    },
+    "target": "woman at kitchen counter looking at smartphone with coffee mug",
+    "subject": "smartphone"
+   },
+   {
+    "text": "First come the fixed bills, rent and utilities, before anything else gets touched.",
+    "shot": {
+     "query": "paying bills at desk",
+     "alts": [
+      "person writing checks at table",
+      "calculator and bills on desk"
+     ],
+     "science": false
+    },
+    "target": "hands sorting paper bills beside a calculator on a wooden desk",
+    "subject": "bills"
+   },
+   {
+    "text": "Then set a small, honest limit for groceries and everyday spending.",
+    "shot": {
+     "query": "grocery shopping basket produce",
+     "alts": [
+      "woman choosing vegetables supermarket",
+      "shopping cart supermarket aisle"
+     ],
+     "science": false
+    },
+    "target": "woman placing vegetables into a basket in a supermarket produce aisle",
+    "subject": "basket"
+   },
+   {
+    "text": "Next, split savings into named buckets, like moving fund, travel, and holidays.",
+    "shot": {
+     "query": "jars labeled savings cash",
+     "alts": [
+      "coins in glass jars",
+      "piggy bank on table"
+     ],
+     "science": false
+    },
+    "target": "three glass jars with coins lined up on a shelf",
+    "subject": "jars"
+   },
+   {
+    "text": "Automate every transfer, so saving never depends on remembering or willpower.",
+    "shot": {
+     "query": "laptop banking transfer screen",
+     "alts": [
+      "typing on laptop at desk",
+      "woman using laptop home office"
+     ],
+     "science": false
+    },
+    "target": "woman typing on laptop at a bright home office desk",
+    "subject": "laptop"
+   },
+   {
+    "text": "Whatever is left goes into investing, steady and boring, month after month.",
+    "shot": {
+     "query": "stock market chart growth",
+     "alts": [
+      "investment graph on monitor",
+      "financial charts on screen"
+     ],
+     "science": false
+    },
+    "target": "rising line chart on a computer monitor in a quiet office",
+    "subject": "chart"
+   },
+   {
+    "text": "Automate just one bucket today, and let your future self thank you.",
+    "shot": {
+     "query": "woman smiling relaxed sofa",
+     "alts": [
+      "person relaxing with tea at home",
+      "woman looking out window smiling"
+     ],
+     "science": false
+    },
+    "target": "woman smiling on a sofa holding a cup of tea",
+    "subject": "woman"
+   }
+  ],
+  "niche": "savings-and-wealth-building",
+  "source_urls": [
+   "https://www.instagram.com/reel/DKsfsk8Rxs9/"
+  ],
+  "why_viral": "Reuse the peer-comparison mechanism through a clear, ordered walkthrough of where each dollar goes, ending on a reward (the leftover for investing) and a single action to take."
+ },
+ "cost": {
+  "est_usd": 0.017769,
+  "input_tokens": 3373,
+  "output_tokens": 1864,
+  "calls": 2
+ }
+}

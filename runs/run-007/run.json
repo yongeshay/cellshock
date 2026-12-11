@@ -1,0 +1,2826 @@
+{
+ "id": "run-007",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-08T21:07:43+00:00",
+ "topic": null,
+ "settings": {
+  "brand": {
+   "id": "bio",
+   "name": "Cell Shock",
+   "tagline": "biotech that sounds made up",
+   "accent": "#5eead4",
+   "colors": {
+    "teal": "#5eead4",
+    "lime": "#bef264",
+    "pink": "#f472b6",
+    "sky": "#7dd3fc",
+    "white": "#f0f8fa"
+   },
+   "bg": [
+    "#081226",
+    "#041e2c"
+   ],
+   "rules": "Explain real, recent biotech news so anyone can follow. No 'cure', 'miracle' or 'breakthrough'. Name the journal. Say what it is not. 30-45 seconds."
+  },
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "none",
+   "sources": "youtube, reddit, tiktok",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 5
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "infographic",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-08T21:07:43+00:00",
+   "status": "done",
+   "finished": "2026-12-08T21:50:55+00:00",
+   "output": {
+    "picked": {
+     "title": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer\u2019s Treatment",
+     "source": "Nature Neuroscience",
+     "url": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
+     "date": "2026-12-08",
+     "why": "Using lab-grown human brain cells to physically patch and seal the leaky blood-brain barrier in living mice.",
+     "facts": [
+      "Researchers led by the Keck School of Medicine of USC evaluated human stem cell-derived pericytes and published their findings in Nature Neuroscience.",
+      "The research team analyzed 8,344 proteins and 20,572 phosphate-tagged protein fragments to assess protein levels and regulatory signaling.",
+      "Comparison between lab-grown pericytes and cultured primary human brain pericytes revealed no significant differences across 96% of proteins and 98% of phosphorylation sites.",
+      "The team transplanted stem-cell-derived pericytes into the hippocampus of mice genetically modified to have reduced pericyte coverage.",
+      "Blood-brain barrier leakage decreased at the transplant site within five days of the cells being introduced.",
+      "The transplanted cells repaired barrier leaks and reduced neuron loss through pathways dependent on PDGFRB and pleiotrophin.",
+      "Adding the lab-grown pericytes to animal brain tissue sections with elevated amyloid or tau assisted in clearing both types of proteins.",
+      "Limits: This is early-stage animal research and not an approved therapy; the barrier repair in mice was localized to the hippocampal injection site and did not extend to distant areas like the cortex."
+     ]
+    },
+    "candidates": [
+     {
+      "title": "Diabetics are willing to consider insulin from a transgenic dairy cow",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-diabetics-insulin-transgenic-dairy-cow.html",
+      "date": "2026-12-07",
+      "why": "Explores making human insulin in transgenic cow milk to cut costs, connecting everyday farming to life-saving diabetes medicine."
+     },
+     {
+      "title": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer\u2019s Treatment",
+      "source": "https://www.genengnews.com/feed/",
+      "url": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
+      "date": "2026-12-08",
+      "why": "Using lab-grown human brain cells to physically patch and seal the leaky blood-brain barrier in living mice."
+     },
+     {
+      "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+      "source": "https://www.genengnews.com/feed/",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
+      "date": "2026-12-07",
+      "why": "Discovers a unique reptile immune protein in iguanas that stops dangerous mosquito-borne viruses like dengue."
+     },
+     {
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "date": "2026-12-04",
+      "why": "Features remote-controlled cyborg insects tackling real-world earthquake rubble rescue trials."
+     },
+     {
+      "title": "Lab-grown human embryo models have a surprising problem",
+      "source": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+      "date": "2026-12-03",
+      "why": "Uncovers surprising molecular gaps between trendy lab-grown synthetic embryo models and real human embryos."
+     }
+    ],
+    "sources": [
+     {
+      "title": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer\u2019s Treatment",
+      "url": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/"
+     }
+    ]
+   }
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-08T21:50:55+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "C",
+      "text": "Lab-grown cells just patched the brain's protective barrier in mice."
+     }
+    ],
+    "angle": "Your brain has a security fence that leaks as you age, and scientists just figured out how to patch it with lab-grown cells."
+   },
+   "finished": "2026-12-08T21:50:58+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-08T21:50:58+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "C",
+      "text": "Lab-grown cells just patched the brain's protective barrier in mice."
+     }
+    ],
+    "scenes": [
+     {
+      "header": "BRAIN BARRIER",
+      "sub": "protective shield",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "shield",
+        "x": 540,
+        "y": 860,
+        "size": 780,
+        "cue": "patched",
+        "color": "teal",
+        "accent": "amber"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Lab-grown cells",
+       "cue": "mice",
+       "y": 1460,
+       "size": 80,
+       "color": "teal"
+      },
+      "text": "Lab-grown cells just patched the brain's protective barrier in mice."
+     },
+     {
+      "header": "STEM CELLS",
+      "sub": "Nature Neuroscience",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 920,
+        "items": [
+         {
+          "icon": "vial",
+          "label": "stem cells",
+          "cue": "pericytes",
+          "color": "teal"
+         },
+         {
+          "icon": "dna",
+          "label": "8,344 proteins",
+          "cue": "proteins",
+          "color": "amber"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "source_card",
+       "source": "Nature Neuroscience",
+       "title": "USC Keck School of Medicine",
+       "cue": "evaluated",
+       "y": 1500
+      },
+      "text": "Researchers evaluated human stem cell derived pericytes and analyzed thousands of proteins."
+     },
+     {
+      "header": "TRANSPLANT",
+      "sub": "hippocampus",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "transplanted",
+        "a": {
+         "icon": "vial",
+         "label": "pericytes",
+         "cue": "transplanted",
+         "color": "teal"
+        },
+        "b": {
+         "icon": "hospital",
+         "label": "hippocampus",
+         "cue": "mice",
+         "color": "amber"
+        }
+       }
+      ],
+      "text": "The team transplanted these cells into the hippocampus of genetically modified mice."
+     },
+     {
+      "header": "LEAK REPAIR",
+      "sub": "five days",
+      "visual": [
+       {
+        "type": "stopwatch",
+        "x": 540,
+        "y": 800,
+        "size": 520
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Leakage decreased",
+       "cue": "decreased",
+       "y": 1500,
+       "size": 70,
+       "color": "teal"
+      },
+      "text": "Blood brain barrier leakage decreased at the transplant site within five days."
+     },
+     {
+      "header": "THE CATCH",
+      "sub": "limits",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "warning",
+        "x": 540,
+        "y": 860,
+        "size": 780,
+        "cue": "animal",
+        "color": "red",
+        "accent": "amber"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Not an approved therapy",
+       "cue": "therapy",
+       "y": 1500,
+       "size": 60,
+       "color": "red"
+      },
+      "text": "Here is the catch, this is early stage animal research and not an approved therapy."
+     },
+     {
+      "header": "LOCALIZED",
+      "sub": "hippocampal site",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 920,
+        "items": [
+         {
+          "icon": "map_pin",
+          "label": "injection site",
+          "cue": "localized",
+          "color": "red"
+         },
+         {
+          "icon": "shield",
+          "label": "cortex",
+          "cue": "distant",
+          "color": "muted"
+         }
+        ]
+       }
+      ],
+      "text": "Barrier repair was localized to the injection site and did not extend to distant areas."
+     },
+     {
+      "header": "CLEARING",
+      "sub": "amyloid or tau",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "clearing",
+        "a": {
+         "icon": "dna",
+         "label": "amyloid",
+         "cue": "amyloid",
+         "color": "amber"
+        },
+        "b": {
+         "icon": "vial",
+         "label": "tau",
+         "cue": "tau",
+         "color": "teal"
+        }
+       }
+      ],
+      "text": "Adding lab-grown pericytes to animal brain tissue assisted in clearing both amyloid and tau."
+     }
+    ],
+    "words": 90,
+    "seconds": 35,
+    "format": "infographic",
+    "vera_fixes": [
+     {
+      "i": 6,
+      "problem": "Fact 7 states that the pericytes assisted in clearing both types of proteins (amyloid and tau), not just one or the other.",
+      "fixed": "Adding lab-grown pericytes to animal brain tissue assisted in clearing both amyloid and tau."
+     }
+    ],
+    "final": [
+     {
+      "header": "BRAIN BARRIER",
+      "sub": "protective shield",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "shield",
+        "x": 540,
+        "y": 860,
+        "size": 780,
+        "cue": "patched",
+        "color": "teal",
+        "accent": "amber"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Lab-grown cells",
+       "cue": "mice",
+       "y": 1460,
+       "size": 80,
+       "color": "teal"
+      },
+      "text": "Lab-grown cells just patched the brain's protective barrier in mice."
+     },
+     {
+      "header": "STEM CELLS",
+      "sub": "Nature Neuroscience",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 920,
+        "items": [
+         {
+          "icon": "vial",
+          "label": "stem cells",
+          "cue": "pericytes",
+          "color": "teal"
+         },
+         {
+          "icon": "dna",
+          "label": "8,344 proteins",
+          "cue": "proteins",
+          "color": "amber"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "source_card",
+       "source": "Nature Neuroscience",
+       "title": "USC Keck School of Medicine",
+       "cue": "evaluated",
+       "y": 1500
+      },
+      "text": "Researchers evaluated human stem cell derived pericytes and analyzed thousands of proteins."
+     },
+     {
+      "header": "TRANSPLANT",
+      "sub": "hippocampus",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "transplanted",
+        "a": {
+         "icon": "vial",
+         "label": "pericytes",
+         "cue": "transplanted",
+         "color": "teal"
+        },
+        "b": {
+         "icon": "hospital",
+         "label": "hippocampus",
+         "cue": "mice",
+         "color": "amber"
+        }
+       }
+      ],
+      "text": "The team transplanted these cells into the hippocampus of genetically modified mice."
+     },
+     {
+      "header": "LEAK REPAIR",
+      "sub": "five days",
+      "visual": [
+       {
+        "type": "stopwatch",
+        "x": 540,
+        "y": 800,
+        "size": 520
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Leakage decreased",
+       "cue": "decreased",
+       "y": 1500,
+       "size": 70,
+       "color": "teal"
+      },
+      "text": "Blood brain barrier leakage decreased at the transplant site within five days."
+     },
+     {
+      "header": "THE CATCH",
+      "sub": "limits",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "warning",
+        "x": 540,
+        "y": 860,
+        "size": 780,
+        "cue": "animal",
+        "color": "red",
+        "accent": "amber"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Not an approved therapy",
+       "cue": "therapy",
+       "y": 1500,
+       "size": 60,
+       "color": "red"
+      },
+      "text": "Here is the catch, this is early stage animal research and not an approved therapy."
+     },
+     {
+      "header": "LOCALIZED",
+      "sub": "hippocampal site",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 920,
+        "items": [
+         {
+          "icon": "map_pin",
+          "label": "injection site",
+          "cue": "localized",
+          "color": "red"
+         },
+         {
+          "icon": "shield",
+          "label": "cortex",
+          "cue": "distant",
+          "color": "muted"
+         }
+        ]
+       }
+      ],
+      "text": "Barrier repair was localized to the injection site and did not extend to distant areas."
+     },
+     {
+      "header": "CLEARING",
+      "sub": "amyloid or tau",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "clearing",
+        "a": {
+         "icon": "dna",
+         "label": "amyloid",
+         "cue": "amyloid",
+         "color": "amber"
+        },
+        "b": {
+         "icon": "vial",
+         "label": "tau",
+         "cue": "tau",
+         "color": "teal"
+        }
+       }
+      ],
+      "text": "Adding lab-grown pericytes to animal brain tissue assisted in clearing both amyloid and tau."
+     }
+    ]
+   },
+   "finished": "2026-12-08T22:59:31+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-08T21:54:01+00:00",
+   "status": "done",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-007-v1.jpg",
+      "file": "run-007-v1.mp4",
+      "duration": 32.5,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "Lab-grown",
+         "start": 0.24,
+         "end": 0.52
+        },
+        {
+         "word": "cells",
+         "start": 0.52,
+         "end": 0.92
+        },
+        {
+         "word": "just",
+         "start": 0.92,
+         "end": 1.2
+        },
+        {
+         "word": "patched",
+         "start": 1.2,
+         "end": 1.48
+        },
+        {
+         "word": "the",
+         "start": 1.48,
+         "end": 1.6
+        },
+        {
+         "word": "brain's",
+         "start": 1.6,
+         "end": 2.04
+        },
+        {
+         "word": "protective",
+         "start": 2.04,
+         "end": 2.56
+        },
+        {
+         "word": "barrier.",
+         "start": 2.56,
+         "end": 3.093
+        }
+       ],
+       [
+        {
+         "word": "USC",
+         "start": 0.2,
+         "end": 0.44
+        },
+        {
+         "word": "researchers",
+         "start": 0.44,
+         "end": 1.24
+        },
+        {
+         "word": "reported",
+         "start": 1.24,
+         "end": 1.68
+        },
+        {
+         "word": "in",
+         "start": 1.68,
+         "end": 1.88
+        },
+        {
+         "word": "Nature",
+         "start": 1.88,
+         "end": 2.56
+        },
+        {
+         "word": "Neuroscience",
+         "start": 2.56,
+         "end": 3.24
+        },
+        {
+         "word": "that",
+         "start": 3.24,
+         "end": 3.853
+        },
+        {
+         "word": "lab-grown",
+         "start": 3.853,
+         "end": 4.467
+        },
+        {
+         "word": "pericytes",
+         "start": 4.467,
+         "end": 5.08
+        },
+        {
+         "word": "match",
+         "start": 5.08,
+         "end": 5.44
+        },
+        {
+         "word": "natural",
+         "start": 5.44,
+         "end": 5.92
+        },
+        {
+         "word": "brain",
+         "start": 5.92,
+         "end": 6.28
+        },
+        {
+         "word": "cells",
+         "start": 6.28,
+         "end": 6.76
+        },
+        {
+         "word": "across",
+         "start": 6.76,
+         "end": 7.28
+        },
+        {
+         "word": "ninety-six",
+         "start": 7.28,
+         "end": 7.8
+        },
+        {
+         "word": "percent",
+         "start": 7.8,
+         "end": 8.32
+        },
+        {
+         "word": "of",
+         "start": 8.32,
+         "end": 8.48
+        },
+        {
+         "word": "proteins.",
+         "start": 8.48,
+         "end": 9.216
+        }
+       ],
+       [
+        {
+         "word": "Transplanted",
+         "start": 0.0,
+         "end": 0.68
+        },
+        {
+         "word": "into",
+         "start": 0.68,
+         "end": 0.92
+        },
+        {
+         "word": "mice,",
+         "start": 0.92,
+         "end": 1.36
+        },
+        {
+         "word": "the",
+         "start": 1.36,
+         "end": 1.7
+        },
+        {
+         "word": "cells",
+         "start": 1.7,
+         "end": 2.04
+        },
+        {
+         "word": "decreased",
+         "start": 2.04,
+         "end": 2.52
+        },
+        {
+         "word": "barrier",
+         "start": 2.52,
+         "end": 2.96
+        },
+        {
+         "word": "leaks",
+         "start": 2.96,
+         "end": 3.32
+        },
+        {
+         "word": "within",
+         "start": 3.32,
+         "end": 3.6
+        },
+        {
+         "word": "five",
+         "start": 3.6,
+         "end": 3.96
+        },
+        {
+         "word": "days.",
+         "start": 3.96,
+         "end": 4.395
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "tissue",
+         "start": 0.04,
+         "end": 0.48
+        },
+        {
+         "word": "sections,",
+         "start": 0.48,
+         "end": 1.08
+        },
+        {
+         "word": "the",
+         "start": 1.08,
+         "end": 1.24
+        },
+        {
+         "word": "cells",
+         "start": 1.24,
+         "end": 1.72
+        },
+        {
+         "word": "also",
+         "start": 1.72,
+         "end": 1.96
+        },
+        {
+         "word": "helped",
+         "start": 1.96,
+         "end": 2.28
+        },
+        {
+         "word": "clear",
+         "start": 2.28,
+         "end": 2.74
+        },
+        {
+         "word": "amyloid",
+         "start": 2.74,
+         "end": 3.2
+        },
+        {
+         "word": "and",
+         "start": 3.2,
+         "end": 3.525
+        },
+        {
+         "word": "tau",
+         "start": 3.525,
+         "end": 3.851
+        },
+        {
+         "word": "proteins.",
+         "start": 3.851,
+         "end": 4.416
+        }
+       ],
+       [
+        {
+         "word": "Here's",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "the",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "catch:",
+         "start": 0.44,
+         "end": 0.84
+        },
+        {
+         "word": "this",
+         "start": 0.84,
+         "end": 1.08
+        },
+        {
+         "word": "is",
+         "start": 1.08,
+         "end": 1.24
+        },
+        {
+         "word": "not",
+         "start": 1.24,
+         "end": 1.44
+        },
+        {
+         "word": "an",
+         "start": 1.44,
+         "end": 1.64
+        },
+        {
+         "word": "approved",
+         "start": 1.64,
+         "end": 2.12
+        },
+        {
+         "word": "therapy.",
+         "start": 2.12,
+         "end": 2.688
+        }
+       ],
+       [
+        {
+         "word": "Barrier",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "repair",
+         "start": 0.32,
+         "end": 0.74
+        },
+        {
+         "word": "stayed",
+         "start": 0.74,
+         "end": 1.16
+        },
+        {
+         "word": "locked",
+         "start": 1.16,
+         "end": 1.52
+        },
+        {
+         "word": "at",
+         "start": 1.52,
+         "end": 1.64
+        },
+        {
+         "word": "the",
+         "start": 1.64,
+         "end": 1.72
+        },
+        {
+         "word": "injection",
+         "start": 1.72,
+         "end": 2.28
+        },
+        {
+         "word": "site",
+         "start": 2.28,
+         "end": 2.64
+        },
+        {
+         "word": "and",
+         "start": 2.64,
+         "end": 2.84
+        },
+        {
+         "word": "never",
+         "start": 2.84,
+         "end": 3.12
+        },
+        {
+         "word": "reached",
+         "start": 3.12,
+         "end": 3.44
+        },
+        {
+         "word": "the",
+         "start": 3.44,
+         "end": 3.733
+        },
+        {
+         "word": "cortex.",
+         "start": 3.733,
+         "end": 4.267
+        }
+       ],
+       [
+        {
+         "word": "Still,",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "it",
+         "start": 0.28,
+         "end": 0.52
+        },
+        {
+         "word": "offers",
+         "start": 0.52,
+         "end": 0.92
+        },
+        {
+         "word": "a",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "brand",
+         "start": 1.04,
+         "end": 1.36
+        },
+        {
+         "word": "new",
+         "start": 1.36,
+         "end": 1.7
+        },
+        {
+         "word": "blueprint",
+         "start": 1.7,
+         "end": 2.04
+        },
+        {
+         "word": "for",
+         "start": 2.04,
+         "end": 2.191
+        },
+        {
+         "word": "how...",
+         "start": 2.191,
+         "end": 2.581
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-007-v2.jpg",
+      "file": "run-007-v2.mp4",
+      "duration": 32.5,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "Lab-grown",
+         "start": 0.24,
+         "end": 0.52
+        },
+        {
+         "word": "cells",
+         "start": 0.52,
+         "end": 0.92
+        },
+        {
+         "word": "just",
+         "start": 0.92,
+         "end": 1.2
+        },
+        {
+         "word": "patched",
+         "start": 1.2,
+         "end": 1.48
+        },
+        {
+         "word": "the",
+         "start": 1.48,
+         "end": 1.6
+        },
+        {
+         "word": "brain's",
+         "start": 1.6,
+         "end": 2.04
+        },
+        {
+         "word": "protective",
+         "start": 2.04,
+         "end": 2.56
+        },
+        {
+         "word": "barrier.",
+         "start": 2.56,
+         "end": 3.093
+        }
+       ],
+       [
+        {
+         "word": "USC",
+         "start": 0.22,
+         "end": 0.48
+        },
+        {
+         "word": "researchers",
+         "start": 0.48,
+         "end": 1.24
+        },
+        {
+         "word": "reported",
+         "start": 1.24,
+         "end": 1.72
+        },
+        {
+         "word": "in",
+         "start": 1.72,
+         "end": 1.88
+        },
+        {
+         "word": "Nature",
+         "start": 1.88,
+         "end": 2.56
+        },
+        {
+         "word": "Neuroscience",
+         "start": 2.56,
+         "end": 3.24
+        },
+        {
+         "word": "that",
+         "start": 3.24,
+         "end": 3.853
+        },
+        {
+         "word": "lab-grown",
+         "start": 3.853,
+         "end": 4.467
+        },
+        {
+         "word": "pericytes",
+         "start": 4.467,
+         "end": 5.08
+        },
+        {
+         "word": "match",
+         "start": 5.08,
+         "end": 5.48
+        },
+        {
+         "word": "natural",
+         "start": 5.48,
+         "end": 5.96
+        },
+        {
+         "word": "brain",
+         "start": 5.96,
+         "end": 6.28
+        },
+        {
+         "word": "cells",
+         "start": 6.28,
+         "end": 6.76
+        },
+        {
+         "word": "across",
+         "start": 6.76,
+         "end": 7.28
+        },
+        {
+         "word": "ninety-six",
+         "start": 7.28,
+         "end": 7.8
+        },
+        {
+         "word": "percent",
+         "start": 7.8,
+         "end": 8.32
+        },
+        {
+         "word": "of",
+         "start": 8.32,
+         "end": 8.637
+        },
+        {
+         "word": "proteins.",
+         "start": 8.637,
+         "end": 9.195
+        }
+       ],
+       [
+        {
+         "word": "Transplanted",
+         "start": 0.0,
+         "end": 0.68
+        },
+        {
+         "word": "into",
+         "start": 0.68,
+         "end": 0.92
+        },
+        {
+         "word": "mice,",
+         "start": 0.92,
+         "end": 1.36
+        },
+        {
+         "word": "the",
+         "start": 1.36,
+         "end": 1.7
+        },
+        {
+         "word": "cells",
+         "start": 1.7,
+         "end": 2.04
+        },
+        {
+         "word": "decreased",
+         "start": 2.04,
+         "end": 2.52
+        },
+        {
+         "word": "barrier",
+         "start": 2.52,
+         "end": 2.96
+        },
+        {
+         "word": "leaks",
+         "start": 2.96,
+         "end": 3.32
+        },
+        {
+         "word": "within",
+         "start": 3.32,
+         "end": 3.6
+        },
+        {
+         "word": "five",
+         "start": 3.6,
+         "end": 3.96
+        },
+        {
+         "word": "days.",
+         "start": 3.96,
+         "end": 4.395
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "tissue",
+         "start": 0.04,
+         "end": 0.44
+        },
+        {
+         "word": "sections,",
+         "start": 0.44,
+         "end": 1.04
+        },
+        {
+         "word": "the",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "cells",
+         "start": 1.24,
+         "end": 1.68
+        },
+        {
+         "word": "also",
+         "start": 1.68,
+         "end": 1.96
+        },
+        {
+         "word": "helped",
+         "start": 1.96,
+         "end": 2.24
+        },
+        {
+         "word": "clear",
+         "start": 2.24,
+         "end": 2.7
+        },
+        {
+         "word": "amyloid",
+         "start": 2.7,
+         "end": 3.16
+        },
+        {
+         "word": "and",
+         "start": 3.16,
+         "end": 3.4
+        },
+        {
+         "word": "tau",
+         "start": 3.4,
+         "end": 3.64
+        },
+        {
+         "word": "proteins.",
+         "start": 3.64,
+         "end": 4.352
+        }
+       ],
+       [
+        {
+         "word": "Here's",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "the",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "catch:",
+         "start": 0.44,
+         "end": 0.88
+        },
+        {
+         "word": "this",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "is",
+         "start": 1.08,
+         "end": 1.28
+        },
+        {
+         "word": "not",
+         "start": 1.28,
+         "end": 1.48
+        },
+        {
+         "word": "an",
+         "start": 1.48,
+         "end": 1.64
+        },
+        {
+         "word": "approved",
+         "start": 1.64,
+         "end": 2.12
+        },
+        {
+         "word": "therapy.",
+         "start": 2.12,
+         "end": 2.709
+        }
+       ],
+       [
+        {
+         "word": "Barrier",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "repair",
+         "start": 0.32,
+         "end": 0.76
+        },
+        {
+         "word": "stayed",
+         "start": 0.76,
+         "end": 1.2
+        },
+        {
+         "word": "locked",
+         "start": 1.2,
+         "end": 1.6
+        },
+        {
+         "word": "at",
+         "start": 1.6,
+         "end": 1.72
+        },
+        {
+         "word": "the",
+         "start": 1.72,
+         "end": 1.8
+        },
+        {
+         "word": "injection",
+         "start": 1.8,
+         "end": 2.36
+        },
+        {
+         "word": "site",
+         "start": 2.36,
+         "end": 2.68
+        },
+        {
+         "word": "and",
+         "start": 2.68,
+         "end": 2.88
+        },
+        {
+         "word": "never",
+         "start": 2.88,
+         "end": 3.16
+        },
+        {
+         "word": "reached",
+         "start": 3.16,
+         "end": 3.48
+        },
+        {
+         "word": "the",
+         "start": 3.48,
+         "end": 3.764
+        },
+        {
+         "word": "cortex.",
+         "start": 3.764,
+         "end": 4.288
+        }
+       ],
+       [
+        {
+         "word": "Still,",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "it",
+         "start": 0.28,
+         "end": 0.52
+        },
+        {
+         "word": "offers",
+         "start": 0.52,
+         "end": 0.92
+        },
+        {
+         "word": "a",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "brand",
+         "start": 1.04,
+         "end": 1.36
+        },
+        {
+         "word": "new",
+         "start": 1.36,
+         "end": 1.7
+        },
+        {
+         "word": "blueprint",
+         "start": 1.7,
+         "end": 2.04
+        },
+        {
+         "word": "for",
+         "start": 2.04,
+         "end": 2.24
+        },
+        {
+         "word": "how...",
+         "start": 2.24,
+         "end": 2.581
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v3",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-007-v3.jpg",
+      "file": "run-007-v3.mp4",
+      "duration": 32.5,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "Lab-grown",
+         "start": 0.24,
+         "end": 0.52
+        },
+        {
+         "word": "cells",
+         "start": 0.52,
+         "end": 0.92
+        },
+        {
+         "word": "just",
+         "start": 0.92,
+         "end": 1.2
+        },
+        {
+         "word": "patched",
+         "start": 1.2,
+         "end": 1.48
+        },
+        {
+         "word": "the",
+         "start": 1.48,
+         "end": 1.6
+        },
+        {
+         "word": "brain's",
+         "start": 1.6,
+         "end": 2.04
+        },
+        {
+         "word": "protective",
+         "start": 2.04,
+         "end": 2.56
+        },
+        {
+         "word": "barrier.",
+         "start": 2.56,
+         "end": 3.093
+        }
+       ],
+       [
+        {
+         "word": "USC",
+         "start": 0.22,
+         "end": 0.48
+        },
+        {
+         "word": "researchers",
+         "start": 0.48,
+         "end": 1.24
+        },
+        {
+         "word": "reported",
+         "start": 1.24,
+         "end": 1.72
+        },
+        {
+         "word": "in",
+         "start": 1.72,
+         "end": 1.88
+        },
+        {
+         "word": "Nature",
+         "start": 1.88,
+         "end": 2.56
+        },
+        {
+         "word": "Neuroscience",
+         "start": 2.56,
+         "end": 3.24
+        },
+        {
+         "word": "that",
+         "start": 3.24,
+         "end": 3.853
+        },
+        {
+         "word": "lab-grown",
+         "start": 3.853,
+         "end": 4.467
+        },
+        {
+         "word": "pericytes",
+         "start": 4.467,
+         "end": 5.08
+        },
+        {
+         "word": "match",
+         "start": 5.08,
+         "end": 5.48
+        },
+        {
+         "word": "natural",
+         "start": 5.48,
+         "end": 5.96
+        },
+        {
+         "word": "brain",
+         "start": 5.96,
+         "end": 6.28
+        },
+        {
+         "word": "cells",
+         "start": 6.28,
+         "end": 6.76
+        },
+        {
+         "word": "across",
+         "start": 6.76,
+         "end": 7.28
+        },
+        {
+         "word": "ninety-six",
+         "start": 7.28,
+         "end": 7.8
+        },
+        {
+         "word": "percent",
+         "start": 7.8,
+         "end": 8.32
+        },
+        {
+         "word": "of",
+         "start": 8.32,
+         "end": 8.637
+        },
+        {
+         "word": "proteins.",
+         "start": 8.637,
+         "end": 9.195
+        }
+       ],
+       [
+        {
+         "word": "Transplanted",
+         "start": 0.0,
+         "end": 0.68
+        },
+        {
+         "word": "into",
+         "start": 0.68,
+         "end": 0.92
+        },
+        {
+         "word": "mice,",
+         "start": 0.92,
+         "end": 1.36
+        },
+        {
+         "word": "the",
+         "start": 1.36,
+         "end": 1.7
+        },
+        {
+         "word": "cells",
+         "start": 1.7,
+         "end": 2.04
+        },
+        {
+         "word": "decreased",
+         "start": 2.04,
+         "end": 2.52
+        },
+        {
+         "word": "barrier",
+         "start": 2.52,
+         "end": 2.96
+        },
+        {
+         "word": "leaks",
+         "start": 2.96,
+         "end": 3.32
+        },
+        {
+         "word": "within",
+         "start": 3.32,
+         "end": 3.6
+        },
+        {
+         "word": "five",
+         "start": 3.6,
+         "end": 3.96
+        },
+        {
+         "word": "days.",
+         "start": 3.96,
+         "end": 4.395
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "tissue",
+         "start": 0.04,
+         "end": 0.44
+        },
+        {
+         "word": "sections,",
+         "start": 0.44,
+         "end": 1.04
+        },
+        {
+         "word": "the",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "cells",
+         "start": 1.24,
+         "end": 1.68
+        },
+        {
+         "word": "also",
+         "start": 1.68,
+         "end": 1.96
+        },
+        {
+         "word": "helped",
+         "start": 1.96,
+         "end": 2.24
+        },
+        {
+         "word": "clear",
+         "start": 2.24,
+         "end": 2.7
+        },
+        {
+         "word": "amyloid",
+         "start": 2.7,
+         "end": 3.16
+        },
+        {
+         "word": "and",
+         "start": 3.16,
+         "end": 3.4
+        },
+        {
+         "word": "tau",
+         "start": 3.4,
+         "end": 3.64
+        },
+        {
+         "word": "proteins.",
+         "start": 3.64,
+         "end": 4.352
+        }
+       ],
+       [
+        {
+         "word": "Here's",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "the",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "catch:",
+         "start": 0.44,
+         "end": 0.88
+        },
+        {
+         "word": "this",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "is",
+         "start": 1.08,
+         "end": 1.28
+        },
+        {
+         "word": "not",
+         "start": 1.28,
+         "end": 1.48
+        },
+        {
+         "word": "an",
+         "start": 1.48,
+         "end": 1.64
+        },
+        {
+         "word": "approved",
+         "start": 1.64,
+         "end": 2.12
+        },
+        {
+         "word": "therapy.",
+         "start": 2.12,
+         "end": 2.709
+        }
+       ],
+       [
+        {
+         "word": "Barrier",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "repair",
+         "start": 0.32,
+         "end": 0.76
+        },
+        {
+         "word": "stayed",
+         "start": 0.76,
+         "end": 1.2
+        },
+        {
+         "word": "locked",
+         "start": 1.2,
+         "end": 1.6
+        },
+        {
+         "word": "at",
+         "start": 1.6,
+         "end": 1.72
+        },
+        {
+         "word": "the",
+         "start": 1.72,
+         "end": 1.8
+        },
+        {
+         "word": "injection",
+         "start": 1.8,
+         "end": 2.36
+        },
+        {
+         "word": "site",
+         "start": 2.36,
+         "end": 2.68
+        },
+        {
+         "word": "and",
+         "start": 2.68,
+         "end": 2.88
+        },
+        {
+         "word": "never",
+         "start": 2.88,
+         "end": 3.16
+        },
+        {
+         "word": "reached",
+         "start": 3.16,
+         "end": 3.48
+        },
+        {
+         "word": "the",
+         "start": 3.48,
+         "end": 3.764
+        },
+        {
+         "word": "cortex.",
+         "start": 3.764,
+         "end": 4.288
+        }
+       ],
+       [
+        {
+         "word": "Still,",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "it",
+         "start": 0.28,
+         "end": 0.52
+        },
+        {
+         "word": "offers",
+         "start": 0.52,
+         "end": 0.92
+        },
+        {
+         "word": "a",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "brand",
+         "start": 1.04,
+         "end": 1.36
+        },
+        {
+         "word": "new",
+         "start": 1.36,
+         "end": 1.7
+        },
+        {
+         "word": "blueprint",
+         "start": 1.7,
+         "end": 2.04
+        },
+        {
+         "word": "for",
+         "start": 2.04,
+         "end": 2.24
+        },
+        {
+         "word": "how...",
+         "start": 2.24,
+         "end": 2.581
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v4",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-007-v4.jpg",
+      "file": "run-007-v4.mp4",
+      "duration": 37.1,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "Lab-grown",
+         "start": 0.26,
+         "end": 0.56
+        },
+        {
+         "word": "cells",
+         "start": 0.56,
+         "end": 1.04
+        },
+        {
+         "word": "just",
+         "start": 1.04,
+         "end": 1.3
+        },
+        {
+         "word": "patched",
+         "start": 1.3,
+         "end": 1.56
+        },
+        {
+         "word": "the",
+         "start": 1.56,
+         "end": 1.72
+        },
+        {
+         "word": "brain's",
+         "start": 1.72,
+         "end": 2.12
+        },
+        {
+         "word": "protective",
+         "start": 2.12,
+         "end": 2.64
+        },
+        {
+         "word": "barrier",
+         "start": 2.64,
+         "end": 3.08
+        },
+        {
+         "word": "in",
+         "start": 3.08,
+         "end": 3.28
+        },
+        {
+         "word": "mice.",
+         "start": 3.28,
+         "end": 3.733
+        }
+       ],
+       [
+        {
+         "word": "Researchers",
+         "start": 0.0,
+         "end": 0.6
+        },
+        {
+         "word": "evaluated",
+         "start": 0.6,
+         "end": 1.32
+        },
+        {
+         "word": "human",
+         "start": 1.32,
+         "end": 1.653
+        },
+        {
+         "word": "stem",
+         "start": 1.653,
+         "end": 1.987
+        },
+        {
+         "word": "cell",
+         "start": 1.987,
+         "end": 2.32
+        },
+        {
+         "word": "derived",
+         "start": 2.32,
+         "end": 2.98
+        },
+        {
+         "word": "pericytes",
+         "start": 2.98,
+         "end": 3.64
+        },
+        {
+         "word": "and",
+         "start": 3.64,
+         "end": 3.88
+        },
+        {
+         "word": "analyzed",
+         "start": 3.88,
+         "end": 4.6
+        },
+        {
+         "word": "thousands",
+         "start": 4.6,
+         "end": 5.08
+        },
+        {
+         "word": "of",
+         "start": 5.08,
+         "end": 5.407
+        },
+        {
+         "word": "proteins.",
+         "start": 5.407,
+         "end": 5.973
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "team",
+         "start": 0.08,
+         "end": 0.4
+        },
+        {
+         "word": "transplanted",
+         "start": 0.4,
+         "end": 1.16
+        },
+        {
+         "word": "these",
+         "start": 1.16,
+         "end": 1.4
+        },
+        {
+         "word": "cells",
+         "start": 1.4,
+         "end": 1.84
+        },
+        {
+         "word": "into",
+         "start": 1.84,
+         "end": 2.04
+        },
+        {
+         "word": "the",
+         "start": 2.04,
+         "end": 2.16
+        },
+        {
+         "word": "hippocampus",
+         "start": 2.16,
+         "end": 3.08
+        },
+        {
+         "word": "of",
+         "start": 3.08,
+         "end": 3.32
+        },
+        {
+         "word": "genetically",
+         "start": 3.32,
+         "end": 4.04
+        },
+        {
+         "word": "modified",
+         "start": 4.04,
+         "end": 4.68
+        },
+        {
+         "word": "mice.",
+         "start": 4.68,
+         "end": 5.184
+        }
+       ],
+       [
+        {
+         "word": "Blood",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "brain",
+         "start": 0.2,
+         "end": 0.52
+        },
+        {
+         "word": "barrier",
+         "start": 0.52,
+         "end": 0.96
+        },
+        {
+         "word": "leakage",
+         "start": 0.96,
+         "end": 1.56
+        },
+        {
+         "word": "decreased",
+         "start": 1.56,
+         "end": 2.16
+        },
+        {
+         "word": "at",
+         "start": 2.16,
+         "end": 2.28
+        },
+        {
+         "word": "the",
+         "start": 2.28,
+         "end": 2.4
+        },
+        {
+         "word": "transplant",
+         "start": 2.4,
+         "end": 2.86
+        },
+        {
+         "word": "site",
+         "start": 2.86,
+         "end": 3.32
+        },
+        {
+         "word": "within",
+         "start": 3.32,
+         "end": 3.64
+        },
+        {
+         "word": "five",
+         "start": 3.64,
+         "end": 4.04
+        },
+        {
+         "word": "days.",
+         "start": 4.04,
+         "end": 4.501
+        }
+       ],
+       [
+        {
+         "word": "Here",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "is",
+         "start": 0.2,
+         "end": 0.36
+        },
+        {
+         "word": "the",
+         "start": 0.36,
+         "end": 0.52
+        },
+        {
+         "word": "catch,",
+         "start": 0.52,
+         "end": 1.0
+        },
+        {
+         "word": "this",
+         "start": 1.0,
+         "end": 1.28
+        },
+        {
+         "word": "is",
+         "start": 1.28,
+         "end": 1.48
+        },
+        {
+         "word": "early",
+         "start": 1.48,
+         "end": 1.92
+        },
+        {
+         "word": "stage",
+         "start": 1.92,
+         "end": 2.28
+        },
+        {
+         "word": "animal",
+         "start": 2.28,
+         "end": 2.76
+        },
+        {
+         "word": "research",
+         "start": 2.76,
+         "end": 3.24
+        },
+        {
+         "word": "and",
+         "start": 3.24,
+         "end": 3.4
+        },
+        {
+         "word": "not",
+         "start": 3.4,
+         "end": 3.6
+        },
+        {
+         "word": "an",
+         "start": 3.6,
+         "end": 3.76
+        },
+        {
+         "word": "approved",
+         "start": 3.76,
+         "end": 4.2
+        },
+        {
+         "word": "therapy.",
+         "start": 4.2,
+         "end": 4.779
+        }
+       ],
+       [
+        {
+         "word": "Barrier",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "repair",
+         "start": 0.36,
+         "end": 0.88
+        },
+        {
+         "word": "was",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "localized",
+         "start": 1.08,
+         "end": 1.72
+        },
+        {
+         "word": "to",
+         "start": 1.72,
+         "end": 1.8
+        },
+        {
+         "word": "the",
+         "start": 1.8,
+         "end": 1.96
+        },
+        {
+         "word": "injection",
+         "start": 1.96,
+         "end": 2.56
+        },
+        {
+         "word": "site",
+         "start": 2.56,
+         "end": 2.96
+        },
+        {
+         "word": "and",
+         "start": 2.96,
+         "end": 3.16
+        },
+        {
+         "word": "did",
+         "start": 3.16,
+         "end": 3.32
+        },
+        {
+         "word": "not",
+         "start": 3.32,
+         "end": 3.56
+        },
+        {
+         "word": "extend",
+         "start": 3.56,
+         "end": 3.96
+        },
+        {
+         "word": "to",
+         "start": 3.96,
+         "end": 4.16
+        },
+        {
+         "word": "distant",
+         "start": 4.16,
+         "end": 4.56
+        },
+        {
+         "word": "areas.",
+         "start": 4.56,
+         "end": 5.12
+        }
+       ],
+       [
+        {
+         "word": "Adding",
+         "start": 0.0,
+         "end": 0.467
+        },
+        {
+         "word": "lab-grown",
+         "start": 0.467,
+         "end": 0.973
+        },
+        {
+         "word": "pericytes",
+         "start": 0.973,
+         "end": 1.48
+        },
+        {
+         "word": "to",
+         "start": 1.48,
+         "end": 1.68
+        },
+        {
+         "word": "animal",
+         "start": 1.68,
+         "end": 2.04
+        },
+        {
+         "word": "brain",
+         "start": 2.04,
+         "end": 2.36
+        },
+        {
+         "word": "tissue",
+         "start": 2.36,
+         "end": 2.96
+        },
+        {
+         "word": "assisted",
+         "start": 2.96,
+         "end": 3.48
+        },
+        {
+         "word": "in",
+         "start": 3.48,
+         "end": 3.64
+        },
+        {
+         "word": "clearing",
+         "start": 3.64,
+         "end": 4.08
+        },
+        {
+         "word": "both",
+         "start": 4.08,
+         "end": 4.62
+        },
+        {
+         "word": "amyloid",
+         "start": 4.62,
+         "end": 5.16
+        },
+        {
+         "word": "and",
+         "start": 5.16,
+         "end": 5.404
+        },
+        {
+         "word": "tau.",
+         "start": 5.404,
+         "end": 5.888
+        }
+       ]
+      ]
+     }
+    ],
+    "poster": "run-007-v4.jpg",
+    "file": "run-007-v4.mp4",
+    "version": "v4",
+    "duration": "37.1 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -14.4 LUFS"
+   },
+   "finished": "2026-12-08T23:01:54+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-08T21:56:09+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Passed.",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "All claims accurately reflect the provided source facts.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "37.1 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-14.4 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     }
+    ],
+    "version": "v4"
+   },
+   "finished": "2026-12-08T23:03:09+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-08T21:56:10+00:00",
+   "status": "done",
+   "output": {
+    "title": "Lab-Grown Cells Repair Brain's Barrier in Mice!",
+    "description": "Researchers successfully used lab-grown human stem cell-derived pericytes to patch the leaky blood-brain barrier in mice. While this early-stage animal research offers exciting hope for Alzheimer's treatment, it is not yet an approved therapy and repair was limited to the injection site.\n\nSources:\nLab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer\u2019s Treatment: https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
+    "tags": [
+     "Cell Shock",
+     "Blood Brain Barrier",
+     "Alzheimers Research",
+     "Stem Cells",
+     "Pericytes",
+     "Neuroscience"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-08T23:04:40+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-08T22:58:15+00:00",
+   "status": "approved",
+   "output": {
+    "choice": null,
+    "note": "auto-approved test",
+    "by": "you"
+   },
+   "finished": "2026-12-08T22:59:31+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-08T21:07:43+00:00",
+   "agent": "scout",
+   "msg": "Searching recent papers and university news",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:11:18+00:00",
+   "agent": "scout",
+   "msg": "Stopped: No candidate story had at least 4 facts backed by exact quotes from a readable article.",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T21:49:40+00:00",
+   "agent": "scout",
+   "msg": "Searching recent papers and university news",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:50:55+00:00",
+   "agent": "scout",
+   "msg": "Picked: Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer\u2019s Treatment (Nature Neuroscience)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:50:55+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:50:58+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: C",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:50:58+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:52:49+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 31 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:52:49+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T21:54:01+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None: auto-approved test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:54:01+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:54:26+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (6/8, 12/18, 10/11, 9/12, 9/9, 11/13, 7/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:54:26+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:56:09+00:00",
+   "agent": "producer",
+   "msg": "v1 rendered: 32.5 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:56:09+00:00",
+   "agent": "qa",
+   "msg": "Checking v1",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:56:10+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:56:11+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:58:05+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:58:17+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (6/8, 11/18, 10/11, 10/12, 9/9, 11/13, 8/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:58:17+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:59:20+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 32.5 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T21:59:20+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:00:17+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:01:13+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:22:25+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:22:59+00:00",
+   "agent": "writer",
+   "msg": "Stopped: Expecting ',' delimiter: line 1 column 2337 (char 2336)",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:24:09+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None: auto-approved test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:24:09+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:24:29+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (6/8, 11/18, 10/11, 10/12, 9/9, 11/13, 8/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:24:29+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:25:54+00:00",
+   "agent": "producer",
+   "msg": "v3 rendered: 32.5 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:25:55+00:00",
+   "agent": "qa",
+   "msg": "Checking v3",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:26:00+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:26:05+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:50:13+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:58:15+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 35 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:58:15+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:59:31+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None: auto-approved test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:59:32+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T23:00:00+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (8/10, 8/12, 12/12, 11/12, 15/15, 15/15, 10/14 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T23:00:00+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T23:01:54+00:00",
+   "agent": "producer",
+   "msg": "v4 rendered: 37.1 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T23:01:54+00:00",
+   "agent": "qa",
+   "msg": "Checking v4",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T23:03:09+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T23:04:40+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v1": "run-007-v1.mp4",
+  "v2": "run-007-v2.mp4",
+  "v3": "run-007-v3.mp4",
+  "v4": "run-007-v4.mp4"
+ },
+ "updated": "2026-12-08T23:04:40+00:00"
+}

@@ -1,0 +1,157 @@
+{
+ "hash": "94fb9c14eab151f2873aa3b5c12ff4be46e9075c",
+ "url": "https://www.instagram.com/reel/DSyCzJVkacf/",
+ "platform": "instagram",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:24:28+00:00",
+ "transcript": "Take off. Put on zip up and zip tie and tie",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Take off."
+  },
+  {
+   "start": 2.0,
+   "end": 11.863,
+   "text": "Put on zip up and zip tie and tie"
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 11.863,
+  "per_min": 0.0
+ },
+ "velocity": 304.302,
+ "velocity_ratio": 0.3043,
+ "audio_trending": true,
+ "music": {
+  "id": "24838503132489450",
+  "title": "Original audio",
+  "artist": "fluently.cassie"
+ },
+ "hook": {
+  "text": "Take off.",
+  "visual": "A young woman with shoulder-length highlighted hair stands indoors in a medium shot, wearing a blue cropped top and grey sweatpants. Across the three frames she shrugs off a dark zip-up hoodie, pulling it down her arms, while a small clip-on microphone is attached to her top.",
+  "overlay_text": "Take off"
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Beginner and intermediate English learners, many in Korea and Turkey, who want quick, memorable vocabulary. They like micro-lessons that take seconds to absorb and can be replayed or saved for revision.",
+ "structure": {
+  "beats": [
+   "Spoken phrasal verb paired with a literal action so the meaning is obvious",
+   "Same action repeated with the next verb in the pair, with no explanation",
+   "Verbs come in opposites or related pairs (take off / put on, zip up)",
+   "Short enough to loop, so viewers replay and rewatch",
+   "Single continuous shot with no cuts, which feels like a real lesson"
+  ],
+  "cta": "none"
+ },
+ "why_viral": "The action is the definition. A viewer who knows no English still understands 'take off' because they see a jacket come off, so the video works for any language background and spreads across countries. The pairing of opposites, one continuous shot, and a runtime of about 12 seconds make it loop easily and easy to save. A beginner topic also reaches a huge audience.",
+ "reusable_brief": {
+  "angle": "Teach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.",
+  "hook": "Three little words that change every English verb: watch the action.",
+  "beats": [
+   "Promise: learn phrasal verbs by seeing them",
+   "Wake up: the first action of the day",
+   "Get up and turn on: the room comes alive",
+   "Put on and take off: clothes pair as opposites",
+   "Turn off and go out: leaving the house",
+   "Recap and invite viewers to replay and say them aloud"
+  ],
+  "scenes": [
+   {
+    "text": "Three little words that change every English verb. Just watch the action.",
+    "shot": {
+     "query": "alarm clock bedroom morning",
+     "alts": [
+      "woman waking up bed",
+      "bedside clock close up"
+     ],
+     "science": false
+    },
+    "target": "alarm clock ringing on a bedside table in a bright bedroom",
+    "subject": "alarm clock"
+   },
+   {
+    "text": "First, you wake up. Your eyes open and the day begins.",
+    "shot": {
+     "query": "woman waking up stretching",
+     "alts": [
+      "person wakes up in bed",
+      "girl opening eyes morning"
+     ],
+     "science": false
+    },
+    "target": "woman stretching in bed as she wakes up in morning light",
+    "subject": "woman"
+   },
+   {
+    "text": "Then you get up and turn on the light.",
+    "shot": {
+     "query": "hand turning on lamp",
+     "alts": [
+      "person switches on light",
+      "turning on bedside lamp"
+     ],
+     "science": false
+    },
+    "target": "hand pressing a lamp switch in a dim bedroom",
+    "subject": "lamp"
+   },
+   {
+    "text": "Now you put on your jacket, and later you take it off.",
+    "shot": {
+     "query": "putting on jacket",
+     "alts": [
+      "man putting on coat",
+      "woman wearing jacket indoors"
+     ],
+     "science": false
+    },
+    "target": "man pulling a jacket onto his shoulders by a door",
+    "subject": "jacket"
+   },
+   {
+    "text": "Before you leave, turn off the light and go out.",
+    "shot": {
+     "query": "leaving house closing door",
+     "alts": [
+      "person walking out front door",
+      "woman leaving home morning"
+     ],
+     "science": false
+    },
+    "target": "woman stepping through a front door and closing it behind her",
+    "subject": "door"
+   },
+   {
+    "text": "Replay this and say each verb out loud with the action.",
+    "shot": {
+     "query": "woman talking to camera smiling",
+     "alts": [
+      "student speaking english",
+      "person practicing speaking"
+     ],
+     "science": false
+    },
+    "target": "smiling woman speaking to the camera at a desk",
+    "subject": "woman"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.instagram.com/reel/DSyCzJVkacf/"
+  ],
+  "why_viral": "The visible action carries the meaning, so no translation is needed. Pairing opposites and chaining a routine in a short loop makes it easy to rewatch and save, and the beginner topic works for learners in any country."
+ },
+ "cost": {
+  "est_usd": 0.014182,
+  "input_tokens": 2957,
+  "output_tokens": 1484,
+  "calls": 2
+ }
+}

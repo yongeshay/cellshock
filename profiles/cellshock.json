@@ -1,0 +1,21 @@
+{
+  "id": "cellshock",
+  "name": "Cell Shock",
+  "niche": "biotech news",
+  "audience": "curious people with no science background",
+  "tagline": "biotech that sounds made up",
+  "accent": "#5eead4",
+  "rules": [
+    "Explain real, recent biotech news so anyone can follow.",
+    "No 'cure', 'miracle' or 'breakthrough'.",
+    "Name the journal.",
+    "Say what it is not.",
+    "30-45 seconds."
+  ],
+  "banned": ["cure", "miracle", "breakthrough"],
+  "voice": "af_heart",
+  "floor": "bio",
+  "clip_threshold": 0.26,
+  "colors": {"teal": "#5eead4", "lime": "#bef264", "pink": "#f472b6", "sky": "#7dd3fc", "white": "#f0f8fa"},
+  "bg": ["#081226", "#041e2c"]
+}

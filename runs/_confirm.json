@@ -1,0 +1,248 @@
+{
+ "t": "2026-12-10T15:41:15+00:00",
+ "brain": "gemini",
+ "threshold": 0.6,
+ "rows": [
+  {
+   "case": "rocket-clouds",
+   "target": "rocket lifting off from a launch pad",
+   "subject": "rocket",
+   "expected": "reject",
+   "frame": 0,
+   "score": 0.0,
+   "raw_score": 0.0,
+   "subject_visible": "no",
+   "seen": "A blurred low-angle view looking up at cloudy sky.",
+   "things": [
+    "clouds",
+    "sky"
+   ],
+   "action": "reject"
+  },
+  {
+   "case": "rocket-clouds",
+   "target": "rocket lifting off from a launch pad",
+   "subject": "rocket",
+   "expected": "reject",
+   "frame": 1,
+   "score": 0.0,
+   "raw_score": 0.0,
+   "subject_visible": "no",
+   "seen": "A blurry, monochrome view of clouds swirling in the sky.",
+   "things": [
+    "clouds",
+    "sky"
+   ],
+   "action": "reject"
+  },
+  {
+   "case": "rocket-clouds",
+   "target": "rocket lifting off from a launch pad",
+   "subject": "rocket",
+   "expected": "reject",
+   "frame": 2,
+   "score": 0.0,
+   "raw_score": 0.0,
+   "subject_visible": "no",
+   "seen": "Choppy water churning and splashing in the ocean.",
+   "things": [
+    "water",
+    "waves"
+   ],
+   "action": "reject"
+  },
+  {
+   "case": "turbines-field",
+   "target": "wind turbines rotating in a field",
+   "subject": "turbines",
+   "expected": "reject",
+   "frame": 0,
+   "score": 0.0,
+   "raw_score": 0.0,
+   "subject_visible": "no",
+   "seen": "A wide shot of a plowed field stretching towards the horizon under an overcast s",
+   "things": [
+    "landscape",
+    "field",
+    "horizon"
+   ],
+   "action": "reject"
+  },
+  {
+   "case": "turbines-field",
+   "target": "wind turbines rotating in a field",
+   "subject": "turbines",
+   "expected": "reject",
+   "frame": 1,
+   "score": 0.0,
+   "raw_score": 0.0,
+   "subject_visible": "no",
+   "seen": "A rural landscape is viewed from a distance under a pale sky.",
+   "things": [
+    "field",
+    "trees",
+    "buildings",
+    "sky"
+   ],
+   "action": "reject"
+  },
+  {
+   "case": "turbines-field",
+   "target": "wind turbines rotating in a field",
+   "subject": "turbines",
+   "expected": "reject",
+   "frame": 2,
+   "score": 0.0,
+   "raw_score": 0.0,
+   "subject_visible": "no",
+   "seen": "An overcast sky dominates the frame above a distant line of trees.",
+   "things": [
+    "sky",
+    "trees",
+    "building"
+   ],
+   "action": "reject"
+  },
+  {
+   "case": "jellyfish",
+   "target": "jellyfish swimming in dark water",
+   "subject": "jellyfish",
+   "expected": "accept",
+   "frame": 0,
+   "score": 0.9,
+   "raw_score": 0.9,
+   "subject_visible": "clearly",
+   "seen": "Several jellyfish are swimming in blue water.",
+   "things": [
+    "jellyfish",
+    "water"
+   ],
+   "action": "ok"
+  },
+  {
+   "case": "jellyfish",
+   "target": "jellyfish swimming in dark water",
+   "subject": "jellyfish",
+   "expected": "accept",
+   "frame": 1,
+   "score": 0.9,
+   "raw_score": 0.9,
+   "subject_visible": "clearly",
+   "seen": "A jellyfish floats through blue water.",
+   "things": [
+    "jellyfish",
+    "water"
+   ],
+   "action": "ok"
+  },
+  {
+   "case": "jellyfish",
+   "target": "jellyfish swimming in dark water",
+   "subject": "jellyfish",
+   "expected": "accept",
+   "frame": 2,
+   "error": "Gemini API error 503"
+  },
+  {
+   "case": "locomotive",
+   "target": "steam locomotive pulling a train",
+   "subject": "locomotive",
+   "expected": "accept",
+   "frame": 0,
+   "score": 0.5,
+   "raw_score": 0.5,
+   "subject_visible": "partly",
+   "seen": "a person wearing dark pants and an orange vest stands near the open door of a tr",
+   "things": [
+    "person",
+    "clothing",
+    "train car",
+    "doorway"
+   ],
+   "action": "reject"
+  },
+  {
+   "case": "locomotive",
+   "target": "steam locomotive pulling a train",
+   "subject": "locomotive",
+   "expected": "accept",
+   "frame": 1,
+   "score": 0.85,
+   "raw_score": 0.85,
+   "subject_visible": "clearly",
+   "seen": "A steam locomotive billowing thick smoke into the sky.",
+   "things": [
+    "steam locomotive",
+    "smoke",
+    "sky",
+    "buildings"
+   ],
+   "action": "ok"
+  },
+  {
+   "case": "locomotive",
+   "target": "steam locomotive pulling a train",
+   "subject": "locomotive",
+   "expected": "accept",
+   "frame": 2,
+   "error": "Gemini API error 503"
+  },
+  {
+   "case": "waves",
+   "target": "ocean waves breaking on a sandy beach",
+   "subject": "waves",
+   "expected": "accept",
+   "frame": 0,
+   "score": 0.9,
+   "raw_score": 0.9,
+   "subject_visible": "clearly",
+   "seen": "A view of the ocean with waves and part of a pier in the distance.",
+   "things": [
+    "ocean",
+    "waves",
+    "pier",
+    "sky"
+   ],
+   "action": "ok"
+  },
+  {
+   "case": "waves",
+   "target": "ocean waves breaking on a sandy beach",
+   "subject": "waves",
+   "expected": "accept",
+   "frame": 1,
+   "score": 0.9,
+   "raw_score": 0.9,
+   "subject_visible": "clearly",
+   "seen": "A view of the open ocean with gentle waves washing ashore under an overcast sky.",
+   "things": [
+    "ocean",
+    "waves",
+    "sky"
+   ],
+   "action": "ok"
+  },
+  {
+   "case": "waves",
+   "target": "ocean waves breaking on a sandy beach",
+   "subject": "waves",
+   "expected": "accept",
+   "frame": 2,
+   "score": 0.9,
+   "raw_score": 0.9,
+   "subject_visible": "clearly",
+   "seen": "A view of the open ocean with gentle waves rolling towards the foreground.",
+   "things": [
+    "sea",
+    "waves",
+    "sky"
+   ],
+   "action": "ok"
+  }
+ ],
+ "regressions_rejected": 2,
+ "regressions": 2,
+ "controls_accepted": 3,
+ "controls": 3,
+ "errors": 2
+}

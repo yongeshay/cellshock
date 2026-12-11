@@ -1,0 +1,191 @@
+{
+ "id": "run-028",
+ "profileId": "bedwetting-and-potty-training",
+ "floor": "bedwetting-and-potty-training",
+ "brand": "Bedwetting and potty training",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Reframe bedwetting as a signal the sleeping brain hasn't learned yet, not a behavior problem. Present gentle alarm training, with a practice run and rewards, as a way to teach that signal.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Reframe bedwetting as a signal the sleeping brain hasn't learned yet, not a behavior problem. Present gentle alarm training, with a practice run and rewards, as a way to teach that signal.",
+  "hook": "Your child isn't lazy, and they aren't doing it on purpose.",
+  "beats": [
+   "Name the tired-parent pain of wet sheets",
+   "Reframe: it's not a choice or laziness",
+   "Explain the brain-bladder signal in simple words",
+   "Introduce the alarm as a teaching tool",
+   "Practice in daytime so it isn't scary",
+   "Celebrate dry mornings with small rewards",
+   "Close with patience and kindness"
+  ],
+  "scenes": [
+   {
+    "text": "Your child isn't lazy, and they aren't wetting the bed on purpose.",
+    "shot": {
+     "query": "parent stripping wet bed sheets",
+     "alts": [
+      "mother changing bedsheets morning",
+      "laundry basket bedroom sheets"
+     ],
+     "science": false
+    },
+    "target": "tired parent pulling sheets off a child's bed in morning light",
+    "subject": "sheets"
+   },
+   {
+    "text": "Most of the time, their sleeping body just hasn't learned the signal yet.",
+    "shot": {
+     "query": "child sleeping peacefully bed night",
+     "alts": [
+      "kid asleep nightlight bedroom",
+      "boy sleeping under blanket"
+     ],
+     "science": false
+    },
+    "target": "young child sleeping under a blanket with a soft night light glowing",
+    "subject": "child"
+   },
+   {
+    "text": "The bladder sends a message, but a deep-sleeping brain doesn't always answer.",
+    "shot": {
+     "query": "brain neurons animation signals",
+     "alts": [
+      "brain activity glowing synapses",
+      "neural network firing animation"
+     ],
+     "science": true
+    },
+    "target": "glowing brain with neurons firing signals along pathways",
+    "subject": "brain"
+   },
+   {
+    "text": "A bedwetting alarm helps teach that connection by waking them at the first drops.",
+    "shot": {
+     "query": "small device nightstand bedroom night",
+     "alts": [
+      "bedside alarm lamp dark room",
+      "nightstand glowing light child bed"
+     ],
+     "science": false
+    },
+    "target": "small glowing device on a nightstand beside a child's bed at night",
+    "subject": "nightstand"
+   },
+   {
+    "text": "Try it together in daylight, so the sound never feels like a scary surprise.",
+    "shot": {
+     "query": "parent talking to child bedroom",
+     "alts": [
+      "mother explaining to kid sitting bed",
+      "father and daughter chatting bed"
+     ],
+     "science": false
+    },
+    "target": "parent sitting on a bed explaining something calmly to a smiling child",
+    "subject": "parent"
+   },
+   {
+    "text": "Add a sticker chart, and every dry morning becomes a small celebration.",
+    "shot": {
+     "query": "child placing stickers on chart",
+     "alts": [
+      "kid sticker reward chart",
+      "hand putting star sticker calendar"
+     ],
+     "science": false
+    },
+    "target": "child's hand pressing a star sticker onto a colorful chart",
+    "subject": "stickers"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.instagram.com/reel/Dd4lg4wPE_X/"
+  ],
+  "why_viral": "Name a private pain, reframe it as nothing to be ashamed of, then show a calm, doable fix. Parents save and share it because it takes the shame away and gives them one clear next step."
+ },
+ "niche_report": {
+  "name": "Bedwetting and potty training",
+  "tagline": "Bedwetting and potty training, explained",
+  "audience": "Bedwetting and potty training viewers (about 9,753,692 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "f1d527bee6da6953ee7207c124c60087c4f739aa",
+  "score": 0.23769,
+  "rank": 10,
+  "niche": "bedwetting-and-potty-training"
+ }
+}

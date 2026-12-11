@@ -1,0 +1,158 @@
+{
+ "slug": "speaking-english-practice",
+ "name": "Speaking English practice",
+ "hashtags": [
+  "speakenglish",
+  "shadowingtechnique",
+  "englishpodcast",
+  "beginnerenglish",
+  "learnenglish"
+ ],
+ "source": "derived",
+ "category": "education / language learning",
+ "generated_at": 1797003856,
+ "audience": {
+  "creator_followers_sum": 2608700,
+  "playstore_installs_proxy": 120000000,
+  "estimated_total": 122608700
+ },
+ "posting_velocity": {
+  "posts_per_day": 0.023,
+  "by_platform": {
+   "instagram": 0.016,
+   "tiktok": 0.007
+  }
+ },
+ "competition": {
+  "distinct_creators": 16,
+  "median_followers": 154300.0
+ },
+ "sample_count": 35,
+ "top_music": [
+  {
+   "title": "оригінальний аудіозапис",
+   "artist": "Walk&Talk",
+   "uses": 1
+  },
+  {
+   "title": "original sound - Peaceful Melody World",
+   "artist": "Peaceful Melody World",
+   "uses": 1
+  },
+  {
+   "title": "Clarity Twilight",
+   "artist": "Troy Comal",
+   "uses": 1
+  },
+  {
+   "title": "original sound - Elevate your english skills",
+   "artist": "Elevate your english skills",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "fluencyninja",
+   "uses": 1
+  }
+ ],
+ "samples": [
+  {
+   "url": "https://www.instagram.com/p/Dafr4GAKtIj/",
+   "platform": "instagram",
+   "views": 16529063,
+   "followers": null,
+   "velocity": 4385.26,
+   "score": 4.38526,
+   "title": "If you want to stop translating sentences in your head and start speaking English naturally, you need to stop memorizing"
+  },
+  {
+   "url": "https://www.instagram.com/p/DfsPcMkTeDO/",
+   "platform": "instagram",
+   "views": 981495,
+   "followers": null,
+   "velocity": 1465.855,
+   "score": 1.46585,
+   "title": "Shadowing helps you speak English more naturally. 🎧\n\nListen to my voice and say it with me. Try it 2 or 3 times.\n\nDo you"
+  },
+  {
+   "url": "https://www.instagram.com/p/DP8yRSsiNyJ/",
+   "platform": "instagram",
+   "views": 1406125,
+   "followers": null,
+   "velocity": 139.778,
+   "score": 0.13978,
+   "title": "Fluency shadowing practice to help you master those everyday sentences you’ll use over and over again. \n\nIf you want mor"
+  },
+  {
+   "url": "https://www.tiktok.com/@walk.and.talk.podcast/video/7713938565583260946",
+   "platform": "tiktok",
+   "views": 3200000,
+   "followers": 690500,
+   "velocity": 11968.0,
+   "score": 0.01733,
+   "title": "How to start speaking in English without translating | ENGLISH PODCAST \n\nWelcome to Walk&Talk, the English podcast for l"
+  },
+  {
+   "url": "https://www.instagram.com/p/DcOR9DII3rU/",
+   "platform": "instagram",
+   "views": 23284,
+   "followers": null,
+   "velocity": 8.503,
+   "score": 0.0085,
+   "title": "🎙️ English Shadowing Practice | Speak English with Confidence\n\n🎙️ تمرین شدوینگ انگلیسی | با اعتمادبه‌نفس انگلیسی صحبت کن"
+  },
+  {
+   "url": "https://www.tiktok.com/@dailyenglish290/video/7663220670641294606",
+   "platform": "tiktok",
+   "views": 4200000,
+   "followers": 179800,
+   "velocity": 1183.91,
+   "score": 0.00658,
+   "title": "Speaking challenge #speaking #reading #practice #englishspeaking #improveyourenglish "
+  },
+  {
+   "url": "https://www.tiktok.com/@alpha_lenniee/video/7690219516437056789",
+   "platform": "tiktok",
+   "views": 1500000,
+   "followers": 128800,
+   "velocity": 832.679,
+   "score": 0.00646,
+   "title": "Replying to @The Dough House- Mufaro Cakes I’ve been ITCHING to make this video! Useful tips that I’ve curated over the "
+  },
+  {
+   "url": "https://www.tiktok.com/@chatterfoxfluency/video/7681824894157344031",
+   "platform": "tiktok",
+   "views": 446700,
+   "followers": 102500,
+   "velocity": 190.544,
+   "score": 0.00186,
+   "title": "Speak Like Obama: American English Shadowing\nShadow the rhythm, stress, pauses, pace, and intonation as closely as you c"
+  },
+  {
+   "url": "https://www.tiktok.com/@nhatkihoctiengcualim/video/7277965121857670418",
+   "platform": "tiktok",
+   "views": 1800000,
+   "followers": 47700,
+   "velocity": 63.238,
+   "score": 0.00133,
+   "title": "Day 1 shadowing #shadowingday1#shadowingchallenge #learnenglish #shadowingtechnique #speaking #Master2022byTikTok "
+  },
+  {
+   "url": "https://www.tiktok.com/@speakenglish_999/video/7515924662203845910",
+   "platform": "tiktok",
+   "views": 8400000,
+   "followers": 601200,
+   "velocity": 642.608,
+   "score": 0.00107,
+   "title": "One More Time🕰️\n#english \n#studyenglish \n#speakenglish \n#readingenglish \n#motivation \n#fyp"
+  }
+ ],
+ "score": 0.006525,
+ "platform_coverage": {
+  "youtube": 19,
+  "tiktok": 8,
+  "instagram": 8
+ },
+ "coverage_note": "19 samples metadata_partial",
+ "fallback": false
+}

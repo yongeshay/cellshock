@@ -1,0 +1,43 @@
+{
+ "hash": "ab7773234515008103e2aa52dc8041f77e031c4e",
+ "url": "https://www.instagram.com/reel/C9pfyohyqKJ/",
+ "platform": "instagram",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:26:17+00:00",
+ "transcript": "Maybe the sweet",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 1.414,
+   "text": "Maybe the sweet"
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 1.414,
+  "per_min": 0.0
+ },
+ "velocity": 152.625,
+ "velocity_ratio": 0.15262,
+ "audio_trending": true,
+ "music": {
+  "id": "423716653762087",
+  "title": "Original audio",
+  "artist": "lemon_ice_.d"
+ },
+ "hook": {
+  "text": "Maybe the sweet",
+  "visual": "",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "error": "JSONDecodeError: Extra data: line 1 column 3241 (char 3240)",
+ "cost": {
+  "est_usd": 0.014628,
+  "input_tokens": 2254,
+  "output_tokens": 1654,
+  "calls": 2
+ }
+}

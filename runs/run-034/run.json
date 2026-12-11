@@ -1,0 +1,204 @@
+{
+ "id": "run-034",
+ "profileId": "korean-skincare-routines",
+ "floor": "korean-skincare-routines",
+ "brand": "Korean skincare routines",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "A calm 'pharmacy aisle checklist' for a Korea trip, organized by skin problem instead of by brand. Each category gets one clear when-to-use cue, so viewers can walk into a Seoul pharmacy knowing what to ask for.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "A calm 'pharmacy aisle checklist' for a Korea trip, organized by skin problem instead of by brand. Each category gets one clear when-to-use cue, so viewers can walk into a Seoul pharmacy knowing what to ask for.",
+  "hook": "Packing for Seoul? Leave room in your suitcase for five pharmacy finds.",
+  "beats": [
+   "Hook: promise a five-item pharmacy list for a Korea trip",
+   "Scar-fading gel for after a blemish has fully healed",
+   "Centella cream for dry, stressed, sensitive skin",
+   "Pimple patches chosen by the stage of the blemish",
+   "Gentle retinol serum for early fine lines",
+   "Soothing barrier mask as a calming finish",
+   "CTA: save the list before you fly"
+  ],
+  "scenes": [
+   {
+    "text": "Packing for Seoul? Leave room in your suitcase for five pharmacy finds.",
+    "shot": {
+     "query": "packing suitcase skincare products",
+     "alts": [
+      "travel suitcase cosmetics",
+      "woman packing luggage bed"
+     ],
+     "science": false
+    },
+    "target": "hands placing skincare bottles into an open suitcase on a bed",
+    "subject": "suitcase"
+   },
+   {
+    "text": "First, a scar-fading gel, used only once the blemish has fully healed.",
+    "shot": {
+     "query": "applying gel on cheek",
+     "alts": [
+      "woman applying face gel",
+      "fingertip gel skin closeup"
+     ],
+     "science": false
+    },
+    "target": "fingertip smoothing clear gel onto a woman's cheek in soft light",
+    "subject": "gel"
+   },
+   {
+    "text": "Next, a centella cream for skin that feels dry, tight or stressed.",
+    "shot": {
+     "query": "face cream jar moisturizing",
+     "alts": [
+      "moisturizer application face",
+      "centella leaves cream"
+     ],
+     "science": false
+    },
+    "target": "woman scooping white cream from a jar and patting it on her",
+    "subject": "cream jar"
+   },
+   {
+    "text": "Third, pimple patches. Pick the type that matches your blemish stage.",
+    "shot": {
+     "query": "pimple patch applying",
+     "alts": [
+      "acne patch on chin",
+      "hydrocolloid patch face"
+     ],
+     "science": false
+    },
+    "target": "finger pressing a small round patch onto a chin blemish",
+    "subject": "patch"
+   },
+   {
+    "text": "Fourth, a gentle retinol serum to soften early fine lines at night.",
+    "shot": {
+     "query": "serum dropper bottle face",
+     "alts": [
+      "night skincare serum",
+      "dropper serum hand"
+     ],
+     "science": false
+    },
+    "target": "glass dropper releasing golden serum drops above a woman's palm",
+    "subject": "dropper"
+   },
+   {
+    "text": "Last, a soothing mask to calm and rebuild your skin barrier.",
+    "shot": {
+     "query": "woman sheet mask relaxing",
+     "alts": [
+      "face mask spa evening",
+      "sheet mask face closeup"
+     ],
+     "science": false
+    },
+    "target": "woman lying with a white sheet mask on her face",
+    "subject": "sheet mask"
+   },
+   {
+    "text": "Save this list now, so it's ready when your flight lands.",
+    "shot": {
+     "query": "Seoul pharmacy street night",
+     "alts": [
+      "Seoul street shopping",
+      "Korea city neon evening"
+     ],
+     "science": false
+    },
+    "target": "busy Seoul street with glowing shop signs and pedestrians at dusk",
+    "subject": "street"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.tiktok.com/@drsean.skin/video/7673369482273918228"
+  ],
+  "why_viral": "A numbered list tied to a real travel moment makes it feel like a screenshot-worthy checklist. Pairing each item with a specific when-to-use cue (after healing, overnight, stressed skin) lets viewers self-select and stay to the end. The save-it-for-the-trip CTA fits the content itself."
+ },
+ "niche_report": {
+  "name": "Korean skincare routines",
+  "tagline": "Korean skincare routines, explained",
+  "audience": "Korean skincare routines viewers (about 21,998,600 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "4211451e07f8640146800c1329989dc40b0a0cb8",
+  "score": 0.034641000000000005,
+  "rank": 16,
+  "niche": "korean-skincare-routines"
+ }
+}

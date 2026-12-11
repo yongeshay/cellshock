@@ -1,0 +1,551 @@
+{
+ "id": "run-026",
+ "profileId": "bedwetting-and-potty-training",
+ "floor": "bedwetting-and-potty-training",
+ "brand": "Bedwetting and potty training",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Reframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:34:01+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "Reframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.",
+     "source": "derived brief",
+     "url": "https://www.tiktok.com/@bienesal/video/7703309584546532630",
+     "date": "2026-12-11",
+     "why": "Recognition of a shared private struggle, then a reframe from shame to biology and a small, doable plan. Parents feel seen and relieved, so they save and share.",
+     "facts": [
+      "Name the 3 a.m. moment every parent knows",
+      "Show the quiet cleanup with no blame",
+      "Explain that night dryness depends on body development, not effort",
+      "Give one calm habit for tomorrow evening",
+      "Close with reassurance that this phase passes"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "Reframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.",
+      "url": "https://www.tiktok.com/@bienesal/video/7703309584546532630"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:34:01+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:34:01+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Woke up to a wet bed again? Read this before you feel bad."
+     },
+     {
+      "id": "B",
+      "text": "A wet bed at 3 a.m. isn't failure. It's a body still growing."
+     },
+     {
+      "id": "C",
+      "text": "Stripping the sheets again? Night dryness depends on development, not effort."
+     }
+    ],
+    "angle": "Reframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.",
+    "recommended": "A"
+   },
+   "finished": "2026-12-11T16:34:02+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:34:02+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Woke up to a wet bed again? Read this before you feel bad."
+     },
+     {
+      "id": "B",
+      "text": "A wet bed at 3 a.m. isn't failure. It's a body still growing."
+     },
+     {
+      "id": "C",
+      "text": "Stripping the sheets again? Night dryness depends on development, not effort."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "It's three in the morning, and the bed is wet again.",
+      "shot": {
+       "query": "parent entering child bedroom night",
+       "alts": [
+        "dark bedroom flashlight",
+        "mother checking sleeping child"
+       ],
+       "science": false
+      },
+      "target": "parent walking into a dim bedroom toward a sleeping child",
+      "subject": "bedroom",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Before you sigh, remember your child didn't choose this.",
+      "shot": {
+       "query": "sad child sitting on bed",
+       "alts": [
+        "embarrassed boy pajamas",
+        "child hugging pillow night"
+       ],
+       "science": false
+      },
+      "target": "small child in pajamas sitting on a bed looking down",
+      "subject": "child",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Night dryness depends on hormones and the bladder maturing, not on trying harder.",
+      "shot": {
+       "query": "child bladder anatomy animation",
+       "alts": [
+        "human body hormone animation",
+        "kidney bladder 3d"
+       ],
+       "science": true
+      },
+      "target": "animated bladder kidneys inside a child's body outline",
+      "subject": "bladder",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Stay calm, swap the sheets, and keep the lights low.",
+      "shot": {
+       "query": "changing bed sheets night",
+       "alts": [
+        "mother making bed",
+        "fresh sheets bedroom"
+       ],
+       "science": false
+      },
+      "target": "hands pulling a fresh sheet onto a mattress in low light",
+      "subject": "sheets",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Tomorrow, try fewer drinks near bedtime and one last bathroom trip.",
+      "shot": {
+       "query": "child brushing teeth bathroom",
+       "alts": [
+        "toddler toilet bedtime routine",
+        "kid bathroom before bed"
+       ],
+       "science": false
+      },
+      "target": "child in a bathroom at bedtime near a toilet sink",
+      "subject": "toilet",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Every child learns at their own pace, and this phase passes. Follow Bedwetting and potty training for more.",
+      "shot": {
+       "query": "parent hugging child morning",
+       "alts": [
+        "mother kissing sleeping child",
+        "father child cuddle bed"
+       ],
+       "science": false
+      },
+      "target": "parent hugging a smiling child on a bed in morning light",
+      "subject": "parent",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 72,
+    "seconds": 28,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "bedwetting-and-potty-training",
+     "name": "Bedwetting and potty training",
+     "tagline": "Bedwetting and potty training, explained",
+     "accent": "#dd765f",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "Woke up to a wet bed again? Read this before you feel bad.",
+      "shot": {
+       "query": "parent entering child bedroom night",
+       "alts": [
+        "dark bedroom flashlight",
+        "mother checking sleeping child"
+       ],
+       "science": false
+      },
+      "target": "parent walking into a dim bedroom toward a sleeping child",
+      "subject": "bedroom",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Before you sigh, remember your child didn't choose this.",
+      "shot": {
+       "query": "sad child sitting on bed",
+       "alts": [
+        "embarrassed boy pajamas",
+        "child hugging pillow night"
+       ],
+       "science": false
+      },
+      "target": "small child in pajamas sitting on a bed looking down",
+      "subject": "child",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Night dryness depends on hormones and the bladder maturing, not on trying harder.",
+      "shot": {
+       "query": "child bladder anatomy animation",
+       "alts": [
+        "human body hormone animation",
+        "kidney bladder 3d"
+       ],
+       "science": true
+      },
+      "target": "animated bladder kidneys inside a child's body outline",
+      "subject": "bladder",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Stay calm, swap the sheets, and keep the lights low.",
+      "shot": {
+       "query": "changing bed sheets night",
+       "alts": [
+        "mother making bed",
+        "fresh sheets bedroom"
+       ],
+       "science": false
+      },
+      "target": "hands pulling a fresh sheet onto a mattress in low light",
+      "subject": "sheets",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Tomorrow, try fewer drinks near bedtime and one last bathroom trip.",
+      "shot": {
+       "query": "child brushing teeth bathroom",
+       "alts": [
+        "toddler toilet bedtime routine",
+        "kid bathroom before bed"
+       ],
+       "science": false
+      },
+      "target": "child in a bathroom at bedtime near a toilet sink",
+      "subject": "toilet",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Every child learns at their own pace, and this phase passes. Follow Bedwetting and potty training for more.",
+      "shot": {
+       "query": "parent hugging child morning",
+       "alts": [
+        "mother kissing sleeping child",
+        "father child cuddle bed"
+       ],
+       "science": false
+      },
+      "target": "parent hugging a smiling child on a bed in morning light",
+      "subject": "parent",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:34:08+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:34:08+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "A",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:34:08+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:34:01+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (Reframe the wet bed as a night-time sign of a growing body, not a failure, and w)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:01+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:02+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:02+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:08+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 6 scenes, about 28 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:08+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook A",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Reframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.",
+  "hook": "Woke up to a wet bed again? Read this before you feel bad.",
+  "beats": [
+   "Name the 3 a.m. moment every parent knows",
+   "Show the quiet cleanup with no blame",
+   "Explain that night dryness depends on body development, not effort",
+   "Give one calm habit for tomorrow evening",
+   "Close with reassurance that this phase passes"
+  ],
+  "scenes": [
+   {
+    "text": "It's three in the morning and the bed is wet again.",
+    "shot": {
+     "query": "parent entering child bedroom night",
+     "alts": [
+      "dark bedroom flashlight",
+      "mother checking sleeping child"
+     ],
+     "science": false
+    },
+    "target": "parent walking into a dim bedroom toward a sleeping child",
+    "subject": "bedroom"
+   },
+   {
+    "text": "Before you sigh, remember your child didn't choose this.",
+    "shot": {
+     "query": "sad child sitting on bed",
+     "alts": [
+      "embarrassed boy pajamas",
+      "child hugging pillow night"
+     ],
+     "science": false
+    },
+    "target": "small child in pajamas sitting on a bed looking down",
+    "subject": "child"
+   },
+   {
+    "text": "Night dryness depends on hormones and the bladder maturing, not on trying harder.",
+    "shot": {
+     "query": "child bladder anatomy animation",
+     "alts": [
+      "human body hormone animation",
+      "kidney bladder 3d"
+     ],
+     "science": true
+    },
+    "target": "animated bladder and kidneys inside a child's body outline",
+    "subject": "bladder"
+   },
+   {
+    "text": "Stay calm, swap the sheets, and keep the lights low.",
+    "shot": {
+     "query": "changing bed sheets night",
+     "alts": [
+      "mother making bed",
+      "fresh sheets bedroom"
+     ],
+     "science": false
+    },
+    "target": "hands pulling a fresh sheet onto a mattress in low light",
+    "subject": "sheets"
+   },
+   {
+    "text": "Tomorrow, try fewer drinks near bedtime and one last bathroom trip.",
+    "shot": {
+     "query": "child brushing teeth bathroom",
+     "alts": [
+      "toddler toilet bedtime routine",
+      "kid bathroom before bed"
+     ],
+     "science": false
+    },
+    "target": "child in a bathroom at bedtime near a toilet and sink",
+    "subject": "toilet"
+   },
+   {
+    "text": "Every child learns at their own pace, and yours is doing fine.",
+    "shot": {
+     "query": "parent hugging child morning",
+     "alts": [
+      "mother kissing sleeping child",
+      "father child cuddle bed"
+     ],
+     "science": false
+    },
+    "target": "parent hugging a smiling child on a bed in morning light",
+    "subject": "parent"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.tiktok.com/@bienesal/video/7703309584546532630"
+  ],
+  "why_viral": "Recognition of a shared private struggle, then a reframe from shame to biology and a small, doable plan. Parents feel seen and relieved, so they save and share."
+ },
+ "niche_report": {
+  "name": "Bedwetting and potty training",
+  "tagline": "Bedwetting and potty training, explained",
+  "audience": "Bedwetting and potty training viewers (about 9,753,692 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:34:08+00:00",
+ "autoloop": {
+  "hash": "631109f9b5d3813d2619a9fe237076437229feb9",
+  "score": 0.55944,
+  "rank": 8,
+  "niche": "bedwetting-and-potty-training"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2474,
+  "output_tokens": 799,
+  "web_searches": 0,
+  "est_usd": 0.012938,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2474,
+    "output_tokens": 799,
+    "web_searches": 0,
+    "est_usd": 0.012938
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 570,
+    "output_tokens": 92,
+    "web_searches": 0,
+    "est_usd": 0.00206
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1904,
+    "output_tokens": 707,
+    "web_searches": 0,
+    "est_usd": 0.010878
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

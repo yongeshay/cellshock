@@ -1,0 +1,204 @@
+{
+ "id": "run-033",
+ "profileId": "speaking-english-practice",
+ "floor": "speaking-english-practice",
+ "brand": "Speaking English practice",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Stop practicing English with dull textbook lines. Shadow honest, emotional speech, because feeling something is what makes phrases stick in your memory.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Stop practicing English with dull textbook lines. Shadow honest, emotional speech, because feeling something is what makes phrases stick in your memory.",
+  "hook": "Your English practice is boring because the sentences mean nothing to you.",
+  "beats": [
+   "Call out the problem with textbook sentences",
+   "Tell the viewer to pick a short, honest clip",
+   "Show the method: play one line, then repeat it right after",
+   "Copy the pauses and breathing, not just the words",
+   "Explain that emotion helps memory",
+   "Give a one-week challenge",
+   "End with a small action for tonight"
+  ],
+  "scenes": [
+   {
+    "text": "Your English practice feels boring because those textbook sentences mean nothing to you.",
+    "shot": {
+     "query": "closed textbook on desk",
+     "alts": [
+      "student bored studying",
+      "stack of books table"
+     ],
+     "science": false
+    },
+    "target": "closed textbook on a wooden desk beside a coffee cup",
+    "subject": "textbook"
+   },
+   {
+    "text": "Pick a short clip where someone speaks slowly, honestly, and from the heart.",
+    "shot": {
+     "query": "person watching laptop headphones",
+     "alts": [
+      "woman wearing headphones desk",
+      "watching video on laptop"
+     ],
+     "science": false
+    },
+    "target": "woman wearing headphones watching a video on a laptop",
+    "subject": "headphones"
+   },
+   {
+    "text": "Play one sentence, then say it right after them, matching the rhythm.",
+    "shot": {
+     "query": "hand pausing laptop video",
+     "alts": [
+      "finger touching laptop trackpad",
+      "typing laptop close up"
+     ],
+     "science": false
+    },
+    "target": "hand tapping the trackpad of a laptop playing a video",
+    "subject": "hand"
+   },
+   {
+    "text": "Copy the pauses and the breath, not only the words.",
+    "shot": {
+     "query": "woman speaking softly window",
+     "alts": [
+      "young woman talking to herself",
+      "woman whispering at home"
+     ],
+     "science": false
+    },
+    "target": "young woman speaking softly beside a sunlit window",
+    "subject": "woman"
+   },
+   {
+    "text": "When a sentence moves you, your brain keeps it much longer.",
+    "shot": {
+     "query": "brain neurons animation",
+     "alts": [
+      "brain activity glowing",
+      "neural network visualization"
+     ],
+     "science": true
+    },
+    "target": "glowing brain with firing neurons in an animated render",
+    "subject": "brain"
+   },
+   {
+    "text": "Do this every day for one week and watch your voice change.",
+    "shot": {
+     "query": "marking calendar with pen",
+     "alts": [
+      "hand crossing off calendar days",
+      "wall calendar close up"
+     ],
+     "science": false
+    },
+    "target": "hand marking a day on a wall calendar with a pen",
+    "subject": "calendar"
+   },
+   {
+    "text": "Tonight, choose one honest sentence and say it out loud.",
+    "shot": {
+     "query": "woman sitting bed night lamp",
+     "alts": [
+      "person speaking bedroom evening",
+      "cozy bedroom lamp night"
+     ],
+     "science": false
+    },
+    "target": "woman sitting on a bed beside a glowing lamp at night",
+    "subject": "lamp"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.tiktok.com/@nhatkihoctiengcualim/video/7277965121857670418"
+  ],
+  "why_viral": "Make learners feel something while they practice. A slow, honest, relatable sentence is easy to repeat and emotional enough to remember, and a simple 'try it for a week' challenge gives viewers something to act on."
+ },
+ "niche_report": {
+  "name": "Speaking English practice",
+  "tagline": "Speaking English practice, explained",
+  "audience": "Speaking English practice viewers (about 122,608,700 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "12ed6357cc8621b1ee9c8b391b483d21af455845",
+  "score": 0.037944,
+  "rank": 15,
+  "niche": "speaking-english-practice"
+ }
+}

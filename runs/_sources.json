@@ -1,0 +1,198 @@
+{
+ "t": "2026-12-11T01:26:55+00:00",
+ "n": 12,
+ "queries": [
+  "elephant walking",
+  "elephant walking through dry grass",
+  "honey bee on a flower"
+ ],
+ "sources": {
+  "pexels": {
+   "elephant walking": {
+    "skipped": "PEXELS_API_KEY is not set"
+   },
+   "elephant walking through dry grass": {
+    "skipped": "PEXELS_API_KEY is not set"
+   },
+   "honey bee on a flower": {
+    "skipped": "PEXELS_API_KEY is not set"
+   }
+  },
+  "pixabay": {
+   "elephant walking": {
+    "count": 12,
+    "vertical": 1,
+    "samples": [
+     {
+      "id": "pb:302978",
+      "w": 1080,
+      "h": 1891,
+      "duration": 5.0
+     },
+     {
+      "id": "pb:126215",
+      "w": 1920,
+      "h": 1080,
+      "duration": 9.0
+     },
+     {
+      "id": "pb:126210",
+      "w": 1920,
+      "h": 1080,
+      "duration": 13.0
+     }
+    ]
+   },
+   "elephant walking through dry grass": {
+    "count": 12,
+    "vertical": 2,
+    "samples": [
+     {
+      "id": "pb:149590",
+      "w": 1080,
+      "h": 1920,
+      "duration": 10.0
+     },
+     {
+      "id": "pb:149591",
+      "w": 1080,
+      "h": 1920,
+      "duration": 22.0
+     },
+     {
+      "id": "pb:81812",
+      "w": 1920,
+      "h": 1080,
+      "duration": 9.0
+     }
+    ]
+   },
+   "honey bee on a flower": {
+    "count": 12,
+    "vertical": 3,
+    "samples": [
+     {
+      "id": "pb:237328",
+      "w": 1080,
+      "h": 1920,
+      "duration": 19.0
+     },
+     {
+      "id": "pb:237327",
+      "w": 1080,
+      "h": 1920,
+      "duration": 14.0
+     },
+     {
+      "id": "pb:237324",
+      "w": 1080,
+      "h": 1920,
+      "duration": 6.0
+     }
+    ]
+   }
+  },
+  "mixkit": {
+   "elephant walking": {
+    "count": 10,
+    "vertical": 0,
+    "samples": [
+     {
+      "id": "mx:3661",
+      "w": null,
+      "h": null,
+      "duration": null
+     },
+     {
+      "id": "mx:11062",
+      "w": null,
+      "h": null,
+      "duration": null
+     },
+     {
+      "id": "mx:11077",
+      "w": null,
+      "h": null,
+      "duration": null
+     }
+    ]
+   },
+   "elephant walking through dry grass": {
+    "count": 0,
+    "vertical": 0,
+    "samples": []
+   },
+   "honey bee on a flower": {
+    "count": 5,
+    "vertical": 0,
+    "samples": [
+     {
+      "id": "mx:1879",
+      "w": null,
+      "h": null,
+      "duration": null
+     },
+     {
+      "id": "mx:14769",
+      "w": null,
+      "h": null,
+      "duration": null
+     },
+     {
+      "id": "mx:8560",
+      "w": null,
+      "h": null,
+      "duration": null
+     }
+    ]
+   }
+  }
+ },
+ "probe": {
+  "pexels": [
+   {
+    "skipped": "no results for elephant walking"
+   }
+  ],
+  "pixabay": [
+   {
+    "id": "pb:302978",
+    "url": "https://cdn.pixabay.com/video/2025/09/10/302978_medium.mp4",
+    "ok": true,
+    "duration": 5.0
+   },
+   {
+    "id": "pb:126215",
+    "url": "https://cdn.pixabay.com/video/2022/07/31/126215-735676475_medium.mp4",
+    "ok": true,
+    "duration": 9.0
+   },
+   {
+    "id": "pb:126210",
+    "url": "https://cdn.pixabay.com/video/2022/07/31/126210-735676459_medium.mp4",
+    "ok": true,
+    "duration": 13.0
+   }
+  ],
+  "mixkit": [
+   {
+    "id": "mx:3661",
+    "url": "https://assets.mixkit.co/videos/3661/3661-360.mp4",
+    "ok": true,
+    "duration": 15.015
+   },
+   {
+    "id": "mx:11062",
+    "url": "https://assets.mixkit.co/videos/11062/11062-360.mp4",
+    "ok": true,
+    "duration": 28.52
+   },
+   {
+    "id": "mx:11077",
+    "url": "https://assets.mixkit.co/videos/11077/11077-360.mp4",
+    "ok": true,
+    "duration": 16.24
+   }
+  ]
+ }
+}

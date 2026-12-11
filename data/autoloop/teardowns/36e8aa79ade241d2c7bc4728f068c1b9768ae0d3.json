@@ -1,0 +1,169 @@
+{
+ "hash": "36e8aa79ade241d2c7bc4728f068c1b9768ae0d3",
+ "url": "https://www.instagram.com/reel/DcnswaHIXYO/",
+ "platform": "instagram",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:19:34+00:00",
+ "transcript": "(upbeat music) (chill music)",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "(upbeat music)"
+  },
+  {
+   "start": 2.0,
+   "end": 5.941,
+   "text": "(chill music)"
+  }
+ ],
+ "cuts": {
+  "count": 1,
+  "shots": 2,
+  "pacing_s": 2.971,
+  "per_min": 10.1
+ },
+ "velocity": 144.83,
+ "velocity_ratio": 0.14483,
+ "audio_trending": true,
+ "music": {
+  "id": "38483799144544549",
+  "title": "Original audio",
+  "artist": "aleksanees"
+ },
+ "hook": {
+  "text": "(upbeat music)",
+  "visual": "{",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.85,
+ "audience": "Beginners and busy people curious about Korean skincare who want a simple, copyable night routine. They watch for a calming, aesthetic wind-down they can follow without decoding a 10-step regimen.",
+ "structure": {
+  "beats": [
+   "Upbeat music opens on a tidy vanity or bathroom shelf",
+   "Fast cuts show each of the four products in turn",
+   "Mood shifts to chill music for the application close-ups",
+   "Ends on a soft, glowing-skin finish"
+  ],
+  "cta": "none"
+ },
+ "why_viral": "The title promises a small, finite routine (4 steps), which feels doable and saves well. Slow, soft, aesthetic visuals with no talking make it a relaxing watch that loops easily. With almost no words, the viewer projects their own bedtime onto it. The music shift from upbeat to chill echoes the move from busy day to calm night.",
+ "reusable_brief": {
+  "angle": "A calm 4-step Korean night routine told as a countdown to sleep, with each step given one plain reason it matters.",
+  "hook": "Four steps, five minutes, and your skin is done for the night.",
+  "beats": [
+   "Promise a short routine",
+   "Step one: oil or balm cleanser melts the day away",
+   "Step two: foam cleanser or toner resets the skin",
+   "Step three: serum or essence adds moisture",
+   "Step four: cream seals everything in",
+   "Close on soft skin and lights out"
+  ],
+  "scenes": [
+   {
+    "text": "Four steps, five minutes, and your skin is done for the night.",
+    "shot": {
+     "query": "woman bathroom mirror evening",
+     "alts": [
+      "skincare shelf bathroom night",
+      "woman tying hair back mirror"
+     ],
+     "science": false
+    },
+    "target": "woman tying her hair back in front of a bathroom mirror",
+    "subject": "woman"
+   },
+   {
+    "text": "First, a cleansing balm melts away sunscreen and the whole day.",
+    "shot": {
+     "query": "cleansing balm massage face",
+     "alts": [
+      "woman cleansing face close up",
+      "removing makeup balm"
+     ],
+     "science": false
+    },
+    "target": "hands massaging cleansing balm onto a woman's face",
+    "subject": "cleansing balm"
+   },
+   {
+    "text": "Next, a gentle foam cleanser washes off whatever is left.",
+    "shot": {
+     "query": "washing face foam sink",
+     "alts": [
+      "face cleanser lather hands",
+      "rinsing face water"
+     ],
+     "science": false
+    },
+    "target": "woman rinsing white foam off her face at a sink",
+    "subject": "foam"
+   },
+   {
+    "text": "Then a hydrating toner or essence pressed in with your palms.",
+    "shot": {
+     "query": "pressing toner into skin",
+     "alts": [
+      "woman applying essence face",
+      "toner bottle pouring hand"
+     ],
+     "science": false
+    },
+    "target": "woman pressing toner into her cheeks with both palms",
+    "subject": "toner"
+   },
+   {
+    "text": "A serum goes on next, for moisture that lasts all night.",
+    "shot": {
+     "query": "serum dropper face",
+     "alts": [
+      "serum bottle dropper close up",
+      "applying serum cheek"
+     ],
+     "science": true
+    },
+    "target": "serum dropper releasing a drop over a woman's cheek",
+    "subject": "serum"
+   },
+   {
+    "text": "Finally, a soft cream locks everything in while you sleep.",
+    "shot": {
+     "query": "applying face cream jar",
+     "alts": [
+      "moisturizer cream fingers close up",
+      "night cream application"
+     ],
+     "science": false
+    },
+    "target": "fingers scooping face cream from a jar and spreading it",
+    "subject": "face cream"
+   },
+   {
+    "text": "That's it. Lights out, and let your skin do the rest.",
+    "shot": {
+     "query": "woman sleeping bed night",
+     "alts": [
+      "bedside lamp turning off",
+      "woman glowing skin pillow"
+     ],
+     "science": false
+    },
+    "target": "woman with glowing skin lying in bed beside a lamp",
+    "subject": "woman"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DcnswaHIXYO/"
+  ],
+  "why_viral": "A finite, countable routine paired with a soothing, wordless-feeling mood gives viewers something easy to save and copy, and the calm pacing invites replays."
+ },
+ "cost": {
+  "est_usd": 0.015001,
+  "input_tokens": 2684,
+  "output_tokens": 1725,
+  "calls": 2
+ }
+}

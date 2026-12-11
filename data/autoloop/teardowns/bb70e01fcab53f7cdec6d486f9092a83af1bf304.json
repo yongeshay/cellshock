@@ -1,0 +1,175 @@
+{
+ "hash": "bb70e01fcab53f7cdec6d486f9092a83af1bf304",
+ "url": "https://www.tiktok.com/@yurileeeee/video/7708128239264238862",
+ "platform": "tiktok",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:27:06+00:00",
+ "transcript": "[Music] [Music] .",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "[Music]"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "[Music]"
+  },
+  {
+   "start": 27.0,
+   "end": 48.265,
+   "text": "."
+  }
+ ],
+ "cuts": {
+  "count": 24,
+  "shots": 25,
+  "pacing_s": 1.931,
+  "per_min": 29.84
+ },
+ "velocity": 2175.552,
+ "velocity_ratio": 2.17555,
+ "audio_trending": true,
+ "music": {
+  "id": null,
+  "title": "\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e15\u0e49\u0e19\u0e09\u0e1a\u0e31\u0e1a - kittikmr",
+  "artist": "veesun95"
+ },
+ "hook": {
+  "text": "[Music]",
+  "visual": "A close-up, selfie-style shot of a woman with long dark hair lying on a white pillow, wearing a taupe knit sweater, with a glossy, dewy skin finish and a wooden floor visible behind her. The framing is tight on her face, and the camera moves slightly across the three frames while she stays still.",
+  "overlay_text": "Turning 40 in 3 months\nPart 2: my exact routine"
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.85,
+ "audience": "Women roughly 30-50 who are noticing early signs of aging and want a realistic, ordered Korean-skincare routine to copy. They watch to see what an age-relatable person actually uses, in what order, and whether the results look believable.",
+ "structure": {
+  "beats": [
+   "Selfie close-up of glowing skin lying on a pillow, framed by a milestone-age text overlay",
+   "Promise of an exact routine, split into AM, PM and weekly",
+   "Fast cuts (about one every 2 seconds) through product and application shots",
+   "Weekly treatments shown last as the bonus payoff",
+   "Implied follow-up: this is Part 2, so Part 1 and Part 3 exist"
+  ],
+  "cta": "none stated; the 'Part 2' label and series numbering drive follows and profile visits"
+ },
+ "why_viral": "A relatable life-stage milestone ('turning 40 in 3 months') gives the viewer an instant personal stake, and the dewy close-up face is the proof the routine works. The 'exact routine' promise plus the AM/PM/weekly structure makes it a save-worthy checklist. Fast cuts (about 30 per minute) keep the pace high, and the 'Part 2' label pulls viewers into the series.",
+ "reusable_brief": {
+  "angle": "A calm 'my skin at the edge of a new decade' routine: one glowing-skin proof shot first, then a simple morning, night and weekly order anyone can copy.",
+  "hook": "Three months from a new decade, and this is the order my skin loves.",
+  "beats": [
+   "Open on glowing, dewy skin as the proof",
+   "Promise the full order: morning, night, weekly",
+   "Morning: gentle cleanse, then layered hydration",
+   "Night: double cleanse, then treatment and cream",
+   "Weekly: mask and exfoliation as the reset",
+   "Close by inviting viewers to follow for the next part"
+  ],
+  "scenes": [
+   {
+    "text": "Three months from a new decade, and this is the order my skin loves.",
+    "shot": {
+     "query": "woman glowing skin close up",
+     "alts": [
+      "dewy skin portrait woman",
+      "woman lying on pillow face"
+     ],
+     "science": false
+    },
+    "target": "close-up of a woman's dewy face resting on a white pillow",
+    "subject": "face"
+   },
+   {
+    "text": "Mornings stay simple: a gentle cleanse to wake the skin up.",
+    "shot": {
+     "query": "woman washing face morning",
+     "alts": [
+      "cleansing face bathroom sink",
+      "foam cleanser face"
+     ],
+     "science": false
+    },
+    "target": "woman washing her face with foam cleanser at a bathroom sink",
+    "subject": "cleanser"
+   },
+   {
+    "text": "Then thin layers of toner and essence, patted in until absorbed.",
+    "shot": {
+     "query": "patting toner on cheeks",
+     "alts": [
+      "applying essence skincare",
+      "hands pressing serum face"
+     ],
+     "science": false
+    },
+    "target": "hands patting toner into a woman's cheek",
+    "subject": "toner"
+   },
+   {
+    "text": "Sunscreen is the last step every single morning, no exceptions.",
+    "shot": {
+     "query": "applying sunscreen face",
+     "alts": [
+      "sunscreen cream cheek",
+      "woman spreading sunscreen"
+     ],
+     "science": false
+    },
+    "target": "woman spreading sunscreen cream across her cheek",
+    "subject": "sunscreen"
+   },
+   {
+    "text": "At night, I melt off the day with an oil cleanser first.",
+    "shot": {
+     "query": "cleansing oil massage face",
+     "alts": [
+      "removing makeup oil cleanser",
+      "night skincare routine bathroom"
+     ],
+     "science": false
+    },
+    "target": "fingers massaging cleansing oil over a woman's face",
+    "subject": "cleansing oil"
+   },
+   {
+    "text": "Then a rich cream locks in moisture while I sleep.",
+    "shot": {
+     "query": "applying night cream face",
+     "alts": [
+      "moisturizer jar close up",
+      "woman rubbing cream cheeks"
+     ],
+     "science": false
+    },
+    "target": "woman scooping night cream from a jar and applying it",
+    "subject": "cream"
+   },
+   {
+    "text": "Once a week, a sheet mask gives my skin its reset.",
+    "shot": {
+     "query": "woman sheet mask relaxing",
+     "alts": [
+      "face mask lying down",
+      "sheet mask close up"
+     ],
+     "science": false
+    },
+    "target": "woman lying down with a sheet mask on her face",
+    "subject": "sheet mask"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.tiktok.com/@yurileeeee/video/7708128239264238862"
+  ],
+  "why_viral": "A relatable milestone stake, an immediate glowing-skin proof shot, and a clear AM/PM/weekly checklist that viewers save and follow for the next part."
+ },
+ "cost": {
+  "est_usd": 0.03323,
+  "input_tokens": 3840,
+  "output_tokens": 3255,
+  "calls": 3
+ }
+}

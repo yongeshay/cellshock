@@ -1,0 +1,156 @@
+{
+ "hash": "631109f9b5d3813d2619a9fe237076437229feb9",
+ "url": "https://www.tiktok.com/@bienesal/video/7703309584546532630",
+ "platform": "tiktok",
+ "niche": "bedwetting-and-potty-training",
+ "created_at": "2026-12-11T16:21:27+00:00",
+ "transcript": "You know I'm late I'm so sorry You'll be turning me So I'm feeling it in my life I'm even a baby I'm so sorry",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "You know I'm late"
+  },
+  {
+   "start": 2.0,
+   "end": 15.0,
+   "text": "I'm so sorry You'll be turning me So I'm feeling it in my life I'm even a baby I'm so sorry"
+  }
+ ],
+ "cuts": {
+  "count": 7,
+  "shots": 8,
+  "pacing_s": 1.875,
+  "per_min": 28.0
+ },
+ "velocity": 621.6,
+ "velocity_ratio": 0.6216,
+ "audio_trending": false,
+ "music": {
+  "id": null,
+  "title": "sonido original",
+  "artist": "bienesal"
+ },
+ "hook": {
+  "text": "You know I'm late",
+  "visual": "{\"visual\": \"A woman with her hair in a bun, wearing a gray top and plaid pajama pants, shines a phone flashlight at a sleeping child under a navy rocket-patterned blanket in a bedroom with Mickey Mouse wallpaper and an American flag, then pulls back a gray blanket to reveal a dark wet stain on the bare mattress while a young boy stands",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Parents of toddlers and young school-age kids dealing with night-time accidents and potty training. They watch because they recognise the 2 a.m. wet-bed moment, feel guilt or exhaustion, and want reassurance that it's normal and that a gentler approach exists.",
+ "structure": {
+  "beats": [
+   "Hook: a parent checks on a child at night and finds the bed wet",
+   "Reveal: the stain on the mattress and the child standing, embarrassed",
+   "Emotional beat: an apology, a tired parent, a child who feels bad",
+   "Reframe: every child learns at their own pace",
+   "Soft brand CTA: the product is there to help"
+  ],
+  "cta": "Soft product mention: every child learns at their own pace and the brand is here to help families through it. No hard sell."
+ },
+ "why_viral": "It opens on a universal parent nightmare, the flashlight check and the wet mattress, so recognition is instant with no setup. The scene is staged as a real home with a real mess, which feels like a confession rather than an ad. The emotion is shared guilt, and the closing line turns it into relief. Parents save and share it as a 'this is us' moment, and the pacing, about one cut every 1.9 seconds, keeps it moving.",
+ "reusable_brief": {
+  "angle": "Reframe the wet bed as a night-time sign of a growing body, not a failure, and walk the parent from 3 a.m. dread to a calm plan for tomorrow.",
+  "hook": "Woke up to a wet bed again? Read this before you feel bad.",
+  "beats": [
+   "Name the 3 a.m. moment every parent knows",
+   "Show the quiet cleanup with no blame",
+   "Explain that night dryness depends on body development, not effort",
+   "Give one calm habit for tomorrow evening",
+   "Close with reassurance that this phase passes"
+  ],
+  "scenes": [
+   {
+    "text": "It's three in the morning and the bed is wet again.",
+    "shot": {
+     "query": "parent entering child bedroom night",
+     "alts": [
+      "dark bedroom flashlight",
+      "mother checking sleeping child"
+     ],
+     "science": false
+    },
+    "target": "parent walking into a dim bedroom toward a sleeping child",
+    "subject": "bedroom"
+   },
+   {
+    "text": "Before you sigh, remember your child didn't choose this.",
+    "shot": {
+     "query": "sad child sitting on bed",
+     "alts": [
+      "embarrassed boy pajamas",
+      "child hugging pillow night"
+     ],
+     "science": false
+    },
+    "target": "small child in pajamas sitting on a bed looking down",
+    "subject": "child"
+   },
+   {
+    "text": "Night dryness depends on hormones and the bladder maturing, not on trying harder.",
+    "shot": {
+     "query": "child bladder anatomy animation",
+     "alts": [
+      "human body hormone animation",
+      "kidney bladder 3d"
+     ],
+     "science": true
+    },
+    "target": "animated bladder and kidneys inside a child's body outline",
+    "subject": "bladder"
+   },
+   {
+    "text": "Stay calm, swap the sheets, and keep the lights low.",
+    "shot": {
+     "query": "changing bed sheets night",
+     "alts": [
+      "mother making bed",
+      "fresh sheets bedroom"
+     ],
+     "science": false
+    },
+    "target": "hands pulling a fresh sheet onto a mattress in low light",
+    "subject": "sheets"
+   },
+   {
+    "text": "Tomorrow, try fewer drinks near bedtime and one last bathroom trip.",
+    "shot": {
+     "query": "child brushing teeth bathroom",
+     "alts": [
+      "toddler toilet bedtime routine",
+      "kid bathroom before bed"
+     ],
+     "science": false
+    },
+    "target": "child in a bathroom at bedtime near a toilet and sink",
+    "subject": "toilet"
+   },
+   {
+    "text": "Every child learns at their own pace, and yours is doing fine.",
+    "shot": {
+     "query": "parent hugging child morning",
+     "alts": [
+      "mother kissing sleeping child",
+      "father child cuddle bed"
+     ],
+     "science": false
+    },
+    "target": "parent hugging a smiling child on a bed in morning light",
+    "subject": "parent"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.tiktok.com/@bienesal/video/7703309584546532630"
+  ],
+  "why_viral": "Recognition of a shared private struggle, then a reframe from shame to biology and a small, doable plan. Parents feel seen and relieved, so they save and share."
+ },
+ "cost": {
+  "est_usd": 0.015203,
+  "input_tokens": 2855,
+  "output_tokens": 1711,
+  "calls": 2
+ }
+}

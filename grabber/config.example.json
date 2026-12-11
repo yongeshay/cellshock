@@ -1,0 +1,5 @@
+{
+  "repo": "yongeshay/cellshock",
+  "github_token": "PASTE the github_pat_... key (the same one you gave Vercel)",
+  "gemini_key": "PASTE your AIza... Gemini key"
+}

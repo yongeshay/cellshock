@@ -1,0 +1,106 @@
+{
+ "about": "10 clinical positive pairs (frame clearly shows target subject) for clinical accuracy test, evaluated together with the 16 clinical pairs in fixed40. Frames cut from calibration source clips at timestamps not used in fixed40.",
+ "frozen": "2026-12-10",
+ "pairs": [
+  {
+   "id": "c01",
+   "frame": "frames/c01.jpg",
+   "target": "gloved fingers holding a blue micropipette with a green button",
+   "subject": "pipette",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "/home/claude/calib/run-003-clip-01.mp4 @3.8s",
+   "why": "micropipette body and button clearly visible; no overlays"
+  },
+  {
+   "id": "c02",
+   "frame": "frames/c02.jpg",
+   "target": "branching neurons in grayscale microscope footage",
+   "subject": "neurons",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "/home/claude/calib/run-003-clip-04.mp4 @1.3s",
+   "why": "phase-contrast neurons with branching processes (pair 4 scene, different frame; not in fixed40)"
+  },
+  {
+   "id": "c03",
+   "frame": "frames/c03.jpg",
+   "target": "dental x-ray image of a skull and jaw with teeth",
+   "subject": "x-ray",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "/home/claude/calib/run-003-clip-05.mp4 @0.6s",
+   "why": "unmistakable radiograph, teeth and jaw visible"
+  },
+  {
+   "id": "c04",
+   "frame": "frames/c04.jpg",
+   "target": "gloved hand holding a cell culture flask with pink medium",
+   "subject": "culture flask",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "/home/claude/calib/run-003-clip-09.mp4 @0.4s",
+   "why": "cell culture flask with red medium held by gloved fingers"
+  },
+  {
+   "id": "c05",
+   "frame": "frames/c05.jpg",
+   "target": "gloved hand holding a glass vial under a dripping nozzle",
+   "subject": "glass vial",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "/home/claude/calib/run-004-clip-02.mp4 @0.4s",
+   "why": "blue-gloved hand, glass vial, glass dropper nozzle dripping; distinct from g05 machine frame"
+  },
+  {
+   "id": "c06",
+   "frame": "frames/c06.jpg",
+   "target": "paramedic in dark uniform inside an ambulance",
+   "subject": "paramedic",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "/home/claude/calib/run-004-clip-09.mp4 @3.3s",
+   "why": "paramedic with ambulance interior; no text overlay at this time"
+  },
+  {
+   "id": "c07",
+   "frame": "frames/c07.jpg",
+   "target": "man in blue face mask and white lab coverall",
+   "subject": "face mask",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "/home/claude/calib/run-003-clip-08.mp4 @1.5s",
+   "why": "masked man in disposable lab gown with lab equipment behind"
+  },
+  {
+   "id": "c08",
+   "frame": "frames/c08.jpg",
+   "target": "woman in white lab coat and blue scrubs",
+   "subject": "lab coat",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "/home/claude/calib/run-003-clip-05.mp4 @3.3s",
+   "why": "white coat over blue scrubs clearly shown; small logo on coat"
+  },
+  {
+   "id": "c09",
+   "frame": "frames/c09.jpg",
+   "target": "iv drip chamber and tubing hanging from a stand",
+   "subject": "iv drip",
+   "niche": "health-medicine",
+   "expected": "good",
+   "source": "/home/claude/calib/run-004-clip-14.mp4 @4.8s",
+   "why": "IV drip chamber with gloved hand; same clip as g07 but different time/framing"
+  },
+  {
+   "id": "c10",
+   "frame": "frames/c10.jpg",
+   "target": "dna double helix strands on a purple background",
+   "subject": "dna",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "source": "/home/claude/calib/run-003-clip-10.mp4 @4.7s",
+   "why": "3D DNA helices; same clip as b03 frame but different time"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "hash": "17001c1ab8b0a8f8474b268cb6ba3db3997ab712",
+ "url": "https://www.tiktok.com/@chatterfoxfluency/video/7681824894157344031",
+ "platform": "tiktok",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:18:58+00:00",
+ "transcript": "Tonight, if you feel the same energy that I do, if you feel the same urgency that I do, if you feel the same passion that I do, if you feel the same hopefulness that I do, if we do what we must do, then I have no doubt. Ever wonder why Obama's speeches sound so effortless and powerful? The magic is in the rhythm, pauses, stress, and intonation. Want to sound more like him? Shadow the full speech at chatterfox.com.",
+ "transcript_source": "subs",
+ "transcript_segments": [
+  {
+   "start": 0.42,
+   "end": 3.38,
+   "text": "Tonight, if you feel the same energy that I do,"
+  },
+  {
+   "start": 3.381,
+   "end": 5.781,
+   "text": "if you feel the same urgency that I do,"
+  },
+  {
+   "start": 5.782,
+   "end": 8.061,
+   "text": "if you feel the same passion that I do,"
+  },
+  {
+   "start": 8.062,
+   "end": 10.781,
+   "text": "if you feel the same hopefulness that I do,"
+  },
+  {
+   "start": 10.782,
+   "end": 14.141,
+   "text": "if we do what we must do, then I have no doubt."
+  },
+  {
+   "start": 14.142,
+   "end": 18.161,
+   "text": "Ever wonder why Obama's speeches sound so effortless and powerful?"
+  },
+  {
+   "start": 18.22,
+   "end": 20.74,
+   "text": "The magic is in the rhythm, pauses,"
+  },
+  {
+   "start": 20.741,
+   "end": 22.441,
+   "text": "stress, and intonation."
+  },
+  {
+   "start": 22.5,
+   "end": 24.12,
+   "text": "Want to sound more like him?"
+  },
+  {
+   "start": 24.18,
+   "end": 26.986,
+   "text": "Shadow the full speech at chatterfox.com."
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 26.944,
+  "per_min": 0.0
+ },
+ "velocity": 190.511,
+ "velocity_ratio": 0.19051,
+ "audio_trending": false,
+ "music": {
+  "id": null,
+  "title": "original sound - ChatterFox Fluency",
+  "artist": "ChatterFox Fluency"
+ },
+ "hook": {
+  "text": "Tonight, if you feel the same energy that I do,",
+  "visual": "A person seen from behind, with curly hair, red headphones, and a red top, sits at a desk facing two monitors. The left monitor shows a woman in a red jacket, and the right monitor shows a man in a dark suit and tie speaking in front of a blue backdrop, with his hand gestures changing across the three frames.",
+  "overlay_text": "Shadowing Practice\nTonight, if you feel the same energy that I do,"
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Intermediate English learners who want to sound more natural and confident. They watch for a concrete, free way to practice rhythm and intonation by copying a famous speaker, and they enjoy a clear technique they can try right away.",
+ "structure": {
+  "beats": [
+   "Open on a famous, emotionally charged speech line with a rhythmic, repeating pattern",
+   "Show a learner at a desk practicing along with the speaker on screen",
+   "Pose a curiosity question: why does this speaker sound so effortless?",
+   "Give the answer: rhythm, pauses, stress and intonation",
+   "Close with a CTA to shadow the full speech on the creator's site"
+  ],
+  "cta": "Shadow the full speech on the creator's website"
+ },
+ "why_viral": "The video opens on a famous voice delivering a repeating 'if you feel the same...' pattern, which is hypnotic and makes you want to say it along. The on-screen setup of a learner at a desk with headphones shows the method rather than describing it. The question 'why does he sound so effortless?' makes viewers curious about the secret. The answer is short and easy to remember: rhythm, pauses, stress, intonation. It is also a skill viewers can try immediately.",
+ "reusable_brief": {
+  "angle": "Teach shadowing through a simple three-step habit: listen, mimic the music of the sentence, then record yourself, so learners hear their own rhythm improve in a single evening.",
+  "hook": "Your English isn't wrong. It just has the wrong music.",
+  "beats": [
+   "Hook: reframe the problem as rhythm, not vocabulary",
+   "Explain that native speakers stress only a few key words",
+   "Show the shadowing habit: play a short clip and speak along a half-beat behind",
+   "Tell them to pause where the speaker pauses",
+   "Record yourself and compare",
+   "Challenge: try it tonight with one minute of speech"
+  ],
+  "scenes": [
+   {
+    "text": "Your English isn't wrong. It just has the wrong music.",
+    "shot": {
+     "query": "woman wearing headphones thinking",
+     "alts": [
+      "student with headphones at desk",
+      "young woman listening to audio"
+     ],
+     "science": false
+    },
+    "target": "woman in headphones listening thoughtfully at a desk with a laptop",
+    "subject": "headphones"
+   },
+   {
+    "text": "Native speakers don't stress every word, only the important ones.",
+    "shot": {
+     "query": "people talking at cafe",
+     "alts": [
+      "friends chatting at table",
+      "two people conversation coffee shop"
+     ],
+     "science": false
+    },
+    "target": "two friends chatting and gesturing at a cafe table",
+    "subject": "friends"
+   },
+   {
+    "text": "Try shadowing: play a short clip and speak right behind it.",
+    "shot": {
+     "query": "person speaking into microphone headphones",
+     "alts": [
+      "woman talking at laptop headphones",
+      "student practicing speaking at home"
+     ],
+     "science": false
+    },
+    "target": "young woman with headphones speaking aloud while watching a laptop screen",
+    "subject": "laptop"
+   },
+   {
+    "text": "Copy the pauses too, because silence is part of the rhythm.",
+    "shot": {
+     "query": "sound wave audio editing",
+     "alts": [
+      "audio waveform on screen",
+      "music studio mixing board"
+     ],
+     "science": false
+    },
+    "target": "audio waveform moving across a computer screen",
+    "subject": "waveform"
+   },
+   {
+    "text": "Record yourself, then listen back and notice where you rush.",
+    "shot": {
+     "query": "recording voice smartphone",
+     "alts": [
+      "hand holding phone recording audio",
+      "podcast microphone close up"
+     ],
+     "science": false
+    },
+    "target": "hand holding a smartphone recording voice beside a notebook",
+    "subject": "smartphone"
+   },
+   {
+    "text": "Do one minute tonight, and your rhythm will start to change.",
+    "shot": {
+     "query": "woman writing notes evening desk",
+     "alts": [
+      "student studying night lamp",
+      "person smiling at laptop evening"
+     ],
+     "science": false
+    },
+    "target": "smiling woman studying at a desk with a lamp in the evening",
+    "subject": "desk lamp"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.tiktok.com/@chatterfoxfluency/video/7681824894157344031"
+  ],
+  "why_viral": "Reframing the learner's problem as 'music' instead of 'mistakes' creates curiosity and relief, and a tiny, doable one-minute exercise gives viewers an immediate action they can try and share."
+ },
+ "cost": {
+  "est_usd": 0.015585,
+  "input_tokens": 2990,
+  "output_tokens": 1708,
+  "calls": 2
+ }
+}

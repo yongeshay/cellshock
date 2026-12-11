@@ -1,0 +1,203 @@
+{
+ "id": "run-037",
+ "profileId": "bedwetting-and-potty-training",
+ "floor": "bedwetting-and-potty-training",
+ "brand": "Bedwetting and potty training",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Wet nights are one worry parents can quietly stop carrying. Frame bedwetting as a normal developmental stage, not a failure, and offer one calm reframe plus one practical step for a calmer night.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Wet nights are one worry parents can quietly stop carrying. Frame bedwetting as a normal developmental stage, not a failure, and offer one calm reframe plus one practical step for a calmer night.",
+  "hook": "Nobody warns you that the hardest part of potty training happens at night.",
+  "beats": [
+   "Name the secret worry: dry days are going well, but nights are not",
+   "Normalise it: night dryness depends on body maturity, not effort",
+   "Reframe: this is not a behaviour problem and it is not your fault",
+   "One practical step: protect the bed, keep the evening routine calm",
+   "Reassure: fewer 3am sheet changes means everyone sleeps better",
+   "Close with a gentle line that this phase passes"
+  ],
+  "scenes": [
+   {
+    "text": "Nobody warns you that the hardest part of potty training happens at night.",
+    "shot": {
+     "query": "parent looking tired at night",
+     "alts": [
+      "mother awake at night bedroom",
+      "tired mom sitting on bed"
+     ],
+     "science": false
+    },
+    "target": "tired mother sitting on edge of bed in dim bedroom at night",
+    "subject": "mother"
+   },
+   {
+    "text": "Dry days can go perfectly, while the nights still have other plans.",
+    "shot": {
+     "query": "toddler sitting on potty",
+     "alts": [
+      "child potty training bathroom",
+      "toddler bathroom floor potty"
+     ],
+     "science": false
+    },
+    "target": "toddler sitting on a small potty in a bright bathroom",
+    "subject": "potty"
+   },
+   {
+    "text": "Night dryness depends on a growing body, not on effort or willpower.",
+    "shot": {
+     "query": "child sleeping peacefully in bed",
+     "alts": [
+      "sleeping toddler close up",
+      "kid asleep with teddy bear"
+     ],
+     "science": true
+    },
+    "target": "small child sleeping peacefully in bed holding a teddy bear",
+    "subject": "child"
+   },
+   {
+    "text": "It is not a behaviour problem, and it is never your fault.",
+    "shot": {
+     "query": "parent hugging child",
+     "alts": [
+      "mother comforting toddler",
+      "father cuddling little girl"
+     ],
+     "science": false
+    },
+    "target": "mother hugging a small child gently in a warm living room",
+    "subject": "child"
+   },
+   {
+    "text": "A calm bedtime routine and a protected mattress take away most of the stress.",
+    "shot": {
+     "query": "parent tucking child into bed",
+     "alts": [
+      "bedtime story parent child",
+      "mother making kids bed"
+     ],
+     "science": false
+    },
+    "target": "father tucking a child into bed under a soft blanket",
+    "subject": "child"
+   },
+   {
+    "text": "Fewer midnight sheet changes means everyone wakes up more rested.",
+    "shot": {
+     "query": "family morning kitchen breakfast",
+     "alts": [
+      "happy child waking up morning",
+      "kid stretching in bed sunrise"
+     ],
+     "science": false
+    },
+    "target": "smiling child stretching in bed in morning sunlight",
+    "subject": "child"
+   },
+   {
+    "text": "This phase passes, and you are doing better than you think.",
+    "shot": {
+     "query": "parent and child smiling together",
+     "alts": [
+      "mother laughing with toddler",
+      "family holding hands sunset"
+     ],
+     "science": false
+    },
+    "target": "parent and toddler smiling together on a sunny sofa",
+    "subject": "toddler"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.tiktok.com/@huggies_uk/video/7709483324976237857"
+  ],
+  "why_viral": "Open with a recognition hook that names a private worry, then give a reframe that relieves guilt, then one small practical step. Viewers share and save content that makes them feel understood rather than sold to."
+ },
+ "niche_report": {
+  "name": "Bedwetting and potty training",
+  "tagline": "Bedwetting and potty training, explained",
+  "audience": "Bedwetting and potty training viewers (about 9,753,692 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "abeebb49842a9effc413b24302fe6c0b5fe31089",
+  "score": 0.001048,
+  "rank": 19,
+  "niche": "bedwetting-and-potty-training"
+ }
+}

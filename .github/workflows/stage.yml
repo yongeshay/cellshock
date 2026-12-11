@@ -1,0 +1,279 @@
+name: stage
+run-name: "${{ inputs.stage }} · ${{ inputs.run_id }}"
+# Runs one engine stage. Studio starts this through the GitHub API; you can also start it from the Actions tab.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: "Run id, e.g. run-004", required: false, default: ""}
+      stage: {description: "check | research | autorun | script | approve | render | poll | rescore | calibrate | watermarks | confirm | accuracy | sources | autoscript | autoloop_report | autoloop_probe | autoloop (params may carry niches_count, per_platform, top, reels)", required: true, default: "research"}
+      params: {description: "JSON parameters", required: false, default: "{}"}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ inputs.stage == 'autoloop' && format('autoloop-{0}', github.ref) || format('run-{0}', inputs.run_id || 'poll') }}
+  cancel-in-progress: false
+
+jobs:
+  # Fast: which beats of a stock-footage video can be searched at the same time. Anything else (other stages, other footage providers) gets no beats.
+  plan:
+    if: ${{ inputs.stage != 'autoloop' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      beats: ${{ steps.plan.outputs.beats }}
+      count: ${{ steps.plan.outputs.count }}
+    env:
+      RUN_ID: ${{ inputs.run_id }}
+      STAGE: ${{ inputs.stage }}
+      PARAMS: ${{ inputs.params }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pyyaml
+      - name: Plan the beats
+        id: plan
+        run: |
+          B=$(python -m engine.beats plan --run "$RUN_ID" --params "$PARAMS") || B='[]'
+          [ -n "$B" ] || B='[]'
+          N=$(python -c 'import json,sys; print(len(json.loads(sys.argv[1])))' "$B")
+          echo "count=$N" >> "$GITHUB_OUTPUT"
+          # a matrix cannot be empty: the placeholder is never run because the beat job is skipped when count is 0
+          if [ "$N" = "0" ]; then B='[-1]'; fi
+          echo "beats=$B" >> "$GITHUB_OUTPUT"
+          echo "beats to run in parallel: $B"
+
+  # One job per beat: search, probe, CLIP gate, cut, vision check. Results go to an artifact; nothing is committed here.
+  beat:
+    needs: plan
+    if: ${{ inputs.stage != 'autoloop' && needs.plan.outputs.count != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        beat: ${{ fromJSON(needs.plan.outputs.beats) }}
+    env:
+      RUN_ID: ${{ inputs.run_id }}
+      STAGE: ${{ inputs.stage }}
+      PARAMS: ${{ inputs.params }}
+      BEAT: ${{ matrix.beat }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_COMPAT_API_KEY: ${{ secrets.OPENAI_COMPAT_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      APIFY_MAX_USD: "0.10"   # small cap for stages run outside the loop (e.g. autoloop_probe)
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MODELS_DIR: ${{ github.workspace }}/.models
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Restore static ffmpeg
+        uses: actions/cache@v4
+        with: {path: .ffmpeg, key: ffmpeg-static-linux64-gpl-v1}
+      - name: Install ffmpeg
+        # A static GPL build (libx264, mjpeg, image2pipe, drawbox, noise) from a GitHub release, cached under a fixed key and put on PATH. apt only when the download fails.
+        run: |
+          BIN="$GITHUB_WORKSPACE/.ffmpeg/bin"
+          if [ ! -x "$BIN/ffmpeg" ] || [ ! -x "$BIN/ffprobe" ]; then
+            T=$(mktemp -d)
+            if curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 15 --max-time 150 -o "$T/ff.tar.xz" \
+                 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
+               && tar -xJf "$T/ff.tar.xz" -C "$T" --wildcards --strip-components=2 '*/bin/ffmpeg' '*/bin/ffprobe' \
+               && "$T/ffmpeg" -hide_banner -encoders 2>/dev/null | grep -q libx264 && "$T/ffprobe" -version >/dev/null; then
+              mkdir -p "$BIN" && mv "$T/ffmpeg" "$T/ffprobe" "$BIN/"   # only a working build is ever cached
+            else
+              echo "::warning::static ffmpeg download failed; using apt-get"
+            fi
+            rm -rf "$T"
+          fi
+          if [ -x "$BIN/ffmpeg" ]; then echo "$BIN" >> "$GITHUB_PATH"
+          else timeout 180 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq ffmpeg; fi
+      - uses: actions/cache@v4
+        id: models
+        with: {path: .models, key: "models-${{ hashFiles('engine/models.py') }}"}
+      - run: pip install -q -r requirements.txt
+      - name: Fetch models (only when the model list changed)
+        if: steps.models.outputs.cache-hit != 'true'
+        run: python -m engine.models
+      - name: Model budget (derived runs)
+        # settings.model_budget_usd of the run -> MODEL_BUDGET_USD (engine/usage.py budget_for); nothing is set for runs without one
+        run: |
+          B=""; if [ "$STAGE" = "render" ] || [ "$STAGE" = "approve" ]; then B=$(python -m engine.usage budget --run "$RUN_ID" --role beat) || B=""; fi
+          [ -z "$B" ] || echo "MODEL_BUDGET_USD=$B" >> "$GITHUB_ENV"
+      - name: Run beat
+        run: python -m engine.beats run --run "$RUN_ID" --beat "$BEAT" --params "$PARAMS"
+      - name: Name the artifact
+        id: name
+        if: always()
+        run: printf 'nn=%02d\n' "$BEAT" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: beat-${{ steps.name.outputs.nn }}
+          path: work/${{ inputs.run_id }}/beats/${{ steps.name.outputs.nn }}
+          retention-days: 1
+          if-no-files-found: ignore
+
+  # The stage itself (as before). For approve / render of a stock-footage video it takes the beat jobs' clips instead of searching for them.
+  stage:
+    needs: [plan, beat]
+    if: ${{ always() && inputs.stage != 'autoloop' && needs.plan.result == 'success' && (needs.beat.result == 'success' || needs.beat.result == 'skipped' || needs.beat.result == 'failure') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      RUN_ID: ${{ inputs.run_id }}
+      STAGE: ${{ inputs.stage }}
+      PARAMS: ${{ inputs.params }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_COMPAT_API_KEY: ${{ secrets.OPENAI_COMPAT_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      APIFY_MAX_USD: "0.10"   # small cap for stages run outside the loop (e.g. autoloop_probe)
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MODELS_DIR: ${{ github.workspace }}/.models
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Restore static ffmpeg
+        uses: actions/cache@v4
+        with: {path: .ffmpeg, key: ffmpeg-static-linux64-gpl-v1}
+      - name: Install ffmpeg
+        # A static GPL build (libx264, mjpeg, image2pipe, drawbox, noise) from a GitHub release, cached under a fixed key and put on PATH. apt only when the download fails.
+        run: |
+          BIN="$GITHUB_WORKSPACE/.ffmpeg/bin"
+          if [ ! -x "$BIN/ffmpeg" ] || [ ! -x "$BIN/ffprobe" ]; then
+            T=$(mktemp -d)
+            if curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 15 --max-time 150 -o "$T/ff.tar.xz" \
+                 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
+               && tar -xJf "$T/ff.tar.xz" -C "$T" --wildcards --strip-components=2 '*/bin/ffmpeg' '*/bin/ffprobe' \
+               && "$T/ffmpeg" -hide_banner -encoders 2>/dev/null | grep -q libx264 && "$T/ffprobe" -version >/dev/null; then
+              mkdir -p "$BIN" && mv "$T/ffmpeg" "$T/ffprobe" "$BIN/"   # only a working build is ever cached
+            else
+              echo "::warning::static ffmpeg download failed; using apt-get"
+            fi
+            rm -rf "$T"
+          fi
+          if [ -x "$BIN/ffmpeg" ]; then echo "$BIN" >> "$GITHUB_PATH"
+          else timeout 180 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq ffmpeg; fi
+      - uses: actions/cache@v4
+        id: models
+        with: {path: .models, key: "models-${{ hashFiles('engine/models.py') }}"}
+      - run: pip install -q -r requirements.txt
+      - name: Fetch models (only when the model list changed)
+        if: steps.models.outputs.cache-hit != 'true'
+        run: python -m engine.models
+      - name: Fetch the beat results
+        if: needs.plan.outputs.count != '0'
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: beat-*
+          path: work/${{ inputs.run_id }}/beats
+      - name: Model budget (derived runs)
+        # settings.model_budget_usd of the run -> MODEL_BUDGET_USD (engine/usage.py budget_for); nothing is set for runs without one
+        run: |
+          B=""; if [ "$STAGE" = "render" ] || [ "$STAGE" = "approve" ]; then B=$(python -m engine.usage budget --run "$RUN_ID" --role stage --beats "${{ needs.plan.outputs.count }}") || B=""; fi
+          [ -z "$B" ] || echo "MODEL_BUDGET_USD=$B" >> "$GITHUB_ENV"
+      - name: Run stage
+        run: |
+          if [ "$STAGE" = "poll" ] || [ "$STAGE" = "check" ] || [ "$STAGE" = "calibrate" ] || [ "$STAGE" = "watermarks" ] || [ "$STAGE" = "confirm" ] || [ "$STAGE" = "accuracy" ] || [ "$STAGE" = "sources" ] || [ "$STAGE" = "autoloop_report" ] || [ "$STAGE" = "autoloop_probe" ]; then python -m engine.pipeline "$STAGE"
+          else python -m engine.pipeline "$STAGE" --run "$RUN_ID" --params "$PARAMS"; fi
+      - name: Save run data
+        if: always()
+        run: bash .github/save.sh "${STAGE} ${RUN_ID}"
+
+  # stage "autoloop": the whole autonomous loop (same job as autoloop.yml, which GitHub cannot dispatch until it is on the default branch). Dispatches renders of this same workflow.
+  autoloop:
+    if: ${{ inputs.stage == 'autoloop' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: write
+      actions: write
+    env:
+      PARAMS: ${{ inputs.params }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      APIFY_MAX_USD: "1.00"   # hard cap on estimated Apify spend per loop run (free plan: $5/month credit)
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      MODELS_DIR: ${{ github.workspace }}/.models
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - name: Restore static ffmpeg
+        uses: actions/cache@v4
+        with: {path: .ffmpeg, key: ffmpeg-static-linux64-gpl-v1}
+      - name: Install ffmpeg
+        # A static GPL build (libx264, mjpeg, image2pipe, drawbox, noise) from a GitHub release, cached under a fixed key and put on PATH. apt only when the download fails.
+        run: |
+          BIN="$GITHUB_WORKSPACE/.ffmpeg/bin"
+          if [ ! -x "$BIN/ffmpeg" ] || [ ! -x "$BIN/ffprobe" ]; then
+            T=$(mktemp -d)
+            if curl -fsSL --retry 3 --retry-delay 2 --connect-timeout 15 --max-time 150 -o "$T/ff.tar.xz" \
+                 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
+               && tar -xJf "$T/ff.tar.xz" -C "$T" --wildcards --strip-components=2 '*/bin/ffmpeg' '*/bin/ffprobe' \
+               && "$T/ffmpeg" -hide_banner -encoders 2>/dev/null | grep -q libx264 && "$T/ffprobe" -version >/dev/null; then
+              mkdir -p "$BIN" && mv "$T/ffmpeg" "$T/ffprobe" "$BIN/"   # only a working build is ever cached
+            else
+              echo "::warning::static ffmpeg download failed; using apt-get"
+            fi
+            rm -rf "$T"
+          fi
+          if [ -x "$BIN/ffmpeg" ]; then echo "$BIN" >> "$GITHUB_PATH"
+          else timeout 180 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq ffmpeg; fi
+      - uses: actions/cache@v4
+        id: models
+        with: {path: .models, key: "models-${{ hashFiles('engine/models.py') }}"}
+      - run: pip install -q -r requirements.txt
+      - name: Newest yt-dlp
+        # the sites change often; yt-dlp is an unpinned dependency anyway
+        run: pip install -q -U yt-dlp
+      - name: Fetch models (only when the model list changed)
+        if: steps.models.outputs.cache-hit != 'true'
+        run: python -m engine.models
+      - name: Model budget for this job
+        # the loop process may not spend more than what the ledger has left (MODEL_BUDGET_USD, enforced before every call by engine/providers/brain/claude.py)
+        run: |
+          B=$(python -c "from engine.autoloop import budget; print(max(0.0, budget.status()['spend_left_usd']))")
+          echo "MODEL_BUDGET_USD=$B" >> "$GITHUB_ENV"; echo "model budget for the loop: $B"
+      - name: Loop numbers from params
+        run: |
+          for kv in niches_count:3:NICHES_COUNT per_platform:5:PER_PLATFORM top:25:TOP reels:12:REELS; do
+            IFS=: read -r k d e <<< "$kv"
+            v=$(python3 -c 'import json,sys; v=(json.loads(sys.argv[1] or "{}") or {}).get(sys.argv[2]); print(int(v) if v is not None else sys.argv[3])' "$PARAMS" "$k" "$d")
+            echo "$e=$v" >> "$GITHUB_ENV"
+          done
+      - name: Run the loop
+        # --save commits and pushes after every phase and before every render dispatch (the render job checks the ref out, so the run has to be on it)
+        run: >
+          python -m engine.autoloop.loop --autonomous --dispatch --save
+          --niches-count "$NICHES_COUNT" --per-platform "$PER_PLATFORM" --top "$TOP" --reels "$REELS"
+      - name: Save loop data
+        if: always()
+        run: bash .github/save.sh "autoloop final"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: autoloop-log
+          path: |
+            data/autoloop/loop_log.jsonl
+            data/autoloop/coverage.json
+          retention-days: 14
+          if-no-files-found: ignore

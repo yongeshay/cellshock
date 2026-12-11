@@ -1,0 +1,158 @@
+{
+ "slug": "budgeting-for-beginners",
+ "name": "Budgeting for beginners",
+ "hashtags": [
+  "budgetingforbeginners",
+  "budgeting",
+  "savingmoney",
+  "moneytips",
+  "personalfinanceforwomen"
+ ],
+ "source": "derived",
+ "category": "personal finance",
+ "generated_at": 1797003856,
+ "audience": {
+  "creator_followers_sum": 2645400,
+  "playstore_installs_proxy": 41000000,
+  "estimated_total": 43645400
+ },
+ "posting_velocity": {
+  "posts_per_day": 0.019,
+  "by_platform": {
+   "instagram": 0.015,
+   "tiktok": 0.004
+  }
+ },
+ "competition": {
+  "distinct_creators": 13,
+  "median_followers": 169750.0
+ },
+ "sample_count": 35,
+ "top_music": [
+  {
+   "title": "original sound",
+   "artist": "Her Money Mastery",
+   "uses": 3
+  },
+  {
+   "title": "original sound",
+   "artist": "Autumn",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "hermoneymastery",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "lizbettalksmoney",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "dallinholt_",
+   "uses": 1
+  }
+ ],
+ "samples": [
+  {
+   "url": "https://www.instagram.com/p/DKsfsk8Rxs9/",
+   "platform": "instagram",
+   "views": 1228680,
+   "followers": null,
+   "velocity": 93.25,
+   "score": 0.09325,
+   "title": "monthly budget breakdown as a 26 yr old in nashville 🫶 comment “budget” and i’ll send you the tools i use!!\n\n#personalfi"
+  },
+  {
+   "url": "https://www.instagram.com/p/DMQ-5P1pWhM/",
+   "platform": "instagram",
+   "views": 1011833,
+   "followers": null,
+   "velocity": 82.548,
+   "score": 0.08255,
+   "title": "Lesson 1: ALWAYS split your money 3 ways *before* you do anything else.\n\nI don’t care if you start with $1 towards savin"
+  },
+  {
+   "url": "https://www.tiktok.com/@tuliproad/video/7686928116811353374",
+   "platform": "tiktok",
+   "views": 1400000,
+   "followers": 88900,
+   "velocity": 695.036,
+   "score": 0.00782,
+   "title": "5 min tutorial #budgeting #budgetingforbeginners #googlesheets #tutorial #savingmoney "
+  },
+  {
+   "url": "https://www.instagram.com/p/DWjyLnVgmBR/",
+   "platform": "instagram",
+   "views": 43103,
+   "followers": null,
+   "velocity": 7.046,
+   "score": 0.00705,
+   "title": "30 minutes today will help April go smoother 👀 \n\nComment “train” and watch the free Money Reset training for even better"
+  },
+  {
+   "url": "https://www.tiktok.com/@hermoneymastery/video/7714425674106260750",
+   "platform": "tiktok",
+   "views": 306300,
+   "followers": 601500,
+   "velocity": 1298.571,
+   "score": 0.00216,
+   "title": "Financial Advent Calendar Challenge: Day 1\n\nFind your starting point! It’s all up from here 😁 📈 \n\n#budgetingforbeginners"
+  },
+  {
+   "url": "https://www.tiktok.com/@byashleyg/video/7049189931633134894",
+   "platform": "tiktok",
+   "views": 439000,
+   "followers": 15500,
+   "velocity": 10.148,
+   "score": 0.00065,
+   "title": "Reply to @melaning0ddess82 Just something that works for me! #blackgirltiktok #budgeting"
+  },
+  {
+   "url": "https://www.tiktok.com/@hermoneymastery/video/7428987641468603691",
+   "platform": "tiktok",
+   "views": 4000000,
+   "followers": 601500,
+   "velocity": 213.942,
+   "score": 0.00036,
+   "title": "Learning how to budget is an ESSENTIAL SKILL you need to learn!\n\nConsistently showing up for yourself and your money wil"
+  },
+  {
+   "url": "https://www.tiktok.com/@inspiredbudget/video/7044681945636392198",
+   "platform": "tiktok",
+   "views": 2000000,
+   "followers": 151000,
+   "velocity": 45.922,
+   "score": 0.0003,
+   "title": "Another budget for you! #budgeting #debtfreejourney #debtfreecommunity #debtfreeliving #FFXmasSwitch #ThanksandGiving #b"
+  },
+  {
+   "url": "https://www.tiktok.com/@hermoneymastery/video/7717739879714589966",
+   "platform": "tiktok",
+   "views": 3634,
+   "followers": 601500,
+   "velocity": 168.805,
+   "score": 0.00028,
+   "title": "Day 10: we need to separate your money! \n\n#budgetingforbeginners #budgeting #budgetingtiktok #personalfinanceforwomen #m"
+  },
+  {
+   "url": "https://www.tiktok.com/@ghostparfait/video/7050645496893001006",
+   "platform": "tiktok",
+   "views": 507700,
+   "followers": 188500,
+   "velocity": 11.762,
+   "score": 6e-05,
+   "title": "my voice changes so many times 😆Budgeting for the beginning of January! #budgeting #cashstuffing #payday #savingmoney #H"
+  }
+ ],
+ "score": 0.000655,
+ "platform_coverage": {
+  "youtube": 20,
+  "tiktok": 8,
+  "instagram": 7
+ },
+ "coverage_note": "20 samples metadata_partial",
+ "fallback": false
+}

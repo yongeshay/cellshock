@@ -1,0 +1,99 @@
+{
+ "t": "2026-12-10T01:17:29+00:00",
+ "keys": {
+  "GEMINI_API_KEY": true,
+  "ANTHROPIC_API_KEY": false,
+  "OPENAI_COMPAT_API_KEY": false,
+  "KAGGLE_API_TOKEN": true,
+  "KAGGLE_USERNAME": true
+ },
+ "feeds": [
+  {
+   "url": "https://phys.org/rss-feed/biology-news/biotechnology/",
+   "items": 30
+  },
+  {
+   "url": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+   "items": 15
+  },
+  {
+   "url": "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+   "items": 3
+  },
+  {
+   "url": "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+   "items": 14
+  },
+  {
+   "url": "https://www.nature.com/subjects/biotechnology.rss",
+   "items": 30
+  },
+  {
+   "url": "https://www.genengnews.com/feed/",
+   "items": 10
+  }
+ ],
+ "providers": {
+  "brain": [
+   "claude",
+   "gemini",
+   "openai_compat"
+  ],
+  "voice": [
+   "kaggle_chatterbox",
+   "kokoro",
+   "piper"
+  ],
+  "footage": [
+   "grabber",
+   "none",
+   "stock"
+  ],
+  "images": [
+   "kaggle_flux",
+   "kaggle_sdxl",
+   "none"
+  ],
+  "clips": [
+   "kaggle_wan",
+   "none"
+  ],
+  "music": [
+   "ambient",
+   "library",
+   "none",
+   "synth"
+  ]
+ },
+ "brain": {
+  "provider": "gemini",
+  "reply": "Ready."
+ },
+ "gemini_models": {
+  "gemma-4-26b-a4b-it": "The read operation timed out",
+  "gemma-4-31b-it": "ok",
+  "gemini-flash-latest": "ok",
+  "gemini-flash-lite-latest": "ok",
+  "gemini-pro-latest": 429,
+  "gemini-2.5-pro": 404,
+  "gemini-2.5-flash": 404,
+  "gemini-2.5-flash-lite": 404,
+  "gemini-3-flash-preview": "ok",
+  "gemini-3.1-pro-preview": 429,
+  "gemini-3.1-pro-preview-customtools": 429,
+  "gemini-3.1-flash-lite-preview": "ok",
+  "gemini-3.1-flash-lite": "ok",
+  "nano-banana-pro-preview": 429,
+  "gemini-nano-banana-2.1": 429,
+  "gemini-nano-banana-3": 429,
+  "gemini-3.5-flash": "ok",
+  "gemini-3.5-flash-lite": "ok",
+  "gemini-omni-flash-preview": 429,
+  "gemini-omni-1.1-flash": 429,
+  "gemini-omni-1.2-flash": 429,
+  "gemini-3.5-transcribe": "ok",
+  "gemini-3.6-flash": "ok",
+  "gemini-3.7-flash": "ok",
+  "gemini-3.8-flash": "ok"
+ }
+}

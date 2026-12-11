@@ -1,0 +1,1 @@
+{ "name": "cellshock-studio-web", "private": true, "engines": { "node": ">=18" } }

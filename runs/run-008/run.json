@@ -1,0 +1,1684 @@
+{
+ "id": "run-008",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-08T22:05:34+00:00",
+ "topic": null,
+ "settings": {
+  "brand": {
+   "id": "bio",
+   "name": "Cell Shock",
+   "tagline": "biotech that sounds made up",
+   "accent": "#5eead4",
+   "colors": {
+    "teal": "#5eead4",
+    "lime": "#bef264",
+    "pink": "#f472b6",
+    "sky": "#7dd3fc",
+    "white": "#f0f8fa"
+   },
+   "bg": [
+    "#081226",
+    "#041e2c"
+   ],
+   "rules": "Explain real, recent biotech news so anyone can follow. No 'cure', 'miracle' or 'breakthrough'. Name the journal. Say what it is not. 30-45 seconds."
+  },
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "none",
+   "sources": "youtube, reddit, tiktok",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 5
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "infographic",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-08T22:05:34+00:00",
+   "status": "done",
+   "output": {
+    "picked": {
+     "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+     "source": "Science",
+     "url": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
+     "date": "2026-12-07",
+     "why": "A unique iguana protein blocking mosquito-borne viruses like Dengue provides a vivid animal-to-human bio visual.",
+     "facts": [
+      "Researchers at the University of Utah discovered a previously unknown antiviral immune protein in iguanas.",
+      "Ian N. Boys, Meghan R. Quinlan, and Nels C. Elde published their research findings in the journal Science.",
+      "Scaled reptiles, known as squamates, consist of over 12,000 living species representing an ancient evolutionary lineage.",
+      "Orthoflaviviruses are mosquito-borne viruses that infect more than 400 million people globally every year.",
+      "In lab tests, harbiTRIM reduced dengue and yellow fever cellular infection rates by over 1,000-fold.",
+      "The iguana protein also suppressed West Nile virus and Venezuelan equine encephalitis virus.",
+      "HarbiTRIM proteins appear to operate by targeting the protective capsids surrounding viral genetic material.",
+      "Limits: This study does not explain all reptilian immunity, as the specific biological mechanisms behind squamates' natural resistance are still mostly unknown."
+     ]
+    },
+    "candidates": [
+     {
+      "title": "Diabetics are willing to consider insulin from a transgenic dairy cow",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-diabetics-insulin-transgenic-dairy-cow.html",
+      "date": "2026-12-07",
+      "why": "Diabetics open to getting insulin from GMO cow milk makes low-cost drug manufacturing relatable and tangible."
+     },
+     {
+      "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+      "source": "https://www.genengnews.com/feed/",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
+      "date": "2026-12-07",
+      "why": "A unique iguana protein blocking mosquito-borne viruses like Dengue provides a vivid animal-to-human bio visual."
+     },
+     {
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "date": "2026-12-04",
+      "why": "Remote-controlled cyborg insects deployed for earthquake rescue is an incredible, highly visual sci-fi concept come to life."
+     },
+     {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "source": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "date": "2026-12-04",
+      "why": "Discovering wild fish living over 130 years since the 1800s provides a mind-blowing concrete stat for fast engagement."
+     },
+     {
+      "title": "Researchers develop a handheld bioprinting system for precise control in point-of-care bone tissue engineering",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-handheld-bioprinting-precise-bone-tissue.html",
+      "date": "2026-12-02",
+      "why": "A handheld bioprinting pen that paints living tissue for bone repair is easy for anyone to picture."
+     }
+    ],
+    "sources": [
+     {
+      "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/"
+     }
+    ]
+   },
+   "finished": "2026-12-08T22:05:57+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-08T22:05:57+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Iguanas might hold the secret to stopping dangerous mosquito-borne viruses."
+     },
+     {
+      "id": "B",
+      "text": "A newly discovered iguana protein slashed dengue virus infection in lab tests."
+     },
+     {
+      "id": "C",
+      "text": "Scientists found an ancient reptile protein that suppresses West Nile virus."
+     }
+    ],
+    "angle": "Mosquitoes infect over 400 million people every year with diseases like Dengue and West Nile. In a new study published in the journal Science, researchers discovered that iguanas produce an ancient protein called harbiTRIM that destroys these viruses in cell cultures by targeting their outer shells. To be clear, this is early lab research and not an approved human treatment or cure, but studying reptile immunity could unlock an entirely new class of antivirals for humans."
+   },
+   "finished": "2026-12-08T22:06:02+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-08T22:06:02+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Iguanas might hold the secret to stopping dangerous mosquito-borne viruses."
+     },
+     {
+      "id": "B",
+      "text": "A newly discovered iguana protein slashed dengue virus infection in lab tests."
+     },
+     {
+      "id": "C",
+      "text": "Scientists found an ancient reptile protein that suppresses West Nile virus."
+     }
+    ],
+    "scenes": [
+     {
+      "header": "GLOBAL TOLL",
+      "sub": "annual mosquito infections",
+      "text": "Mosquito-borne viruses infect over four hundred million people every year.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "globe",
+        "x": 540,
+        "y": 740,
+        "size": 520,
+        "color": "teal",
+        "cue": "viruses"
+       },
+       {
+        "type": "stat",
+        "text": "400M+",
+        "label": "infections each year",
+        "size": 110,
+        "y": 1280,
+        "cue": "hundred"
+       }
+      ]
+     },
+     {
+      "header": "REPTILE DEFENSE",
+      "sub": "University of Utah discovery",
+      "text": "University of Utah scientists discovered an antiviral defense inside iguanas.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "shield",
+        "x": 540,
+        "y": 880,
+        "size": 620,
+        "color": "teal",
+        "accent": "green",
+        "cue": "defense"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "University of Utah",
+       "size": 52,
+       "y": 1480,
+       "color": "ink",
+       "cue": "Utah"
+      }
+     },
+     {
+      "header": "HARBITRIM",
+      "sub": "published in Science",
+      "text": "Writing in Science, they identified an ancient protein named harbiTRIM.",
+      "visual": [
+       {
+        "type": "source_card",
+        "source": "Science",
+        "title": "Ancient squamate antiviral protein",
+        "y": 780,
+        "cue": "Science"
+       },
+       {
+        "type": "icon",
+        "name": "dna",
+        "x": 540,
+        "y": 1220,
+        "size": 360,
+        "color": "teal",
+        "cue": "protein"
+       }
+      ]
+     },
+     {
+      "header": "LAB TESTS",
+      "sub": "dengue cellular infection",
+      "text": "In lab tests, it reduced dengue cellular infection over one thousand-fold.",
+      "visual": [
+       {
+        "type": "stat",
+        "text": "> 1,000x",
+        "label": "reduction in cellular infection",
+        "size": 116,
+        "y": 880,
+        "cue": "thousand"
+       }
+      ],
+      "support": {
+       "type": "icon",
+       "name": "test_tube",
+       "x": 540,
+       "y": 1380,
+       "size": 280,
+       "color": "pink",
+       "cue": "tests"
+      }
+     },
+     {
+      "header": "MECHANISM",
+      "sub": "targeting viral capsids",
+      "text": "The protein works by targeting the protective capsids surrounding viral genes.",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "targeting",
+        "a": {
+         "icon": "shield",
+         "label": "harbiTRIM",
+         "color": "teal",
+         "cue": "protein"
+        },
+        "b": {
+         "icon": "dna",
+         "label": "viral genes",
+         "color": "pink",
+         "cue": "genes"
+        }
+       }
+      ]
+     },
+     {
+      "header": "THE REALITY",
+      "sub": "early laboratory stage",
+      "text": "Limits mean this study does not explain all immunity.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "warning",
+        "x": 540,
+        "y": 860,
+        "size": 560,
+        "color": "amber",
+        "cue": "not"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Not an approved treatment",
+       "size": 56,
+       "y": 1460,
+       "color": "red",
+       "cue": "treatment"
+      }
+     },
+     {
+      "header": "NEXT FRONTIER",
+      "sub": "squamate antiviral research",
+      "text": "Most reptile immune defenses remain unknown while these global threats spread.",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 860,
+        "items": [
+         {
+          "icon": "test_tube",
+          "label": "lab research",
+          "cue": "defenses",
+          "color": "teal"
+         },
+         {
+          "icon": "globe",
+          "label": "viral threat",
+          "cue": "global",
+          "color": "pink"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "stat",
+       "text": "12,000+",
+       "label": "reptile species to explore",
+       "size": 84,
+       "y": 1420,
+       "cue": "reptile"
+      }
+     }
+    ],
+    "words": 72,
+    "seconds": 28,
+    "format": "infographic",
+    "vera_fixes": [
+     {
+      "i": 5,
+      "problem": "Mentions human treatment, which is not in the facts.",
+      "fixed": "Limits mean this study does not explain all immunity."
+     }
+    ],
+    "final": [
+     {
+      "header": "GLOBAL TOLL",
+      "sub": "annual mosquito infections",
+      "text": "Mosquito-borne viruses infect over four hundred million people every year.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "globe",
+        "x": 540,
+        "y": 740,
+        "size": 520,
+        "color": "teal",
+        "cue": "viruses"
+       },
+       {
+        "type": "stat",
+        "text": "400M+",
+        "label": "infections each year",
+        "size": 110,
+        "y": 1280,
+        "cue": "hundred"
+       }
+      ]
+     },
+     {
+      "header": "REPTILE DEFENSE",
+      "sub": "University of Utah discovery",
+      "text": "University of Utah scientists discovered an antiviral defense inside iguanas.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "shield",
+        "x": 540,
+        "y": 880,
+        "size": 620,
+        "color": "teal",
+        "accent": "green",
+        "cue": "defense"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "University of Utah",
+       "size": 52,
+       "y": 1480,
+       "color": "ink",
+       "cue": "Utah"
+      }
+     },
+     {
+      "header": "HARBITRIM",
+      "sub": "published in Science",
+      "text": "Writing in Science, they identified an ancient protein named harbiTRIM.",
+      "visual": [
+       {
+        "type": "source_card",
+        "source": "Science",
+        "title": "Ancient squamate antiviral protein",
+        "y": 780,
+        "cue": "Science"
+       },
+       {
+        "type": "icon",
+        "name": "dna",
+        "x": 540,
+        "y": 1220,
+        "size": 360,
+        "color": "teal",
+        "cue": "protein"
+       }
+      ]
+     },
+     {
+      "header": "LAB TESTS",
+      "sub": "dengue cellular infection",
+      "text": "In lab tests, it reduced dengue cellular infection over one thousand-fold.",
+      "visual": [
+       {
+        "type": "stat",
+        "text": "> 1,000x",
+        "label": "reduction in cellular infection",
+        "size": 116,
+        "y": 880,
+        "cue": "thousand"
+       }
+      ],
+      "support": {
+       "type": "icon",
+       "name": "test_tube",
+       "x": 540,
+       "y": 1380,
+       "size": 280,
+       "color": "pink",
+       "cue": "tests"
+      }
+     },
+     {
+      "header": "MECHANISM",
+      "sub": "targeting viral capsids",
+      "text": "The protein works by targeting the protective capsids surrounding viral genes.",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "targeting",
+        "a": {
+         "icon": "shield",
+         "label": "harbiTRIM",
+         "color": "teal",
+         "cue": "protein"
+        },
+        "b": {
+         "icon": "dna",
+         "label": "viral genes",
+         "color": "pink",
+         "cue": "genes"
+        }
+       }
+      ]
+     },
+     {
+      "header": "THE REALITY",
+      "sub": "early laboratory stage",
+      "text": "Limits mean this study does not explain all immunity.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "warning",
+        "x": 540,
+        "y": 860,
+        "size": 560,
+        "color": "amber",
+        "cue": "not"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Not an approved treatment",
+       "size": 56,
+       "y": 1460,
+       "color": "red",
+       "cue": "treatment"
+      }
+     },
+     {
+      "header": "NEXT FRONTIER",
+      "sub": "squamate antiviral research",
+      "text": "Most reptile immune defenses remain unknown while these global threats spread.",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 860,
+        "items": [
+         {
+          "icon": "test_tube",
+          "label": "lab research",
+          "cue": "defenses",
+          "color": "teal"
+         },
+         {
+          "icon": "globe",
+          "label": "viral threat",
+          "cue": "global",
+          "color": "pink"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "stat",
+       "text": "12,000+",
+       "label": "reptile species to explore",
+       "size": 84,
+       "y": 1420,
+       "cue": "reptile"
+      }
+     }
+    ]
+   },
+   "finished": "2026-12-08T22:15:41+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-08T22:14:23+00:00",
+   "status": "approved",
+   "output": {
+    "choice": null,
+    "note": "auto-approved test",
+    "by": "you"
+   },
+   "finished": "2026-12-08T22:15:41+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-08T22:15:41+00:00",
+   "status": "done",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-008-v1.jpg",
+      "file": "run-008-v1.mp4",
+      "duration": 33.3,
+      "lufs": -14.5,
+      "words": [
+       [
+        {
+         "word": "Mosquito-borne",
+         "start": 0.38,
+         "end": 0.8
+        },
+        {
+         "word": "viruses",
+         "start": 0.8,
+         "end": 1.48
+        },
+        {
+         "word": "infect",
+         "start": 1.48,
+         "end": 2.16
+        },
+        {
+         "word": "over",
+         "start": 2.16,
+         "end": 2.4
+        },
+        {
+         "word": "four",
+         "start": 2.4,
+         "end": 2.68
+        },
+        {
+         "word": "hundred",
+         "start": 2.68,
+         "end": 3.04
+        },
+        {
+         "word": "million",
+         "start": 3.04,
+         "end": 3.56
+        },
+        {
+         "word": "people",
+         "start": 3.56,
+         "end": 3.96
+        },
+        {
+         "word": "every",
+         "start": 3.96,
+         "end": 4.28
+        },
+        {
+         "word": "year.",
+         "start": 4.28,
+         "end": 4.651
+        }
+       ],
+       [
+        {
+         "word": "University",
+         "start": 0.0,
+         "end": 0.56
+        },
+        {
+         "word": "of",
+         "start": 0.56,
+         "end": 0.8
+        },
+        {
+         "word": "Utah",
+         "start": 0.8,
+         "end": 1.04
+        },
+        {
+         "word": "scientists",
+         "start": 1.04,
+         "end": 1.84
+        },
+        {
+         "word": "discovered",
+         "start": 1.84,
+         "end": 2.4
+        },
+        {
+         "word": "an",
+         "start": 2.4,
+         "end": 2.56
+        },
+        {
+         "word": "antiviral",
+         "start": 2.56,
+         "end": 3.32
+        },
+        {
+         "word": "defense",
+         "start": 3.32,
+         "end": 4.0
+        },
+        {
+         "word": "inside",
+         "start": 4.0,
+         "end": 4.589
+        },
+        {
+         "word": "iguanas.",
+         "start": 4.589,
+         "end": 5.419
+        }
+       ],
+       [
+        {
+         "word": "Writing",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "in",
+         "start": 0.44,
+         "end": 0.64
+        },
+        {
+         "word": "Science,",
+         "start": 0.64,
+         "end": 1.2
+        },
+        {
+         "word": "they",
+         "start": 1.2,
+         "end": 1.44
+        },
+        {
+         "word": "identified",
+         "start": 1.44,
+         "end": 2.12
+        },
+        {
+         "word": "an",
+         "start": 2.12,
+         "end": 2.28
+        },
+        {
+         "word": "ancient",
+         "start": 2.28,
+         "end": 2.68
+        },
+        {
+         "word": "protein",
+         "start": 2.68,
+         "end": 3.2
+        },
+        {
+         "word": "named",
+         "start": 3.2,
+         "end": 3.667
+        },
+        {
+         "word": "harbiTRIM.",
+         "start": 3.667,
+         "end": 4.373
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "lab",
+         "start": 0.12,
+         "end": 0.44
+        },
+        {
+         "word": "tests,",
+         "start": 0.44,
+         "end": 0.96
+        },
+        {
+         "word": "it",
+         "start": 0.96,
+         "end": 1.16
+        },
+        {
+         "word": "reduced",
+         "start": 1.16,
+         "end": 1.64
+        },
+        {
+         "word": "dengue",
+         "start": 1.64,
+         "end": 2.12
+        },
+        {
+         "word": "cellular",
+         "start": 2.12,
+         "end": 2.64
+        },
+        {
+         "word": "infection",
+         "start": 2.64,
+         "end": 3.28
+        },
+        {
+         "word": "over",
+         "start": 3.28,
+         "end": 3.52
+        },
+        {
+         "word": "one",
+         "start": 3.52,
+         "end": 3.8
+        },
+        {
+         "word": "thousand-fold.",
+         "start": 3.8,
+         "end": 4.843
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "protein",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "works",
+         "start": 0.6,
+         "end": 0.88
+        },
+        {
+         "word": "by",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "targeting",
+         "start": 1.08,
+         "end": 1.56
+        },
+        {
+         "word": "the",
+         "start": 1.56,
+         "end": 1.68
+        },
+        {
+         "word": "protective",
+         "start": 1.68,
+         "end": 2.34
+        },
+        {
+         "word": "capsids",
+         "start": 2.34,
+         "end": 3.0
+        },
+        {
+         "word": "surrounding",
+         "start": 3.0,
+         "end": 3.64
+        },
+        {
+         "word": "viral",
+         "start": 3.64,
+         "end": 4.16
+        },
+        {
+         "word": "genes.",
+         "start": 4.16,
+         "end": 4.736
+        }
+       ],
+       [
+        {
+         "word": "Limits",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "mean",
+         "start": 0.32,
+         "end": 0.52
+        },
+        {
+         "word": "this",
+         "start": 0.52,
+         "end": 0.72
+        },
+        {
+         "word": "study",
+         "start": 0.72,
+         "end": 1.08
+        },
+        {
+         "word": "does",
+         "start": 1.08,
+         "end": 1.32
+        },
+        {
+         "word": "not",
+         "start": 1.32,
+         "end": 1.52
+        },
+        {
+         "word": "explain",
+         "start": 1.52,
+         "end": 2.04
+        },
+        {
+         "word": "all",
+         "start": 2.04,
+         "end": 2.24
+        },
+        {
+         "word": "immunity.",
+         "start": 2.24,
+         "end": 2.923
+        }
+       ],
+       [
+        {
+         "word": "Most",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "reptile",
+         "start": 0.2,
+         "end": 0.72
+        },
+        {
+         "word": "immune",
+         "start": 0.72,
+         "end": 1.16
+        },
+        {
+         "word": "defenses",
+         "start": 1.16,
+         "end": 1.6
+        },
+        {
+         "word": "remain",
+         "start": 1.6,
+         "end": 2.04
+        },
+        {
+         "word": "unknown",
+         "start": 2.04,
+         "end": 2.64
+        },
+        {
+         "word": "while",
+         "start": 2.64,
+         "end": 2.84
+        },
+        {
+         "word": "these",
+         "start": 2.84,
+         "end": 3.2
+        },
+        {
+         "word": "global",
+         "start": 3.2,
+         "end": 3.64
+        },
+        {
+         "word": "threats",
+         "start": 3.64,
+         "end": 4.08
+        },
+        {
+         "word": "spread.",
+         "start": 4.08,
+         "end": 4.501
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-008-v2.jpg",
+      "file": "run-008-v2.mp4",
+      "duration": 33.3,
+      "lufs": -14.5,
+      "words": [
+       [
+        {
+         "word": "Mosquito-borne",
+         "start": 0.38,
+         "end": 0.8
+        },
+        {
+         "word": "viruses",
+         "start": 0.8,
+         "end": 1.48
+        },
+        {
+         "word": "infect",
+         "start": 1.48,
+         "end": 2.16
+        },
+        {
+         "word": "over",
+         "start": 2.16,
+         "end": 2.4
+        },
+        {
+         "word": "four",
+         "start": 2.4,
+         "end": 2.68
+        },
+        {
+         "word": "hundred",
+         "start": 2.68,
+         "end": 3.04
+        },
+        {
+         "word": "million",
+         "start": 3.04,
+         "end": 3.56
+        },
+        {
+         "word": "people",
+         "start": 3.56,
+         "end": 3.96
+        },
+        {
+         "word": "every",
+         "start": 3.96,
+         "end": 4.28
+        },
+        {
+         "word": "year.",
+         "start": 4.28,
+         "end": 4.651
+        }
+       ],
+       [
+        {
+         "word": "University",
+         "start": 0.0,
+         "end": 0.56
+        },
+        {
+         "word": "of",
+         "start": 0.56,
+         "end": 0.8
+        },
+        {
+         "word": "Utah",
+         "start": 0.8,
+         "end": 1.04
+        },
+        {
+         "word": "scientists",
+         "start": 1.04,
+         "end": 1.84
+        },
+        {
+         "word": "discovered",
+         "start": 1.84,
+         "end": 2.4
+        },
+        {
+         "word": "an",
+         "start": 2.4,
+         "end": 2.56
+        },
+        {
+         "word": "antiviral",
+         "start": 2.56,
+         "end": 3.32
+        },
+        {
+         "word": "defense",
+         "start": 3.32,
+         "end": 4.0
+        },
+        {
+         "word": "inside",
+         "start": 4.0,
+         "end": 4.589
+        },
+        {
+         "word": "iguanas.",
+         "start": 4.589,
+         "end": 5.419
+        }
+       ],
+       [
+        {
+         "word": "Writing",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "in",
+         "start": 0.44,
+         "end": 0.64
+        },
+        {
+         "word": "Science,",
+         "start": 0.64,
+         "end": 1.2
+        },
+        {
+         "word": "they",
+         "start": 1.2,
+         "end": 1.44
+        },
+        {
+         "word": "identified",
+         "start": 1.44,
+         "end": 2.12
+        },
+        {
+         "word": "an",
+         "start": 2.12,
+         "end": 2.28
+        },
+        {
+         "word": "ancient",
+         "start": 2.28,
+         "end": 2.68
+        },
+        {
+         "word": "protein",
+         "start": 2.68,
+         "end": 3.2
+        },
+        {
+         "word": "named",
+         "start": 3.2,
+         "end": 3.667
+        },
+        {
+         "word": "harbiTRIM.",
+         "start": 3.667,
+         "end": 4.373
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "lab",
+         "start": 0.12,
+         "end": 0.44
+        },
+        {
+         "word": "tests,",
+         "start": 0.44,
+         "end": 0.96
+        },
+        {
+         "word": "it",
+         "start": 0.96,
+         "end": 1.16
+        },
+        {
+         "word": "reduced",
+         "start": 1.16,
+         "end": 1.64
+        },
+        {
+         "word": "dengue",
+         "start": 1.64,
+         "end": 2.12
+        },
+        {
+         "word": "cellular",
+         "start": 2.12,
+         "end": 2.64
+        },
+        {
+         "word": "infection",
+         "start": 2.64,
+         "end": 3.28
+        },
+        {
+         "word": "over",
+         "start": 3.28,
+         "end": 3.52
+        },
+        {
+         "word": "one",
+         "start": 3.52,
+         "end": 3.8
+        },
+        {
+         "word": "thousand-fold.",
+         "start": 3.8,
+         "end": 4.843
+        }
+       ],
+       [
+        {
+         "word": "The",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "protein",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "works",
+         "start": 0.6,
+         "end": 0.88
+        },
+        {
+         "word": "by",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "targeting",
+         "start": 1.08,
+         "end": 1.56
+        },
+        {
+         "word": "the",
+         "start": 1.56,
+         "end": 1.68
+        },
+        {
+         "word": "protective",
+         "start": 1.68,
+         "end": 2.34
+        },
+        {
+         "word": "capsids",
+         "start": 2.34,
+         "end": 3.0
+        },
+        {
+         "word": "surrounding",
+         "start": 3.0,
+         "end": 3.64
+        },
+        {
+         "word": "viral",
+         "start": 3.64,
+         "end": 4.16
+        },
+        {
+         "word": "genes.",
+         "start": 4.16,
+         "end": 4.736
+        }
+       ],
+       [
+        {
+         "word": "Limits",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "mean",
+         "start": 0.32,
+         "end": 0.52
+        },
+        {
+         "word": "this",
+         "start": 0.52,
+         "end": 0.72
+        },
+        {
+         "word": "study",
+         "start": 0.72,
+         "end": 1.08
+        },
+        {
+         "word": "does",
+         "start": 1.08,
+         "end": 1.32
+        },
+        {
+         "word": "not",
+         "start": 1.32,
+         "end": 1.52
+        },
+        {
+         "word": "explain",
+         "start": 1.52,
+         "end": 2.04
+        },
+        {
+         "word": "all",
+         "start": 2.04,
+         "end": 2.24
+        },
+        {
+         "word": "immunity.",
+         "start": 2.24,
+         "end": 2.923
+        }
+       ],
+       [
+        {
+         "word": "Most",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "reptile",
+         "start": 0.2,
+         "end": 0.72
+        },
+        {
+         "word": "immune",
+         "start": 0.72,
+         "end": 1.16
+        },
+        {
+         "word": "defenses",
+         "start": 1.16,
+         "end": 1.6
+        },
+        {
+         "word": "remain",
+         "start": 1.6,
+         "end": 2.04
+        },
+        {
+         "word": "unknown",
+         "start": 2.04,
+         "end": 2.64
+        },
+        {
+         "word": "while",
+         "start": 2.64,
+         "end": 2.84
+        },
+        {
+         "word": "these",
+         "start": 2.84,
+         "end": 3.2
+        },
+        {
+         "word": "global",
+         "start": 3.2,
+         "end": 3.64
+        },
+        {
+         "word": "threats",
+         "start": 3.64,
+         "end": 4.08
+        },
+        {
+         "word": "spread.",
+         "start": 4.08,
+         "end": 4.501
+        }
+       ]
+      ]
+     }
+    ],
+    "poster": "run-008-v2.jpg",
+    "file": "run-008-v2.mp4",
+    "version": "v2",
+    "duration": "33.3 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -14.5 LUFS"
+   },
+   "finished": "2026-12-08T22:25:04+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-08T22:17:48+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Facts match the sources",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "The source specifies the study does not explain all reptilian immunity rather than all immunity, and does not describe harbiTRIM itself as an ancient protein.",
+      "pass": false
+     },
+     {
+      "name": "Length",
+      "detail": "33.3 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-14.5 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-08T22:25:34+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-08T22:19:57+00:00",
+   "status": "done",
+   "output": {
+    "title": "Iguana Protein Crushes Mosquito Viruses?",
+    "description": "Researchers discovered an ancient iguana protein called harbiTRIM that reduces dengue cellular infection rates by over 1,000-fold. This groundbreaking finding could help combat deadly mosquito-borne viruses infecting millions globally.\n\nSources:\nIguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile: https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
+    "tags": [
+     "CellShock",
+     "ScienceNews",
+     "Biology",
+     "Dengue",
+     "MosquitoBorne",
+     "MedicalResearch"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-08T22:25:35+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-08T22:05:34+00:00",
+   "agent": "scout",
+   "msg": "Searching recent papers and university news",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:05:57+00:00",
+   "agent": "scout",
+   "msg": "Picked: Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile (Science)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:05:57+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:06:02+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:06:02+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:07:21+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 25 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:07:21+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:08:52+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:12:01+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 6 scenes, about 31 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:12:01+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:13:43+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:14:23+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 28 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:14:23+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:15:41+00:00",
+   "agent": "you",
+   "msg": "Approved with hook None: auto-approved test",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:15:41+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:16:06+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (8/10, 8/10, 9/10, 10/11, 9/11, 9/9, 10/11 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:16:06+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:17:48+00:00",
+   "agent": "producer",
+   "msg": "v1 rendered: 33.3 s, -14.5 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:17:48+00:00",
+   "agent": "qa",
+   "msg": "Checking v1",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:19:57+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:19:59+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:22:53+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:23:20+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (8/10, 8/10, 9/10, 10/11, 9/11, 9/9, 10/11 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:23:20+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:25:04+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 33.3 s, -14.5 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:25:04+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:25:34+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T22:25:35+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v1": "run-008-v1.mp4",
+  "v2": "run-008-v2.mp4"
+ },
+ "updated": "2026-12-08T22:25:35+00:00"
+}

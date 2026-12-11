@@ -1,0 +1,2 @@
+{"stage": "ideas", "purpose": "ideas", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 600, "output_tokens": 90, "web_searches": 0, "est_usd": 0.0021, "t": "2026-12-11T16:32:49+00:00"}
+{"stage": "script", "purpose": "script", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 1986, "output_tokens": 709, "web_searches": 0, "est_usd": 0.011062, "t": "2026-12-11T16:32:53+00:00"}

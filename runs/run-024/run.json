@@ -1,0 +1,598 @@
+{
+ "id": "run-024",
+ "profileId": "korean-skincare-routines",
+ "floor": "korean-skincare-routines",
+ "brand": "Korean skincare routines",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "A calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:33:35+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "A calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.",
+     "source": "derived brief",
+     "url": "https://www.instagram.com/reel/DRSqrqfEo1W/",
+     "date": "2026-12-11",
+     "why": "A promise of a salon-level result at home, a clear numbered routine where each step has one job, and a sensory payoff shot at the end. Viewers can follow along and save it for later.",
+     "facts": [
+      "Promise a salon-level glow from home",
+      "Step one: melt off the day with oil",
+      "Step two: rinse clean with a gentle foam",
+      "Step three: hydrate with a milky toner",
+      "Step four: target dark spots with a serum",
+      "Step five: seal it all in overnight",
+      "Close with the morning-glow payoff and a save prompt"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "A calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.",
+      "url": "https://www.instagram.com/reel/DRSqrqfEo1W/"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:35+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:33:35+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "You don't need a facial appointment to get this glow tonight."
+     },
+     {
+      "id": "B",
+      "text": "Five steps, five jobs: the Korean evening routine order, made simple."
+     },
+     {
+      "id": "C",
+      "text": "Oil, foam, toner, serum, seal: your calm Korean night routine, step by step."
+     }
+    ],
+    "angle": "A calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.",
+    "recommended": "B"
+   },
+   "finished": "2026-12-11T16:33:36+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:33:36+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "You don't need a facial appointment to get this glow tonight."
+     },
+     {
+      "id": "B",
+      "text": "Five steps, five jobs: the Korean evening routine order, made simple."
+     },
+     {
+      "id": "C",
+      "text": "Oil, foam, toner, serum, seal: your calm Korean night routine, step by step."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "A salon-level glow is possible at home, in five calm steps.",
+      "shot": {
+       "query": "woman smiling mirror bathroom",
+       "alts": [
+        "woman skincare evening bathroom",
+        "glowing skin close up"
+       ],
+       "science": false
+      },
+      "target": "woman smiling at her reflection in a bright bathroom mirror",
+      "subject": "mirror",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step one: cleansing oil melts off the day.",
+      "shot": {
+       "query": "massaging cleansing oil face",
+       "alts": [
+        "facial oil massage close up",
+        "woman applying cleanser face"
+       ],
+       "science": false
+      },
+      "target": "fingers massaging cleansing oil into a woman's cheeks",
+      "subject": "cleansing oil",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step two: a gentle foam rinses the skin clean.",
+      "shot": {
+       "query": "washing face foam cleanser",
+       "alts": [
+        "rinsing face water sink",
+        "foam cleanser hands"
+       ],
+       "science": false
+      },
+      "target": "woman rinsing white foam off her face at a sink",
+      "subject": "foam",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step three: a milky toner hydrates the skin.",
+      "shot": {
+       "query": "applying toner cotton pad",
+       "alts": [
+        "patting toner on cheek",
+        "toner bottle pour hand"
+       ],
+       "science": false
+      },
+      "target": "hand patting milky toner onto a cheek",
+      "subject": "toner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step four: a serum targets dark spots.",
+      "shot": {
+       "query": "serum dropper face application",
+       "alts": [
+        "facial serum droplet close up",
+        "applying serum cheek"
+       ],
+       "science": false
+      },
+      "target": "dropper releasing serum onto a fingertip above the face",
+      "subject": "serum",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step five: seal it all in overnight.",
+      "shot": {
+       "query": "woman applying sleeping mask",
+       "alts": [
+        "night cream face application",
+        "woman night skincare bed"
+       ],
+       "science": false
+      },
+      "target": "woman smoothing a creamy mask over her face at night",
+      "subject": "mask",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Save this routine for the morning glow. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "woman waking up stretching morning",
+       "alts": [
+        "woman morning glowing skin",
+        "morning window light face"
+       ],
+       "science": false
+      },
+      "target": "woman stretching in bed in soft morning light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 63,
+    "seconds": 24,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "korean-skincare-routines",
+     "name": "Korean skincare routines",
+     "tagline": "Korean skincare routines, explained",
+     "accent": "#dd925f",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "Five steps, five jobs: the Korean evening routine order, made simple.",
+      "shot": {
+       "query": "woman smiling mirror bathroom",
+       "alts": [
+        "woman skincare evening bathroom",
+        "glowing skin close up"
+       ],
+       "science": false
+      },
+      "target": "woman smiling at her reflection in a bright bathroom mirror",
+      "subject": "mirror",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step one: cleansing oil melts off the day.",
+      "shot": {
+       "query": "massaging cleansing oil face",
+       "alts": [
+        "facial oil massage close up",
+        "woman applying cleanser face"
+       ],
+       "science": false
+      },
+      "target": "fingers massaging cleansing oil into a woman's cheeks",
+      "subject": "cleansing oil",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step two: a gentle foam rinses the skin clean.",
+      "shot": {
+       "query": "washing face foam cleanser",
+       "alts": [
+        "rinsing face water sink",
+        "foam cleanser hands"
+       ],
+       "science": false
+      },
+      "target": "woman rinsing white foam off her face at a sink",
+      "subject": "foam",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step three: a milky toner hydrates the skin.",
+      "shot": {
+       "query": "applying toner cotton pad",
+       "alts": [
+        "patting toner on cheek",
+        "toner bottle pour hand"
+       ],
+       "science": false
+      },
+      "target": "hand patting milky toner onto a cheek",
+      "subject": "toner",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step four: a serum targets dark spots.",
+      "shot": {
+       "query": "serum dropper face application",
+       "alts": [
+        "facial serum droplet close up",
+        "applying serum cheek"
+       ],
+       "science": false
+      },
+      "target": "dropper releasing serum onto a fingertip above the face",
+      "subject": "serum",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Step five: seal it all in overnight.",
+      "shot": {
+       "query": "woman applying sleeping mask",
+       "alts": [
+        "night cream face application",
+        "woman night skincare bed"
+       ],
+       "science": false
+      },
+      "target": "woman smoothing a creamy mask over her face at night",
+      "subject": "mask",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Save this routine for the morning glow. Follow Korean skincare routines for more.",
+      "shot": {
+       "query": "woman waking up stretching morning",
+       "alts": [
+        "woman morning glowing skin",
+        "morning window light face"
+       ],
+       "science": false
+      },
+      "target": "woman stretching in bed in soft morning light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:33:42+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:33:42+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "B",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:33:42+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:33:35+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (A calm, five-step evening routine that shows the order of Korean skincare layers)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:35+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:36+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:36+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:42+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 7 scenes, about 24 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:33:42+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook B",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "A calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.",
+  "hook": "You don't need a facial appointment to get this glow tonight.",
+  "beats": [
+   "Promise a salon-level glow from home",
+   "Step one: melt off the day with oil",
+   "Step two: rinse clean with a gentle foam",
+   "Step three: hydrate with a milky toner",
+   "Step four: target dark spots with a serum",
+   "Step five: seal it all in overnight",
+   "Close with the morning-glow payoff and a save prompt"
+  ],
+  "scenes": [
+   {
+    "text": "You don't need a facial appointment to get this glow tonight.",
+    "shot": {
+     "query": "woman smiling mirror bathroom",
+     "alts": [
+      "woman skincare evening bathroom",
+      "glowing skin close up"
+     ],
+     "science": false
+    },
+    "target": "woman smiling at her reflection in a bright bathroom mirror",
+    "subject": "mirror"
+   },
+   {
+    "text": "Start by massaging cleansing oil into dry skin for thirty seconds.",
+    "shot": {
+     "query": "massaging cleansing oil face",
+     "alts": [
+      "facial oil massage close up",
+      "woman applying cleanser face"
+     ],
+     "science": false
+    },
+    "target": "fingers massaging cleansing oil into a woman's cheeks",
+    "subject": "cleansing oil"
+   },
+   {
+    "text": "Rinse, then follow with a gentle foam to clear what's left.",
+    "shot": {
+     "query": "washing face foam cleanser",
+     "alts": [
+      "rinsing face water sink",
+      "foam cleanser hands"
+     ],
+     "science": false
+    },
+    "target": "woman rinsing white foam off her face at a sink",
+    "subject": "foam"
+   },
+   {
+    "text": "Pat on a milky toner so your skin drinks up the hydration.",
+    "shot": {
+     "query": "applying toner cotton pad",
+     "alts": [
+      "patting toner on cheek",
+      "toner bottle pour hand"
+     ],
+     "science": false
+    },
+    "target": "hand patting milky toner onto a cheek",
+    "subject": "toner"
+   },
+   {
+    "text": "A brightening serum helps fade dark spots and even out tone.",
+    "shot": {
+     "query": "serum dropper face application",
+     "alts": [
+      "facial serum droplet close up",
+      "applying serum cheek"
+     ],
+     "science": false
+    },
+    "target": "dropper releasing serum onto a fingertip above the face",
+    "subject": "serum"
+   },
+   {
+    "text": "Seal everything in with an overnight mask and let it work while you sleep.",
+    "shot": {
+     "query": "woman applying sleeping mask",
+     "alts": [
+      "night cream face application",
+      "woman night skincare bed"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing a creamy mask over her face at night",
+    "subject": "mask"
+   },
+   {
+    "text": "Wake up to soft, bouncy skin. Save this routine for tonight.",
+    "shot": {
+     "query": "woman waking up stretching morning",
+     "alts": [
+      "woman morning glowing skin",
+      "morning window light face"
+     ],
+     "science": false
+    },
+    "target": "woman stretching in bed in soft morning light",
+    "subject": "woman"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DRSqrqfEo1W/"
+  ],
+  "why_viral": "A promise of a salon-level result at home, a clear numbered routine where each step has one job, and a sensory payoff shot at the end. Viewers can follow along and save it for later."
+ },
+ "niche_report": {
+  "name": "Korean skincare routines",
+  "tagline": "Korean skincare routines, explained",
+  "audience": "Korean skincare routines viewers (about 21,998,600 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:33:42+00:00",
+ "autoloop": {
+  "hash": "5505070c872f8925ef6517238c83bd81108e4848",
+  "score": 0.872343,
+  "rank": 6,
+  "niche": "korean-skincare-routines"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2562,
+  "output_tokens": 900,
+  "web_searches": 0,
+  "est_usd": 0.014124,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2562,
+    "output_tokens": 900,
+    "web_searches": 0,
+    "est_usd": 0.014124
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 579,
+    "output_tokens": 95,
+    "web_searches": 0,
+    "est_usd": 0.002108
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1983,
+    "output_tokens": 805,
+    "web_searches": 0,
+    "est_usd": 0.012016
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

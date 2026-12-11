@@ -1,0 +1,189 @@
+{
+ "id": "run-036",
+ "profileId": "bedwetting-and-potty-training",
+ "floor": "bedwetting-and-potty-training",
+ "brand": "Bedwetting and potty training",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "A gentle 'night-time worry checklist' for parents: name the three fears that keep them up (leaks, cold sheets, a child's embarrassment), then answer each with one calm, practical habit.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "A gentle 'night-time worry checklist' for parents: name the three fears that keep them up (leaks, cold sheets, a child's embarrassment), then answer each with one calm, practical habit.",
+  "hook": "Three worries keep parents awake over bedwetting, and each has a simple fix.",
+  "beats": [
+   "Name the shared worry so parents feel understood",
+   "Worry one: leaks and wet sheets, answered with a layered bed setup",
+   "Worry two: skin irritation, answered with gentle fabrics and a morning rinse",
+   "Worry three: embarrassment, answered with calm, no-blame language",
+   "Close with reassurance that this phase passes and invite a save or follow"
+  ],
+  "scenes": [
+   {
+    "text": "Three worries keep parents awake over bedwetting, and each one has a simple fix.",
+    "shot": {
+     "query": "parent standing in child's bedroom at night",
+     "alts": [
+      "tired mother dim bedroom",
+      "father watching sleeping child"
+     ],
+     "science": false
+    },
+    "target": "parent standing in a dim bedroom beside a sleeping child's bed",
+    "subject": "parent"
+   },
+   {
+    "text": "First worry: leaks. Layer a waterproof pad under the sheet so cleanup takes seconds.",
+    "shot": {
+     "query": "changing bed sheets",
+     "alts": [
+      "making bed with fresh linen",
+      "mother stripping bed"
+     ],
+     "science": false
+    },
+    "target": "hands pulling a fresh sheet over a child's mattress",
+    "subject": "mattress"
+   },
+   {
+    "text": "Second worry: sensitive skin. Soft cotton and a gentle morning rinse help prevent irritation.",
+    "shot": {
+     "query": "child washing hands bathroom",
+     "alts": [
+      "toddler bath warm water",
+      "soft cotton pajamas folded"
+     ],
+     "science": false
+    },
+    "target": "child's hands rinsing under a bathroom tap with soap",
+    "subject": "hands"
+   },
+   {
+    "text": "Third worry: embarrassment. Keep your tone calm, and never let it feel like blame.",
+    "shot": {
+     "query": "mother comforting child hug",
+     "alts": [
+      "parent talking gently to child",
+      "father hugging son"
+     ],
+     "science": false
+    },
+    "target": "mother hugging a young child on a bed",
+    "subject": "mother"
+   },
+   {
+    "text": "Keep a spare pajama set and towel by the bed for easy night changes.",
+    "shot": {
+     "query": "folded pajamas on bed",
+     "alts": [
+      "nightstand with towel",
+      "stack of clean linens"
+     ],
+     "science": false
+    },
+    "target": "folded pajamas and a towel stacked on a bed",
+    "subject": "pajamas"
+   },
+   {
+    "text": "This phase passes, and calm routines make the nights easier for everyone.",
+    "shot": {
+     "query": "child sleeping peacefully morning light",
+     "alts": [
+      "kid asleep with teddy bear",
+      "sunrise bedroom child waking"
+     ],
+     "science": false
+    },
+    "target": "child sleeping peacefully in a bed with morning light",
+    "subject": "child"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.instagram.com/reel/DbAhBOPAbo1/"
+  ],
+  "why_viral": "Reuse the classroom-calm framing and the problem-then-answer checklist: a shame-free tone plus a clear numbered list of worries makes a sensitive topic easy to watch, save and share."
+ },
+ "niche_report": {
+  "name": "Bedwetting and potty training",
+  "tagline": "Bedwetting and potty training, explained",
+  "audience": "Bedwetting and potty training viewers (about 9,753,692 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "2a6d9ae7d122bc87f94fe8aaf6f1fcee94acbe4c",
+  "score": 0.0013520000000000001,
+  "rank": 18,
+  "niche": "bedwetting-and-potty-training"
+ }
+}

@@ -1,0 +1,73 @@
+[
+ {
+  "id": "7441234567890123456",
+  "text": "leg day finisher #fitness #legday",
+  "createTime": 1765100000,
+  "createTimeISO": "2026-12-07T09:33:20.000Z",
+  "authorMeta": {
+   "id": "6812",
+   "name": "liftqueen",
+   "nickName": "Lift Queen",
+   "fans": 152000,
+   "verified": false
+  },
+  "musicMeta": {
+   "musicName": "original sound",
+   "musicAuthor": "liftqueen",
+   "musicId": "7441000000000000001",
+   "musicOriginal": true
+  },
+  "webVideoUrl": "https://www.tiktok.com/@liftqueen/video/7441234567890123456",
+  "videoMeta": {
+   "height": 1024,
+   "width": 576,
+   "duration": 23,
+   "coverUrl": "https://p16.tiktokcdn.com/c.jpg"
+  },
+  "diggCount": 48000,
+  "shareCount": 900,
+  "playCount": 610000,
+  "collectCount": 3100,
+  "commentCount": 420,
+  "hashtags": [
+   {
+    "id": "1",
+    "name": "fitness",
+    "title": "",
+    "cover": ""
+   },
+   {
+    "id": "2",
+    "name": "LegDay",
+    "title": "",
+    "cover": ""
+   }
+  ],
+  "input": "fitness"
+ },
+ {
+  "id": "7441234567890123457",
+  "text": "no hashtags here",
+  "createTime": 1765000000,
+  "authorMeta": {
+   "id": "9",
+   "name": "anon",
+   "fans": null
+  },
+  "musicMeta": null,
+  "webVideoUrl": "https://www.tiktok.com/@anon/video/7441234567890123457",
+  "videoMeta": {
+   "duration": 8,
+   "width": 720,
+   "height": 1280
+  },
+  "diggCount": 10,
+  "playCount": 300,
+  "commentCount": 0,
+  "hashtags": []
+ },
+ {
+  "error": "video unavailable",
+  "url": "https://www.tiktok.com/@x/video/1"
+ }
+]

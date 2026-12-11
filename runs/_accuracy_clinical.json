@@ -1,0 +1,528 @@
+{
+ "t": "2026-12-11T01:52:48+00:00",
+ "providers": {
+  "claude": 26
+ },
+ "pairs": 26,
+ "correct": 25,
+ "accuracy": 0.9615,
+ "by_expected": {
+  "good": {
+   "n": 18,
+   "correct": 17
+  },
+  "bad": {
+   "n": 8,
+   "correct": 8
+  }
+ },
+ "by_niche": {
+  "biotech-lab": {
+   "n": 13,
+   "correct": 13
+  },
+  "health-medicine": {
+   "n": 13,
+   "correct": 12
+  }
+ },
+ "errors": 0,
+ "rows": [
+  {
+   "id": "c01",
+   "set": "clinical10",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "gloved fingers holding a blue micropipette with a green button",
+   "things": [
+    "blue ACURA autoclavable pipette",
+    "white gloved hands",
+    "green push-button cap",
+    "dark background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c02",
+   "set": "clinical10",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "branching neurons in grayscale microscope footage",
+   "things": [
+    "bright beaded cell network along the edges",
+    "thin cell processes connecting the network",
+    "grey textured background",
+    "round out-of-focus halos (debris)"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c03",
+   "set": "clinical10",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "dental x-ray image of a skull and jaw with teeth",
+   "things": [
+    "X-ray image of skull and upper cervical spine",
+    "metal dental fillings or crowns",
+    "lower jaw (mandible)",
+    "cervical vertebrae (atlas and axis)",
+    "bright cranial bone at top"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c04",
+   "set": "clinical10",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "gloved hand holding a cell culture flask with pink medium",
+   "things": [
+    "clear tissue culture flask",
+    "gloved hand",
+    "pink culture medium",
+    "white wire rack"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c05",
+   "set": "clinical10",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "gloved hand holding a glass vial under a dripping nozzle",
+   "things": [
+    "glass vial with amber liquid and silver metal cap",
+    "blue nitrile-gloved hand holding the vial",
+    "metal dispensing tap with clear tubing and knurled knob",
+    "liquid drop falling from the dispenser",
+    "blurred blue laboratory background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c06",
+   "set": "clinical10",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "paramedic in dark uniform inside an ambulance",
+   "things": [
+    "female paramedic in dark teal uniform",
+    "ambulance interior with white cabinets",
+    "stretcher or gurney at left",
+    "open rear door at right",
+    "yellow strap or tubing on upper left",
+    "shoulder radio microphone",
+    "green equipment at far left"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c07",
+   "set": "clinical10",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "man in blue face mask and white lab coverall",
+   "things": [
+    "man in white gown and blue surgical mask",
+    "framed beach and ocean photo on wall",
+    "blurred person in white gown",
+    "medical equipment and monitors",
+    "wall"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c08",
+   "set": "clinical10",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "woman in white lab coat and blue scrubs",
+   "things": [
+    "woman in white lab coat and blue scrubs",
+    "hand touching the woman's neck from the right",
+    "light green cabinet",
+    "beige wall",
+    "metal rail or bed frame at lower left",
+    "ceiling fixture at top"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c09",
+   "set": "clinical10",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "iv drip chamber and tubing hanging from a stand",
+   "things": [
+    "glass IV drip chamber with green caps",
+    "gloved hand in blue nitrile glove",
+    "metal IV pole",
+    "white curtain",
+    "IV bag at top",
+    "green-capped syringe tip at bottom right"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "c10",
+   "set": "clinical10",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "dna double helix strands on a purple background",
+   "things": [
+    "DNA double helix strands with colored base pairs",
+    "purple-blue gradient background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g01",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "gloved hand holding a small tube of blood",
+   "things": [
+    "gloved hand",
+    "small blue microcentrifuge tube",
+    "red liquid in tube",
+    "black background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g02",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "woman in lab coat and purple gloves standing at a bench",
+   "things": [
+    "woman in light blue lab coat",
+    "purple nitrile gloves",
+    "lab bench or counter",
+    "small plastic cup",
+    "metal canisters on shelves",
+    "laboratory shelving and equipment",
+    "wall electrical outlet"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g03",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "needle dripping liquid into a glass beaker",
+   "things": [
+    "glass beaker with clear gel-like liquid",
+    "dispensing syringe with metal needle",
+    "black machine frame in background",
+    "gridded mat on table",
+    "small red-tipped object at lower left"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g04",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "round cells floating under a microscope close up",
+   "things": [
+    "translucent oval cells (microscope view)",
+    "blue-gray blurred background",
+    "black overlaid text at top"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g05",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "machine filling a glass vial with yellow liquid",
+   "things": [
+    "glass vial with yellow liquid",
+    "metal machine clamps and grippers",
+    "rubber stopper and metal cap on the vial",
+    "metal filling/capping equipment above the vial",
+    "black text on dark panel at top"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g06",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "fingers holding a white capsule pill close up",
+   "things": [
+    "hand holding a white capsule",
+    "white capsule pill",
+    "blurred person's face (lips and nose)",
+    "blurry background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g07",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "gloved hands adjusting an iv drip chamber",
+   "things": [
+    "blue-gloved hands",
+    "glass vial with green cap",
+    "IV stand pole",
+    "clear IV bag",
+    "upper glass vial with green cap",
+    "white curtain",
+    "green-capped connector at bottom right"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "g08",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "white tablets in a pill counting tray",
+   "things": [
+    "white round tablets",
+    "metal blister tray",
+    "paper or label sheet at left edge",
+    "subscribe button overlay",
+    "pharmbuddy logo",
+    "hand cursor icon"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "b01",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "microscope on a lab bench with glowing eyepiece",
+   "things": [
+    "black keyboard",
+    "yellow keycap",
+    "computer screen showing a macOS menu bar and Dock",
+    "ruled cutting mat",
+    "wooden surface"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b02",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "pipette dispensing liquid into test tubes",
+   "things": [
+    "man in white gown and blue surgical mask",
+    "framed beach and ocean photo on wall",
+    "medical monitor and equipment",
+    "second person in white gown, back turned",
+    "IV pole",
+    "wooden-look floor"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b03",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "centrifuge spinning test tubes",
+   "things": [
+    "DNA double helix",
+    "curved blue-purple striped background",
+    "partial DNA helix in bottom right corner"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b04",
+   "set": "fixed40",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "petri dish with bacterial colonies",
+   "things": [
+    "black digital timer or clock unit",
+    "red seven-segment LED digits",
+    "dark front panel with a row of round buttons along the top",
+    "small metal rod at the top left",
+    "thin cord at the top right"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b05",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "doctor listening to a heartbeat with a stethoscope",
+   "things": [
+    "white cabinet door",
+    "black countertop edge",
+    "metal cabinet handle",
+    "human hand",
+    "dark cylindrical object at top left",
+    "vertical dark pole at right"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b06",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "nurse in blue scrubs taking a temperature",
+   "things": [
+    "man in teal sweater",
+    "gray wall",
+    "red rectangle",
+    "black vertical line"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b07",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "wheelchair in a hospital corridor",
+   "things": [
+    "perforated metal shelf above",
+    "stainless steel back wall",
+    "metal shelf rails",
+    "perforated metal shelf in foreground",
+    "empty metal cabinet interior"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b08",
+   "set": "fixed40",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "nurse injecting a vaccine into an arm",
+   "things": [
+    "man's face and head",
+    "camouflage uniform",
+    "car interior and door window",
+    "side mirror",
+    "green trees outside the window",
+    "small black clip-on device on chest",
+    "white vehicle reflected in side mirror"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  }
+ ],
+ "cost": {
+  "calls": 52,
+  "input_tokens": 48225,
+  "output_tokens": 22655,
+  "web_searches": 0,
+  "est_usd": 0.016149,
+  "by_model": {
+   "claude-haiku-5-5": {
+    "calls": 52,
+    "input_tokens": 48225,
+    "output_tokens": 22655,
+    "web_searches": 0,
+    "est_usd": 0.016149
+   }
+  },
+  "by_stage": {
+   "accuracy": {
+    "calls": 52,
+    "input_tokens": 48225,
+    "output_tokens": 22655,
+    "web_searches": 0,
+    "est_usd": 0.016149
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

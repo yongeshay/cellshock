@@ -1,0 +1,67 @@
+{
+  "brand": "{BRAND} · DATA",
+  "tagline": "biotech that sounds made up",
+  "music": "/home/claude/variants/music/lofi.wav",
+  "scenes": [
+    {"header": "SNAKEBITE", "sub": "a strike takes a fraction of a second",
+     "visual": [{"type": "snake_strike", "cue": "strikes"}],
+     "support": {"type": "stat", "text": "< 1 SECOND", "label": "from coil to bite", "cue": "fraction", "y": 1490, "size": 104}},
+
+    {"header": "THE TOLL", "sub": "snakebite deaths every year",
+     "visual": [{"type": "dotgrid", "n": 138, "on": 80, "cue": "eighty", "cue2": "one", "y": 540, "label": "1 dot = 1,000 deaths a year"}],
+     "support": {"type": "stat", "range": [80000, 138000], "cue": "eighty", "cue2": "one", "y": 1530, "size": 96}},
+
+    {"header": "ANTIVENOM", "sub": "the main treatment today",
+     "visual": [{"type": "icon", "name": "vial", "x": 540, "y": 860, "size": 780, "cue": "antivenom", "color": "teal", "accent": "amber"}],
+     "support": {"type": "stat", "to": 100, "suffix": "+ YEARS", "label": "and it has barely changed", "cue": "barely", "y": 1460, "size": 110}},
+
+    {"header": "THE PROBLEM", "sub": "antivenom's drawbacks",
+     "visual": [{"type": "compare_table", "animate_in": true, "y0": 540, "y1": 1450,
+                 "cols": [{"text": "ANTIVENOM", "cue": 0.1}, {"text": "PILL", "cue": "s5:pill"}],
+                 "rows": [{"label": "Needs a fridge", "cells": [{"text": "Yes", "tone": "bad", "cue": "cold"}, {"text": "No", "tone": "good", "cue": "s7:fridge"}]},
+                          {"label": "Cost", "cells": [{"text": "High", "tone": "bad", "cue": "expensive"}, null]},
+                          {"label": "Allergy risk", "cells": [{"text": "Serious", "tone": "bad", "cue": "allergic"}, null]},
+                          {"label": "Fits in a pocket", "cells": [null, {"text": "Yes", "tone": "good", "cue": "s7:pocket"}]}]}]},
+
+    {"header": "OPHIREX", "sub": "a California biotech",
+     "visual": [{"type": "map_us", "cue": "California", "card": {"title": "Ophirex", "sub": "California · founded 2015", "cue": "Ophirex"}}],
+     "support": {"type": "text", "text": "testing something different", "cue": "testing", "y": 1540, "size": 54, "color": "teal"}},
+
+    {"header": "THE CHALLENGER", "sub": "a pill",
+     "visual": [{"type": "icon", "name": "pill", "x": 540, "y": 920, "size": 860, "cue": 0.05, "color": "teal", "accent": "pink", "rot": 90}],
+     "support": {"type": "text", "text": "varespladib", "cue": 0.25, "y": 1500, "size": 80, "color": "teal"}},
+
+    {"header": "VARESPLADIB", "sub": "blocks a key venom toxin",
+     "visual": [{"type": "donut", "value": 95, "cue": "ninety", "y": 900, "icon": "snake"}],
+     "support": {"type": "text", "text": "of venomous snake species have the toxin it blocks", "cue": "ninety", "y": 1500, "size": 42, "weight": "bold"}},
+
+    {"header": "WHY IT MATTERS", "sub": "no fridge needed",
+     "visual": [{"type": "compare_table", "y0": 540, "y1": 1240,
+                 "cols": [{"text": "ANTIVENOM", "cue": 0.0}, {"text": "PILL", "cue": 0.0}],
+                 "rows": [{"label": "Needs a fridge", "cells": [{"text": "Yes", "tone": "bad", "cue": "s3:cold"}, {"text": "No", "tone": "good", "cue": "fridge"}]},
+                          {"label": "Cost", "cells": [{"text": "High", "tone": "bad", "cue": "s3:expensive"}, null]},
+                          {"label": "Allergy risk", "cells": [{"text": "Serious", "tone": "bad", "cue": "s3:allergic"}, null]},
+                          {"label": "Fits in a pocket", "cells": [null, {"text": "Yes", "tone": "good", "cue": "pocket"}]}]}],
+     "support": {"type": "icon_row", "y": 1420, "items": [{"icon": "pill", "label": "pocket", "cue": "pocket"}, {"icon": "backpack", "label": "hiker's pack", "cue": "hiker", "color": "amber"}, {"icon": "shield", "label": "soldier's kit", "cue": "soldier", "color": "green"}]}},
+
+    {"header": "WHO'S PAYING", "sub": "funding",
+     "visual": [{"type": "flow", "cue": "fund", "a": {"icon": "shield", "label": "U.S. military", "cue": "us", "color": "green"}, "b": {"icon": "pill", "label": "varespladib", "cue": "fund"}}],
+     "support": {"type": "source_card", "source": "Stars and Stripes · PharmaVoice", "title": "DoD is a major funder of the snakebite pill", "cue": "helping", "y": 1540}},
+
+    {"header": "THE FIRST TRIAL", "sub": "why it missed its main goal",
+     "visual": [{"type": "timeline", "y": 920, "points": [{"at": 0.12, "label": "Bite", "icon": "snake", "cue": "trial", "color": "red"},
+                                                          {"at": 0.86, "label": "Pill given", "sub": "about 7.3 h later", "icon": "pill", "cue": "hours", "fill_from": 0.12, "color": "amber"}]},
+                {"type": "stat", "text": "7.3 HOURS", "label": "average wait after the bite", "cue": "after", "y": 1260, "size": 96, "color": "amber"}],
+     "support": {"type": "text", "text": "Missed its main goal", "cue": "missed", "y": 1530, "size": 64, "color": "red"}},
+
+    {"header": "WHAT'S NEXT", "sub": "testing it given fast",
+     "visual": [{"type": "stopwatch", "x": 540, "y": 800, "size": 520},
+                {"type": "icon", "name": "test_tube", "x": 880, "y": 640, "size": 200, "cue": "researchers", "color": "teal", "accent": "green"},
+                {"type": "bar_compare", "y": 1230, "bars": [{"label": "First trial: pill after the bite", "value": 7.3, "value_text": "7.3 h", "color": "red", "cue": "testing"},
+                                                            {"label": "Now testing: given fast", "value": 0.7, "value_text": "fast", "color": "teal", "cue": "fast"}]}]},
+
+    {"header": "", "sub": "", "no_captions": true,
+     "visual": [{"type": "end"}],
+     "support": {"type": "text", "text": "Sources: PharmaVoice · Stars and Stripes · Toxins (2026)", "cue": "Follow", "y": 1540, "size": 30, "weight": "bold"}}
+  ]
+}

@@ -1,0 +1,188 @@
+{
+ "hash": "a4f1a5b3650124a70015e4e293a64da63467513b",
+ "url": "https://www.instagram.com/reel/Dafr4GAKtIj/",
+ "platform": "instagram",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:25:46+00:00",
+ "transcript": "(upbeat music) [Music] Thank you. [Music] (gentle music)",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "(upbeat music)"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "[Music]"
+  },
+  {
+   "start": 27.0,
+   "end": 52.0,
+   "text": "Thank you."
+  },
+  {
+   "start": 52.0,
+   "end": 77.0,
+   "text": "[Music]"
+  },
+  {
+   "start": 77.0,
+   "end": 80.199,
+   "text": "(gentle music)"
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 80.199,
+  "per_min": 0.0
+ },
+ "velocity": 4384.867,
+ "velocity_ratio": 4.38487,
+ "audio_trending": true,
+ "music": {
+  "id": "36880453464932709",
+  "title": "Original audio",
+  "artist": "gels.pk"
+ },
+ "hook": {
+  "text": "(upbeat music)",
+  "visual": "{\"visual\": \"A plain cream-colored screen with centered black serif text and a circular \\\"Global English\\\" logo in the top-right corner. Across the three frames the text block moves steadily upward, and the new line \\\"English is a habit.\\\" appears at the bottom by 1.0 s.\", \"overlay_text\": \"GLOBAL ENGLISH (logo) Hello, everyone. Welc",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.8,
+ "audience": "Intermediate English learners who know the grammar but freeze or translate in their heads when speaking. They want a quick, repeatable daily drill and low-effort practice they can do alone.",
+ "structure": {
+  "beats": [
+   "Bold claim: stop memorizing grammar, train speaking speed instead",
+   "Plain cream screen with large centered serif text scrolling upward like a teleprompter",
+   "Viewer reads aloud and matches the pacing of the scrolling lines",
+   "Rule: if you trip, keep moving",
+   "Save the reel and reuse it as a daily 15-second drill",
+   "Comment prompt: did you clear it or freeze?",
+   "Follow to join the community"
+  ],
+  "cta": "Save the reel for daily practice, comment your result (smooth or froze), and follow to join the community."
+ },
+ "why_viral": "The video is an interactive challenge, not a lesson. The viewer has to do something immediately, which keeps them watching to the end. The format is a simple scrolling text on a plain background, so there is nothing to decode, and the 15-second length invites replays. The save-it-for-daily-practice line and the 'did you clear it or freeze?' comment question turn each watch into a saved post and a comment.",
+ "reusable_brief": {
+  "angle": "Frame hesitation as a hidden translation delay in the brain, and present one steady rhythm (a metronome beat) as the cure. Viewers read a short paragraph aloud at the same speed each day for a week.",
+  "hook": "You don't freeze because you lack words. You freeze because you check them.",
+  "beats": [
+   "Reframe the problem: the pause is a checking habit, not a vocabulary gap",
+   "Show the mental translation step that causes the delay",
+   "Introduce the steady beat as the fix",
+   "Give the drill: one short paragraph, same speed, every day",
+   "Permission to stumble: keep the rhythm going",
+   "Promise a result after one week",
+   "Close with a save-and-try-now prompt"
+  ],
+  "scenes": [
+   {
+    "text": "You don't freeze because you lack words. You freeze because you check them.",
+    "shot": {
+     "query": "woman pausing during conversation",
+     "alts": [
+      "thoughtful woman cafe talking",
+      "hesitating person speaking"
+     ],
+     "science": false
+    },
+    "target": "woman pausing mid-sentence at a cafe table, searching for words",
+    "subject": "woman"
+   },
+   {
+    "text": "Inside your head, you translate first, then speak, and that delay shows.",
+    "shot": {
+     "query": "brain scan MRI",
+     "alts": [
+      "brain activity monitor",
+      "neurons glowing animation"
+     ],
+     "science": true
+    },
+    "target": "brain scan on a monitor with glowing activity in different areas",
+    "subject": "brain scan"
+   },
+   {
+    "text": "A steady beat removes that delay, because you have no time to translate.",
+    "shot": {
+     "query": "metronome swinging close up",
+     "alts": [
+      "pendulum metronome piano",
+      "metronome ticking"
+     ],
+     "science": false
+    },
+    "target": "metronome pendulum swinging back and forth on a wooden table",
+    "subject": "metronome"
+   },
+   {
+    "text": "Pick one short paragraph and read it aloud at the same speed daily.",
+    "shot": {
+     "query": "person reading book aloud",
+     "alts": [
+      "reading aloud by window",
+      "student reading out loud"
+     ],
+     "science": false
+    },
+    "target": "person reading a book aloud by a sunny window",
+    "subject": "book"
+   },
+   {
+    "text": "When you stumble, keep going. Smooth rhythm matters more than perfect words.",
+    "shot": {
+     "query": "runner jogging steady pace",
+     "alts": [
+      "jogger park morning",
+      "running trail steady"
+     ],
+     "science": false
+    },
+    "target": "runner jogging at a steady pace along a park path",
+    "subject": "runner"
+   },
+   {
+    "text": "Do this for one week and notice how sentences start arriving faster.",
+    "shot": {
+     "query": "calendar page turning",
+     "alts": [
+      "week planner pen checkmark",
+      "marking calendar days"
+     ],
+     "science": false
+    },
+    "target": "hand turning a calendar page and ticking off a day with a",
+    "subject": "calendar"
+   },
+   {
+    "text": "Save this, then try your first read-aloud round right now.",
+    "shot": {
+     "query": "hand holding smartphone",
+     "alts": [
+      "person using phone bookmark",
+      "scrolling phone close up"
+     ],
+     "science": false
+    },
+    "target": "hand holding a smartphone, thumb tapping the screen to save",
+    "subject": "smartphone"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.instagram.com/reel/Dafr4GAKtIj/"
+  ],
+  "why_viral": "Interactive challenge: the viewer does the drill while watching, so they stay to the end, replay, save it for daily use, and comment their result."
+ },
+ "cost": {
+  "est_usd": 0.030333,
+  "input_tokens": 3370,
+  "output_tokens": 3121,
+  "calls": 2
+ }
+}

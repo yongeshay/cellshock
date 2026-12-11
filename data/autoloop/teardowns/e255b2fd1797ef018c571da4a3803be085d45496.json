@@ -1,0 +1,166 @@
+{
+ "hash": "e255b2fd1797ef018c571da4a3803be085d45496",
+ "url": "https://www.tiktok.com/@speakenglish_999/video/7515924662203845910",
+ "platform": "tiktok",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:30:23+00:00",
+ "transcript": "Reading Challenge Reading Challenge Reading Challenge Reading Challenge Reading Challenge Reading Challenge (dramatic music) (gentle music) [ Music ]",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Reading Challenge Reading Challenge Reading Challenge Reading Challenge Reading Challenge Reading Challenge"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "(dramatic music)"
+  },
+  {
+   "start": 27.0,
+   "end": 52.0,
+   "text": "(gentle music)"
+  },
+  {
+   "start": 52.0,
+   "end": 63.168,
+   "text": "[ Music ]"
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 63.168,
+  "per_min": 0.0
+ },
+ "velocity": 642.586,
+ "velocity_ratio": 0.64259,
+ "audio_trending": true,
+ "music": {
+  "id": null,
+  "title": "original sound - Elevate your english skills",
+  "artist": "Elevate your english skills"
+ },
+ "hook": {
+  "text": "Reading Challenge Reading Challenge Reading Challenge Reading Challenge Reading Challenge Reading Challenge",
+  "visual": "A vertical video shows a glowing sun near a cloud-covered horizon, with orange-tinted clouds across the sky and sea of clouds below. White and yellow text is centered over the lower half, and new lines appear across the three frames.",
+  "overlay_text": "A1 level\nReading Challenge!\n\"One More Time\"\nLearning English is not easy, but don't give up.\nIf you make a mistake, try again. Try one more time. Every day is a new chance.\nRead one more page.\nWrite one more sentence."
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Beginner English learners (A1-A2) who want a quick, low-pressure reading exercise and a bit of encouragement. They watch to practice reading aloud, to feel motivated, and to see simple English they can fully understand.",
+ "structure": {
+  "beats": [
+   "Level tag and 'Reading Challenge' label tell the viewer who this is for",
+   "Calm sunrise-over-clouds visual sets a soothing, motivational mood",
+   "Short, simple lines appear one after another so the viewer can read at their own pace",
+   "Message builds from 'learning is not easy' to 'try one more time'",
+   "Closes on small daily actions: read one more page, write one more sentence"
+  ],
+  "cta": "none (the challenge itself invites viewers to read along and keep practicing)"
+ },
+ "why_viral": "It joins two things beginners want: a doable reading task at their exact level and a gentle emotional lift. The slow, single-shot sunrise lets people read at their own pace, which pushes up watch time and replays. The 'one more time' refrain is easy to remember and feels personal, so viewers save and share it as a daily reminder.",
+ "reusable_brief": {
+  "angle": "A calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.",
+  "hook": "You said it wrong today? Good. Now say it one more time.",
+  "beats": [
+   "Name the fear of making mistakes when speaking English",
+   "Reframe a mistake as proof you are practicing",
+   "Give one tiny action: repeat the sentence aloud",
+   "Show that small repeats add up day by day",
+   "End with an invitation to say one sentence right now"
+  ],
+  "scenes": [
+   {
+    "text": "You said it wrong today? Good. Now say it one more time.",
+    "shot": {
+     "query": "woman speaking at window sunrise",
+     "alts": [
+      "person talking near window morning",
+      "young woman practicing speech indoors"
+     ],
+     "science": false
+    },
+    "target": "woman speaking quietly beside a bright window at sunrise",
+    "subject": "woman"
+   },
+   {
+    "text": "Every learner makes mistakes, and every mistake means you actually tried.",
+    "shot": {
+     "query": "student writing in notebook",
+     "alts": [
+      "hand erasing pencil notebook",
+      "learner studying at desk"
+     ],
+     "science": false
+    },
+    "target": "student's hand erasing a line and rewriting in a notebook",
+    "subject": "notebook"
+   },
+   {
+    "text": "Don't wait until it feels perfect. Just repeat the sentence out loud.",
+    "shot": {
+     "query": "man talking to mirror",
+     "alts": [
+      "person practicing speech mirror",
+      "man speaking bathroom mirror"
+     ],
+     "science": false
+    },
+    "target": "man repeating a sentence while looking into a bathroom mirror",
+    "subject": "mirror"
+   },
+   {
+    "text": "One more sentence today is already better than silence yesterday.",
+    "shot": {
+     "query": "calendar pages turning",
+     "alts": [
+      "hand marking calendar day",
+      "desk calendar close up"
+     ],
+     "science": false
+    },
+    "target": "hand crossing off a day on a wall calendar",
+    "subject": "calendar"
+   },
+   {
+    "text": "Small tries stack up quietly, like clouds turning into morning light.",
+    "shot": {
+     "query": "sunrise above clouds timelapse",
+     "alts": [
+      "sun rising over sea of clouds",
+      "golden sky clouds aerial"
+     ],
+     "science": false
+    },
+    "target": "sun rising above a sea of orange clouds",
+    "subject": "sun"
+   },
+   {
+    "text": "So take a breath, smile, and say your sentence one more time.",
+    "shot": {
+     "query": "smiling woman taking deep breath",
+     "alts": [
+      "person smiling outdoors calm",
+      "woman closing eyes smiling"
+     ],
+     "science": false
+    },
+    "target": "smiling woman taking a deep breath outdoors in soft light",
+    "subject": "woman"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.tiktok.com/@speakenglish_999/video/7515924662203845910"
+  ],
+  "why_viral": "A low-pressure emotional reframe (mistakes mean progress) paired with a tiny repeatable action, delivered over soothing visuals so beginners feel safe, keep watching to the end, and save it as a daily reminder."
+ },
+ "cost": {
+  "est_usd": 0.015122,
+  "input_tokens": 2966,
+  "output_tokens": 1637,
+  "calls": 2
+ }
+}

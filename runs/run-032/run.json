@@ -1,0 +1,190 @@
+{
+ "id": "run-032",
+ "profileId": "korean-skincare-routines",
+ "floor": "korean-skincare-routines",
+ "brand": "Korean skincare routines",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Skincare order as a calm evening walk-through: each step has one job, and starting late still counts. We build it from stock footage with a soothing voice-over.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Skincare order as a calm evening walk-through: each step has one job, and starting late still counts. We build it from stock footage with a soothing voice-over.",
+  "hook": "Not sure which skincare step comes first? Here's the simple order.",
+  "beats": [
+   "Open on the glowing-skin payoff and promise a simple order",
+   "Step 1: cleanse to clear the day away",
+   "Step 2: toner or essence to prep and hydrate",
+   "Step 3: serum for one specific goal",
+   "Step 4: moisturizer to seal everything in",
+   "Step 5: sunscreen in the morning, and close on the reassurance that it's never too late"
+  ],
+  "scenes": [
+   {
+    "text": "Not sure which skincare step comes first? Here's the simple order.",
+    "shot": {
+     "query": "woman glowing skin close up",
+     "alts": [
+      "dewy skin portrait bathroom",
+      "woman touching cheek smiling"
+     ],
+     "science": false
+    },
+    "target": "glowing skin close-up of a smiling woman touching her glowing cheek",
+    "subject": "glowing skin"
+   },
+   {
+    "text": "First, cleanse gently so your skin starts the routine fresh and clear.",
+    "shot": {
+     "query": "woman washing face foam",
+     "alts": [
+      "facial cleanser lather hands",
+      "rinsing face sink water"
+     ],
+     "science": false
+    },
+    "target": "cleanser foam woman washing her face with white foam at bathroom sink",
+    "subject": "cleanser foam"
+   },
+   {
+    "text": "Next comes toner, which preps your skin and adds a first layer of water.",
+    "shot": {
+     "query": "applying toner cotton pad",
+     "alts": [
+      "toner bottle cotton pad face",
+      "patting toner on cheeks"
+     ],
+     "science": false
+    },
+    "target": "hand wiping a cotton pad with toner across a cheek",
+    "subject": "cotton pad"
+   },
+   {
+    "text": "Then a serum, chosen for one goal, like hydration or glow.",
+    "shot": {
+     "query": "serum dropper face application",
+     "alts": [
+      "serum bottle dropper close up",
+      "woman applying serum fingertips"
+     ],
+     "science": false
+    },
+    "target": "glass dropper releasing a drop of serum onto fingertips",
+    "subject": "serum dropper"
+   },
+   {
+    "text": "Moisturizer follows to seal in everything you just layered on.",
+    "shot": {
+     "query": "applying moisturizer cream face",
+     "alts": [
+      "face cream jar fingers",
+      "woman moisturizing cheeks mirror"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing white moisturizer cream onto her cheek",
+    "subject": "moisturizer"
+   },
+   {
+    "text": "In the morning, finish with sunscreen. It's never too late to start.",
+    "shot": {
+     "query": "woman applying sunscreen face",
+     "alts": [
+      "sunscreen tube hand morning",
+      "sunscreen cheek window light"
+     ],
+     "science": false
+    },
+    "target": "woman squeezing sunscreen from a tube onto her fingers by a window",
+    "subject": "sunscreen"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DLoBQvmx0E_/"
+  ],
+  "why_viral": "Lead with a visible glowing-skin result, then deliver a simple numbered order aimed squarely at beginners, with a reassuring 'it's never too late' close that makes viewers save and share."
+ },
+ "niche_report": {
+  "name": "Korean skincare routines",
+  "tagline": "Korean skincare routines, explained",
+  "audience": "Korean skincare routines viewers (about 21,998,600 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "3f50522d1fcc1a39e21853ebbff82eb183d2b052",
+  "score": 0.0464256,
+  "rank": 14,
+  "niche": "korean-skincare-routines"
+ }
+}

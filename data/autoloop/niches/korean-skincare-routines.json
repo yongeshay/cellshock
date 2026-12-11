@@ -1,0 +1,158 @@
+{
+ "slug": "korean-skincare-routines",
+ "name": "Korean skincare routines",
+ "hashtags": [
+  "skincare",
+  "koreanskincare",
+  "glassskin",
+  "kbeauty",
+  "oliveyoung"
+ ],
+ "source": "derived",
+ "category": "beauty",
+ "generated_at": 1797003856,
+ "audience": {
+  "creator_followers_sum": 5888600,
+  "playstore_installs_proxy": 16110000,
+  "estimated_total": 21998600
+ },
+ "posting_velocity": {
+  "posts_per_day": 0.087,
+  "by_platform": {
+   "instagram": 0.01,
+   "tiktok": 0.077
+  }
+ },
+ "competition": {
+  "distinct_creators": 16,
+  "median_followers": 300250.0
+ },
+ "sample_count": 35,
+ "top_music": [
+  {
+   "title": "original sound",
+   "artist": "mia🍒💌🧸🩰🪞🌷🎧",
+   "uses": 1
+  },
+  {
+   "title": "เสียงต้นฉบับ - kittikmr",
+   "artist": "veesun95",
+   "uses": 1
+  },
+  {
+   "title": "original sound",
+   "artist": "Little Den",
+   "uses": 1
+  },
+  {
+   "title": "original sound",
+   "artist": "nini.goroziia",
+   "uses": 1
+  },
+  {
+   "title": "Born Again (feat. Doja Cat, RAYE)",
+   "artist": "LISA",
+   "uses": 1
+  }
+ ],
+ "samples": [
+  {
+   "url": "https://www.instagram.com/p/DX9jAwhIkQ1/",
+   "platform": "instagram",
+   "views": 9857052,
+   "followers": null,
+   "velocity": 1866.719,
+   "score": 1.86672,
+   "title": "full evening routine 🪷\n\n@medicube_global_official pdrn whip cleanser \n@skin1004official teca soothing toner \n@anua_globa"
+  },
+  {
+   "url": "https://www.instagram.com/p/DXdjaAnkaUT/",
+   "platform": "instagram",
+   "views": 6659174,
+   "followers": null,
+   "velocity": 1193.689,
+   "score": 1.19369,
+   "title": "Koreans don’t actually use half of these viral K-beauty brands❗️\n10 years in the industry — let me tell you which ones🤫\n"
+  },
+  {
+   "url": "https://www.instagram.com/p/DYzZctWPoaG/",
+   "platform": "instagram",
+   "views": 2602285,
+   "followers": null,
+   "velocity": 544.579,
+   "score": 0.54458,
+   "title": "never give up on this and my skin result after the 7th tube 🥹✨\n\n#zinc #acneproneskin #yumu #clearskin #koreanskincare"
+  },
+  {
+   "url": "https://www.tiktok.com/@nini.goroziia/video/7709035388039367943",
+   "platform": "tiktok",
+   "views": 13000000,
+   "followers": 81200,
+   "velocity": 22241.466,
+   "score": 0.27391,
+   "title": "Achieving that ultimate glass skin glow has never been easier with this routine.🎀🫶🏻\n@medicube global \n\n #medicube #pdrng"
+  },
+  {
+   "url": "https://www.tiktok.com/@kbeauty_jini/video/7702113630929800468",
+   "platform": "tiktok",
+   "views": 1700000,
+   "followers": 20600,
+   "velocity": 1647.031,
+   "score": 0.07995,
+   "title": "STOP buying viral things .. when you visit Korea!\nBelow are jini-approved :)\n\n@Dr.Althea US 345 relief cream mist\n@THOME"
+  },
+  {
+   "url": "https://www.instagram.com/p/DLoBQvmx0E_/",
+   "platform": "instagram",
+   "views": 814962,
+   "followers": null,
+   "velocity": 64.478,
+   "score": 0.06448,
+   "title": "Bora cuidar q ainda dá tempo !!!!! \n\n#dicas #pele #skincare #rotinadeskincare #iniciantes #fy #dicasdebeleza #meninas"
+  },
+  {
+   "url": "https://www.tiktok.com/@itskai.beauty/video/7700352189612477726",
+   "platform": "tiktok",
+   "views": 1000000,
+   "followers": 48600,
+   "velocity": 872.539,
+   "score": 0.01795,
+   "title": "AD | #syntheticperformer #quiapartner\n-\n-\n https://link.amazon/B03EvTG27\n-\n-\n#skincare #koreanskincare #BEAUTY"
+  },
+  {
+   "url": "https://www.tiktok.com/@ariellelorre/video/7711805106655726879",
+   "platform": "tiktok",
+   "views": 616900,
+   "followers": 519300,
+   "velocity": 1521.864,
+   "score": 0.00293,
+   "title": "nighttime skincare routine for glass skin 🧼🩷 "
+  },
+  {
+   "url": "https://www.tiktok.com/@drsean.skin/video/7673369482273918228",
+   "platform": "tiktok",
+   "views": 111300,
+   "followers": 18900,
+   "velocity": 38.496,
+   "score": 0.00204,
+   "title": "Save this for your next Korea trip! 🇰🇷✨\n\n#kbeauty #skincaretips #antiaging #glowyskin #fyp "
+  },
+  {
+   "url": "https://www.tiktok.com/@yurileeeee/video/7708128239264238862",
+   "platform": "tiktok",
+   "views": 1400000,
+   "followers": 1100000,
+   "velocity": 2176.755,
+   "score": 0.00198,
+   "title": "Turning 40 in 3 months — Part 2: my exact AM/PM + weekly routine ✨ #39 #beautytips #skincareroutine #glowyskin "
+  }
+ ],
+ "score": 0.041216,
+ "platform_coverage": {
+  "youtube": 19,
+  "tiktok": 8,
+  "instagram": 8
+ },
+ "coverage_note": "19 samples metadata_partial",
+ "fallback": false
+}

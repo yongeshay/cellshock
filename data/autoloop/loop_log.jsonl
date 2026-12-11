@@ -1,0 +1,76 @@
+{"t": "2026-12-11T14:17:26Z", "phase": "start", "ok": true, "detail": "{\"niches_count\": 3, \"per_platform\": 5, \"top\": 25, \"reels\": 12, \"autonomous\": true, \"dispatch\": true, \"ledger\": {\"caps\": {\"spend_usd\": 2.0, \"fetches\": 120, \"fetches_per_platform\": 40, \"reels\": 25}, \"spend_usd\": 0.0, \"spend_left_usd\": 2.0, \"fetches\": {\"total\": 0, \"by_platform\": {}, \"left\": 120}, \"reels\": {\"made\": 0, \"left\": 25}}}"}
+{"t": "2026-12-11T14:19:42Z", "phase": "niches", "ok": true, "detail": "{\"niches\": \"0 items\", \"source\": \"derived\"}"}
+{"t": "2026-12-11T14:19:44Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop niches\"}"}
+{"t": "2026-12-11T14:19:44Z", "phase": "ingest", "ok": true, "detail": "{\"niches\": \"0 items\", \"coverage\": \"3 items\"}"}
+{"t": "2026-12-11T14:19:45Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop ingest\"}"}
+{"t": "2026-12-11T14:19:45Z", "phase": "teardown", "ok": true, "detail": "{\"done\": 0, \"errors\": 0, \"skipped\": 0, \"budget_stop\": false}"}
+{"t": "2026-12-11T14:19:47Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop teardown\"}"}
+{"t": "2026-12-11T14:19:47Z", "phase": "briefs", "ok": true, "detail": "{\"count\": 0}"}
+{"t": "2026-12-11T14:19:48Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop briefs\"}"}
+{"t": "2026-12-11T14:19:48Z", "phase": "done", "ok": true, "detail": "{\"briefs\": 0, \"scripted\": [], \"dispatched\": [], \"ledger\": {\"caps\": {\"spend_usd\": 2.0, \"fetches\": 120, \"fetches_per_platform\": 40, \"reels\": 25}, \"spend_usd\": 0.000163, \"spend_left_usd\": 1.999837, \"fetches\": {\"total\": 0, \"by_platform\": {}, \"left\": 120}, \"reels\": {\"made\": 0, \"left\": 25}}}"}
+{"t": "2026-12-11T14:19:49Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop done\"}"}
+{"t": "2026-12-11T14:33:28Z", "phase": "start", "ok": true, "detail": "{\"niches_count\": 3, \"per_platform\": 5, \"top\": 25, \"reels\": 12, \"autonomous\": true, \"dispatch\": true, \"ledger\": {\"caps\": {\"spend_usd\": 2.0, \"fetches\": 120, \"fetches_per_platform\": 40, \"reels\": 25}, \"spend_usd\": 0.000163, \"spend_left_usd\": 1.999837, \"fetches\": {\"total\": 0, \"by_platform\": {}, \"left\": 120}, \"reels\": {\"made\": 0, \"left\": 25}}}"}
+{"t": "2026-12-11T14:39:04Z", "phase": "niches", "ok": true, "detail": "{\"niches\": \"5 items\", \"source\": \"derived\"}"}
+{"t": "2026-12-11T14:39:05Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop niches\"}"}
+{"t": "2026-12-11T14:41:41Z", "phase": "ingest", "ok": true, "detail": "{\"niches\": \"3 items\", \"coverage\": \"3 items\"}"}
+{"t": "2026-12-11T14:41:42Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop ingest\"}"}
+{"t": "2026-12-11T14:41:42Z", "phase": "teardown", "ok": true, "detail": "{\"done\": 0, \"errors\": 0, \"skipped\": 0, \"budget_stop\": false}"}
+{"t": "2026-12-11T14:41:43Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop teardown\"}"}
+{"t": "2026-12-11T14:41:43Z", "phase": "briefs", "ok": true, "detail": "{\"count\": 0}"}
+{"t": "2026-12-11T14:41:45Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop briefs\"}"}
+{"t": "2026-12-11T14:41:45Z", "phase": "done", "ok": true, "detail": "{\"briefs\": 0, \"scripted\": [], \"dispatched\": [], \"ledger\": {\"caps\": {\"spend_usd\": 2.0, \"fetches\": 120, \"fetches_per_platform\": 40, \"reels\": 25}, \"spend_usd\": 0.000412, \"spend_left_usd\": 1.999588, \"fetches\": {\"total\": 0, \"by_platform\": {}, \"left\": 120}, \"reels\": {\"made\": 0, \"left\": 25}}}"}
+{"t": "2026-12-11T14:41:46Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop done\"}"}
+{"t": "2026-12-11T15:14:52Z", "phase": "start", "ok": true, "detail": "{\"niches_count\": 3, \"per_platform\": 5, \"top\": 25, \"reels\": 12, \"autonomous\": true, \"dispatch\": true, \"ledger\": {\"caps\": {\"spend_usd\": 2.0, \"fetches\": 120, \"fetches_per_platform\": 40, \"reels\": 25, \"apify_usd\": 1.0}, \"spend_usd\": 0.000412, \"spend_left_usd\": 1.999588, \"fetches\": {\"total\": 0, \"by_platform\": {}, \"left\": 120}, \"reels\": {\"made\": 0, \"left\": 25}, \"apify\": {\"usd\": 0.0, \"left_usd\": 1.0, \"cap_usd\": 1.0, \"results\": 0, \"calls\": 0}}}"}
+{"t": "2026-12-11T15:24:08Z", "phase": "niches", "ok": true, "detail": "{\"niches\": \"5 items\", \"source\": \"derived\", \"apify_usd\": 0.208, \"apify_results\": 80, \"apify_calls\": 36}"}
+{"t": "2026-12-11T15:24:10Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop niches\"}"}
+{"t": "2026-12-11T15:27:34Z", "phase": "ingest", "ok": true, "detail": "{\"niches\": \"3 items\", \"coverage\": \"3 items\", \"apify_usd\": 0.2704, \"apify_results\": 104, \"apify_calls\": 55}"}
+{"t": "2026-12-11T15:27:36Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop ingest\"}"}
+{"t": "2026-12-11T15:30:11Z", "phase": "teardown", "ok": true, "detail": "{\"done\": 3, \"errors\": 4, \"skipped\": 0, \"budget_stop\": false}"}
+{"t": "2026-12-11T15:44:16Z", "phase": "start", "ok": true, "detail": "{\"niches_count\": 3, \"per_platform\": 8, \"top\": 25, \"reels\": 12, \"autonomous\": true, \"dispatch\": true, \"ledger\": {\"caps\": {\"spend_usd\": 2.0, \"fetches\": 120, \"fetches_per_platform\": 40, \"reels\": 25, \"apify_usd\": 1.0}, \"spend_usd\": 0.117776, \"spend_left_usd\": 1.882224, \"fetches\": {\"total\": 7, \"by_platform\": {\"instagram\": 7}, \"left\": 113}, \"reels\": {\"made\": 0, \"left\": 25}, \"apify\": {\"usd\": 0.0, \"left_usd\": 1.0, \"cap_usd\": 1.0, \"results\": 0, \"calls\": 0}}}"}
+{"t": "2026-12-11T15:58:42Z", "phase": "niches", "ok": true, "detail": "{\"niches\": \"5 items\", \"source\": \"derived\", \"apify_usd\": 0.448, \"apify_results\": 160, \"apify_calls\": 36}"}
+{"t": "2026-12-11T15:58:44Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop niches\"}"}
+{"t": "2026-12-11T16:16:13Z", "phase": "ingest", "ok": true, "detail": "{\"niches\": \"3 items\", \"coverage\": \"3 items\", \"apify_usd\": 0.6136, \"apify_results\": 220, \"apify_calls\": 42}"}
+{"t": "2026-12-11T16:16:16Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop ingest\"}"}
+{"t": "2026-12-11T16:32:45Z", "phase": "teardown", "ok": true, "detail": "{\"done\": 18, \"errors\": 13, \"skipped\": 3, \"budget_stop\": false}"}
+{"t": "2026-12-11T16:32:46Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop teardown\"}"}
+{"t": "2026-12-11T16:32:46Z", "phase": "briefs", "ok": true, "detail": "{\"count\": 19}"}
+{"t": "2026-12-11T16:32:48Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop briefs\"}"}
+{"t": "2026-12-11T16:32:53Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:32:55Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-019\"}"}
+{"t": "2026-12-11T16:32:57Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-019\"}"}
+{"t": "2026-12-11T16:33:01Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-019 -f params={}\"}"}
+{"t": "2026-12-11T16:33:04Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:33:06Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-020\"}"}
+{"t": "2026-12-11T16:33:07Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-020\"}"}
+{"t": "2026-12-11T16:33:08Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-020 -f params={}\"}"}
+{"t": "2026-12-11T16:33:11Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:33:13Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-021\"}"}
+{"t": "2026-12-11T16:33:15Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-021\"}"}
+{"t": "2026-12-11T16:33:17Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-021 -f params={}\"}"}
+{"t": "2026-12-11T16:33:20Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:33:22Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-022\"}"}
+{"t": "2026-12-11T16:33:23Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-022\"}"}
+{"t": "2026-12-11T16:33:25Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-022 -f params={}\"}"}
+{"t": "2026-12-11T16:33:31Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:33:32Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-023\"}"}
+{"t": "2026-12-11T16:33:34Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-023\"}"}
+{"t": "2026-12-11T16:33:35Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-023 -f params={}\"}"}
+{"t": "2026-12-11T16:33:42Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:33:44Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-024\"}"}
+{"t": "2026-12-11T16:33:45Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-024\"}"}
+{"t": "2026-12-11T16:33:47Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-024 -f params={}\"}"}
+{"t": "2026-12-11T16:33:49Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:33:51Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-025\"}"}
+{"t": "2026-12-11T16:33:52Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-025\"}"}
+{"t": "2026-12-11T16:34:01Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-025 -f params={}\"}"}
+{"t": "2026-12-11T16:34:08Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:34:09Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-026\"}"}
+{"t": "2026-12-11T16:34:10Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-026\"}"}
+{"t": "2026-12-11T16:34:13Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-026 -f params={}\"}"}
+{"t": "2026-12-11T16:34:22Z", "phase": "autoscript", "ok": true, "detail": "{\"stages\": \"4 items\"}"}
+{"t": "2026-12-11T16:34:23Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop autoscript run-027\"}"}
+{"t": "2026-12-11T16:34:24Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop before dispatch run-027\"}"}
+{"t": "2026-12-11T16:34:26Z", "phase": "dispatch", "ok": true, "detail": "{\"cmd\": \"gh workflow run stage.yml --ref autoloop-2026-12-11 -f stage=render -f run_id=run-027 -f params={}\"}"}
+{"t": "2026-12-11T16:34:26Z", "phase": "reels", "ok": false, "detail": "stopped before run-028: remaining budget $0.0696 is below the $0.08 per-reel reserve"}
+{"t": "2026-12-11T16:34:26Z", "phase": "done", "ok": true, "detail": "{\"briefs\": 19, \"scripted\": [\"run-019\", \"run-020\", \"run-021\", \"run-022\", \"run-023\", \"run-024\", \"run-025\", \"run-026\", \"run-027\"], \"dispatched\": [\"run-019\", \"run-020\", \"run-021\", \"run-022\", \"run-023\", \"run-024\", \"run-025\", \"run-026\", \"run-027\"], \"ledger\": {\"caps\": {\"spend_usd\": 2.0, \"fetches\": 120, \"fetches_per_platform\": 40, \"reels\": 25, \"apify_usd\": 1.0}, \"spend_usd\": 1.930387, \"spend_left_usd\": 0.069613, \"fetches\": {\"total\": 34, \"by_platform\": {\"instagram\": 19, \"tiktok\": 15}, \"left\": 86}, \"reels\": {\"made\": 9, \"left\": 16}, \"apify\": {\"usd\": 0.6136, \"left_usd\": 0.3864, \"cap_usd\": 1.0, \"results\": 220, \"calls\": 42}}}"}
+{"t": "2026-12-11T16:34:28Z", "phase": "save", "ok": true, "detail": "{\"label\": \"autoloop done\"}"}

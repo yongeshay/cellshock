@@ -1,0 +1,161 @@
+{
+ "hash": "3f50522d1fcc1a39e21853ebbff82eb183d2b052",
+ "url": "https://www.instagram.com/reel/DLoBQvmx0E_/",
+ "platform": "instagram",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T15:27:36+00:00",
+ "transcript": "You'll be a dangerous I'm so sorry You can wake up and take me back up here and I'm on the hallway The leg will now stay in my soul You try to just a little more times apart You won't believe it What a show you've had beside every single night",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "You'll be a dangerous"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "I'm so sorry"
+  },
+  {
+   "start": 27.0,
+   "end": 49.432,
+   "text": "You can wake up and take me back up here and I'm on the hallway The leg will now stay in my soul You try to just a little more times apart You won't believe it What a show you've had beside every single night"
+  }
+ ],
+ "cuts": {
+  "count": 4,
+  "shots": 5,
+  "pacing_s": 9.886,
+  "per_min": 4.86
+ },
+ "velocity": 64.479,
+ "velocity_ratio": 0.06448,
+ "audio_trending": true,
+ "music": {
+  "id": "626141750175219",
+  "title": "Born Again (feat. Doja Cat, RAYE)",
+  "artist": "LISA"
+ },
+ "hook": {
+  "text": "You'll be a dangerous",
+  "visual": "A woman with glossy, slicked-back dark hair in a low ponytail and a pink terry robe sits indoors in front of a white door and cabinet, smiling and turning her head slightly across the three frames while showing her dewy, flushed skin close to the camera. The framing is a tight head-and-shoulders shot that stays roughly the same throughout.",
+  "overlay_text": "Ordem de skin care para \u2728INICIANTES\u2728"
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.72,
+ "audience": "Portuguese-speaking young women and teens new to skincare who want a simple, ordered routine to follow. They watch for the glowing-skin payoff and the reassurance that it's not too late to start.",
+ "structure": {
+  "beats": [
+   "Close-up of glowing, dewy skin in a robe with an overlay promising a beginner skincare order",
+   "Implied step-by-step product order, shown as an on-screen list rather than spoken",
+   "Warm, encouraging tone: it's not too late to start caring for your skin",
+   "Trending pop track carries the video with no real narration"
+  ],
+  "cta": "Soft, implied: save the order and start caring for your skin now ('Bora cuidar q ainda d\u00e1 tempo')"
+ },
+ "why_viral": "It opens with a visible result, glowing flushed skin, then promises a simple ordered answer to the question every beginner has: what goes first? The overlay 'for beginners' makes the viewer feel it was made for them, and 'it's not too late' removes the fear of starting. The trending song and a relatable face make it easy to rewatch and save.",
+ "reusable_brief": {
+  "angle": "Skincare order as a calm evening walk-through: each step has one job, and starting late still counts. We build it from stock footage with a soothing voice-over.",
+  "hook": "Not sure which skincare step comes first? Here's the simple order.",
+  "beats": [
+   "Open on the glowing-skin payoff and promise a simple order",
+   "Step 1: cleanse to clear the day away",
+   "Step 2: toner or essence to prep and hydrate",
+   "Step 3: serum for one specific goal",
+   "Step 4: moisturizer to seal everything in",
+   "Step 5: sunscreen in the morning, and close on the reassurance that it's never too late"
+  ],
+  "scenes": [
+   {
+    "text": "Not sure which skincare step comes first? Here's the simple order.",
+    "shot": {
+     "query": "woman glowing skin close up",
+     "alts": [
+      "dewy skin portrait bathroom",
+      "woman touching cheek smiling"
+     ],
+     "science": false
+    },
+    "target": "glowing skin close-up of a smiling woman touching her glowing cheek",
+    "subject": "glowing skin"
+   },
+   {
+    "text": "First, cleanse gently so your skin starts the routine fresh and clear.",
+    "shot": {
+     "query": "woman washing face foam",
+     "alts": [
+      "facial cleanser lather hands",
+      "rinsing face sink water"
+     ],
+     "science": false
+    },
+    "target": "cleanser foam woman washing her face with white foam at bathroom sink",
+    "subject": "cleanser foam"
+   },
+   {
+    "text": "Next comes toner, which preps your skin and adds a first layer of water.",
+    "shot": {
+     "query": "applying toner cotton pad",
+     "alts": [
+      "toner bottle cotton pad face",
+      "patting toner on cheeks"
+     ],
+     "science": false
+    },
+    "target": "hand wiping a cotton pad with toner across a cheek",
+    "subject": "cotton pad"
+   },
+   {
+    "text": "Then a serum, chosen for one goal, like hydration or glow.",
+    "shot": {
+     "query": "serum dropper face application",
+     "alts": [
+      "serum bottle dropper close up",
+      "woman applying serum fingertips"
+     ],
+     "science": false
+    },
+    "target": "glass dropper releasing a drop of serum onto fingertips",
+    "subject": "serum dropper"
+   },
+   {
+    "text": "Moisturizer follows to seal in everything you just layered on.",
+    "shot": {
+     "query": "applying moisturizer cream face",
+     "alts": [
+      "face cream jar fingers",
+      "woman moisturizing cheeks mirror"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing white moisturizer cream onto her cheek",
+    "subject": "moisturizer"
+   },
+   {
+    "text": "In the morning, finish with sunscreen. It's never too late to start.",
+    "shot": {
+     "query": "woman applying sunscreen face",
+     "alts": [
+      "sunscreen tube hand morning",
+      "sunscreen cheek window light"
+     ],
+     "science": false
+    },
+    "target": "woman squeezing sunscreen from a tube onto her fingers by a window",
+    "subject": "sunscreen"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DLoBQvmx0E_/"
+  ],
+  "why_viral": "Lead with a visible glowing-skin result, then deliver a simple numbered order aimed squarely at beginners, with a reassuring 'it's never too late' close that makes viewers save and share."
+ },
+ "cost": {
+  "est_usd": 0.015609,
+  "input_tokens": 2994,
+  "output_tokens": 1606,
+  "calls": 2
+ }
+}

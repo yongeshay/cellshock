@@ -1,0 +1,203 @@
+{
+ "id": "run-031",
+ "profileId": "korean-skincare-routines",
+ "floor": "korean-skincare-routines",
+ "brand": "Korean skincare routines",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "A calm 4-step Korean night routine told as a countdown to sleep, with each step given one plain reason it matters.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "A calm 4-step Korean night routine told as a countdown to sleep, with each step given one plain reason it matters.",
+  "hook": "Four steps, five minutes, and your skin is done for the night.",
+  "beats": [
+   "Promise a short routine",
+   "Step one: oil or balm cleanser melts the day away",
+   "Step two: foam cleanser or toner resets the skin",
+   "Step three: serum or essence adds moisture",
+   "Step four: cream seals everything in",
+   "Close on soft skin and lights out"
+  ],
+  "scenes": [
+   {
+    "text": "Four steps, five minutes, and your skin is done for the night.",
+    "shot": {
+     "query": "woman bathroom mirror evening",
+     "alts": [
+      "skincare shelf bathroom night",
+      "woman tying hair back mirror"
+     ],
+     "science": false
+    },
+    "target": "woman tying her hair back in front of a bathroom mirror",
+    "subject": "woman"
+   },
+   {
+    "text": "First, a cleansing balm melts away sunscreen and the whole day.",
+    "shot": {
+     "query": "cleansing balm massage face",
+     "alts": [
+      "woman cleansing face close up",
+      "removing makeup balm"
+     ],
+     "science": false
+    },
+    "target": "hands massaging cleansing balm onto a woman's face",
+    "subject": "cleansing balm"
+   },
+   {
+    "text": "Next, a gentle foam cleanser washes off whatever is left.",
+    "shot": {
+     "query": "washing face foam sink",
+     "alts": [
+      "face cleanser lather hands",
+      "rinsing face water"
+     ],
+     "science": false
+    },
+    "target": "woman rinsing white foam off her face at a sink",
+    "subject": "foam"
+   },
+   {
+    "text": "Then a hydrating toner or essence pressed in with your palms.",
+    "shot": {
+     "query": "pressing toner into skin",
+     "alts": [
+      "woman applying essence face",
+      "toner bottle pouring hand"
+     ],
+     "science": false
+    },
+    "target": "woman pressing toner into her cheeks with both palms",
+    "subject": "toner"
+   },
+   {
+    "text": "A serum goes on next, for moisture that lasts all night.",
+    "shot": {
+     "query": "serum dropper face",
+     "alts": [
+      "serum bottle dropper close up",
+      "applying serum cheek"
+     ],
+     "science": true
+    },
+    "target": "serum dropper releasing a drop over a woman's cheek",
+    "subject": "serum"
+   },
+   {
+    "text": "Finally, a soft cream locks everything in while you sleep.",
+    "shot": {
+     "query": "applying face cream jar",
+     "alts": [
+      "moisturizer cream fingers close up",
+      "night cream application"
+     ],
+     "science": false
+    },
+    "target": "fingers scooping face cream from a jar and spreading it",
+    "subject": "face cream"
+   },
+   {
+    "text": "That's it. Lights out, and let your skin do the rest.",
+    "shot": {
+     "query": "woman sleeping bed night",
+     "alts": [
+      "bedside lamp turning off",
+      "woman glowing skin pillow"
+     ],
+     "science": false
+    },
+    "target": "woman with glowing skin lying in bed beside a lamp",
+    "subject": "woman"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DcnswaHIXYO/"
+  ],
+  "why_viral": "A finite, countable routine paired with a soothing, wordless-feeling mood gives viewers something easy to save and copy, and the calm pacing invites replays."
+ },
+ "niche_report": {
+  "name": "Korean skincare routines",
+  "tagline": "Korean skincare routines, explained",
+  "audience": "Korean skincare routines viewers (about 21,998,600 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "36e8aa79ade241d2c7bc4728f068c1b9768ae0d3",
+  "score": 0.12310549999999998,
+  "rank": 13,
+  "niche": "korean-skincare-routines"
+ }
+}

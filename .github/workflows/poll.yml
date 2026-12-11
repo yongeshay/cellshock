@@ -1,0 +1,42 @@
+name: poll
+# Hourly: resume any render that was waiting on Kaggle's GPUs. Exits in seconds when nothing is waiting.
+on:
+  schedule: [{cron: "17 * * * *"}]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency: {group: run-poll, cancel-in-progress: false}
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_COMPAT_API_KEY: ${{ secrets.OPENAI_COMPAT_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      GH_TOKEN: ${{ github.token }}
+      MODELS_DIR: ${{ github.workspace }}/.models
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          if grep -l '"pending"' runs/*/run.json >/dev/null 2>&1; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "Nothing waiting on Kaggle."; fi
+      - if: steps.check.outputs.go
+        uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - if: steps.check.outputs.go
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - if: steps.check.outputs.go
+        uses: actions/cache@v4
+        with: {path: .models, key: "models-${{ hashFiles('engine/models.py') }}"}
+      - if: steps.check.outputs.go
+        run: python -m engine.pipeline poll
+      - if: always() && steps.check.outputs.go
+        run: bash .github/save.sh "poll"

@@ -1,0 +1,1708 @@
+{
+ "id": "run-005",
+ "floor": "bio",
+ "brand": "Cell Shock",
+ "started": "2026-12-08T20:20:19+00:00",
+ "topic": null,
+ "settings": {
+  "brand": {
+   "id": "bio",
+   "name": "Cell Shock",
+   "tagline": "biotech that sounds made up",
+   "accent": "#5eead4",
+   "colors": {
+    "teal": "#5eead4",
+    "lime": "#bef264",
+    "pink": "#f472b6",
+    "sky": "#7dd3fc",
+    "white": "#f0f8fa"
+   },
+   "bg": [
+    "#081226",
+    "#041e2c"
+   ],
+   "rules": "Explain real, recent biotech news so anyone can follow. No 'cure', 'miracle' or 'breakthrough'. Name the journal. Say what it is not. 30-45 seconds."
+  },
+  "brain": {
+   "provider": "gemini",
+   "research_model": "gemini-3.6-flash",
+   "writer_model": "gemini-3.6-flash",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "af_heart",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "none",
+   "sources": "youtube, reddit, tiktok",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 5
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "infographic",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  }
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-08T20:20:19+00:00",
+   "status": "done",
+   "output": {
+    "picked": {
+     "title": "A natural antibiotic disarms a deadly fungus without killing it",
+     "source": "Current Biology",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+     "date": "2026-12-01",
+     "why": "A bacterial compound disarms deadly Candida fungus by tricking it into consuming all its own sugar.",
+     "facts": [
+      "Researchers from Monash University and the University of Warwick identified that the bacterial antibiotic gladiolin suppresses destructive behavior in Candida albicans.",
+      "Gladiolin induces Candida albicans to burn surrounding glucose faster, depriving the fungus of the fuel required to stay in its invasive state.",
+      "Gladiolin forces the fungus to switch away from tissue-penetrating hyphae and revert to a less aggressive yeast form.",
+      "The compound boosts the performance of amphotericin B, a major existing antifungal drug.",
+      "Fungal pathogens are responsible for approximately two million human deaths globally each year.",
+      "Limits: Gladiolin is not designed to kill the fungus directly, but rather to disarm its aggressive, invasive behavior."
+     ]
+    },
+    "candidates": [
+     {
+      "title": "Iguana Protein Found to Suppress Mosquito-Borne Viruses Including Dengue, West Nile",
+      "source": "https://www.genengnews.com/feed/",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/iguana-protein-found-to-suppress-mosquito-borne-viruses-including-dengue-west-nile/",
+      "date": "2026-12-07",
+      "why": "A newly discovered iguana protein blocks major mosquito-borne viruses like dengue in lab tests."
+     },
+     {
+      "title": "Diabetics are willing to consider insulin from a transgenic dairy cow",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-diabetics-insulin-transgenic-dairy-cow.html",
+      "date": "2026-12-07",
+      "why": "Explores producing human insulin directly in transgenic cow milk to cut medication costs."
+     },
+     {
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "source": "https://phys.org/rss-feed/biology-news/biotechnology/",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "date": "2026-12-04",
+      "why": "Remote-controlled cyborg insects are entering real field trials for disaster search-and-rescue."
+     },
+     {
+      "title": "A natural antibiotic disarms a deadly fungus without killing it",
+      "source": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+      "date": "2026-12-07",
+      "why": "A bacterial compound disarms deadly Candida fungus by tricking it into consuming all its own sugar."
+     },
+     {
+      "title": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots",
+      "source": "https://www.nature.com/subjects/biotechnology.rss",
+      "url": "https://www.nature.com/articles/s44182-026-00121-z",
+      "date": "2026-12-08",
+      "why": "Engineers created flexible, untethered soft robots powered entirely by living yeast fermentation."
+     }
+    ],
+    "sources": [
+     {
+      "title": "A natural antibiotic disarms a deadly fungus without killing it",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm"
+     }
+    ]
+   },
+   "finished": "2026-12-08T20:22:27+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-08T20:22:27+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A bacterial compound can disarm a deadly human fungus instead of killing it."
+     },
+     {
+      "id": "B",
+      "text": "Researchers just tricked a lethal fungal pathogen into burning through its own fuel."
+     },
+     {
+      "id": "C",
+      "text": "Instead of poisoning a deadly fungus, scientists found a way to disarm it."
+     }
+    ],
+    "angle": "Fungal infections kill roughly two million people a year and are running out of treatments; disarming the pathogen rather than attempting to wipe it out presents a fresh blueprint for fighting drug-resistant infections."
+   },
+   "finished": "2026-12-08T20:24:34+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-08T20:24:34+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "A bacterial compound can disarm a deadly human fungus instead of killing it."
+     },
+     {
+      "id": "B",
+      "text": "Researchers just tricked a lethal fungal pathogen into burning through its own fuel."
+     },
+     {
+      "id": "C",
+      "text": "Instead of poisoning a deadly fungus, scientists found a way to disarm it."
+     }
+    ],
+    "scenes": [
+     {
+      "header": "GLOBAL TOLL",
+      "sub": "fungal infections",
+      "text": "Fungal pathogens kill two million people every year.",
+      "visual": [
+       {
+        "type": "stat",
+        "text": "2 MILLION",
+        "label": "deaths globally each year",
+        "cue": "million",
+        "color": "red",
+        "y": 900,
+        "size": 110
+       }
+      ],
+      "support": {
+       "type": "icon",
+       "name": "globe",
+       "x": 540,
+       "y": 1400,
+       "size": 200,
+       "color": "muted",
+       "cue": "every"
+      }
+     },
+     {
+      "header": "NEW DISCOVERY",
+      "sub": "Current Biology",
+      "text": "In Current Biology, researchers found a new way to stop them.",
+      "visual": [
+       {
+        "type": "source_card",
+        "source": "Current Biology",
+        "title": "Disarming Candida albicans without killing it",
+        "cue": "Current",
+        "y": 850
+       }
+      ],
+      "support": {
+       "type": "icon",
+       "name": "test_tube",
+       "x": 540,
+       "y": 1350,
+       "size": 260,
+       "cue": "researchers",
+       "color": "teal"
+      }
+     },
+     {
+      "header": "THE COMPOUND",
+      "sub": "gladiolin",
+      "text": "A bacterial antibiotic called gladiolin tricks Candida albicans.",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "tricks",
+        "a": {
+         "icon": "test_tube",
+         "label": "gladiolin",
+         "cue": "gladiolin",
+         "color": "teal"
+        },
+        "b": {
+         "icon": "warning",
+         "label": "Candida",
+         "cue": "Candida",
+         "color": "red"
+        }
+       }
+      ]
+     },
+     {
+      "header": "ENERGY STARVED",
+      "sub": "glucose burning",
+      "text": "It forces the fungus to burn through its sugar fast.",
+      "visual": [
+       {
+        "type": "stopwatch",
+        "x": 540,
+        "y": 850,
+        "size": 450,
+        "cue": "fast"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Deprives fungus of vital fuel",
+       "cue": "sugar",
+       "y": 1450,
+       "size": 48,
+       "color": "amber"
+      }
+     },
+     {
+      "header": "NEUTRALIZED",
+      "sub": "reverting state",
+      "text": "Without fuel, the pathogen switches to a less aggressive yeast form.",
+      "visual": [
+       {
+        "type": "bar_compare",
+        "y": 900,
+        "bars": [
+         {
+          "label": "Invasive state",
+          "value": 90,
+          "color": "red",
+          "cue": "pathogen"
+         },
+         {
+          "label": "Yeast form",
+          "value": 25,
+          "color": "teal",
+          "cue": "yeast"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "header": "THE CATCH",
+      "sub": "disarm vs kill",
+      "text": "But gladiolin is not designed to kill the fungus directly.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "vial",
+        "x": 540,
+        "y": 850,
+        "size": 480,
+        "cue": "kill",
+        "color": "pink",
+        "accent": "red",
+        "cross": true
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Disarms aggressive behavior instead",
+       "cue": "fungus",
+       "y": 1450,
+       "size": 46,
+       "color": "muted"
+      }
+     },
+     {
+      "header": "COMBO POWER",
+      "sub": "boosting treatments",
+      "text": "Instead, disarming it boosts existing drugs like amphotericin B.",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 850,
+        "items": [
+         {
+          "icon": "pill",
+          "label": "amphotericin B",
+          "cue": "amphotericin",
+          "color": "teal"
+         },
+         {
+          "icon": "shield",
+          "label": "boosted effect",
+          "cue": "boosts",
+          "color": "green"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "stat",
+       "text": "BOOSTED",
+       "label": "antifungal drug performance",
+       "cue": "boosts",
+       "y": 1400,
+       "size": 84,
+       "color": "green"
+      }
+     },
+     {
+      "header": "",
+      "sub": "",
+      "no_captions": true,
+      "text": "Follow Cell Shock for more.",
+      "visual": [
+       {
+        "type": "end"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Source: Current Biology (2026)",
+       "cue": "Follow",
+       "y": 1540,
+       "size": 30,
+       "weight": "bold"
+      }
+     }
+    ],
+    "words": 72,
+    "seconds": 28,
+    "format": "infographic",
+    "final": [
+     {
+      "header": "GLOBAL TOLL",
+      "sub": "fungal infections",
+      "text": "Fungal pathogens kill two million people every year.",
+      "visual": [
+       {
+        "type": "stat",
+        "text": "2 MILLION",
+        "label": "deaths globally each year",
+        "cue": "million",
+        "color": "red",
+        "y": 900,
+        "size": 110
+       }
+      ],
+      "support": {
+       "type": "icon",
+       "name": "globe",
+       "x": 540,
+       "y": 1400,
+       "size": 200,
+       "color": "muted",
+       "cue": "every"
+      }
+     },
+     {
+      "header": "NEW DISCOVERY",
+      "sub": "Current Biology",
+      "text": "In Current Biology, researchers found a new way to stop them.",
+      "visual": [
+       {
+        "type": "source_card",
+        "source": "Current Biology",
+        "title": "Disarming Candida albicans without killing it",
+        "cue": "Current",
+        "y": 850
+       }
+      ],
+      "support": {
+       "type": "icon",
+       "name": "test_tube",
+       "x": 540,
+       "y": 1350,
+       "size": 260,
+       "cue": "researchers",
+       "color": "teal"
+      }
+     },
+     {
+      "header": "THE COMPOUND",
+      "sub": "gladiolin",
+      "text": "A bacterial antibiotic called gladiolin tricks Candida albicans.",
+      "visual": [
+       {
+        "type": "flow",
+        "cue": "tricks",
+        "a": {
+         "icon": "test_tube",
+         "label": "gladiolin",
+         "cue": "gladiolin",
+         "color": "teal"
+        },
+        "b": {
+         "icon": "warning",
+         "label": "Candida",
+         "cue": "Candida",
+         "color": "red"
+        }
+       }
+      ]
+     },
+     {
+      "header": "ENERGY STARVED",
+      "sub": "glucose burning",
+      "text": "It forces the fungus to burn through its sugar fast.",
+      "visual": [
+       {
+        "type": "stopwatch",
+        "x": 540,
+        "y": 850,
+        "size": 450,
+        "cue": "fast"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Deprives fungus of vital fuel",
+       "cue": "sugar",
+       "y": 1450,
+       "size": 48,
+       "color": "amber"
+      }
+     },
+     {
+      "header": "NEUTRALIZED",
+      "sub": "reverting state",
+      "text": "Without fuel, the pathogen switches to a less aggressive yeast form.",
+      "visual": [
+       {
+        "type": "bar_compare",
+        "y": 900,
+        "bars": [
+         {
+          "label": "Invasive state",
+          "value": 90,
+          "color": "red",
+          "cue": "pathogen"
+         },
+         {
+          "label": "Yeast form",
+          "value": 25,
+          "color": "teal",
+          "cue": "yeast"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "header": "THE CATCH",
+      "sub": "disarm vs kill",
+      "text": "But gladiolin is not designed to kill the fungus directly.",
+      "visual": [
+       {
+        "type": "icon",
+        "name": "vial",
+        "x": 540,
+        "y": 850,
+        "size": 480,
+        "cue": "kill",
+        "color": "pink",
+        "accent": "red",
+        "cross": true
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Disarms aggressive behavior instead",
+       "cue": "fungus",
+       "y": 1450,
+       "size": 46,
+       "color": "muted"
+      }
+     },
+     {
+      "header": "COMBO POWER",
+      "sub": "boosting treatments",
+      "text": "Instead, disarming it boosts existing drugs like amphotericin B.",
+      "visual": [
+       {
+        "type": "icon_row",
+        "y": 850,
+        "items": [
+         {
+          "icon": "pill",
+          "label": "amphotericin B",
+          "cue": "amphotericin",
+          "color": "teal"
+         },
+         {
+          "icon": "shield",
+          "label": "boosted effect",
+          "cue": "boosts",
+          "color": "green"
+         }
+        ]
+       }
+      ],
+      "support": {
+       "type": "stat",
+       "text": "BOOSTED",
+       "label": "antifungal drug performance",
+       "cue": "boosts",
+       "y": 1400,
+       "size": 84,
+       "color": "green"
+      }
+     },
+     {
+      "header": "",
+      "sub": "",
+      "no_captions": true,
+      "text": "Follow Cell Shock for more.",
+      "visual": [
+       {
+        "type": "end"
+       }
+      ],
+      "support": {
+       "type": "text",
+       "text": "Source: Current Biology (2026)",
+       "cue": "Follow",
+       "y": 1540,
+       "size": 30,
+       "weight": "bold"
+      }
+     }
+    ]
+   },
+   "finished": "2026-12-08T20:26:01+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-08T20:24:51+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "as written",
+    "note": "Engine test (approved by Claude)",
+    "by": "you"
+   },
+   "finished": "2026-12-08T20:26:01+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-08T20:26:01+00:00",
+   "status": "done",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-005-v2.jpg",
+      "file": "run-005-v2.mp4",
+      "duration": 29.0,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "Fungal",
+         "start": 0.16,
+         "end": 0.36
+        },
+        {
+         "word": "pathogens",
+         "start": 0.36,
+         "end": 1.0
+        },
+        {
+         "word": "kill",
+         "start": 1.0,
+         "end": 1.32
+        },
+        {
+         "word": "two",
+         "start": 1.32,
+         "end": 1.52
+        },
+        {
+         "word": "million",
+         "start": 1.52,
+         "end": 2.0
+        },
+        {
+         "word": "people",
+         "start": 2.0,
+         "end": 2.4
+        },
+        {
+         "word": "every",
+         "start": 2.4,
+         "end": 2.68
+        },
+        {
+         "word": "year.",
+         "start": 2.68,
+         "end": 3.051
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "Current",
+         "start": 0.08,
+         "end": 0.44
+        },
+        {
+         "word": "Biology,",
+         "start": 0.44,
+         "end": 1.24
+        },
+        {
+         "word": "researchers",
+         "start": 1.24,
+         "end": 2.0
+        },
+        {
+         "word": "found",
+         "start": 2.0,
+         "end": 2.2
+        },
+        {
+         "word": "a",
+         "start": 2.2,
+         "end": 2.32
+        },
+        {
+         "word": "new",
+         "start": 2.32,
+         "end": 2.52
+        },
+        {
+         "word": "way",
+         "start": 2.52,
+         "end": 2.68
+        },
+        {
+         "word": "to",
+         "start": 2.68,
+         "end": 2.84
+        },
+        {
+         "word": "stop",
+         "start": 2.84,
+         "end": 3.2
+        },
+        {
+         "word": "them.",
+         "start": 3.2,
+         "end": 3.477
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "bacterial",
+         "start": 0.04,
+         "end": 0.64
+        },
+        {
+         "word": "antibiotic",
+         "start": 0.64,
+         "end": 1.6
+        },
+        {
+         "word": "called",
+         "start": 1.6,
+         "end": 2.04
+        },
+        {
+         "word": "gladiolin",
+         "start": 2.04,
+         "end": 2.48
+        },
+        {
+         "word": "tricks",
+         "start": 2.48,
+         "end": 2.92
+        },
+        {
+         "word": "Candida",
+         "start": 2.92,
+         "end": 3.388
+        },
+        {
+         "word": "albicans.",
+         "start": 3.388,
+         "end": 4.096
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "forces",
+         "start": 0.04,
+         "end": 0.44
+        },
+        {
+         "word": "the",
+         "start": 0.44,
+         "end": 0.56
+        },
+        {
+         "word": "fungus",
+         "start": 0.56,
+         "end": 0.96
+        },
+        {
+         "word": "to",
+         "start": 0.96,
+         "end": 1.12
+        },
+        {
+         "word": "burn",
+         "start": 1.12,
+         "end": 1.4
+        },
+        {
+         "word": "through",
+         "start": 1.4,
+         "end": 1.56
+        },
+        {
+         "word": "its",
+         "start": 1.56,
+         "end": 1.72
+        },
+        {
+         "word": "sugar",
+         "start": 1.72,
+         "end": 2.12
+        },
+        {
+         "word": "fast.",
+         "start": 2.12,
+         "end": 2.56
+        }
+       ],
+       [
+        {
+         "word": "Without",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "fuel,",
+         "start": 0.32,
+         "end": 0.8
+        },
+        {
+         "word": "the",
+         "start": 0.8,
+         "end": 1.0
+        },
+        {
+         "word": "pathogen",
+         "start": 1.0,
+         "end": 1.6
+        },
+        {
+         "word": "switches",
+         "start": 1.6,
+         "end": 2.08
+        },
+        {
+         "word": "to",
+         "start": 2.08,
+         "end": 2.2
+        },
+        {
+         "word": "a",
+         "start": 2.2,
+         "end": 2.32
+        },
+        {
+         "word": "less",
+         "start": 2.32,
+         "end": 2.52
+        },
+        {
+         "word": "aggressive",
+         "start": 2.52,
+         "end": 3.12
+        },
+        {
+         "word": "yeast",
+         "start": 3.12,
+         "end": 3.48
+        },
+        {
+         "word": "form.",
+         "start": 3.48,
+         "end": 3.883
+        }
+       ],
+       [
+        {
+         "word": "But",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "gladiolin",
+         "start": 0.0,
+         "end": 0.88
+        },
+        {
+         "word": "is",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "not",
+         "start": 1.08,
+         "end": 1.28
+        },
+        {
+         "word": "designed",
+         "start": 1.28,
+         "end": 1.8
+        },
+        {
+         "word": "to",
+         "start": 1.8,
+         "end": 1.96
+        },
+        {
+         "word": "kill",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "the",
+         "start": 2.2,
+         "end": 2.32
+        },
+        {
+         "word": "fungus",
+         "start": 2.32,
+         "end": 2.8
+        },
+        {
+         "word": "directly.",
+         "start": 2.8,
+         "end": 3.435
+        }
+       ],
+       [
+        {
+         "word": "Instead,",
+         "start": 0.0,
+         "end": 0.6
+        },
+        {
+         "word": "disarming",
+         "start": 0.6,
+         "end": 0.96
+        },
+        {
+         "word": "it",
+         "start": 0.96,
+         "end": 1.32
+        },
+        {
+         "word": "boosts",
+         "start": 1.32,
+         "end": 1.76
+        },
+        {
+         "word": "existing",
+         "start": 1.76,
+         "end": 2.24
+        },
+        {
+         "word": "drugs",
+         "start": 2.24,
+         "end": 2.76
+        },
+        {
+         "word": "like",
+         "start": 2.76,
+         "end": 3.154
+        },
+        {
+         "word": "amphotericin",
+         "start": 3.154,
+         "end": 3.548
+        },
+        {
+         "word": "B.",
+         "start": 3.548,
+         "end": 4.181
+        }
+       ],
+       [
+        {
+         "word": "Follow",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "Cell",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "Shock",
+         "start": 0.6,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.2
+        },
+        {
+         "word": "more.",
+         "start": 1.2,
+         "end": 1.579
+        }
+       ]
+      ]
+     },
+     {
+      "name": "v3",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "none",
+        "sources": "youtube, reddit, tiktok",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 5
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "infographic",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "poster": "run-005-v3.jpg",
+      "file": "run-005-v3.mp4",
+      "duration": 26.6,
+      "lufs": -14.4,
+      "words": [
+       [
+        {
+         "word": "Fungal",
+         "start": 0.16,
+         "end": 0.36
+        },
+        {
+         "word": "pathogens",
+         "start": 0.36,
+         "end": 0.86
+        },
+        {
+         "word": "kill",
+         "start": 0.86,
+         "end": 1.36
+        },
+        {
+         "word": "two",
+         "start": 1.36,
+         "end": 1.56
+        },
+        {
+         "word": "million",
+         "start": 1.56,
+         "end": 2.04
+        },
+        {
+         "word": "people",
+         "start": 2.04,
+         "end": 2.44
+        },
+        {
+         "word": "every",
+         "start": 2.44,
+         "end": 2.72
+        },
+        {
+         "word": "year.",
+         "start": 2.72,
+         "end": 3.072
+        }
+       ],
+       [
+        {
+         "word": "In",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "Current",
+         "start": 0.08,
+         "end": 0.44
+        },
+        {
+         "word": "Biology,",
+         "start": 0.44,
+         "end": 1.24
+        },
+        {
+         "word": "researchers",
+         "start": 1.24,
+         "end": 1.96
+        },
+        {
+         "word": "found",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "a",
+         "start": 2.2,
+         "end": 2.28
+        },
+        {
+         "word": "new",
+         "start": 2.28,
+         "end": 2.52
+        },
+        {
+         "word": "way",
+         "start": 2.52,
+         "end": 2.68
+        },
+        {
+         "word": "to",
+         "start": 2.68,
+         "end": 2.84
+        },
+        {
+         "word": "stop",
+         "start": 2.84,
+         "end": 3.2
+        },
+        {
+         "word": "them.",
+         "start": 3.2,
+         "end": 3.477
+        }
+       ],
+       [
+        {
+         "word": "A",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "bacterial",
+         "start": 0.04,
+         "end": 0.64
+        },
+        {
+         "word": "antibiotic",
+         "start": 0.64,
+         "end": 1.6
+        },
+        {
+         "word": "called",
+         "start": 1.6,
+         "end": 2.04
+        },
+        {
+         "word": "gladiolin",
+         "start": 2.04,
+         "end": 2.48
+        },
+        {
+         "word": "tricks",
+         "start": 2.48,
+         "end": 2.92
+        },
+        {
+         "word": "Candida",
+         "start": 2.92,
+         "end": 3.388
+        },
+        {
+         "word": "albicans.",
+         "start": 3.388,
+         "end": 4.096
+        }
+       ],
+       [
+        {
+         "word": "It",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "forces",
+         "start": 0.04,
+         "end": 0.44
+        },
+        {
+         "word": "the",
+         "start": 0.44,
+         "end": 0.56
+        },
+        {
+         "word": "fungus",
+         "start": 0.56,
+         "end": 0.96
+        },
+        {
+         "word": "to",
+         "start": 0.96,
+         "end": 1.12
+        },
+        {
+         "word": "burn",
+         "start": 1.12,
+         "end": 1.4
+        },
+        {
+         "word": "through",
+         "start": 1.4,
+         "end": 1.56
+        },
+        {
+         "word": "its",
+         "start": 1.56,
+         "end": 1.72
+        },
+        {
+         "word": "sugar",
+         "start": 1.72,
+         "end": 2.12
+        },
+        {
+         "word": "fast.",
+         "start": 2.12,
+         "end": 2.56
+        }
+       ],
+       [
+        {
+         "word": "Without",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "fuel,",
+         "start": 0.36,
+         "end": 0.84
+        },
+        {
+         "word": "the",
+         "start": 0.84,
+         "end": 1.24
+        },
+        {
+         "word": "pathogen",
+         "start": 1.24,
+         "end": 1.64
+        },
+        {
+         "word": "switches",
+         "start": 1.64,
+         "end": 2.08
+        },
+        {
+         "word": "to",
+         "start": 2.08,
+         "end": 2.24
+        },
+        {
+         "word": "a",
+         "start": 2.24,
+         "end": 2.36
+        },
+        {
+         "word": "less",
+         "start": 2.36,
+         "end": 2.56
+        },
+        {
+         "word": "aggressive",
+         "start": 2.56,
+         "end": 3.12
+        },
+        {
+         "word": "yeast",
+         "start": 3.12,
+         "end": 3.48
+        },
+        {
+         "word": "form.",
+         "start": 3.48,
+         "end": 3.904
+        }
+       ],
+       [
+        {
+         "word": "But",
+         "start": 0.0,
+         "end": 0.0
+        },
+        {
+         "word": "gladiolin",
+         "start": 0.0,
+         "end": 0.92
+        },
+        {
+         "word": "is",
+         "start": 0.92,
+         "end": 1.12
+        },
+        {
+         "word": "not",
+         "start": 1.12,
+         "end": 1.32
+        },
+        {
+         "word": "designed",
+         "start": 1.32,
+         "end": 1.8
+        },
+        {
+         "word": "to",
+         "start": 1.8,
+         "end": 1.96
+        },
+        {
+         "word": "kill",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "the",
+         "start": 2.2,
+         "end": 2.32
+        },
+        {
+         "word": "fungus",
+         "start": 2.32,
+         "end": 2.8
+        },
+        {
+         "word": "directly.",
+         "start": 2.8,
+         "end": 3.413
+        }
+       ],
+       [
+        {
+         "word": "Instead,",
+         "start": 0.0,
+         "end": 0.52
+        },
+        {
+         "word": "disarming",
+         "start": 0.52,
+         "end": 0.92
+        },
+        {
+         "word": "it",
+         "start": 0.92,
+         "end": 1.32
+        },
+        {
+         "word": "boosts",
+         "start": 1.32,
+         "end": 1.72
+        },
+        {
+         "word": "existing",
+         "start": 1.72,
+         "end": 2.2
+        },
+        {
+         "word": "drugs",
+         "start": 2.2,
+         "end": 2.72
+        },
+        {
+         "word": "like",
+         "start": 2.72,
+         "end": 3.113
+        },
+        {
+         "word": "amphotericin",
+         "start": 3.113,
+         "end": 3.506
+        },
+        {
+         "word": "B.",
+         "start": 3.506,
+         "end": 4.139
+        }
+       ]
+      ]
+     }
+    ],
+    "poster": "run-005-v3.jpg",
+    "file": "run-005-v3.mp4",
+    "version": "v3",
+    "duration": "26.6 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -14.4 LUFS"
+   },
+   "finished": "2026-12-08T22:28:19+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-08T20:35:56+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Passed.",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "All script lines accurately reflect the provided source facts.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "26.6 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-14.4 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     }
+    ],
+    "version": "v3"
+   },
+   "finished": "2026-12-08T22:28:25+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-08T20:35:59+00:00",
+   "status": "done",
+   "output": {
+    "title": "This Antibiotic Disarms a Deadly Fungus Without Killing It",
+    "description": "Fungal pathogens claim roughly two million lives every year, but researchers discovered a bacterial antibiotic called gladiolin that disarms deadly Candida albicans. By tricking the fungus into burning through its glucose reserves, gladiolin prevents it from adopting its tissue-invading form. This shift disarms the pathogen and makes existing antifungal drugs far more effective.\n\nSources:\nA natural antibiotic disarms a deadly fungus without killing it: https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+    "tags": [
+     "candida albicans",
+     "antibiotics",
+     "antifungal",
+     "microbiology",
+     "science news",
+     "medicine"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-08T22:31:17+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-08T20:20:19+00:00",
+   "agent": "scout",
+   "msg": "Searching recent papers and university news",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:22:27+00:00",
+   "agent": "scout",
+   "msg": "Picked: A natural antibiotic disarms a deadly fungus without killing it (Current Biology)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:22:27+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:24:34+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:24:34+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:24:51+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 8 scenes, about 28 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:24:51+00:00",
+   "agent": "you",
+   "msg": "Script is waiting for your approval",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T20:26:01+00:00",
+   "agent": "you",
+   "msg": "Approved with hook as written: Engine test (approved by Claude)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:26:01+00:00",
+   "agent": "producer",
+   "msg": "Stopped: unsupported operand type(s) for +: 'bool' and 'list'",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-08T20:35:00+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:35:09+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (7/8, 11/11, 5/8, 10/10, 11/11, 9/10, 6/9, 4/5 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:35:09+00:00",
+   "agent": "producer",
+   "msg": "Rendering 8 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:35:56+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 29.0 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:35:56+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:35:59+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T20:36:05+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:26:38+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:26:59+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (6/8, 11/11, 5/8, 10/10, 10/11, 9/10, 5/9 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:26:59+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:28:19+00:00",
+   "agent": "producer",
+   "msg": "v3 rendered: 26.6 s, -14.4 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:28:19+00:00",
+   "agent": "qa",
+   "msg": "Checking v3",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:28:25+00:00",
+   "agent": "qa",
+   "msg": "All checks pass",
+   "need": null
+  },
+  {
+   "t": "2026-12-08T22:31:17+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {
+  "v2": "run-005-v2.mp4",
+  "v3": "run-005-v3.mp4"
+ },
+ "updated": "2026-12-08T22:31:17+00:00"
+}

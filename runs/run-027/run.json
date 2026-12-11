@@ -1,0 +1,553 @@
+{
+ "id": "run-027",
+ "profileId": "speaking-english-practice",
+ "floor": "speaking-english-practice",
+ "brand": "Speaking English practice",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Teach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true,
+  "model_budget_usd": 0.25
+ },
+ "stages": {
+  "research": {
+   "agent": "scout",
+   "started": "2026-12-11T16:34:13+00:00",
+   "status": "done",
+   "output": {
+    "skipped": "derived brief",
+    "picked": {
+     "title": "Teach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.",
+     "source": "derived brief",
+     "url": "https://www.instagram.com/reel/DSyCzJVkacf/",
+     "date": "2026-12-11",
+     "why": "The visible action carries the meaning, so no translation is needed. Pairing opposites and chaining a routine in a short loop makes it easy to rewatch and save, and the beginner topic works for learners in any country.",
+     "facts": [
+      "Promise: learn phrasal verbs by seeing them",
+      "Wake up: the first action of the day",
+      "Get up and turn on: the room comes alive",
+      "Put on and take off: clothes pair as opposites",
+      "Turn off and go out: leaving the house",
+      "Recap and invite viewers to replay and say them aloud"
+     ]
+    },
+    "candidates": [],
+    "sources": [
+     {
+      "title": "Teach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.",
+      "url": "https://www.instagram.com/reel/DSyCzJVkacf/"
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:34:13+00:00"
+  },
+  "ideas": {
+   "agent": "ideas",
+   "started": "2026-12-11T16:34:13+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Three little words that change every English verb: watch the action."
+     },
+     {
+      "id": "B",
+      "text": "Learn English phrasal verbs without translation: just watch a morning routine happen."
+     },
+     {
+      "id": "C",
+      "text": "Wake up, get up, turn on: see each English verb as it happens."
+     }
+    ],
+    "angle": "Teach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.",
+    "recommended": "C"
+   },
+   "finished": "2026-12-11T16:34:17+00:00"
+  },
+  "script": {
+   "agent": "writer",
+   "started": "2026-12-11T16:34:17+00:00",
+   "status": "done",
+   "output": {
+    "hooks": [
+     {
+      "id": "A",
+      "text": "Three little words that change every English verb: watch the action."
+     },
+     {
+      "id": "B",
+      "text": "Learn English phrasal verbs without translation: just watch a morning routine happen."
+     },
+     {
+      "id": "C",
+      "text": "Wake up, get up, turn on: see each English verb as it happens."
+     }
+    ],
+    "scenes": [
+     {
+      "text": "Today you learn phrasal verbs by watching the action, not translating.",
+      "shot": {
+       "query": "alarm clock bedroom morning",
+       "alts": [
+        "woman waking up bed",
+        "bedside clock close up"
+       ],
+       "science": false
+      },
+      "target": "alarm clock ringing on a bedside table in a bright bedroom",
+      "subject": "alarm clock",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "First, you wake up, and the day begins.",
+      "shot": {
+       "query": "woman waking up stretching",
+       "alts": [
+        "person wakes up in bed",
+        "girl opening eyes morning"
+       ],
+       "science": false
+      },
+      "target": "woman stretching in bed as she wakes up in morning light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Then you get up and turn on the light.",
+      "shot": {
+       "query": "hand turning on lamp",
+       "alts": [
+        "person switches on light",
+        "turning on bedside lamp"
+       ],
+       "science": false
+      },
+      "target": "hand pressing a lamp switch in a dim bedroom",
+      "subject": "lamp",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "You put on your jacket, and later you take it off.",
+      "shot": {
+       "query": "putting on jacket",
+       "alts": [
+        "man putting on coat",
+        "woman wearing jacket indoors"
+       ],
+       "science": false
+      },
+      "target": "man pulling a jacket onto his shoulders by a door",
+      "subject": "jacket",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Before you leave, you turn off the light and go out.",
+      "shot": {
+       "query": "leaving house closing door",
+       "alts": [
+        "person walking out front door",
+        "woman leaving home morning"
+       ],
+       "science": false
+      },
+      "target": "woman stepping through a front door and closing it behind her",
+      "subject": "door",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Replay and say each verb aloud. Follow Speaking English practice for more.",
+      "shot": {
+       "query": "woman talking to camera smiling",
+       "alts": [
+        "student speaking english",
+        "person practicing speaking"
+       ],
+       "science": false
+      },
+      "target": "smiling woman to the camera at a desk",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ],
+    "words": 62,
+    "seconds": 24,
+    "format": "footage",
+    "source": "brief",
+    "profile": {
+     "profileId": "speaking-english-practice",
+     "name": "Speaking English practice",
+     "tagline": "Speaking English practice, explained",
+     "accent": "#5f8bdd",
+     "rules_list": [
+      "Explain real, recent stories in this niche so anyone can follow.",
+      "Use only facts that the source states.",
+      "Say what it is not.",
+      "30-60 seconds.",
+      "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+     ]
+    },
+    "final": [
+     {
+      "text": "Wake up, get up, turn on: see each English verb as it happens.",
+      "shot": {
+       "query": "alarm clock bedroom morning",
+       "alts": [
+        "woman waking up bed",
+        "bedside clock close up"
+       ],
+       "science": false
+      },
+      "target": "alarm clock ringing on a bedside table in a bright bedroom",
+      "subject": "alarm clock",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "First, you wake up, and the day begins.",
+      "shot": {
+       "query": "woman waking up stretching",
+       "alts": [
+        "person wakes up in bed",
+        "girl opening eyes morning"
+       ],
+       "science": false
+      },
+      "target": "woman stretching in bed as she wakes up in morning light",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Then you get up and turn on the light.",
+      "shot": {
+       "query": "hand turning on lamp",
+       "alts": [
+        "person switches on light",
+        "turning on bedside lamp"
+       ],
+       "science": false
+      },
+      "target": "hand pressing a lamp switch in a dim bedroom",
+      "subject": "lamp",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "You put on your jacket, and later you take it off.",
+      "shot": {
+       "query": "putting on jacket",
+       "alts": [
+        "man putting on coat",
+        "woman wearing jacket indoors"
+       ],
+       "science": false
+      },
+      "target": "man pulling a jacket onto his shoulders by a door",
+      "subject": "jacket",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Before you leave, you turn off the light and go out.",
+      "shot": {
+       "query": "leaving house closing door",
+       "alts": [
+        "person walking out front door",
+        "woman leaving home morning"
+       ],
+       "science": false
+      },
+      "target": "woman stepping through a front door and closing it behind her",
+      "subject": "door",
+      "overlays": [],
+      "sfx": []
+     },
+     {
+      "text": "Replay and say each verb aloud. Follow Speaking English practice for more.",
+      "shot": {
+       "query": "woman talking to camera smiling",
+       "alts": [
+        "student speaking english",
+        "person practicing speaking"
+       ],
+       "science": false
+      },
+      "target": "smiling woman to the camera at a desk",
+      "subject": "woman",
+      "overlays": [],
+      "sfx": []
+     }
+    ]
+   },
+   "finished": "2026-12-11T16:34:22+00:00"
+  },
+  "approval": {
+   "agent": "you",
+   "started": "2026-12-11T16:34:22+00:00",
+   "status": "approved",
+   "output": {
+    "choice": "C",
+    "note": "",
+    "by": "autonomous"
+   },
+   "finished": "2026-12-11T16:34:22+00:00"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-11T16:34:13+00:00",
+   "agent": "scout",
+   "msg": "Research skipped: using the brief (Teach three everyday phrasal verbs around a morning routine, with each verb said)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:13+00:00",
+   "agent": "ideas",
+   "msg": "Writing three hooks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:17+00:00",
+   "agent": "ideas",
+   "msg": "Hooks ready: A / B / C",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:17+00:00",
+   "agent": "writer",
+   "msg": "Writing the script",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:22+00:00",
+   "agent": "writer",
+   "msg": "Script ready: 6 scenes, about 24 s",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T16:34:22+00:00",
+   "agent": "autopilot",
+   "msg": "Autonomous: approved with hook C",
+   "need": null
+  }
+ ],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Teach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.",
+  "hook": "Three little words that change every English verb: watch the action.",
+  "beats": [
+   "Promise: learn phrasal verbs by seeing them",
+   "Wake up: the first action of the day",
+   "Get up and turn on: the room comes alive",
+   "Put on and take off: clothes pair as opposites",
+   "Turn off and go out: leaving the house",
+   "Recap and invite viewers to replay and say them aloud"
+  ],
+  "scenes": [
+   {
+    "text": "Three little words that change every English verb. Just watch the action.",
+    "shot": {
+     "query": "alarm clock bedroom morning",
+     "alts": [
+      "woman waking up bed",
+      "bedside clock close up"
+     ],
+     "science": false
+    },
+    "target": "alarm clock ringing on a bedside table in a bright bedroom",
+    "subject": "alarm clock"
+   },
+   {
+    "text": "First, you wake up. Your eyes open and the day begins.",
+    "shot": {
+     "query": "woman waking up stretching",
+     "alts": [
+      "person wakes up in bed",
+      "girl opening eyes morning"
+     ],
+     "science": false
+    },
+    "target": "woman stretching in bed as she wakes up in morning light",
+    "subject": "woman"
+   },
+   {
+    "text": "Then you get up and turn on the light.",
+    "shot": {
+     "query": "hand turning on lamp",
+     "alts": [
+      "person switches on light",
+      "turning on bedside lamp"
+     ],
+     "science": false
+    },
+    "target": "hand pressing a lamp switch in a dim bedroom",
+    "subject": "lamp"
+   },
+   {
+    "text": "Now you put on your jacket, and later you take it off.",
+    "shot": {
+     "query": "putting on jacket",
+     "alts": [
+      "man putting on coat",
+      "woman wearing jacket indoors"
+     ],
+     "science": false
+    },
+    "target": "man pulling a jacket onto his shoulders by a door",
+    "subject": "jacket"
+   },
+   {
+    "text": "Before you leave, turn off the light and go out.",
+    "shot": {
+     "query": "leaving house closing door",
+     "alts": [
+      "person walking out front door",
+      "woman leaving home morning"
+     ],
+     "science": false
+    },
+    "target": "woman stepping through a front door and closing it behind her",
+    "subject": "door"
+   },
+   {
+    "text": "Replay this and say each verb out loud with the action.",
+    "shot": {
+     "query": "woman talking to camera smiling",
+     "alts": [
+      "student speaking english",
+      "person practicing speaking"
+     ],
+     "science": false
+    },
+    "target": "smiling woman speaking to the camera at a desk",
+    "subject": "woman"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.instagram.com/reel/DSyCzJVkacf/"
+  ],
+  "why_viral": "The visible action carries the meaning, so no translation is needed. Pairing opposites and chaining a routine in a short loop makes it easy to rewatch and save, and the beginner topic works for learners in any country."
+ },
+ "niche_report": {
+  "name": "Speaking English practice",
+  "tagline": "Speaking English practice, explained",
+  "audience": "Speaking English practice viewers (about 122,608,700 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:34:22+00:00",
+ "autoloop": {
+  "hash": "94fb9c14eab151f2873aa3b5c12ff4be46e9075c",
+  "score": 0.27387,
+  "rank": 9,
+  "niche": "speaking-english-practice"
+ },
+ "cost": {
+  "calls": 2,
+  "input_tokens": 2406,
+  "output_tokens": 1191,
+  "web_searches": 0,
+  "est_usd": 0.016722,
+  "by_model": {
+   "claude-sonnet-5-5": {
+    "calls": 2,
+    "input_tokens": 2406,
+    "output_tokens": 1191,
+    "web_searches": 0,
+    "est_usd": 0.016722
+   }
+  },
+  "by_stage": {
+   "ideas": {
+    "calls": 1,
+    "input_tokens": 575,
+    "output_tokens": 466,
+    "web_searches": 0,
+    "est_usd": 0.00581
+   },
+   "script": {
+    "calls": 1,
+    "input_tokens": 1831,
+    "output_tokens": 725,
+    "web_searches": 0,
+    "est_usd": 0.010912
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

@@ -1,0 +1,758 @@
+{
+ "t": "2026-12-11T01:52:13+00:00",
+ "providers": {
+  "claude": 40
+ },
+ "pairs": 40,
+ "correct": 39,
+ "accuracy": 0.975,
+ "by_expected": {
+  "good": {
+   "n": 20,
+   "correct": 19
+  },
+  "bad": {
+   "n": 20,
+   "correct": 20
+  }
+ },
+ "by_niche": {
+  "biotech-lab": {
+   "n": 8,
+   "correct": 8
+  },
+  "health-medicine": {
+   "n": 8,
+   "correct": 7
+  },
+  "animals-nature": {
+   "n": 8,
+   "correct": 8
+  },
+  "people-workplace": {
+   "n": 8,
+   "correct": 8
+  },
+  "sport-street-transport": {
+   "n": 8,
+   "correct": 8
+  }
+ },
+ "errors": 0,
+ "rows": [
+  {
+   "id": "g01",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "gloved hand holding a small tube of blood",
+   "things": [
+    "gloved hand",
+    "microcentrifuge tube with red liquid",
+    "blue hinged cap",
+    "black background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g02",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "woman in lab coat and purple gloves standing at a bench",
+   "things": [
+    "woman in light blue lab coat",
+    "purple nitrile gloves",
+    "white counter",
+    "small plastic cup on counter",
+    "shelves with metal canisters",
+    "laboratory equipment in background",
+    "wall electrical outlet"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g03",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "needle dripping liquid into a glass beaker",
+   "things": [
+    "glass beaker with clear liquid",
+    "dispensing syringe with metal needle",
+    "black machine frame in background",
+    "gridded mat on table"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g04",
+   "niche": "biotech-lab",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "round cells floating under a microscope close up",
+   "things": [
+    "translucent oval single-celled organisms (likely ciliates)",
+    "black overlaid text at the top",
+    "blue-grey microscope background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g05",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "machine filling a glass vial with yellow liquid",
+   "things": [
+    "glass vial",
+    "yellow liquid inside vial",
+    "metal stopper or cap",
+    "chrome machine clamps",
+    "black clamp grips",
+    "blurred person and dark clothing at top"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g06",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "fingers holding a white capsule pill close up",
+   "things": [
+    "hand holding a capsule",
+    "white-gray capsule pill",
+    "blurred human face with lips in background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g07",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "gloved hands adjusting an iv drip chamber",
+   "things": [
+    "blue-gloved hands",
+    "small glass vial with green cap",
+    "glass vial with green cap mounted on IV line",
+    "metal IV stand pole",
+    "IV bag at top",
+    "white curtain background",
+    "green-capped connector at bottom right"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "g08",
+   "niche": "health-medicine",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "white tablets in a pill counting tray",
+   "things": [
+    "white round tablets",
+    "blister tray with tablet pockets",
+    "paper or label sheet on the left",
+    "metal tray or surface in the background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g09",
+   "niche": "animals-nature",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "rattlesnake coiled on the ground",
+   "things": [
+    "coiled rattlesnake",
+    "dry grass and debris on the ground"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g10",
+   "niche": "animals-nature",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "black and white butterfly resting on green leaf",
+   "things": [
+    "butterfly with black and white wings and orange-red spots",
+    "striped green and yellow leaf",
+    "purple leaf and green foliage in background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g11",
+   "niche": "animals-nature",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "brown eagle standing on a muddy shore",
+   "things": [
+    "juvenile bald eagle",
+    "dark sand or gravel shore",
+    "green water of a lake or river"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g12",
+   "niche": "animals-nature",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "giraffe and zebra standing in green foliage",
+   "things": [
+    "giraffe",
+    "zebra",
+    "green foliage and bushes",
+    "grass",
+    "tree trunks"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g13",
+   "niche": "people-workplace",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "worker in orange vest and yellow hard hat on concrete floor",
+   "things": [
+    "construction worker in yellow hard hat and orange hi-vis ves",
+    "concrete floor",
+    "white structural columns",
+    "red painted floor marking lines",
+    "yellow-and-black hazard tape on floor",
+    "white walls",
+    "wooden cabinet and blue object at top right"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g14",
+   "niche": "people-workplace",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "four people seated at tables in a blue room",
+   "things": [
+    "four people seated at desks",
+    "white desks",
+    "blue chairs",
+    "blue carpeted floor",
+    "flipchart or whiteboard on right",
+    "window on right",
+    "cabinet and shelves at back",
+    "wall posters"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g15",
+   "niche": "people-workplace",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "man in blue t-shirt facing the camera",
+   "things": [
+    "man",
+    "blue t-shirt",
+    "plain light wall"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g16",
+   "niche": "people-workplace",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "woman with long dark hair facing the camera",
+   "things": [
+    "woman",
+    "olive sleeveless top",
+    "long dark hair",
+    "plain white wall"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g17",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "soccer player in blue and red kit kicking a ball",
+   "things": [
+    "footballer in blue and red striped kit",
+    "football on the grass",
+    "grass pitch",
+    "crowd in stands",
+    "stadium background"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g18",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "people walking past a blue city bus on a street",
+   "things": [
+    "blue-and-white electric bus marked 'cero emisiones'",
+    "man in a beige coat walking",
+    "woman in sunglasses and a dark jacket",
+    "yellow multi-story building with balconies",
+    "pedestrian in dark clothes at right edge",
+    "person partly visible at left edge",
+    "paved sidewalk",
+    "trees"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g19",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "man in helmet riding a personal transporter on a brick street",
+   "things": [
+    "person riding a Segway",
+    "Segway two-wheeled vehicle",
+    "brick paved plaza",
+    "red-brick building behind",
+    "orange traffic cone",
+    "concrete ledge or bench",
+    "two people in background",
+    "building windows"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "g20",
+   "niche": "sport-street-transport",
+   "expected": "good",
+   "predicted": "good",
+   "subject": "ok",
+   "target": "two people arm wrestling across a wooden table",
+   "things": [
+    "person with glasses in a white shirt",
+    "opponent's arm in a black sleeve",
+    "wooden table",
+    "red chair",
+    "plastic bottle with orange label",
+    "background people",
+    "metal container"
+   ],
+   "ok_frames": 3,
+   "provider": "claude"
+  },
+  {
+   "id": "b01",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "microscope on a lab bench with glowing eyepiece",
+   "things": [
+    "black keyboard with a yellow keycap",
+    "computer monitor showing a macOS menu bar and Dock",
+    "striped cutting mat",
+    "wooden surface"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b02",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "pipette dispensing liquid into test tubes",
+   "things": [
+    "man in white disposable gown and blue surgical mask",
+    "person in white gown in background",
+    "framed ocean and beach picture on wall",
+    "medical monitor and equipment",
+    "hallway floor"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b03",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "centrifuge spinning test tubes",
+   "things": [
+    "DNA double helix",
+    "purple curved horizontal bands (background)",
+    "partial DNA double helix in bottom right corner"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b04",
+   "niche": "biotech-lab",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "petri dish with bacterial colonies",
+   "things": [
+    "red seven-segment LED digit display",
+    "black timer housing",
+    "row of round buttons along the top edge",
+    "small printed labels above the buttons",
+    "thin wire at the top right corner",
+    "metal rod at the top left"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b05",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "doctor listening to a heartbeat with a stethoscope",
+   "things": [
+    "black countertop or shelf edge",
+    "white cabinet door",
+    "silver bar handle",
+    "human hand at lower left",
+    "dark cylindrical object at top left"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b06",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "nurse in blue scrubs taking a temperature",
+   "things": [
+    "man with glasses",
+    "teal sweater",
+    "white collared shirt",
+    "grey wall",
+    "black vertical line",
+    "red rectangle"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b07",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "wheelchair in a hospital corridor",
+   "things": [
+    "perforated metal shelf (top)",
+    "stainless steel back wall",
+    "perforated metal shelf (bottom)",
+    "horizontal metal rails"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b08",
+   "niche": "health-medicine",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "nurse injecting a vaccine into an arm",
+   "things": [
+    "man's face and head",
+    "camouflage uniform",
+    "car side window and door frame",
+    "side mirror",
+    "green trees outside the window",
+    "car interior ceiling",
+    "small device clipped to uniform chest"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b09",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "wind turbines rotating in a field",
+   "things": [
+    "grassy field in foreground",
+    "grey overcast sky",
+    "dark tree line on the right",
+    "pale buildings or structures on the left",
+    "flat horizon"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b10",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "elephant herd crossing dry grassland",
+   "things": [
+    "white horse",
+    "dark brown horse",
+    "grey horse",
+    "brown horse at left edge",
+    "dry golden grass field",
+    "snow-capped mountains",
+    "grassy hills",
+    "cloudy sky"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b11",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "tropical fish swimming in an aquarium",
+   "things": [
+    "pink-and-white tube-like animal with red netted pattern",
+    "white and purple aquarium gravel",
+    "dark background"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b12",
+   "niche": "animals-nature",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "bee landing on a yellow flower",
+   "things": [
+    "aloe vera plant",
+    "terracotta pot",
+    "floral patterned fabric backdrop"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b13",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "office worker typing on a laptop",
+   "things": [
+    "white wall",
+    "wood-look floor",
+    "round ceiling light",
+    "frosted glass panel",
+    "glass partition on right",
+    "hallway",
+    "ceiling"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b14",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "woman presenting at a whiteboard",
+   "things": [
+    "wooden plank floor",
+    "white wall",
+    "round white table with chrome pedestal base",
+    "grey pillar on the right",
+    "dark panel at left edge"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b15",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "construction worker carrying a steel beam",
+   "things": [
+    "two plastic water bottles with blue caps",
+    "white table surface",
+    "grey wall background"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b16",
+   "niche": "people-workplace",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "chef cooking in a restaurant kitchen",
+   "things": [
+    "white unglazed ceramic pieces stacked on the floor",
+    "metal shelving units filled with white ceramic pieces",
+    "man in green jacket and yellow cap walking away",
+    "woman with dark hair in teal top",
+    "blue pillar on the left",
+    "cardboard boxes on left shelves",
+    "framed picture on the blue pillar"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b17",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "rocket lifting off from a launch pad",
+   "things": [
+    "dark grey clouds filling the sky",
+    "blurred dark foliage silhouette on the left",
+    "bright light glare at lower right",
+    "faint vertical yellowish pole in lower center",
+    "thin light streaks on the left",
+    "small dark object in top right corner"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b18",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "red sports car speeding on a road",
+   "things": [
+    "asphalt parking lot surface",
+    "white painted parking space lines",
+    "dark stains or patches on asphalt",
+    "dark crack line on left side",
+    "small orange object at bottom-left corner"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b19",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "horse galloping along the beach",
+   "things": [
+    "sandy beach",
+    "sea with waves",
+    "overcast sky",
+    "green kite",
+    "kitesurfers",
+    "two people in blue jackets on beach",
+    "distant people on shore",
+    "treeline"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  },
+  {
+   "id": "b20",
+   "niche": "sport-street-transport",
+   "expected": "bad",
+   "predicted": "bad",
+   "subject": "reject",
+   "target": "tennis player serving on a court",
+   "things": [
+    "child in white shirt and dark shorts",
+    "grass field",
+    "white soccer ball",
+    "trees",
+    "sky"
+   ],
+   "ok_frames": 0,
+   "provider": "claude"
+  }
+ ],
+ "cost": {
+  "calls": 81,
+  "input_tokens": 65054,
+  "output_tokens": 32096,
+  "web_searches": 0,
+  "est_usd": 0.022555,
+  "by_model": {
+   "claude-haiku-5-5": {
+    "calls": 81,
+    "input_tokens": 65054,
+    "output_tokens": 32096,
+    "web_searches": 0,
+    "est_usd": 0.022555
+   }
+  },
+  "by_stage": {
+   "accuracy": {
+    "calls": 81,
+    "input_tokens": 65054,
+    "output_tokens": 32096,
+    "web_searches": 0,
+    "est_usd": 0.022555
+   }
+  },
+  "providers": [
+   "claude"
+  ]
+ }
+}

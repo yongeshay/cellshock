@@ -1,0 +1,146 @@
+{
+  "t": 1797006766,
+  "top": 25,
+  "selected": [
+    {
+      "rank": 1,
+      "hash": "a4f1a5b3650124a70015e4e293a64da63467513b",
+      "niche": "speaking-english-practice",
+      "score": 3.507896,
+      "run_id": "run-019"
+    },
+    {
+      "rank": 2,
+      "hash": "bb70e01fcab53f7cdec6d486f9092a83af1bf304",
+      "niche": "korean-skincare-routines",
+      "score": 1.849217,
+      "run_id": "run-020"
+    },
+    {
+      "rank": 3,
+      "hash": "584dee23727ae07006f3c4eee1c7cb01c533d5e9",
+      "niche": "korean-skincare-routines",
+      "score": 1.773479,
+      "run_id": "run-021"
+    },
+    {
+      "rank": 4,
+      "hash": "d7e7fd2153e87c061242577594f14e9bc4173db4",
+      "niche": "korean-skincare-routines",
+      "score": 1.368765,
+      "run_id": "run-022"
+    },
+    {
+      "rank": 5,
+      "hash": "96897ef6cc726673507bc7877e36b5c3a593f0a8",
+      "niche": "korean-skincare-routines",
+      "score": 1.074375,
+      "run_id": "run-023"
+    },
+    {
+      "rank": 6,
+      "hash": "5505070c872f8925ef6517238c83bd81108e4848",
+      "niche": "korean-skincare-routines",
+      "score": 0.872343,
+      "run_id": "run-024"
+    },
+    {
+      "rank": 7,
+      "hash": "e255b2fd1797ef018c571da4a3803be085d45496",
+      "niche": "speaking-english-practice",
+      "score": 0.578331,
+      "run_id": "run-025"
+    },
+    {
+      "rank": 8,
+      "hash": "631109f9b5d3813d2619a9fe237076437229feb9",
+      "niche": "bedwetting-and-potty-training",
+      "score": 0.55944,
+      "run_id": "run-026"
+    },
+    {
+      "rank": 9,
+      "hash": "94fb9c14eab151f2873aa3b5c12ff4be46e9075c",
+      "niche": "speaking-english-practice",
+      "score": 0.27387,
+      "run_id": "run-027"
+    },
+    {
+      "rank": 10,
+      "hash": "f1d527bee6da6953ee7207c124c60087c4f739aa",
+      "niche": "bedwetting-and-potty-training",
+      "score": 0.23769,
+      "run_id": "run-028"
+    },
+    {
+      "rank": 11,
+      "hash": "676bca2a4708a18271a356e37f54ecc90fc862ed",
+      "niche": "bedwetting-and-potty-training",
+      "score": 0.218484,
+      "run_id": "run-029"
+    },
+    {
+      "rank": 12,
+      "hash": "17001c1ab8b0a8f8474b268cb6ba3db3997ab712",
+      "niche": "speaking-english-practice",
+      "score": 0.171459,
+      "run_id": "run-030"
+    },
+    {
+      "rank": 13,
+      "hash": "36e8aa79ade241d2c7bc4728f068c1b9768ae0d3",
+      "niche": "korean-skincare-routines",
+      "score": 0.123105,
+      "run_id": "run-031"
+    },
+    {
+      "rank": 14,
+      "hash": "3f50522d1fcc1a39e21853ebbff82eb183d2b052",
+      "niche": "korean-skincare-routines",
+      "score": 0.046426,
+      "run_id": "run-032"
+    },
+    {
+      "rank": 15,
+      "hash": "12ed6357cc8621b1ee9c8b391b483d21af455845",
+      "niche": "speaking-english-practice",
+      "score": 0.037944,
+      "run_id": "run-033"
+    },
+    {
+      "rank": 16,
+      "hash": "4211451e07f8640146800c1329989dc40b0a0cb8",
+      "niche": "korean-skincare-routines",
+      "score": 0.034641,
+      "run_id": "run-034"
+    },
+    {
+      "rank": 17,
+      "hash": "98297afc2741f2a7441796eb8158cd7e90f6e472",
+      "niche": "bedwetting-and-potty-training",
+      "score": 0.006813,
+      "run_id": "run-035"
+    },
+    {
+      "rank": 18,
+      "hash": "2a6d9ae7d122bc87f94fe8aaf6f1fcee94acbe4c",
+      "niche": "bedwetting-and-potty-training",
+      "score": 0.001352,
+      "run_id": "run-036"
+    },
+    {
+      "rank": 19,
+      "hash": "abeebb49842a9effc413b24302fe6c0b5fe31089",
+      "niche": "bedwetting-and-potty-training",
+      "score": 0.001048,
+      "run_id": "run-037"
+    }
+  ],
+  "shortfall": 6,
+  "per_niche": {
+    "speaking-english-practice": 5,
+    "korean-skincare-routines": 8,
+    "bedwetting-and-potty-training": 6
+  },
+  "dropped_duplicates": 0
+}

@@ -1,0 +1,178 @@
+{
+ "hash": "5505070c872f8925ef6517238c83bd81108e4848",
+ "url": "https://www.instagram.com/reel/DRSqrqfEo1W/",
+ "platform": "instagram",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:21:04+00:00",
+ "transcript": "Easy at home beauty tips you don't eat it. appointment for. I've been using a nova for a while now and I'm so obsessed with the results. Starting with the double cleanse duo, massage the cleansing oil for about 30 seconds and I'll justify with water. It really clears out your pores. After rinsing, follow with the foam cleanser for an even deeper cleanse that won't strip your skin. The rice toner is incredible. It's milky, super hydrating, and soothing. The rice extract is so good for brightening the skin. Then I use the t-exase here. I've talked about this so many times already because it's seriously my favorite. It fades your dark spots in pigmentation and gives you the prettiest glow. It's become a must-have in my routine. I love the rice collagen overnight mass to lock everything in so I wake up looking hydrated smoothing glow. They're having their biggest sale of the year. Everything is 55% off right now so you don't want to miss out.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Easy at home beauty tips you don't eat it."
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "appointment for. I've been using a nova for a while now and I'm so obsessed with the results. Starting with the double cleanse duo, massage the cleansing oil for about 30 seconds and I'll justify with water. It really clears out your pores. After rinsing, follow with the foam cleanser for an even deeper cleanse that won't strip your skin. The rice toner is incredible. It's milky, super hydrating, and soothing. The rice extract is so good for brightening the skin. Then I use the t-exase here. I've talked about this so many times already because it's seriously my favorite. It fades your"
+  },
+  {
+   "start": 27.0,
+   "end": 40.702,
+   "text": "dark spots in pigmentation and gives you the prettiest glow. It's become a must-have in my routine. I love the rice collagen overnight mass to lock everything in so I wake up looking hydrated smoothing glow. They're having their biggest sale of the year. Everything is 55% off right now so you don't want to miss out."
+  }
+ ],
+ "cuts": {
+  "count": 6,
+  "shots": 7,
+  "pacing_s": 5.815,
+  "per_min": 8.84
+ },
+ "velocity": 969.269,
+ "velocity_ratio": 0.96927,
+ "audio_trending": true,
+ "music": {
+  "id": "24455262194148783",
+  "title": "Original audio",
+  "artist": "nicoleebennett_"
+ },
+ "hook": {
+  "text": "Easy at home beauty tips you don't eat it.",
+  "visual": "",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.9,
+ "audience": "Women roughly 18-35 who want a Korean-style glow without an expensive facial. They watch for a simple step-by-step routine, and they stay for the sale and the comment-to-get-links shortcut, which saves them the research.",
+ "structure": {
+  "beats": [
+   "Promise of easy at-home beauty tips that replace appointments",
+   "Personal endorsement: obsessed with the results after long use",
+   "Routine walkthrough in order: oil cleanse, foam cleanse, toner, serum, overnight mask",
+   "Specific texture and benefit callouts for each step (30-second massage, milky toner, fades dark spots)",
+   "Favorite product repeated for emphasis",
+   "Urgency: biggest sale of the year, 55% off",
+   "Comment 'glow' to get all links by DM"
+  ],
+  "cta": "Comment a keyword to receive every product link by DM before the sale ends"
+ },
+ "why_viral": "It pairs a skip-the-appointment promise with a full routine that is easy to copy step by step. Each step carries a tangible sensory detail and a single benefit, so it feels credible rather than salesy. The sale deadline and the comment-for-links CTA turn passive viewers into commenters, which pushes the video further. The creator's open enthusiasm builds trust, and the routine format invites saves.",
+ "reusable_brief": {
+  "angle": "A calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.",
+  "hook": "You don't need a facial appointment to get this glow tonight.",
+  "beats": [
+   "Promise a salon-level glow from home",
+   "Step one: melt off the day with oil",
+   "Step two: rinse clean with a gentle foam",
+   "Step three: hydrate with a milky toner",
+   "Step four: target dark spots with a serum",
+   "Step five: seal it all in overnight",
+   "Close with the morning-glow payoff and a save prompt"
+  ],
+  "scenes": [
+   {
+    "text": "You don't need a facial appointment to get this glow tonight.",
+    "shot": {
+     "query": "woman smiling mirror bathroom",
+     "alts": [
+      "woman skincare evening bathroom",
+      "glowing skin close up"
+     ],
+     "science": false
+    },
+    "target": "woman smiling at her reflection in a bright bathroom mirror",
+    "subject": "mirror"
+   },
+   {
+    "text": "Start by massaging cleansing oil into dry skin for thirty seconds.",
+    "shot": {
+     "query": "massaging cleansing oil face",
+     "alts": [
+      "facial oil massage close up",
+      "woman applying cleanser face"
+     ],
+     "science": false
+    },
+    "target": "fingers massaging cleansing oil into a woman's cheeks",
+    "subject": "cleansing oil"
+   },
+   {
+    "text": "Rinse, then follow with a gentle foam to clear what's left.",
+    "shot": {
+     "query": "washing face foam cleanser",
+     "alts": [
+      "rinsing face water sink",
+      "foam cleanser hands"
+     ],
+     "science": false
+    },
+    "target": "woman rinsing white foam off her face at a sink",
+    "subject": "foam"
+   },
+   {
+    "text": "Pat on a milky toner so your skin drinks up the hydration.",
+    "shot": {
+     "query": "applying toner cotton pad",
+     "alts": [
+      "patting toner on cheek",
+      "toner bottle pour hand"
+     ],
+     "science": false
+    },
+    "target": "hand patting milky toner onto a cheek",
+    "subject": "toner"
+   },
+   {
+    "text": "A brightening serum helps fade dark spots and even out tone.",
+    "shot": {
+     "query": "serum dropper face application",
+     "alts": [
+      "facial serum droplet close up",
+      "applying serum cheek"
+     ],
+     "science": false
+    },
+    "target": "dropper releasing serum onto a fingertip above the face",
+    "subject": "serum"
+   },
+   {
+    "text": "Seal everything in with an overnight mask and let it work while you sleep.",
+    "shot": {
+     "query": "woman applying sleeping mask",
+     "alts": [
+      "night cream face application",
+      "woman night skincare bed"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing a creamy mask over her face at night",
+    "subject": "mask"
+   },
+   {
+    "text": "Wake up to soft, bouncy skin. Save this routine for tonight.",
+    "shot": {
+     "query": "woman waking up stretching morning",
+     "alts": [
+      "woman morning glowing skin",
+      "morning window light face"
+     ],
+     "science": false
+    },
+    "target": "woman stretching in bed in soft morning light",
+    "subject": "woman"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DRSqrqfEo1W/"
+  ],
+  "why_viral": "A promise of a salon-level result at home, a clear numbered routine where each step has one job, and a sensory payoff shot at the end. Viewers can follow along and save it for later."
+ },
+ "cost": {
+  "est_usd": 0.017049,
+  "input_tokens": 3158,
+  "output_tokens": 1835,
+  "calls": 2
+ }
+}

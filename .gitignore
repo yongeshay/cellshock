@@ -1,0 +1,10 @@
+work/
+.models/
+__pycache__/
+*.pyc
+node_modules/
+.vercel/
+web/dev/
+
+# autoloop downloaded media (never committed)
+data/autoloop/media/

@@ -1,0 +1,203 @@
+{
+ "id": "run-035",
+ "profileId": "bedwetting-and-potty-training",
+ "floor": "bedwetting-and-potty-training",
+ "brand": "Bedwetting and potty training",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Reframe night-time accidents as biology rather than failed training, then give a calm routine that brings relief tonight.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Reframe night-time accidents as biology rather than failed training, then give a calm routine that brings relief tonight.",
+  "hook": "Your child's night-time accidents are not a training failure, and here is why.",
+  "beats": [
+   "Validate the tired 2 a.m. sheet change",
+   "Explain the night-time hormone that controls the bladder",
+   "Show that many children simply produce too little of it until age six or seven",
+   "Separate daytime potty training from night dryness",
+   "Give a practical protect-and-routine fix",
+   "End with reassurance that dry nights will come"
+  ],
+  "scenes": [
+   {
+    "text": "Waking at 2 a.m. to change wet sheets is exhausting, and it is not your fault.",
+    "shot": {
+     "query": "parent changing bed sheets night",
+     "alts": [
+      "woman stripping bed at night",
+      "tired mother bedroom night"
+     ],
+     "science": false
+    },
+    "target": "tired parent pulling a wet sheet off a child's bed at night",
+    "subject": "bed sheet"
+   },
+   {
+    "text": "Night dryness depends on a hormone that tells the bladder to slow down.",
+    "shot": {
+     "query": "brain hormone animation",
+     "alts": [
+      "human brain 3d rotating",
+      "bladder anatomy animation"
+     ],
+     "science": true
+    },
+    "target": "glowing 3D human brain rotating against a dark background",
+    "subject": "brain"
+   },
+   {
+    "text": "Many children make too little of it until age six or seven.",
+    "shot": {
+     "query": "child sleeping bed night",
+     "alts": [
+      "kid asleep in bed",
+      "toddler sleeping soft light"
+     ],
+     "science": false
+    },
+    "target": "young child sleeping peacefully in a bed under a blanket",
+    "subject": "child"
+   },
+   {
+    "text": "So daytime potty training and dry nights run on two different timelines.",
+    "shot": {
+     "query": "toddler sitting on potty",
+     "alts": [
+      "child potty training bathroom",
+      "toddler training potty smiling"
+     ],
+     "science": false
+    },
+    "target": "toddler sitting on a small potty in a bright bathroom",
+    "subject": "potty"
+   },
+   {
+    "text": "Until then, a mattress protector keeps the bed safe and everyone calmer.",
+    "shot": {
+     "query": "mattress protector bed",
+     "alts": [
+      "making bed with clean sheets",
+      "waterproof mattress cover"
+     ],
+     "science": false
+    },
+    "target": "parent smoothing a waterproof mattress protector over a child's mattress",
+    "subject": "mattress"
+   },
+   {
+    "text": "Try a last bathroom visit before bed, then lights out without pressure.",
+    "shot": {
+     "query": "child brushing teeth bathroom",
+     "alts": [
+      "kid washing hands bathroom",
+      "child bedtime routine"
+     ],
+     "science": false
+    },
+    "target": "child brushing teeth at a bathroom sink before bedtime",
+    "subject": "child"
+   },
+   {
+    "text": "Dry nights will come, and your child is not behind.",
+    "shot": {
+     "query": "parent kissing child goodnight",
+     "alts": [
+      "mother tucking child into bed",
+      "father tucking in kid"
+     ],
+     "science": false
+    },
+    "target": "parent tucking a blanket around a child and kissing their forehead",
+    "subject": "blanket"
+   }
+  ],
+  "niche": "bedwetting-and-potty-training",
+  "source_urls": [
+   "https://www.tiktok.com/@aidansui_/video/7717506254142213428"
+  ],
+  "why_viral": "Open on a relatable night-time pain, release the guilt with a clear explanation, then give a small action the parent can take tonight. The relief-then-proof loop keeps viewers watching to the reassurance at the end."
+ },
+ "niche_report": {
+  "name": "Bedwetting and potty training",
+  "tagline": "Bedwetting and potty training, explained",
+  "audience": "Bedwetting and potty training viewers (about 9,753,692 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "98297afc2741f2a7441796eb8158cd7e90f6e472",
+  "score": 0.0068130000000000005,
+  "rank": 17,
+  "niche": "bedwetting-and-potty-training"
+ }
+}

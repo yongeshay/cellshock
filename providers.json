@@ -1,0 +1,502 @@
+{
+ "brain": [
+  {
+   "name": "claude",
+   "label": "Claude (Anthropic API)",
+   "description": "Text and vision. Haiku for checks, Sonnet for writing. Pay-as-you-go: a few cents per video. Needs ANTHROPIC_API_KEY.",
+   "options": {
+    "research_model": {
+     "type": "select",
+     "label": "Research model",
+     "choices": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "default": "claude-sonnet-5-5"
+    },
+    "writer_model": {
+     "type": "select",
+     "label": "Script model",
+     "choices": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "default": "claude-sonnet-5-5"
+    },
+    "factcheck_model": {
+     "type": "select",
+     "label": "Fact-check model",
+     "choices": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "default": "claude-sonnet-5-5"
+    },
+    "classify_model": {
+     "type": "select",
+     "label": "Checks model (watermark, subject, yes/no)",
+     "choices": [
+      "claude-sonnet-5-5",
+      "claude-haiku-5-5"
+     ],
+     "default": "claude-haiku-5-5"
+    },
+    "web_search": {
+     "type": "bool",
+     "label": "Search the web for news",
+     "default": true
+    }
+   }
+  },
+  {
+   "name": "gemini",
+   "label": "Gemini (free key)",
+   "description": "Free on Google AI Studio's free tier. Needs GEMINI_API_KEY. News comes from the research feeds.",
+   "options": {
+    "research_model": {
+     "type": "select",
+     "label": "Research model",
+     "choices": [
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-flash-latest",
+      "gemini-flash-lite-latest",
+      "gemini-pro-latest"
+     ],
+     "default": "gemini-3.6-flash",
+     "custom": true
+    },
+    "writer_model": {
+     "type": "select",
+     "label": "Script model",
+     "choices": [
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-flash-latest",
+      "gemini-flash-lite-latest",
+      "gemini-pro-latest"
+     ],
+     "default": "gemini-3.6-flash",
+     "custom": true
+    },
+    "web_search": {
+     "type": "bool",
+     "label": "Also use Google Search (may need a paid tier)",
+     "default": false
+    }
+   }
+  },
+  {
+   "name": "openai_compat",
+   "label": "Open model (OpenRouter / Groq / own server)",
+   "description": "Open-source models such as Llama, Qwen or DeepSeek. Many are free on OpenRouter or Groq. Needs OPENAI_COMPAT_API_KEY.",
+   "options": {
+    "base_url": {
+     "type": "select",
+     "label": "Service",
+     "choices": [
+      "https://openrouter.ai/api/v1",
+      "https://api.groq.com/openai/v1",
+      "http://localhost:11434/v1"
+     ],
+     "default": "https://openrouter.ai/api/v1",
+     "custom": true
+    },
+    "research_model": {
+     "type": "text",
+     "label": "Research model",
+     "default": "meta-llama/llama-3.3-70b-instruct:free"
+    },
+    "writer_model": {
+     "type": "text",
+     "label": "Script model",
+     "default": "meta-llama/llama-3.3-70b-instruct:free"
+    }
+   }
+  }
+ ],
+ "voice": [
+  {
+   "name": "kaggle_chatterbox",
+   "label": "Chatterbox on Kaggle (natural, free GPU)",
+   "description": "Most human-sounding free option. Adds Kaggle queue time to each render.",
+   "options": {
+    "exaggeration": {
+     "type": "number",
+     "label": "Expressiveness",
+     "default": 0.5,
+     "min": 0.25,
+     "max": 1.0,
+     "step": 0.05
+    },
+    "cfg_weight": {
+     "type": "number",
+     "label": "Pace control (lower = slower, calmer)",
+     "default": 0.5,
+     "min": 0.2,
+     "max": 0.8,
+     "step": 0.05
+    },
+    "voice_sample": {
+     "type": "text",
+     "label": "Voice sample URL (optional .wav to copy a voice you own)",
+     "default": ""
+    }
+   }
+  },
+  {
+   "name": "kokoro",
+   "label": "Kokoro (open source, free)",
+   "description": "Runs on GitHub's free computers. 19 English voices.",
+   "options": {
+    "voice": {
+     "type": "select",
+     "label": "Voice",
+     "choices": [
+      "af_heart",
+      "af_bella",
+      "af_nicole",
+      "af_sarah",
+      "af_nova",
+      "af_sky",
+      "am_michael",
+      "am_adam",
+      "am_eric",
+      "am_liam",
+      "am_onyx",
+      "am_puck",
+      "bf_emma",
+      "bf_isabella",
+      "bf_alice",
+      "bm_george",
+      "bm_daniel",
+      "bm_lewis",
+      "bm_fable"
+     ],
+     "default": "af_heart"
+    },
+    "speed": {
+     "type": "number",
+     "label": "Speed",
+     "default": 1.05,
+     "min": 0.8,
+     "max": 1.3,
+     "step": 0.05
+    }
+   }
+  },
+  {
+   "name": "piper",
+   "label": "Piper (open source, free)",
+   "description": "Very fast CPU voices. Clear, slightly flatter than Kokoro.",
+   "options": {
+    "voice": {
+     "type": "select",
+     "label": "Voice",
+     "choices": [
+      "en_US-lessac-high",
+      "en_US-ryan-high",
+      "en_US-amy-medium",
+      "en_US-libritts_r-medium",
+      "en_GB-alba-medium",
+      "en_GB-northern_english_male-medium"
+     ],
+     "default": "en_US-lessac-high"
+    },
+    "speed": {
+     "type": "number",
+     "label": "Speed",
+     "default": 1.0,
+     "min": 0.8,
+     "max": 1.3,
+     "step": 0.05
+    }
+   }
+  }
+ ],
+ "footage": [
+  {
+   "name": "grabber",
+   "label": "Social footage via your PC (YouTube, Reddit, TikTok)",
+   "description": "Your PC finds and cuts 2-4 s clips. It must be on (or the scheduled grabber running).",
+   "options": {
+    "sources": {
+     "type": "text",
+     "label": "Sources, in order (youtube, reddit, tiktok)",
+     "default": "youtube, reddit, tiktok"
+    },
+    "youtube_license": {
+     "type": "select",
+     "label": "YouTube clips allowed",
+     "choices": [
+      "any",
+      "creative_commons"
+     ],
+     "default": "any"
+    },
+    "max_clip": {
+     "type": "number",
+     "label": "Longest clip (seconds)",
+     "default": 4,
+     "min": 2,
+     "max": 6,
+     "step": 0.5
+    },
+    "candidates": {
+     "type": "number",
+     "label": "Candidates checked per shot",
+     "default": 5,
+     "min": 1,
+     "max": 10,
+     "step": 1
+    }
+   }
+  },
+  {
+   "name": "none",
+   "label": "No real footage",
+   "description": "Use AI images / clips or the drawn background instead.",
+   "options": {}
+  },
+  {
+   "name": "stock",
+   "label": "Real footage (free sources + YouTube)",
+   "description": "Scores 12 candidate clips per shot against what the shot should show and keeps the best. No clip is used twice.",
+   "options": {
+    "sources": {
+     "type": "text",
+     "label": "Sources, in order: the first is the primary, the rest fill in (pexels, pixabay, mixkit, archive, wikimedia, youtube)",
+     "default": "pexels, pixabay, mixkit, archive"
+    },
+    "science_sources": {
+     "type": "text",
+     "label": "Sources for science shots",
+     "default": "pexels, pixabay, mixkit, archive"
+    },
+    "youtube_license": {
+     "type": "select",
+     "label": "YouTube clips allowed",
+     "choices": [
+      "creative_commons",
+      "any"
+     ],
+     "default": "creative_commons"
+    },
+    "wide_subjects": {
+     "type": "select",
+     "label": "Subject wider than a vertical frame: show it whole over a blurred backdrop (fit) or pan sideways across it (pan)",
+     "choices": [
+      "fit",
+      "pan"
+     ],
+     "default": "fit"
+    },
+    "candidates": {
+     "type": "number",
+     "label": "Candidates scored per shot",
+     "default": 12,
+     "min": 1,
+     "max": 24,
+     "step": 1
+    }
+   }
+  }
+ ],
+ "images": [
+  {
+   "name": "kaggle_flux",
+   "label": "FLUX schnell on Kaggle (free GPU, experimental)",
+   "description": "Sharper, follows prompts better than SDXL. Slower; may hit Kaggle memory limits.",
+   "options": {
+    "style": {
+     "type": "text",
+     "label": "Style added to every prompt",
+     "default": "clean modern 3D render, scientific illustration, bioluminescent glow, dark navy background, high detail"
+    },
+    "options": {
+     "type": "number",
+     "label": "Options per scene (best is picked)",
+     "default": 1,
+     "min": 1,
+     "max": 3,
+     "step": 1
+    },
+    "steps": {
+     "type": "number",
+     "label": "Steps (schnell is made for 4)",
+     "default": 4,
+     "min": 2,
+     "max": 8,
+     "step": 1
+    }
+   }
+  },
+  {
+   "name": "kaggle_sdxl",
+   "label": "SDXL on Kaggle (free GPU)",
+   "description": "Free open-source images. Kaggle's queue can take from minutes to hours.",
+   "options": {
+    "style": {
+     "type": "text",
+     "label": "Style added to every prompt",
+     "default": "clean modern 3D render, scientific illustration, bioluminescent glow, dark navy background, high detail"
+    },
+    "options": {
+     "type": "number",
+     "label": "Options per scene (best is picked)",
+     "default": 2,
+     "min": 1,
+     "max": 4,
+     "step": 1
+    },
+    "steps": {
+     "type": "number",
+     "label": "Quality steps",
+     "default": 32,
+     "min": 15,
+     "max": 50,
+     "step": 1
+    },
+    "lora": {
+     "type": "text",
+     "label": "Brand style (Kaggle LoRA path, optional)",
+     "default": ""
+    }
+   }
+  },
+  {
+   "name": "none",
+   "label": "No AI images (drawn background)",
+   "description": "Instant and free: brand gradient, glow and particles behind the animated text.",
+   "options": {}
+  }
+ ],
+ "clips": [
+  {
+   "name": "kaggle_wan",
+   "label": "Wan 2.2 clips on Kaggle (free GPU)",
+   "description": "2-second AI video clips for up to N scenes. Slow (about 10 min per clip).",
+   "options": {
+    "max_clips": {
+     "type": "number",
+     "label": "Max clips per video",
+     "default": 3,
+     "min": 1,
+     "max": 6,
+     "step": 1
+    },
+    "steps": {
+     "type": "number",
+     "label": "Quality steps",
+     "default": 30,
+     "min": 15,
+     "max": 50,
+     "step": 1
+    }
+   }
+  },
+  {
+   "name": "none",
+   "label": "No AI video clips",
+   "description": "Stills with camera moves only.",
+   "options": {}
+  }
+ ],
+ "music": [
+  {
+   "name": "ambient",
+   "label": "Faint ambient bed (original, free)",
+   "description": "Barely-there pad under the voice, like calm documentary shorts.",
+   "options": {
+    "tone": {
+     "type": "select",
+     "label": "Tone",
+     "choices": [
+      "warm",
+      "airy",
+      "deep"
+     ],
+     "default": "warm"
+    },
+    "level": {
+     "type": "number",
+     "label": "Volume",
+     "default": 0.07,
+     "min": 0,
+     "max": 0.3,
+     "step": 0.01
+    }
+   }
+  },
+  {
+   "name": "library",
+   "label": "Music library (AI-made tracks)",
+   "description": "Produced tracks made with MusicGen. Add .ogg files to engine/music to grow the library.",
+   "options": {
+    "track": {
+     "type": "select",
+     "label": "Track",
+     "choices": [
+      "cinematic",
+      "lofi",
+      "news",
+      "punchy"
+     ],
+     "default": "lofi"
+    },
+    "level": {
+     "type": "number",
+     "label": "Music volume",
+     "default": 0.15,
+     "min": 0,
+     "max": 0.5,
+     "step": 0.01
+    }
+   }
+  },
+  {
+   "name": "none",
+   "label": "No music",
+   "description": "Voice and sound effects only.",
+   "options": {}
+  },
+  {
+   "name": "synth",
+   "label": "Synth bed (original, free)",
+   "description": "Made from scratch each time. No copyright risk.",
+   "options": {
+    "mood": {
+     "type": "select",
+     "label": "Mood",
+     "choices": [
+      "curious",
+      "hopeful",
+      "tense"
+     ],
+     "default": "curious"
+    },
+    "bpm": {
+     "type": "number",
+     "label": "Tempo (BPM)",
+     "default": 96,
+     "min": 70,
+     "max": 130,
+     "step": 1
+    },
+    "beat": {
+     "type": "bool",
+     "label": "Kick drum",
+     "default": true
+    },
+    "level": {
+     "type": "number",
+     "label": "Music volume",
+     "default": 0.22,
+     "min": 0,
+     "max": 0.6,
+     "step": 0.02
+    }
+   }
+  }
+ ]
+}

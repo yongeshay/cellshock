@@ -1,0 +1,190 @@
+{
+ "id": "run-030",
+ "profileId": "speaking-english-practice",
+ "floor": "speaking-english-practice",
+ "brand": "Speaking English practice",
+ "started": "2026-12-11T16:32:46+00:00",
+ "topic": "Teach shadowing through a simple three-step habit: listen, mimic the music of the sentence, then record yourself, so learners hear their own rhythm improve in a single evening.",
+ "settings": {
+  "brain": {
+   "provider": "claude",
+   "research_model": "claude-sonnet-5-5",
+   "writer_model": "claude-sonnet-5-5",
+   "factcheck_model": "claude-sonnet-5-5",
+   "classify_model": "claude-haiku-5-5",
+   "web_search": false
+  },
+  "research": {
+   "feeds": [
+    "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml",
+    "https://www.sciencedaily.com/rss/health_medicine/stem_cells.xml",
+    "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "https://www.nature.com/subjects/biotechnology.rss",
+    "https://www.genengnews.com/feed/"
+   ]
+  },
+  "voice": {
+   "provider": "kokoro",
+   "voice": "neutral",
+   "speed": 1.05
+  },
+  "footage": {
+   "provider": "stock",
+   "sources": "pexels, pixabay, mixkit, archive",
+   "youtube_license": "any",
+   "max_clip": 4,
+   "candidates": 12,
+   "science_sources": "pexels, pixabay, mixkit, archive"
+  },
+  "images": {
+   "provider": "kaggle_sdxl",
+   "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+   "options": 2
+  },
+  "clips": {
+   "provider": "none"
+  },
+  "music": {
+   "provider": "library",
+   "track": "lofi",
+   "tone": "warm",
+   "mood": "curious",
+   "bpm": 96,
+   "beat": true,
+   "level": 0.15
+  },
+  "render": {
+   "format": "footage",
+   "theme": "light",
+   "fps": 30,
+   "captions": "minimal",
+   "sfx": false,
+   "loudness": -14
+  },
+  "brief_source": "derived",
+  "autonomous": true
+ },
+ "stages": {},
+ "events": [],
+ "ratings": {},
+ "media": {},
+ "brief": {
+  "angle": "Teach shadowing through a simple three-step habit: listen, mimic the music of the sentence, then record yourself, so learners hear their own rhythm improve in a single evening.",
+  "hook": "Your English isn't wrong. It just has the wrong music.",
+  "beats": [
+   "Hook: reframe the problem as rhythm, not vocabulary",
+   "Explain that native speakers stress only a few key words",
+   "Show the shadowing habit: play a short clip and speak along a half-beat behind",
+   "Tell them to pause where the speaker pauses",
+   "Record yourself and compare",
+   "Challenge: try it tonight with one minute of speech"
+  ],
+  "scenes": [
+   {
+    "text": "Your English isn't wrong. It just has the wrong music.",
+    "shot": {
+     "query": "woman wearing headphones thinking",
+     "alts": [
+      "student with headphones at desk",
+      "young woman listening to audio"
+     ],
+     "science": false
+    },
+    "target": "woman in headphones listening thoughtfully at a desk with a laptop",
+    "subject": "headphones"
+   },
+   {
+    "text": "Native speakers don't stress every word, only the important ones.",
+    "shot": {
+     "query": "people talking at cafe",
+     "alts": [
+      "friends chatting at table",
+      "two people conversation coffee shop"
+     ],
+     "science": false
+    },
+    "target": "two friends chatting and gesturing at a cafe table",
+    "subject": "friends"
+   },
+   {
+    "text": "Try shadowing: play a short clip and speak right behind it.",
+    "shot": {
+     "query": "person speaking into microphone headphones",
+     "alts": [
+      "woman talking at laptop headphones",
+      "student practicing speaking at home"
+     ],
+     "science": false
+    },
+    "target": "young woman with headphones speaking aloud while watching a laptop screen",
+    "subject": "laptop"
+   },
+   {
+    "text": "Copy the pauses too, because silence is part of the rhythm.",
+    "shot": {
+     "query": "sound wave audio editing",
+     "alts": [
+      "audio waveform on screen",
+      "music studio mixing board"
+     ],
+     "science": false
+    },
+    "target": "audio waveform moving across a computer screen",
+    "subject": "waveform"
+   },
+   {
+    "text": "Record yourself, then listen back and notice where you rush.",
+    "shot": {
+     "query": "recording voice smartphone",
+     "alts": [
+      "hand holding phone recording audio",
+      "podcast microphone close up"
+     ],
+     "science": false
+    },
+    "target": "hand holding a smartphone recording voice beside a notebook",
+    "subject": "smartphone"
+   },
+   {
+    "text": "Do one minute tonight, and your rhythm will start to change.",
+    "shot": {
+     "query": "woman writing notes evening desk",
+     "alts": [
+      "student studying night lamp",
+      "person smiling at laptop evening"
+     ],
+     "science": false
+    },
+    "target": "smiling woman studying at a desk with a lamp in the evening",
+    "subject": "desk lamp"
+   }
+  ],
+  "niche": "speaking-english-practice",
+  "source_urls": [
+   "https://www.tiktok.com/@chatterfoxfluency/video/7681824894157344031"
+  ],
+  "why_viral": "Reframing the learner's problem as 'music' instead of 'mistakes' creates curiosity and relief, and a tiny, doable one-minute exercise gives viewers an immediate action they can try and share."
+ },
+ "niche_report": {
+  "name": "Speaking English practice",
+  "tagline": "Speaking English practice, explained",
+  "audience": "Speaking English practice viewers (about 122,608,700 people reachable)",
+  "rules": [
+   "Explain real, recent stories in this niche so anyone can follow.",
+   "Use only facts that the source states.",
+   "Say what it is not.",
+   "30-60 seconds.",
+   "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
+  ],
+  "banned": [],
+  "voice": "neutral"
+ },
+ "updated": "2026-12-11T16:32:46+00:00",
+ "autoloop": {
+  "hash": "17001c1ab8b0a8f8474b268cb6ba3db3997ab712",
+  "score": 0.17145900000000003,
+  "rank": 12,
+  "niche": "speaking-english-practice"
+ }
+}

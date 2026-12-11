@@ -1,0 +1,176 @@
+{
+ "hash": "584dee23727ae07006f3c4eee1c7cb01c533d5e9",
+ "url": "https://www.instagram.com/reel/DX9jAwhIkQ1/",
+ "platform": "instagram",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T15:28:29+00:00",
+ "transcript": "(upbeat music) (music) (upbeat music)",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "(upbeat music)"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "(music)"
+  },
+  {
+   "start": 27.0,
+   "end": 33.18,
+   "text": "(upbeat music)"
+  }
+ ],
+ "cuts": {
+  "count": 15,
+  "shots": 16,
+  "pacing_s": 2.074,
+  "per_min": 27.12
+ },
+ "velocity": 1866.82,
+ "velocity_ratio": 1.86682,
+ "audio_trending": true,
+ "music": {
+  "id": "27041527455465848",
+  "title": "Original audio",
+  "artist": "jasminlily_"
+ },
+ "hook": {
+  "text": "(upbeat music)",
+  "visual": "A woman with glowing, dewy skin, pink blush, and glossy pink lips wears a white terry headband with black trim, first adjusting it with one hand, then holding up a pink tube of medicube PDRN Pink Niacinamide Whip Cleanser in front of her face. The shots are close-up, vertically framed, and show a skincare routine.",
+  "overlay_text": "glass skin full skincare routine"
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.95,
+ "audience": "Women and teens, mostly 16-34, who are curious about K-beauty and want a 'glass skin' result. They watch to copy a ready-made product stack, get a shopping list from the tagged brands, and see an evening routine that looks easy to follow.",
+ "structure": {
+  "beats": [
+   "Overlay promises 'glass skin full skincare routine' over a dewy-faced creator adjusting her headband",
+   "She holds the pink cleanser tube up to the camera as the first product reveal",
+   "Each product is shown in the order it is used: cleanser, toner, serum, retinal serum, barrier cream",
+   "Quick close-up cuts (about 2 seconds each) show application and the skin glowing",
+   "Brand tags in the caption turn the video into a shopping list",
+   "The video ends on the finished dewy face, with no spoken CTA"
+  ],
+  "cta": "none spoken; the product tags in the caption act as a soft shopping CTA"
+ },
+ "why_viral": "The glass-skin promise is visible from the first frame, because the creator's skin is already glowing. The pacing is fast, about 27 cuts a minute, and the five steps are numbered by order, so the routine feels complete yet easy to copy. Tagged brands make it save-worthy as a shopping list. The no-talking format with music over close-ups removes friction and lets people watch on a loop, which helps replays.",
+ "reusable_brief": {
+  "angle": "Skip the product names. Teach why the ORDER of an evening routine matters: each step prepares the skin for the next, going from thin and watery to rich and sealing.",
+  "hook": "Your evening routine isn't failing because of products. It's failing because of the order.",
+  "beats": [
+   "Open with the order problem",
+   "Cleanse so the skin is a clean slate",
+   "Soften with a watery toner",
+   "Layer a light serum while skin is damp",
+   "Finish with a rich cream to seal everything in",
+   "Close on calm glowing skin and a simple rule to remember"
+  ],
+  "scenes": [
+   {
+    "text": "Your evening routine isn't failing because of products, it's failing because of the order.",
+    "shot": {
+     "query": "woman looking at bathroom mirror",
+     "alts": [
+      "woman skincare vanity night",
+      "girl bathroom mirror evening"
+     ],
+     "science": false
+    },
+    "target": "woman in a bathroom looking at her face in the mirror",
+    "subject": "mirror"
+   },
+   {
+    "text": "Start with a gentle cleanser, so every next step lands on a clean slate.",
+    "shot": {
+     "query": "woman washing face foam",
+     "alts": [
+      "cleansing foam face close up",
+      "woman rinsing face sink"
+     ],
+     "science": false
+    },
+    "target": "woman massaging white foam cleanser across her cheeks with fingertips",
+    "subject": "foam"
+   },
+   {
+    "text": "Next, a watery toner softens the skin and helps it drink in what follows.",
+    "shot": {
+     "query": "patting toner on cheek",
+     "alts": [
+      "toner cotton pad face",
+      "hand pressing toner skin"
+     ],
+     "science": false
+    },
+    "target": "hand patting clear toner onto a cheek",
+    "subject": "toner"
+   },
+   {
+    "text": "Then a light serum goes on while the skin is still slightly damp.",
+    "shot": {
+     "query": "serum dropper close up",
+     "alts": [
+      "serum drop on fingertips",
+      "woman applying serum face"
+     ],
+     "science": false
+    },
+    "target": "glass dropper releasing a serum drop above a fingertip",
+    "subject": "dropper"
+   },
+   {
+    "text": "Thin to thick is the rule, so nothing heavy blocks the lighter steps.",
+    "shot": {
+     "query": "skincare bottles lined up",
+     "alts": [
+      "skincare products vanity shelf",
+      "cosmetic bottles pastel background"
+     ],
+     "science": false
+    },
+    "target": "row of skincare bottles and jars lined up on a shelf",
+    "subject": "bottles"
+   },
+   {
+    "text": "Seal it all with a rich cream, and let the night do the work.",
+    "shot": {
+     "query": "woman applying face cream",
+     "alts": [
+      "moisturizer jar close up",
+      "cream on cheek smoothing"
+     ],
+     "science": false
+    },
+    "target": "woman smoothing rich cream from a jar onto her cheek",
+    "subject": "cream"
+   },
+   {
+    "text": "Wake up to calm, glowing skin, simply because you got the order right.",
+    "shot": {
+     "query": "woman waking up smiling",
+     "alts": [
+      "morning light bedroom woman",
+      "glowing skin portrait morning"
+     ],
+     "science": false
+    },
+    "target": "woman waking in bed with soft morning light on her face",
+    "subject": "woman"
+   }
+  ],
+  "niche": "korean-skincare-routines",
+  "source_urls": [
+   "https://www.instagram.com/reel/DX9jAwhIkQ1/"
+  ],
+  "why_viral": "Reuse the visible-payoff and numbered-steps mechanism: a clear glowing-skin promise, a short ordered sequence of easy steps, and a calm close-up visual for each step, all framed around one simple rule people can remember and save."
+ },
+ "cost": {
+  "est_usd": 0.017329,
+  "input_tokens": 3019,
+  "output_tokens": 1830,
+  "calls": 2
+ }
+}

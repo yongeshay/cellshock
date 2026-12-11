@@ -1,0 +1,93 @@
+{
+ "slug": "savings-and-wealth-building",
+ "name": "Savings and wealth building",
+ "hashtags": [
+  "personalfinance",
+  "budgeting",
+  "savingmoney",
+  "financialfreedom"
+ ],
+ "source": "derived",
+ "category": "personal finance",
+ "generated_at": 1797002092,
+ "audience": {
+  "creator_followers_sum": 0,
+  "playstore_installs_proxy": 41000000,
+  "estimated_total": 41000000
+ },
+ "posting_velocity": {
+  "posts_per_day": 0.007,
+  "by_platform": {
+   "instagram": 0.007
+  }
+ },
+ "competition": {
+  "distinct_creators": 7,
+  "median_followers": null
+ },
+ "sample_count": 23,
+ "top_music": [
+  {
+   "title": "Original audio",
+   "artist": "dallinholt_",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "morgan.on.money",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "nischa.me",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "williamhcroft_",
+   "uses": 1
+  },
+  {
+   "title": "Original audio",
+   "artist": "itserinconfortini",
+   "uses": 1
+  }
+ ],
+ "samples": [
+  {
+   "url": "https://www.instagram.com/p/DbqXKbDxe9C/",
+   "platform": "instagram",
+   "views": 19947664,
+   "followers": null,
+   "velocity": 6491.992,
+   "score": 6.49199,
+   "title": "Comment HYSA and I will send you my favorite high yield savings accounts so your cash makes you money!\n\nThese percentage"
+  },
+  {
+   "url": "https://www.instagram.com/p/De1uaxvI4JJ/",
+   "platform": "instagram",
+   "views": 4870536,
+   "followers": null,
+   "velocity": 4137.4,
+   "score": 4.1374,
+   "title": "EDIT: I’m overwhelmed by your interest and follow up questions 🥹💖\n\n💬 comment GUIDE for my free investing guide!\n\nNote: I"
+  },
+  {
+   "url": "https://www.instagram.com/p/DKsfsk8Rxs9/",
+   "platform": "instagram",
+   "views": 1228680,
+   "followers": null,
+   "velocity": 93.253,
+   "score": 0.09325,
+   "title": "monthly budget breakdown as a 26 yr old in nashville 🫶 comment “budget” and i’ll send you the tools i use!!\n\n#personalfi"
+  }
+ ],
+ "score": 4.1374,
+ "platform_coverage": {
+  "youtube": 16,
+  "tiktok": 0,
+  "instagram": 7
+ },
+ "coverage_note": "tiktok: no samples; 16 samples metadata_partial",
+ "fallback": false
+}

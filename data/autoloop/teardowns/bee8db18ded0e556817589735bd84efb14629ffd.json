@@ -1,0 +1,59 @@
+{
+ "hash": "bee8db18ded0e556817589735bd84efb14629ffd",
+ "url": "https://www.tiktok.com/@hyram/video/6890345164812913925",
+ "platform": "tiktok",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:27:47+00:00",
+ "transcript": "Did you start using skincare if your skin is already good. But I wish I had this problem. I do think everyone should be using skincare because skincare is about prevention, not about repairing. A lot of times we think that skincare is only necessary once you already have acne, once you already have aging, once you already have dark spots. But the best type of skincare is skincare that prevents all these issues from happening. So by starting early, you're going to be preventing a lot of these issues from arising within your skin. That being said, you don't need to go in with a full routine. However, I always recommend no matter who you are, no matter what age you're at, you always wear a sunscreen every single day because it will prevent all the issues that I was just talking about from occurring within your skin. I still recommend using a cleanser and a moisturizer just to prevent those long-term issues. When it comes to any type of intense exfoliation product or any intense anti-aging treatment, they aren't absolutely necessary for your skin if your skin is already good. If they ain't broke, don't fix it, I'm all right. Your skin is a smart organ, trust it. Love you guys.",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Did you start using skincare if your skin is"
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "already good. But I wish I had this problem. I do think everyone should be using skincare because skincare is about prevention, not about repairing. A lot of times we think that skincare is only necessary once you already have acne, once you already have aging, once you already have dark spots. But the best type of skincare is skincare that prevents all these issues from happening. So by starting early, you're going to be preventing a lot of these issues from arising within your skin. That being said, you don't need to go in with a full routine. However,"
+  },
+  {
+   "start": 27.0,
+   "end": 52.0,
+   "text": "I always recommend no matter who you are, no matter what age you're at, you always wear a sunscreen every single day because it will prevent all the issues that I was just talking about from occurring within your skin. I still recommend using a cleanser and a moisturizer just to prevent those long-term issues. When it comes to any type of intense exfoliation product or any intense anti-aging treatment, they aren't absolutely necessary for your skin if your skin is already good. If they ain't broke, don't fix it, I'm all right."
+  },
+  {
+   "start": 52.0,
+   "end": 55.122,
+   "text": "Your skin is a smart organ, trust it. Love you guys."
+  }
+ ],
+ "cuts": {
+  "count": 2,
+  "shots": 3,
+  "pacing_s": 18.374,
+  "per_min": 2.18
+ },
+ "velocity": 22.416,
+ "velocity_ratio": 0.0,
+ "audio_trending": true,
+ "music": {
+  "id": "6890345187873147654",
+  "title": "original sound",
+  "artist": "Hyram"
+ },
+ "hook": {
+  "text": "Did you start using skincare if your skin is",
+  "visual": "{\"visual\": \"A young man with short, swept-back dark hair, a stud earring, and a flower pendant necklace speaks to the camera in a close-up selfie-style shot in a room with a sage-green wall and a blue surface behind him. He wears a light-wash denim jacket with red graphic lettering over a black shirt, and his expression shifts between speaking and smiling across the three frames.\", \"overlay_text\":",
+  "overlay_text": ""
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.9, \"audience\": \"Teens and 20-somethings with clear skin who wonder whether they need a routine at all. They want a trusted creator to say what is necessary and what is hype. Existing skincare fans watch for the permission to keep things simple.\", \"structure\": {\"beats\": [\"Read the viewer's question aloud, with a light joke that he wishes he had that problem\", \"Reframe skincare as prevention rather than repair\", \"Name what people wrongly wait for: acne, aging, dark spots\", \"Give the minimum routine: sunscreen, cleanser, moisturizer\", \"Say intense exfoliants and anti-aging treatments are optional when skin is already good\", \"Close with a reassuring one-liner and ask the audience whether to do more replies\"], \"cta\": \"Asks viewers to comment whether he should make more replies to their questions\"}, \"why_viral\": \"It answers a question nearly every person with good skin has but few creators address, since most content targets problem skin. The prevention reframe is simple and quotable. It also gives permission to do less, which feels both relieving and credible coming from a large, trusted creator. The reply-to-a-comment format makes the viewer feel personally addressed, and the closing question drives comments.\", \"reusable_brief\": {\"angle\": \"Good skin is the best time to start: a three-step minimal routine framed as insurance, not rescue, with a clear permission to skip the harsh extras.\", \"hook\": \"Your skin looks fine, so why would you start a routine?\", \"beats\": [\"Pose the doubt: skin is fine, why bother\", \"Insurance analogy: prepare before the storm\", \"Step one: daily sunscreen\", \"Step two: gentle cleanser\", \"Step three: simple moisturizer\", \"Permission to skip harsh actives for now\", \"Keep it small and consistent\"], \"scenes\": [{\"voice\": \"Your skin looks fine, so why would you start a routine?\", \"shot\": {\"query\": \"woman looking in bathroom mirror\", \"alts\": [\"girl checking face mirror\", \"person examining skin mirror\"], \"science\": false}, \"target\": \"woman looking at her face in a bathroom mirror\", \"subject\": \"mirror\"}, {\"voice\": \"Because skincare works like an umbrella: you carry it before the storm.\", \"shot\": {\"query\": \"umbrella walking in rain\", \"alts\": [\"person holding umbrella rain city\", \"umbrella raindrops close up\"], \"science\": false}, \"target\": \"person holding an open umbrella on a rainy city street\", \"subject\": \"umbrella\"}, {\"voice\": \"Step one is sunscreen, every morning, whatever your age or the weather.\", \"shot\": {\"query\": \"applying sunscreen on face\", \"alts\": [\"woman rubbing sunscreen cheek\", \"sunscreen cream hand face\"], \"science\": false}, \"target\": \"woman smoothing sunscreen onto her cheek with her fingers\", \"subject\": \"sunscreen\"}, {\"voice\": \"Step two is a gentle cleanser to wash the day away.\", \"shot\": {\"query\": \"washing face foam cleanser\", \"alts\": [\"woman cleansing face sink\", \"foaming cleanser hands\"], \"science\": false}, \"target\": \"hands lathering foam cleanser on a wet face over a sink\", \"subject\": \"cleanser\"}, {\"vo",
+ "cost": {
+  "est_usd": 0.043291,
+  "input_tokens": 4494,
+  "output_tokens": 4192,
+  "calls": 3
+ }
+}

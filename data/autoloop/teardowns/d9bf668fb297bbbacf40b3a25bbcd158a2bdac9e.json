@@ -1,0 +1,49 @@
+{
+ "hash": "d9bf668fb297bbbacf40b3a25bbcd158a2bdac9e",
+ "url": "https://www.tiktok.com/@nini.goroziia/video/7709035388039367943",
+ "platform": "tiktok",
+ "niche": "korean-skincare-routines",
+ "created_at": "2026-12-11T16:29:19+00:00",
+ "transcript": "What is here? What is it?",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "What is here?"
+  },
+  {
+   "start": 2.0,
+   "end": 20.133,
+   "text": "What is it?"
+  }
+ ],
+ "cuts": {
+  "count": 10,
+  "shots": 11,
+  "pacing_s": 1.83,
+  "per_min": 29.8
+ },
+ "velocity": 22229.685,
+ "velocity_ratio": 22.22968,
+ "audio_trending": true,
+ "music": {
+  "id": null,
+  "title": "original sound",
+  "artist": "nini.goroziia"
+ },
+ "hook": {
+  "text": "What is here?",
+  "visual": "A woman with slicked-back dark hair has her face coated in a glossy, clear-to-pink gel, and she applies more of the pink liquid from a white dropper to her forehead and then her cheek. The framing moves from a medium close-up of the face to tighter close-ups of the forehead and the cheek near the nose.",
+  "overlay_text": "MAXIMIZING every drop of PDRN"
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.93, \"audience\": \"Women and skincare-curious viewers, mostly 18-35, who follow K-beauty trends. They watch for glass skin results, new ingredients like PDRN, and application technique they can copy at home.\", \"structure\": {\"beats\": [\"Opens on a face already coated in glossy gel, so the result is visible before any explanation\", \"A curiosity question and a bold overlay promise 'maximizing every drop' of a trending ingredient\", \"A white dropper releases pink liquid onto the forehead, then the cheek\", \"Tight close-ups show the texture and shine up close, which satisfies the viewer\", \"Quick cuts at about 1.8 seconds each keep the rhythm fast and the product the focus\"], \"cta\": \"none\"}, \"why_viral\": \"The face is already glowing in the first frame, so the payoff comes before the explanation. The pink dropper liquid is satisfying to watch, and the close-ups make the glass-skin texture feel tangible. 'PDRN' is a trending, slightly mysterious ingredient, and 'maximizing every drop' implies a technique worth learning, so people watch to the end and save the video.\", \"reusable_brief\": {\"angle\": \"Most people waste half their serum. A calm, step-by-step guide to applying a few drops in the right order and spots for a glass skin finish.\", \"hook\": \"You are wasting half your serum, and here is why.\", \"beats\": [\"Name the common mistake: serum rubbed in too fast and too much\", \"Show the dropper and the right amount\", \"Press it into the skin in zones, not rubbed\", \"Layer a light moisturizer to seal it in\", \"End on the glossy, dewy finish\"], \"scenes\": [{\"spoken\": \"You are wasting half your serum, and here is why.\", \"shot\": {\"query\": \"serum dropper close up\", \"alts\": [\"pink serum drop falling\", \"skincare dropper bottle\"], \"science\": false}, \"target\": \"a glass dropper releasing a pink serum drop over a bottle\", \"subject\": \"dropper\"}, {\"spoken\": \"Most people rub it in fast, and it never sinks in.\", \"shot\": {\"query\": \"woman rubbing face cream\", \"alts\": [\"woman applying serum face\", \"facial skincare routine\"], \"science\": false}, \"target\": \"a woman rubbing serum quickly across her cheek with her palm\", \"subject\": \"cheek\"}, {\"spoken\": \"Use three drops only, and place them on your forehead first.\", \"shot\": {\"query\": \"applying serum to forehead\", \"alts\": [\"dropper forehead skincare\", \"serum drops on face\"], \"science\": false}, \"target\": \"a dropper placing serum drops on a woman's forehead\", \"subject\": \"forehead\"}, {\"spoken\": \"Then press gently with your palms, and let the skin drink.\", \"shot\": {\"query\": \"pressing palms on face\", \"alts\": [\"woman patting face skincare\", \"hands pressing cheeks\"], \"science\": false}, \"target\": \"a woman pressing both palms gently against her cheeks\", \"subject\": \"palms\"}, {\"spoken\": \"Seal it with a thin layer of light moisturizer.\", \"shot\": {\"query\": \"moisturizer jar cream swatch\", \"alts\": [\"applying moisturizer face\", \"cream texture close up\"], \"science\": false}, \"target\": \"a finger scooping white moisturizer from an open jar\", \"subj",
+ "cost": {
+  "est_usd": 0.02837,
+  "input_tokens": 3642,
+  "output_tokens": 2781,
+  "calls": 3
+ }
+}

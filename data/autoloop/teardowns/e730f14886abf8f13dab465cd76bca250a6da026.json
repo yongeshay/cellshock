@@ -1,0 +1,59 @@
+{
+ "hash": "e730f14886abf8f13dab465cd76bca250a6da026",
+ "url": "https://www.instagram.com/reel/DP8yRSsiNyJ/",
+ "platform": "instagram",
+ "niche": "speaking-english-practice",
+ "created_at": "2026-12-11T16:31:25+00:00",
+ "transcript": "There she is. Shadowing practice, repeat after me. You won't believe what happened today. You won't believe what happened today. Freely, I didn't know that. Really? I didn't know that. That sounds like a good idea. That sounds like a good idea. I'm not sure I agree with you. I'm not sure I agree with you. Oh, I see what you mean. Oh, I see what you mean. Yeah, I've heard about that too. Yeah, I've heard about that too. What did you say? What do you think about it? What do you think about it?",
+ "transcript_source": "asr",
+ "transcript_segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "There she is."
+  },
+  {
+   "start": 2.0,
+   "end": 27.0,
+   "text": "Shadowing practice, repeat after me. You won't believe what happened today. You won't believe what happened today. Freely, I didn't know that. Really? I didn't know that. That sounds like a good idea. That sounds like a good idea."
+  },
+  {
+   "start": 27.0,
+   "end": 52.0,
+   "text": "I'm not sure I agree with you. I'm not sure I agree with you. Oh, I see what you mean. Oh, I see what you mean. Yeah, I've heard about that too. Yeah, I've heard about that too. What did you say?"
+  },
+  {
+   "start": 52.0,
+   "end": 58.234,
+   "text": "What do you think about it? What do you think about it?"
+  }
+ ],
+ "cuts": {
+  "count": 0,
+  "shots": 1,
+  "pacing_s": 58.234,
+  "per_min": 0.0
+ },
+ "velocity": 139.773,
+ "velocity_ratio": 0.13977,
+ "audio_trending": true,
+ "music": {
+  "id": "595637326904119",
+  "title": "Original audio",
+  "artist": "fluencyninja"
+ },
+ "hook": {
+  "text": "There she is.",
+  "visual": "A woman with shoulder-length wavy blonde hair, wearing a black V-neck top with a small clip-on microphone, speaks directly to the camera in a medium close-up. She is indoors in front of a wooden cabinet and door, and her hands are visible at the bottom of the frame in some shots.",
+  "overlay_text": "Small talk\nShadowing Practice"
+ },
+ "comment_clusters": [],
+ "error": "reusable_brief has 0 usable scenes, need 5-7",
+ "raw_reply": "{\"niche_fit\": 0.95, \"audience\": \"Intermediate English learners, many Portuguese and Spanish speakers, who understand English but freeze when speaking. They have nobody to practice with and want short, repeatable phrases they can copy out loud in under a minute.\", \"structure\": {\"beats\": [\"Casual greeting hook that feels like a live call\", \"Announces the format: shadowing practice, repeat after me\", \"Says each everyday phrase once, then repeats it for the viewer to copy\", \"Runs through 7-8 short small-talk reactions and questions at a steady rhythm\", \"Ends on a question phrase, leaving the viewer in conversation mode\"], \"cta\": \"Try the LingoPanda app for conversation practice with AI pronunciation feedback; link in bio.\"}, \"why_viral\": \"It is a zero-friction participation loop: every phrase is short, useful and said twice, so the viewer speaks along instead of just watching. The content is immediately practical, since small-talk lines are reusable in real life. The single-take, direct-to-camera format feels like a live partner, which solves the 'nobody to practice with' pain. It is also highly replayable and saveable as a daily routine.\", \"reusable_brief\": {\"angle\": \"A 45-second 'say it with me' drill of five reaction phrases that make you sound natural when a friend shares news, framed as a morning speaking warm-up.\", \"hook\": \"Say these five phrases out loud, and you will sound more natural today.\", \"beats\": [\"Promise a quick speaking warm-up with no lesson\", \"Phrase one: a reaction to surprising news\", \"Phrase two: politely disagreeing\", \"Phrase three: showing you understand\", \"Phrase four: a question that keeps the chat going\", \"Close with a challenge to repeat the set tomorrow\"], \"scenes\": [{\"voiceover\": \"Say these five phrases out loud, and you will sound more natural today.\", \"shot\": {\"query\": \"woman speaking to camera indoors\", \"alts\": [\"woman talking webcam home\", \"young woman smiling at laptop\"], \"science\": false}, \"target\": \"woman talking to camera in a bright living room\", \"subject\": \"woman\"}, {\"voiceover\": \"When a friend shares news, say: Wow, I didn't know that.\", \"shot\": {\"query\": \"two friends chatting coffee shop\", \"alts\": [\"friends talking surprised cafe\", \"woman reacting surprised phone\"], \"science\": false}, \"target\": \"two friends talking over coffee, one looking surprised\", \"subject\": \"friends\"}, {\"voiceover\": \"To disagree politely, try: I'm not sure I agree with you.\", \"shot\": {\"query\": \"colleagues discussing at office table\", \"alts\": [\"business meeting conversation\", \"two coworkers talking desk\"], \"science\": false}, \"target\": \"coworkers talking across an office table, one shaking head gently\", \"subject\": \"coworkers\"}, {\"voiceover\": \"To show you understand, say: Oh, I see what you mean.\", \"shot\": {\"query\": \"man nodding while listening\", \"alts\": [\"man listening conversation smile\", \"person nodding understanding\"], \"science\": false}, \"target\": \"man nodding and smiling while listening to someone\", \"subject\": \"man\"}, {\"voiceover\": \"K",
+ "cost": {
+  "est_usd": 0.031806,
+  "input_tokens": 4440,
+  "output_tokens": 2946,
+  "calls": 3
+ }
+}

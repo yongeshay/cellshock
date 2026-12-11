@@ -1,0 +1,135 @@
+{
+ "hash": "aea1e7f106e312000989c23dd221a68c446fd446",
+ "url": "https://www.instagram.com/reel/DHYnmSYppVC/",
+ "platform": "instagram",
+ "niche": "golden-retriever-and-puppy-life",
+ "created_at": "2026-12-11T16:26:52+00:00",
+ "transcript": "",
+ "transcript_source": "none",
+ "transcript_segments": [],
+ "cuts": null,
+ "velocity": 1694.072,
+ "velocity_ratio": 1.69407,
+ "audio_trending": null,
+ "music": null,
+ "hook": {
+  "text": "",
+  "visual": null,
+  "overlay_text": null
+ },
+ "comment_clusters": [],
+ "niche_fit": 0.95,
+ "audience": "Golden retriever and puppy lovers, plus casual scrollers who want a quick, low-effort dose of cuteness. They rewatch and share it for the comfort and the 'my dog does that too' feeling.",
+ "structure": {
+  "beats": [
+   "A puppy is doing something ordinary",
+   "A sudden, tiny physical moment: the 'plop'",
+   "The cute reaction lingers on screen",
+   "The clip loops cleanly, inviting a rewatch"
+  ],
+  "cta": "none"
+ },
+ "why_viral": "It centers on one tiny, instantly readable action that needs no sound, language or context. The 'plop' is a comedic beat with a clear payoff, and it's short enough to loop. Owners recognise the behaviour, so they share it with 'that's my dog'. Naming the dog also makes it feel like a character, not a random clip.",
+ "reusable_brief": {
+  "angle": "Explain the puppy 'battery dies' plop as a calm, soothing mini-story: why puppies crash mid-zoomie and why it's normal.",
+  "hook": "Every puppy has a tiny off switch, and it is hilarious.",
+  "beats": [
+   "Set up the zoomies",
+   "Show the sudden crash",
+   "Name the moment: the plop",
+   "Reassure that it's normal",
+   "End on the sleeping puppy"
+  ],
+  "scenes": [
+   {
+    "text": "Watch closely: this puppy is about to run out of battery.",
+    "shot": {
+     "query": "golden retriever puppy running",
+     "alts": [
+      "puppy running grass",
+      "golden puppy playing outdoors"
+     ],
+     "science": false
+    },
+    "target": "golden retriever puppy running across green grass toward the camera",
+    "subject": "puppy"
+   },
+   {
+    "text": "Mid-zoomie, everything is fine: ears flapping, paws flying, pure joy.",
+    "shot": {
+     "query": "puppy zoomies",
+     "alts": [
+      "happy puppy playing garden",
+      "puppy ears flapping run"
+     ],
+     "science": false
+    },
+    "target": "happy puppy sprinting in a garden with ears flapping",
+    "subject": "puppy"
+   },
+   {
+    "text": "Then, without warning, those little legs simply decide they're done.",
+    "shot": {
+     "query": "puppy lying down suddenly",
+     "alts": [
+      "puppy flopping on floor",
+      "tired puppy collapses"
+     ],
+     "science": false
+    },
+    "target": "puppy drops onto its belly on a wooden floor",
+    "subject": "puppy"
+   },
+   {
+    "text": "Plop. Belly on the floor, like someone cut the strings.",
+    "shot": {
+     "query": "puppy lying on belly",
+     "alts": [
+      "golden retriever puppy floor",
+      "puppy sprawled indoors"
+     ],
+     "science": false
+    },
+    "target": "golden retriever puppy lying flat on its belly, paws stretched out",
+    "subject": "puppy"
+   },
+   {
+    "text": "Young puppies burn hard and crash fast, so this is completely normal.",
+    "shot": {
+     "query": "tired puppy yawning",
+     "alts": [
+      "sleepy puppy",
+      "puppy resting living room"
+     ],
+     "science": false
+    },
+    "target": "sleepy puppy yawning on a living room rug",
+    "subject": "puppy"
+   },
+   {
+    "text": "So let them rest, because a sleeping puppy is a growing puppy.",
+    "shot": {
+     "query": "sleeping golden retriever puppy",
+     "alts": [
+      "puppy asleep blanket",
+      "puppy napping close up"
+     ],
+     "science": false
+    },
+    "target": "golden retriever puppy asleep on a soft blanket",
+    "subject": "puppy"
+   }
+  ],
+  "niche": "golden-retriever-and-puppy-life",
+  "source_urls": [
+   "https://www.instagram.com/reel/DHYnmSYppVC/"
+  ],
+  "why_viral": "One small, universal pet behavior gets a clear setup, a funny payoff and a reassuring explanation. It's easy to recognise, easy to share, and works with no on-screen text."
+ },
+ "cost": {
+  "est_usd": 0.018366,
+  "input_tokens": 728,
+  "output_tokens": 1691,
+  "calls": 1
+ }
+}
