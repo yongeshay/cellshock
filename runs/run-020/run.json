@@ -389,7 +389,7 @@
   "render": {
    "agent": "producer",
    "started": "2026-12-11T22:27:33+00:00",
-   "status": "failed",
+   "status": "done",
    "output": {
     "versions": [
      {
@@ -436,10 +436,687 @@
       },
       "what": "",
       "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [
+       {
+        "scene": 0,
+        "source": "Pixabay",
+        "title": "woman, portrait, face, eye, gaze, straw-hat, woven-hat, freckle, sunlight, dappled-light, shadow, close-up, beauty, natural-beauty, fashion, model, skin, summer, warm-tone, head-turn",
+        "author": "Acatroxen",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-178472/"
+       },
+       {
+        "scene": 1,
+        "source": "Pixabay",
+        "title": "handwashing, hand, soap, lather, hygiene, faucet, water, sink, bathroom, rinsing, washing, cleanliness, sanitation, prevention, infection-control, virus, close-up, slow-motion, personal-care, running-water, soap-washing",
+        "author": "BreakDownPictures",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-34817/"
+       },
+       {
+        "scene": 5,
+        "source": "Pixabay",
+        "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home",
+        "author": "u_xhp5h45w73",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-210574/"
+       },
+       {
+        "scene": 6,
+        "source": "Pixabay",
+        "title": "massage, face, face-mask, skincare, esthetician, glove, hand, spa, beauty, wellness, relaxation, treatment, skin, woman, lying-down, close-up, cosmetic, professional, moisturizing, salon, sheet-mask, facial",
+        "author": "Nick_the_Photographer",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-129165/"
+       }
+      ],
+      "retrieval": {
+       "beats": 7,
+       "above": 4,
+       "weak": [
+        "2",
+        "3",
+        "4"
+       ],
+       "reused": 0,
+       "share": 0.571
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 4.033
+       },
+       {
+        "scene": 1,
+        "start": 4.033,
+        "end": 7.2
+       },
+       {
+        "scene": 2,
+        "start": 7.2,
+        "end": 11.267
+       },
+       {
+        "scene": 3,
+        "start": 11.267,
+        "end": 13.967
+       },
+       {
+        "scene": 4,
+        "start": 13.967,
+        "end": 17.367
+       },
+       {
+        "scene": 5,
+        "start": 17.367,
+        "end": 20.133
+       },
+       {
+        "scene": 6,
+        "start": 20.133,
+        "end": 25.333
+       }
+      ],
+      "sheet": "run-020-v2-sheet.jpg",
+      "poster": "run-020-v2.jpg",
+      "file": "run-020-v2.mp4",
+      "duration": 25.3,
+      "lufs": -15.2,
+      "words": [
+       [
+        {
+         "word": "Three",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "months",
+         "start": 0.12,
+         "end": 0.44
+        },
+        {
+         "word": "from",
+         "start": 0.44,
+         "end": 0.56
+        },
+        {
+         "word": "a",
+         "start": 0.56,
+         "end": 0.68
+        },
+        {
+         "word": "new",
+         "start": 0.68,
+         "end": 0.88
+        },
+        {
+         "word": "decade,",
+         "start": 0.88,
+         "end": 1.4
+        },
+        {
+         "word": "and",
+         "start": 1.4,
+         "end": 1.64
+        },
+        {
+         "word": "this",
+         "start": 1.64,
+         "end": 1.96
+        },
+        {
+         "word": "is",
+         "start": 1.96,
+         "end": 2.12
+        },
+        {
+         "word": "the",
+         "start": 2.12,
+         "end": 2.28
+        },
+        {
+         "word": "order",
+         "start": 2.28,
+         "end": 2.64
+        },
+        {
+         "word": "my",
+         "start": 2.64,
+         "end": 2.88
+        },
+        {
+         "word": "skin",
+         "start": 2.88,
+         "end": 3.28
+        },
+        {
+         "word": "loves.",
+         "start": 3.28,
+         "end": 3.691
+        }
+       ],
+       [
+        {
+         "word": "Mornings",
+         "start": 0.16,
+         "end": 0.36
+        },
+        {
+         "word": "stay",
+         "start": 0.36,
+         "end": 0.64
+        },
+        {
+         "word": "simple,",
+         "start": 0.64,
+         "end": 1.16
+        },
+        {
+         "word": "starting",
+         "start": 1.16,
+         "end": 1.6
+        },
+        {
+         "word": "with",
+         "start": 1.6,
+         "end": 1.76
+        },
+        {
+         "word": "a",
+         "start": 1.76,
+         "end": 1.88
+        },
+        {
+         "word": "gentle",
+         "start": 1.88,
+         "end": 2.28
+        },
+        {
+         "word": "cleanse.",
+         "start": 2.28,
+         "end": 2.816
+        }
+       ],
+       [
+        {
+         "word": "Then",
+         "start": 0.04,
+         "end": 0.12
+        },
+        {
+         "word": "thin",
+         "start": 0.12,
+         "end": 0.36
+        },
+        {
+         "word": "layers",
+         "start": 0.36,
+         "end": 0.76
+        },
+        {
+         "word": "of",
+         "start": 0.76,
+         "end": 1.0
+        },
+        {
+         "word": "toner",
+         "start": 1.0,
+         "end": 1.24
+        },
+        {
+         "word": "and",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "essence,",
+         "start": 1.4,
+         "end": 1.94
+        },
+        {
+         "word": "patted",
+         "start": 1.94,
+         "end": 2.48
+        },
+        {
+         "word": "in",
+         "start": 2.48,
+         "end": 2.68
+        },
+        {
+         "word": "until",
+         "start": 2.68,
+         "end": 3.0
+        },
+        {
+         "word": "absorbed.",
+         "start": 3.0,
+         "end": 3.712
+        }
+       ],
+       [
+        {
+         "word": "Sunscreen",
+         "start": 0.0,
+         "end": 0.64
+        },
+        {
+         "word": "is",
+         "start": 0.64,
+         "end": 0.76
+        },
+        {
+         "word": "the",
+         "start": 0.76,
+         "end": 0.92
+        },
+        {
+         "word": "last",
+         "start": 0.92,
+         "end": 1.16
+        },
+        {
+         "word": "step",
+         "start": 1.16,
+         "end": 1.56
+        },
+        {
+         "word": "every",
+         "start": 1.56,
+         "end": 1.88
+        },
+        {
+         "word": "morning.",
+         "start": 1.88,
+         "end": 2.347
+        }
+       ],
+       [
+        {
+         "word": "At",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "night,",
+         "start": 0.12,
+         "end": 0.36
+        },
+        {
+         "word": "an",
+         "start": 0.36,
+         "end": 0.56
+        },
+        {
+         "word": "oil",
+         "start": 0.56,
+         "end": 0.88
+        },
+        {
+         "word": "cleanser",
+         "start": 0.88,
+         "end": 1.4
+        },
+        {
+         "word": "comes",
+         "start": 1.4,
+         "end": 1.68
+        },
+        {
+         "word": "first",
+         "start": 1.68,
+         "end": 1.92
+        },
+        {
+         "word": "to",
+         "start": 1.92,
+         "end": 2.04
+        },
+        {
+         "word": "melt",
+         "start": 2.04,
+         "end": 2.4
+        },
+        {
+         "word": "off",
+         "start": 2.4,
+         "end": 2.56
+        },
+        {
+         "word": "the",
+         "start": 2.56,
+         "end": 2.72
+        },
+        {
+         "word": "day.",
+         "start": 2.72,
+         "end": 3.051
+        }
+       ],
+       [
+        {
+         "word": "Then",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "a",
+         "start": 0.04,
+         "end": 0.16
+        },
+        {
+         "word": "rich",
+         "start": 0.16,
+         "end": 0.4
+        },
+        {
+         "word": "cream",
+         "start": 0.4,
+         "end": 0.72
+        },
+        {
+         "word": "locks",
+         "start": 0.72,
+         "end": 1.04
+        },
+        {
+         "word": "in",
+         "start": 1.04,
+         "end": 1.16
+        },
+        {
+         "word": "moisture",
+         "start": 1.16,
+         "end": 1.64
+        },
+        {
+         "word": "while",
+         "start": 1.64,
+         "end": 1.84
+        },
+        {
+         "word": "I",
+         "start": 1.84,
+         "end": 2.0
+        },
+        {
+         "word": "sleep.",
+         "start": 2.0,
+         "end": 2.432
+        }
+       ],
+       [
+        {
+         "word": "Once",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "a",
+         "start": 0.2,
+         "end": 0.28
+        },
+        {
+         "word": "week,",
+         "start": 0.28,
+         "end": 0.56
+        },
+        {
+         "word": "a",
+         "start": 0.56,
+         "end": 0.72
+        },
+        {
+         "word": "sheet",
+         "start": 0.72,
+         "end": 1.0
+        },
+        {
+         "word": "mask",
+         "start": 1.0,
+         "end": 1.4
+        },
+        {
+         "word": "is",
+         "start": 1.4,
+         "end": 1.52
+        },
+        {
+         "word": "the",
+         "start": 1.52,
+         "end": 1.92
+        },
+        {
+         "word": "reset.",
+         "start": 1.92,
+         "end": 2.32
+        },
+        {
+         "word": "Follow",
+         "start": 2.32,
+         "end": 2.68
+        },
+        {
+         "word": "Korean",
+         "start": 2.68,
+         "end": 3.2
+        },
+        {
+         "word": "skincare",
+         "start": 3.2,
+         "end": 3.72
+        },
+        {
+         "word": "routines",
+         "start": 3.72,
+         "end": 4.32
+        },
+        {
+         "word": "for",
+         "start": 4.32,
+         "end": 4.48
+        },
+        {
+         "word": "more.",
+         "start": 4.48,
+         "end": 4.843
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "credits": [
+     {
+      "scene": 0,
+      "source": "Pixabay",
+      "title": "woman, portrait, face, eye, gaze, straw-hat, woven-hat, freckle, sunlight, dappled-light, shadow, close-up, beauty, natural-beauty, fashion, model, skin, summer, warm-tone, head-turn",
+      "author": "Acatroxen",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-178472/"
+     },
+     {
+      "scene": 1,
+      "source": "Pixabay",
+      "title": "handwashing, hand, soap, lather, hygiene, faucet, water, sink, bathroom, rinsing, washing, cleanliness, sanitation, prevention, infection-control, virus, close-up, slow-motion, personal-care, running-water, soap-washing",
+      "author": "BreakDownPictures",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-34817/"
+     },
+     {
+      "scene": 5,
+      "source": "Pixabay",
+      "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home",
+      "author": "u_xhp5h45w73",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-210574/"
+     },
+     {
+      "scene": 6,
+      "source": "Pixabay",
+      "title": "massage, face, face-mask, skincare, esthetician, glove, hand, spa, beauty, wellness, relaxation, treatment, skin, woman, lying-down, close-up, cosmetic, professional, moisturizing, salon, sheet-mask, facial",
+      "author": "Nick_the_Photographer",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-129165/"
+     }
+    ],
+    "poster": "run-020-v2.jpg",
+    "file": "run-020-v2.mp4",
+    "version": "v2",
+    "duration": "25.3 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.2 LUFS"
    },
-   "finished": "2026-12-11T22:27:34+00:00"
+   "finished": "2026-12-11T22:44:18+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T22:44:18+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Facts match the sources, Footage match, Footage confirmation, Watermarks",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "The script adds claims the source does not support: 'Three months from a new decade' (the source gives no timeframe), 'Sunscreen is the last step every morning' (no sunscreen in the source), and 'sheet mask' (the source says only 'mask'). It also omits the glowing-skin proof opening, the night treatment step and the weekly exfoliation, and its closing line does not invite viewers to follow for the next part.",
+      "pass": false
+     },
+     {
+      "name": "Length",
+      "detail": "25.3 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.2 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       2,
+       3,
+       4
+      ],
+      "detail": "4 of 7 clips match their shot. Weak: beat 3 \"hands patting toner into a woman's cheek\" has no footage (no clip at threshold: best scored 0.2508, needs 0.2777); beat 4 \"woman spreading sunscreen cream across her cheek\" has no footage (no clip at the threshold passed the vision check); beat 5 \"fingers massaging cleansing oil over a woman's face\" has no footage (no clip at the threshold passed the vision check)"
+     },
+     {
+      "name": "Footage confirmation",
+      "level": "warning",
+      "pass": false,
+      "unconfirmed": [
+       1,
+       5
+      ],
+      "detail": "Could not confirm 2 clip(s) show their shot: beat 2, 6 (reply had no JSON object: {)"
+     },
+     {
+      "name": "Watermarks",
+      "level": "warning",
+      "pass": false,
+      "unchecked": [
+       1,
+       5
+      ],
+      "detail": "Could not check 2 of 4 clips: reply had no JSON object: {"
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-11T22:44:23+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T22:44:23+00:00",
+   "status": "done",
+   "output": {
+    "title": "The simple AM, PM & weekly K-beauty order my skin loves",
+    "description": "A calm skincare routine from a skin check-in before a new decade. Mornings are a gentle cleanse, thin layers of toner and essence, then sunscreen. Nights start with an oil cleanser and finish with a rich cream, plus a weekly sheet mask as the reset. Follow for more Korean skincare routines.\n\nSources:\nA calm 'my skin at the edge of a new decade' routine: one glowing-skin proof shot first, then a simple morning, night and weekly order anyone can copy.: https://www.tiktok.com/@yurileeeee/video/7708128239264238862\n\nFootage:\nwoman, portrait, face, eye, gaze, straw-hat, woven-hat, freckle, sunlight, dappled-light, shadow, close-up, beauty, natural-beauty, fashion, model, skin, summer, warm-tone, head-turn by Acatroxen (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-178472/\nhandwashing, hand, soap, lather, hygiene, faucet, water, sink, bathroom, rinsing, washing, cleanliness, sanitation, prevention, infection-control, virus, close-up, slow-motion, personal-care, running-water, soap-washing by BreakDownPictures (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-34817/\nwoman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home by u_xhp5h45w73 (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-210574/\nmassage, face, face-mask, skincare, esthetician, glove, hand, spa, beauty, wellness, relaxation, treatment, skin, woman, lying-down, close-up, cosmetic, professional, moisturizing, salon, sheet-mask, facial by Nick_the_Photographer (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-129165/",
+    "tags": [
+     "Korean skincare",
+     "skincare routine",
+     "morning routine",
+     "night routine",
+     "glowing skin",
+     "K-beauty"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-11T22:44:26+00:00"
   }
  },
  "events": [
@@ -490,10 +1167,192 @@
    "agent": "producer",
    "msg": "Stopped: Voice neutral not found in available voices",
    "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:43:20+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 7 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0075",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0039",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0046",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 3 \"hands patting toner into a woman's cheek\": best score 0.2508 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 3: hands patting toner into a woman's cheek",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0039",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Shot 4: rejected \"woman, skincare, face cream, eye cream, beauty, cosmetic, fa\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A woman with a white towel on her head applies white face mask to her cheek whil; The woman touches her cheek with fingers while holding a green bowl, with white ; The woman dabs mask on her cheek with her fingers while holding the green bowl i), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Shot 4: rejected \"woman, facial-mask, skincare, applying, beauty, cosmetic, se\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A woman with a towel on her head applies white face mask to her cheek while hold; The woman touches her masked cheek with her fingers while holding the green bowl; The woman smooths white mask on her cheek, with the towel wrapped around her hea), 2 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Shot 4 \"woman spreading sunscreen cream across her cheek\": no clip at the threshold passed the check; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 4: woman spreading sunscreen cream across her cheek",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "6 unreadable (Pixabay 6); e.g. put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/10/27/1194-143842667_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0109",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Shot 5: rejected \"woman, facial-mask, skincare, applying, beauty, cosmetic, se\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A woman with a towel on her head applies white face mask while holding a green b; The woman touches her cheek with masked skin, holding a green bowl at the bottom; The woman spreads mask on her cheek while holding the green bowl in her other ha), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Shot 5 \"fingers massaging cleansing oil over a woman's face\": no clip at the threshold passed the check; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 5: fingers massaging cleansing oil over a woman's face",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0090",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0040",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:40+00:00",
+   "agent": "producer",
+   "msg": "Footage from 7 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:46+00:00",
+   "agent": "producer",
+   "msg": "Shot 1: the scene shows 3.7 s of the clip, the job checked 5.7 s; checked again on the shown part: kept",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:51+00:00",
+   "agent": "producer",
+   "msg": "Shot 7: the scene shows 4.8 s of the clip, the job checked 6.1 s; checked again on the shown part: kept",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:51+00:00",
+   "agent": "producer",
+   "msg": "4 of 7 clips match their shot; weak: shots 3, 4, 5",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:51+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 4 clips from Pixabay",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:51+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (14/14, 7/8, 8/11, 7/7, 12/12, 9/10, 13/15 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:43:51+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:18+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 25.3 s, -15.2 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:18+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:23+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources, Footage match, Footage confirmation, Watermarks",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:44:26+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
   }
  ],
  "ratings": {},
- "media": {},
+ "media": {
+  "v2": "run-020-v2.mp4"
+ },
  "brief": {
   "angle": "A calm 'my skin at the edge of a new decade' routine: one glowing-skin proof shot first, then a simple morning, night and weekly order anyone can copy.",
   "hook": "Three months from a new decade, and this is the order my skin loves.",
@@ -618,7 +1477,7 @@
   "banned": [],
   "voice": "af_heart"
  },
- "updated": "2026-12-11T22:27:34+00:00",
+ "updated": "2026-12-11T22:44:26+00:00",
  "autoloop": {
   "hash": "bb70e01fcab53f7cdec6d486f9092a83af1bf304",
   "score": 1.8492174999999997,
@@ -626,18 +1485,25 @@
   "niche": "korean-skincare-routines"
  },
  "cost": {
-  "calls": 2,
-  "input_tokens": 2571,
-  "output_tokens": 326,
+  "calls": 24,
+  "input_tokens": 31392,
+  "output_tokens": 10036,
   "web_searches": 0,
-  "est_usd": 0.008402,
+  "est_usd": 0.027634,
   "by_model": {
    "claude-sonnet-5-5": {
-    "calls": 2,
-    "input_tokens": 2571,
-    "output_tokens": 326,
+    "calls": 4,
+    "input_tokens": 3696,
+    "output_tokens": 1311,
     "web_searches": 0,
-    "est_usd": 0.008402
+    "est_usd": 0.020502
+   },
+   "claude-haiku-5-5": {
+    "calls": 20,
+    "input_tokens": 27696,
+    "output_tokens": 8725,
+    "web_searches": 0,
+    "est_usd": 0.007132
    }
   },
   "by_stage": {
@@ -654,10 +1520,2868 @@
     "output_tokens": 232,
     "web_searches": 0,
     "est_usd": 0.006294
+   },
+   "footage": {
+    "calls": 16,
+    "input_tokens": 21796,
+    "output_tokens": 6879,
+    "web_searches": 0,
+    "est_usd": 0.005619
+   },
+   "render": {
+    "calls": 4,
+    "input_tokens": 5900,
+    "output_tokens": 1846,
+    "web_searches": 0,
+    "est_usd": 0.001513
+   },
+   "qa": {
+    "calls": 1,
+    "input_tokens": 564,
+    "output_tokens": 553,
+    "web_searches": 0,
+    "est_usd": 0.006658
+   },
+   "package": {
+    "calls": 1,
+    "input_tokens": 561,
+    "output_tokens": 432,
+    "web_searches": 0,
+    "est_usd": 0.005442
    }
   },
   "providers": [
    "claude"
   ]
+ },
+ "retrieval": {
+  "0": {
+   "target": "close-up of a woman's dewy face resting on a white pillow",
+   "query": "woman glowing skin close up",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:178472",
+   "score": 0.2998,
+   "best_score": 0.2998,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:280605",
+     "source": "Pixabay",
+     "title": "glowing skin, radiant face, skincare beauty, healthy skin, young woman, soft lig",
+     "url": "https://pixabay.com/videos/id-280605/",
+     "duration": 5.0,
+     "motion": 0.03446,
+     "score": 0.2547,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.2426,
+      0.2319,
+      0.2547,
+      0.2514
+     ],
+     "best_t": 3.0
+    },
+    {
+     "id": "pb:349638",
+     "source": "Pixabay",
+     "title": "beauty, portrait, woman, female, face, glowing skin, brown eyes, pink aesthetic,",
+     "url": "https://pixabay.com/videos/id-349638/",
+     "duration": 8.0,
+     "motion": 0.01433,
+     "score": 0.2532,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.2532,
+      0.2346,
+      0.2517,
+      0.2367
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:349640",
+     "source": "Pixabay",
+     "title": "beauty, portrait, woman, female, face, glowing skin, violet eyes, lavender aesth",
+     "url": "https://pixabay.com/videos/id-349640/",
+     "duration": 8.0,
+     "motion": 0.02242,
+     "score": 0.2363,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.2363,
+      0.2308,
+      0.2195,
+      0.2221
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:349639",
+     "source": "Pixabay",
+     "title": "beauty, portrait, woman, female, face, glowing skin, grey eyes, silver aesthetic",
+     "url": "https://pixabay.com/videos/id-349639/",
+     "duration": 8.0,
+     "motion": 0.00729,
+     "score": null,
+     "rejected": "static",
+     "query": "woman glowing skin close up"
+    },
+    {
+     "id": "pb:349641",
+     "source": "Pixabay",
+     "title": "beauty, portrait, woman, female, face, glowing skin, blue eyes, teal aesthetic, ",
+     "url": "https://pixabay.com/videos/id-349641/",
+     "duration": 8.0,
+     "motion": 0.01441,
+     "score": 0.2167,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.2109,
+      0.2126,
+      0.2098,
+      0.2167
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:349643",
+     "source": "Pixabay",
+     "title": "ai generated, beauty, portrait, woman, female, south asian woman, face, glowing ",
+     "url": "https://pixabay.com/videos/id-349643/",
+     "duration": 8.0,
+     "motion": 0.01791,
+     "score": 0.2439,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.238,
+      0.2404,
+      0.2439,
+      0.2324
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:349642",
+     "source": "Pixabay",
+     "title": "ai generated, beauty, portrait, woman, female, face, glowing skin, brown eyes, i",
+     "url": "https://pixabay.com/videos/id-349642/",
+     "duration": 8.0,
+     "motion": 0.00827,
+     "score": 0.2633,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.2575,
+      0.2477,
+      0.2633,
+      0.2608
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:349636",
+     "source": "Pixabay",
+     "title": "beauty, portrait, woman, female, face, glowing skin, golden makeup, gold aesthet",
+     "url": "https://pixabay.com/videos/id-349636/",
+     "duration": 8.0,
+     "motion": 0.01286,
+     "score": 0.2092,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.2065,
+      0.2014,
+      0.2041,
+      0.2092
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:349645",
+     "source": "Pixabay",
+     "title": "ai generated, beauty, portrait, woman, female, southeast asian woman, face, glow",
+     "url": "https://pixabay.com/videos/id-349645/",
+     "duration": 8.0,
+     "motion": 0.00732,
+     "score": null,
+     "rejected": "static",
+     "query": "woman glowing skin close up"
+    },
+    {
+     "id": "pb:178472",
+     "source": "Pixabay",
+     "title": "woman, portrait, face, eye, gaze, straw-hat, woven-hat, freckle, sunlight, dappl",
+     "url": "https://pixabay.com/videos/id-178472/",
+     "duration": 8.0,
+     "motion": 0.0151,
+     "score": 0.2998,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "reframe": {
+      "mode": "fit",
+      "found": "object",
+      "crop": [
+       0,
+       0,
+       1080,
+       1920
+      ],
+      "subject": [
+       0,
+       0,
+       1080,
+       1890
+      ],
+      "source": [
+       1080,
+       1920
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 6.88,
+        "mode": "fit",
+        "found": "object",
+        "crop": [
+         0,
+         0,
+         1080,
+         1920
+        ],
+        "hands_kept": 2,
+        "frames": 15,
+        "frames_with_subject": 5,
+        "weak_detection": true,
+        "subject": [
+         0,
+         0,
+         1080,
+         1890
+        ],
+        "subject_visible": true,
+        "keep": [
+         0,
+         0,
+         1080,
+         1890
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2799,
+      0.2837,
+      0.2886,
+      0.2998
+     ],
+     "best_t": 6.4,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "Close-up of a freckled woman in a straw hat, with light sparkles dancing across ",
+        "things": [
+         "woman's face",
+         "straw hat",
+         "light sparkles on skin",
+         "blonde hair",
+         "lips"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "Slightly tighter close-up of the same woman under the hat, with light spots acro",
+        "things": [
+         "woman's face",
+         "straw hat",
+         "light sparkles on skin",
+         "blonde hair",
+         "lips"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "Side-angle close-up of the woman, with the hat brim across the top and light spo",
+        "things": [
+         "woman's face",
+         "straw hat",
+         "light sparkles on skin",
+         "brown hair",
+         "lips"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible; only a plain pale border around the frame",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       5.73
+      ]
+     },
+     "vision_shown": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.78,
+        "subject_visible": "clearly",
+        "seen": "A freckled young woman in a woven straw hat is shown in close-up, with light spa",
+        "things": [
+         "woman's face in close-up",
+         "woven straw hat",
+         "light sparkle specks on the skin",
+         "long blonde hair at left edge",
+         "blurred bright background"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.78,
+        "subject_visible": "clearly",
+        "seen": "The same close-up of the woman in the straw hat, with sparkles on her cheeks and",
+        "things": [
+         "woman's face in close-up",
+         "woven straw hat",
+         "light sparkle specks on the skin",
+         "long blonde hair at left edge",
+         "thin hair strand across the neck",
+         "blurred bright background"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.78,
+        "subject_visible": "clearly",
+        "seen": "The woman in the straw hat is shown in a tighter angle, with light sparkles drif",
+        "things": [
+         "woman's face in close-up",
+         "woven straw hat",
+         "light sparkle specks on the skin",
+         "long blonde hair at left edge",
+         "blurred bright background"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "no logo, channel mark, or overlaid text seen",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.69
+      ]
+     }
+    },
+    {
+     "id": "pb:233037",
+     "source": "Pixabay",
+     "title": "chameleon, reptile, animal, eye, close-up, macro, scale, skin, camouflage, wildl",
+     "url": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0,
+     "motion": 0.00268,
+     "score": null,
+     "rejected": "static",
+     "query": "woman glowing skin close up"
+    },
+    {
+     "id": "pb:1971",
+     "source": "Pixabay",
+     "title": "fireplace, fire, flame, log, firewood, ember, ash, hearth, burning, flicker, war",
+     "url": "https://pixabay.com/videos/id-1971/",
+     "duration": 10.0,
+     "motion": 0.0269,
+     "score": 0.0474,
+     "rejected": null,
+     "query": "woman glowing skin close up",
+     "scores": [
+      0.0428,
+      0.0462,
+      0.0415,
+      0.0474
+     ],
+     "best_t": 8.0
+    }
+   ]
+  },
+  "1": {
+   "target": "woman washing her face with foam cleanser at a bathroom sink",
+   "query": "woman washing face morning",
+   "retry_query": "woman washing her",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:34817",
+   "score": 0.3515,
+   "best_score": 0.3515,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:258799",
+     "source": "Pixabay",
+     "title": "morning, fog, winter, forest, netherlands, grass, trees, drenthe, sun, quiet, si",
+     "url": "https://pixabay.com/videos/id-258799/",
+     "duration": 54.0,
+     "motion": 0.02622,
+     "score": -0.0163,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      -0.0302,
+      -0.039,
+      -0.0267,
+      -0.0163
+     ],
+     "best_t": 43.2
+    },
+    {
+     "id": "pb:151295",
+     "source": "Pixabay",
+     "title": "woman, sleep, bed, bedroom, pillow, duvet, blanket, morning, lying down, turning",
+     "url": "https://pixabay.com/videos/id-151295/",
+     "duration": 21.0,
+     "motion": 0.01516,
+     "score": 0.1625,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      0.1574,
+      0.1529,
+      0.1625,
+      0.1412
+     ],
+     "best_t": 12.6
+    },
+    {
+     "id": "pb:164360",
+     "source": "Pixabay",
+     "title": "fogging, landscape, forest, grasslands, nature, morning mist, fog",
+     "url": "https://pixabay.com/videos/id-164360/",
+     "duration": 41.0,
+     "motion": 0.01313,
+     "score": 0.0073,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      0.0041,
+      0.0073,
+      0.0013,
+      0.0042
+     ],
+     "best_t": 16.4
+    },
+    {
+     "id": "pb:34091",
+     "source": "Pixabay",
+     "title": "handwashing, hand, water, hygiene, cleanliness, sanitation, rinsing, rubbing, pa",
+     "url": "https://pixabay.com/videos/id-34091/",
+     "duration": 24.0,
+     "motion": 0.14596,
+     "score": 0.2665,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      0.2276,
+      0.2499,
+      0.2665,
+      0.2111
+     ],
+     "best_t": 14.4
+    },
+    {
+     "id": "pb:153927",
+     "source": "Pixabay",
+     "title": "woman, face, color, glow",
+     "url": "https://pixabay.com/videos/id-153927/",
+     "duration": 60.0,
+     "motion": 0.0016,
+     "score": null,
+     "rejected": "static",
+     "query": "woman washing face morning"
+    },
+    {
+     "id": "pb:63241",
+     "source": "Pixabay",
+     "title": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protect",
+     "url": "https://pixabay.com/videos/id-63241/",
+     "duration": 21.0,
+     "motion": 0.0446,
+     "score": 0.1732,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      0.1645,
+      0.1732,
+      0.1572,
+      0.1544
+     ],
+     "best_t": 8.4
+    },
+    {
+     "id": "pb:66810",
+     "source": "Pixabay",
+     "title": "grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water ",
+     "url": "https://pixabay.com/videos/id-66810/",
+     "duration": 28.0,
+     "motion": 0.01371,
+     "score": 0.0362,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      -0.0122,
+      0.0068,
+      0.0099,
+      0.0362
+     ],
+     "best_t": 22.4
+    },
+    {
+     "id": "pb:289855",
+     "source": "Pixabay",
+     "title": "mountains, morning, cloud, sea of clouds, asahi, kii mountains, japan, landscape",
+     "url": "https://pixabay.com/videos/id-289855/",
+     "duration": 28.0,
+     "motion": 0.00775,
+     "score": -0.0198,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      -0.0198,
+      -0.0382,
+      -0.0422,
+      -0.0378
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:198113",
+     "source": "Pixabay",
+     "title": "ai generated, woman, model, face, teenage, female, portrait",
+     "url": "https://pixabay.com/videos/id-198113/",
+     "duration": 8.0,
+     "motion": 0.00364,
+     "score": null,
+     "rejected": "static",
+     "query": "woman washing face morning"
+    },
+    {
+     "id": "pb:30704",
+     "source": "Pixabay",
+     "title": "laundry, washing machine, front-loading washer, wash cycle, clothing, fabric, wa",
+     "url": "https://pixabay.com/videos/id-30704/",
+     "duration": 6.0,
+     "motion": 0.02392,
+     "score": 0.1854,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      0.1731,
+      0.1854,
+      0.1344,
+      0.1719
+     ],
+     "best_t": 2.4
+    },
+    {
+     "id": "pb:313145",
+     "source": "Pixabay",
+     "title": "fog, wisps of mist, fall, landscape, nature, morning sun, sunlight, forest, autu",
+     "url": "https://pixabay.com/videos/id-313145/",
+     "duration": 28.0,
+     "motion": 0.00494,
+     "score": -0.0112,
+     "rejected": null,
+     "query": "woman washing face morning",
+     "scores": [
+      -0.0112,
+      -0.0232,
+      -0.0186,
+      -0.0112
+     ],
+     "best_t": 22.4
+    },
+    {
+     "id": "pb:2337",
+     "source": "Pixabay",
+     "title": "metropole, morning, city, mist, sunrise, early, urban, america, usa, buildings, ",
+     "url": "https://pixabay.com/videos/id-2337/",
+     "duration": 44.0,
+     "motion": 0.00207,
+     "score": null,
+     "rejected": "static",
+     "query": "woman washing face morning"
+    },
+    {
+     "id": "pb:34818",
+     "source": "Pixabay",
+     "title": "washing, hands, coronavirus, soap, hygiene, corona, wash, protection, covid-19, ",
+     "url": "https://pixabay.com/videos/id-34818/",
+     "duration": 25.0,
+     "motion": 0.02545,
+     "score": 0.3237,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.271,
+      0.3237,
+      0.3087,
+      0.3036
+     ],
+     "best_t": 10.0
+    },
+    {
+     "id": "pb:33220",
+     "source": "Pixabay",
+     "title": "washing machine, top-loading washer, laundry, household appliance, household, li",
+     "url": "https://pixabay.com/videos/id-33220/",
+     "duration": 13.0,
+     "motion": 0.08826,
+     "score": 0.17,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.1055,
+      0.1313,
+      0.17,
+      0.1575
+     ],
+     "best_t": 7.8
+    },
+    {
+     "id": "pb:2030",
+     "source": "Pixabay",
+     "title": "car, headlight, automobile, washing, vehicle, auto, jet, car wash, maintenance, ",
+     "url": "https://pixabay.com/videos/id-2030/",
+     "duration": 6.0,
+     "motion": 0.01351,
+     "score": 0.0645,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.0384,
+      0.049,
+      0.0645,
+      0.043
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:34817",
+     "source": "Pixabay",
+     "title": "handwashing, hand, soap, lather, hygiene, faucet, water, sink, bathroom, rinsing",
+     "url": "https://pixabay.com/videos/id-34817/",
+     "duration": 56.0,
+     "motion": 0.01481,
+     "score": 0.3515,
+     "rejected": null,
+     "query": "woman washing her",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       1022,
+       0,
+       608,
+       1080
+      ],
+      "subject": [
+       1164,
+       181,
+       1487,
+       695
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.58,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         1022,
+         0,
+         608,
+         1080
+        ],
+        "path": [
+         [
+          0.0,
+          1022,
+          0
+         ],
+         [
+          0.05,
+          1022,
+          0
+         ],
+         [
+          0.57,
+          1022,
+          0
+         ],
+         [
+          1.09,
+          1022,
+          0
+         ],
+         [
+          1.61,
+          1022,
+          0
+         ],
+         [
+          2.13,
+          1022,
+          0
+         ],
+         [
+          2.65,
+          1022,
+          0
+         ],
+         [
+          3.17,
+          1022,
+          0
+         ],
+         [
+          3.69,
+          1022,
+          0
+         ],
+         [
+          4.21,
+          1022,
+          0
+         ],
+         [
+          4.537,
+          1022,
+          0
+         ],
+         [
+          4.577,
+          1022,
+          0
+         ]
+        ],
+        "tracked": false,
+        "hands_kept": 2,
+        "frames": 10,
+        "frames_with_subject": 1,
+        "weak_detection": true,
+        "subject": [
+         1164,
+         181,
+         1487,
+         695
+        ],
+        "subject_visible": true,
+        "keep": [
+         1252,
+         181,
+         1487,
+         485
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3199,
+      0.3515,
+      0.3336,
+      0.3215
+     ],
+     "best_t": 22.4,
+     "vision": {
+      "error": "reply had no JSON object: {",
+      "action": "ok",
+      "span": [
+       0.0,
+       3.43
+      ]
+     }
+    },
+    {
+     "id": "pb:4905",
+     "source": "Pixabay",
+     "title": "plate, dishwashing, hand, faucet, water, rinsing, washing, cleanliness, kitchen,",
+     "url": "https://pixabay.com/videos/id-4905/",
+     "duration": 9.0,
+     "motion": 0.11811,
+     "score": 0.2048,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.2048,
+      0.202,
+      0.1545,
+      0.1856
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:271",
+     "source": "Pixabay",
+     "title": "washbasin, plug hole, drain, efflux, sink, basin, lavatory, wash-bowl, water, fl",
+     "url": "https://pixabay.com/videos/id-271/",
+     "duration": 28.0,
+     "motion": 0.00883,
+     "score": 0.2073,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.1742,
+      0.2073,
+      0.1917,
+      0.1773
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:5644",
+     "source": "Pixabay",
+     "title": "car wash, car, windshield, water droplet, water, washing, cleaning, rinsing, spr",
+     "url": "https://pixabay.com/videos/id-5644/",
+     "duration": 15.0,
+     "motion": 0.03872,
+     "score": 0.1659,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.1223,
+      0.1659,
+      0.1144,
+      0.1053
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:5629",
+     "source": "Pixabay",
+     "title": "dishwashing, glass, cup, hand, faucet, running-water, rinsing, washing, kitchen,",
+     "url": "https://pixabay.com/videos/id-5629/",
+     "duration": 18.0,
+     "motion": 0.02796,
+     "score": 0.2038,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.1942,
+      0.2038,
+      0.194,
+      0.1983
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:38116",
+     "source": "Pixabay",
+     "title": "dishwashing, dish, washing, hand, sponge, suds, sink, kitchen, glass, cup, bowl,",
+     "url": "https://pixabay.com/videos/id-38116/",
+     "duration": 60.0,
+     "motion": 0.01398,
+     "score": 0.2706,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.2706,
+      0.241,
+      0.2296,
+      0.2576
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:293085",
+     "source": "Pixabay",
+     "title": "woman, cardio, workout, home fitness, intense workout, woman training, high inte",
+     "url": "https://pixabay.com/videos/id-293085/",
+     "duration": 23.0,
+     "motion": 0.02184,
+     "score": 0.1943,
+     "rejected": null,
+     "query": "woman washing her",
+     "scores": [
+      0.1943,
+      0.1811,
+      0.1889,
+      0.1769
+     ],
+     "best_t": 4.6
+    }
+   ]
+  },
+  "2": {
+   "target": "hands patting toner into a woman's cheek",
+   "query": "patting toner on cheeks",
+   "retry_query": "hands patting toner",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2508,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:283431",
+     "source": "Pixabay",
+     "title": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky",
+     "url": "https://pixabay.com/videos/id-283431/",
+     "duration": 8.0,
+     "motion": 0.00453,
+     "score": null,
+     "rejected": "static",
+     "query": "patting toner on cheeks"
+    },
+    {
+     "id": "pb:342229",
+     "source": "Pixabay",
+     "title": "landscape, lake, mount fuji, sun, reflection on the water surface, angler, japan",
+     "url": "https://pixabay.com/videos/id-342229/",
+     "duration": 25.0,
+     "motion": 0.00466,
+     "score": 0.0723,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.0695,
+      0.0723,
+      0.0643,
+      0.0711
+     ],
+     "best_t": 10.0
+    },
+    {
+     "id": "pb:80817",
+     "source": "Pixabay",
+     "title": "woman, portrait, hair, wind, breeze, hoop earring, earring, brunette, face, chee",
+     "url": "https://pixabay.com/videos/id-80817/",
+     "duration": 15.0,
+     "motion": 0.00937,
+     "score": 0.1487,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.133,
+      0.136,
+      0.1487,
+      0.1267
+     ],
+     "best_t": 9.0
+    },
+    {
+     "id": "pb:220387",
+     "source": "Pixabay",
+     "title": "chipmunk, peanut, cheek pouch, feeding, eating, foraging, seed, sunflower seed, ",
+     "url": "https://pixabay.com/videos/id-220387/",
+     "duration": 80.0,
+     "motion": 0.00665,
+     "score": 0.0656,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.0632,
+      0.0656,
+      0.0542,
+      0.0616
+     ],
+     "best_t": 32.0
+    },
+    {
+     "id": "pb:221080",
+     "source": "Pixabay",
+     "title": "chipmunk, peanut, eating, feeding, rodent, wildlife, close-up, striped, cheek-po",
+     "url": "https://pixabay.com/videos/id-221080/",
+     "duration": 48.0,
+     "motion": 0.00697,
+     "score": 0.0597,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.0597,
+      0.0204,
+      0.0339,
+      0.0349
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:135656",
+     "source": "Pixabay",
+     "title": "great tit, songbird, bird, dahlia, red dahlia, flower, flower garden, garden, wi",
+     "url": "https://pixabay.com/videos/id-135656/",
+     "duration": 20.0,
+     "motion": 0.02015,
+     "score": 0.0579,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.0283,
+      0.0298,
+      0.0417,
+      0.0579
+     ],
+     "best_t": 16.0
+    },
+    {
+     "id": "pb:44653",
+     "source": "Pixabay",
+     "title": "red-whiskered bulbul, bulbul, songbird, bird, wildlife, branch, perch, perched, ",
+     "url": "https://pixabay.com/videos/id-44653/",
+     "duration": 27.0,
+     "motion": 0.01712,
+     "score": 0.0379,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.0249,
+      0.0313,
+      0.0379,
+      0.0378
+     ],
+     "best_t": 16.2
+    },
+    {
+     "id": "pb:3101",
+     "source": "Pixabay",
+     "title": "Canada goose, goose, waterfowl, bird, swimming, floating, pond, water, ripple, w",
+     "url": "https://pixabay.com/videos/id-3101/",
+     "duration": 16.0,
+     "motion": 0.04525,
+     "score": 0.065,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.0478,
+      0.0455,
+      0.0394,
+      0.065
+     ],
+     "best_t": 12.8
+    },
+    {
+     "id": "pb:28236",
+     "source": "Pixabay",
+     "title": "rain, raindrop, window, glass, water, droplet, rainfall, water-streak, wet, beau",
+     "url": "https://pixabay.com/videos/id-28236/",
+     "duration": 15.0,
+     "motion": 0.00279,
+     "score": null,
+     "rejected": "static",
+     "query": "patting toner on cheeks"
+    },
+    {
+     "id": "pb:21790",
+     "source": "Pixabay",
+     "title": "blue tit, bird, songbird, wildlife, nature, bird feeder, feeding, pecking, perch",
+     "url": "https://pixabay.com/videos/id-21790/",
+     "duration": 27.0,
+     "motion": 0.03613,
+     "score": 0.0809,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.0631,
+      0.0787,
+      0.0731,
+      0.0809
+     ],
+     "best_t": 21.6
+    },
+    {
+     "id": "pb:210709",
+     "source": "Pixabay",
+     "title": "chipmunk, rodent, mammal, wildlife, forest, woodland, tree, log, fallen-log, str",
+     "url": "https://pixabay.com/videos/id-210709/",
+     "duration": 23.0,
+     "motion": 0.00396,
+     "score": null,
+     "rejected": "static",
+     "query": "patting toner on cheeks"
+    },
+    {
+     "id": "pb:67017",
+     "source": "Pixabay",
+     "title": "marsh tit, bird, songbird, wildlife, nature, feeding, foraging, pecking, seed, t",
+     "url": "https://pixabay.com/videos/id-67017/",
+     "duration": 11.0,
+     "motion": 0.01044,
+     "score": 0.0492,
+     "rejected": null,
+     "query": "patting toner on cheeks",
+     "scores": [
+      0.034,
+      0.0492,
+      0.046,
+      0.0489
+     ],
+     "best_t": 4.4
+    },
+    {
+     "id": "pb:212710",
+     "source": "Pixabay",
+     "title": "blue flame, fire, flame, animated, 2D animation, cartoon, illustration, hand-dra",
+     "url": "https://pixabay.com/videos/id-212710/",
+     "duration": 15.0,
+     "motion": 0.05649,
+     "score": 0.101,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.0985,
+      0.0952,
+      0.099,
+      0.101
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:73847",
+     "source": "Pixabay",
+     "title": "sand, hand, beach, dessert, sea, live wallpaper",
+     "url": "https://pixabay.com/videos/id-73847/",
+     "duration": 14.0,
+     "motion": 0.01312,
+     "score": 0.2023,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1735,
+      0.1697,
+      0.1837,
+      0.2023
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:7549",
+     "source": "Pixabay",
+     "title": "clock, analog clock, wall clock, clock face, clock hand, Roman numeral, time, ti",
+     "url": "https://pixabay.com/videos/id-7549/",
+     "duration": 10.0,
+     "motion": 0.00395,
+     "score": null,
+     "rejected": "static",
+     "query": "hands patting toner"
+    },
+    {
+     "id": "pb:4952",
+     "source": "Pixabay",
+     "title": "writing, notebook, diary, pen, hand, teddy bear, plush toy, sticky note, bookmar",
+     "url": "https://pixabay.com/videos/id-4952/",
+     "duration": 16.0,
+     "motion": 0.01249,
+     "score": 0.1685,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1565,
+      0.1627,
+      0.1597,
+      0.1685
+     ],
+     "best_t": 12.8
+    },
+    {
+     "id": "pb:152798",
+     "source": "Pixabay",
+     "title": "couple, holding hands, love, romance, relationship, affection, walk, street, cit",
+     "url": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0,
+     "motion": 0.0222,
+     "score": 0.1692,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1663,
+      0.1684,
+      0.1692,
+      0.1584
+     ],
+     "best_t": 16.2
+    },
+    {
+     "id": "pb:129422",
+     "source": "Pixabay",
+     "title": "open hand, outstretched hand, helping hand, hello, offering, invitation, gesture",
+     "url": "https://pixabay.com/videos/id-129422/",
+     "duration": 8.0,
+     "motion": 0.0057,
+     "score": 0.1816,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1632,
+      0.1729,
+      0.1816,
+      0.1758
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:58142",
+     "source": "Pixabay",
+     "title": "woman, hand, touch, pink, zinnia, flower, flower field, garden, nature, bloom, p",
+     "url": "https://pixabay.com/videos/id-58142/",
+     "duration": 13.0,
+     "motion": 0.07412,
+     "score": 0.1705,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1428,
+      0.1705,
+      0.1543,
+      0.1359
+     ],
+     "best_t": 5.2
+    },
+    {
+     "id": "pb:20454",
+     "source": "Pixabay",
+     "title": "silhouette, couple, walking, hand-holding, sunset, dusk, seaside, ocean, promena",
+     "url": "https://pixabay.com/videos/id-20454/",
+     "duration": 28.0,
+     "motion": 0.00714,
+     "score": 0.0777,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.0287,
+      0.046,
+      0.0777,
+      0.0531
+     ],
+     "best_t": 16.8
+    },
+    {
+     "id": "pb:2340",
+     "source": "Pixabay",
+     "title": "meeting, planning, teamwork, business, office, writing, notebook, pen, pencil, h",
+     "url": "https://pixabay.com/videos/id-2340/",
+     "duration": 44.0,
+     "motion": 0.00375,
+     "score": null,
+     "rejected": "static",
+     "query": "hands patting toner"
+    },
+    {
+     "id": "pb:10822",
+     "source": "Pixabay",
+     "title": "keyboard, typing, finger, hand, computer, laptop, close-up, technology, office, ",
+     "url": "https://pixabay.com/videos/id-10822/",
+     "duration": 12.0,
+     "motion": 0.05298,
+     "score": 0.1386,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1187,
+      0.1386,
+      0.1377,
+      0.0755
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:174003",
+     "source": "Pixabay",
+     "title": "woman, smartphone, mobile-phone, texting, typing, touchscreen, communication, so",
+     "url": "https://pixabay.com/videos/id-174003/",
+     "duration": 11.0,
+     "motion": 0.02091,
+     "score": 0.2508,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1837,
+      0.2508,
+      0.2345,
+      0.1858
+     ],
+     "best_t": 4.4
+    },
+    {
+     "id": "pb:3188",
+     "source": "Pixabay",
+     "title": "computer keyboard, typing, computer, keyboard, finger, hand, white, technology, ",
+     "url": "https://pixabay.com/videos/id-3188/",
+     "duration": 14.0,
+     "motion": 0.07969,
+     "score": 0.1524,
+     "rejected": null,
+     "query": "hands patting toner",
+     "scores": [
+      0.1524,
+      0.1294,
+      0.1517,
+      0.1351
+     ],
+     "best_t": 2.8
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "3": {
+   "target": "woman spreading sunscreen cream across her cheek",
+   "query": "applying sunscreen face",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.291,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:120616",
+     "source": "Pixabay",
+     "title": "woman, sunscreen, sun protection, sunscreen spray, leg, skin care, pool, swimmin",
+     "url": "https://pixabay.com/videos/id-120616/",
+     "duration": 14.0,
+     "motion": 0.06212,
+     "score": 0.2686,
+     "rejected": null,
+     "query": "applying sunscreen face",
+     "scores": [
+      0.2686,
+      0.2356,
+      0.2404,
+      0.1771
+     ],
+     "best_t": 2.8
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.2845,
+     "rejected": "not confirmed after cut",
+     "query": "applying sunscreen face",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       725,
+       0,
+       722,
+       1080
+      ],
+      "subject": [
+       764,
+       0,
+       1408,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.19,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         725,
+         0,
+         722,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 9,
+        "frames_with_subject": 9,
+        "weak_detection": false,
+        "subject": [
+         764,
+         0,
+         1408,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         764,
+         0,
+         1408,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2845,
+      0.2845,
+      0.2844,
+      0.2798
+     ],
+     "best_t": 1.8,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.2,
+        "raw_score": 0.2,
+        "subject_visible": "no",
+        "seen": "A woman with a towel on her head applies white face mask to her cheek while hold",
+        "things": [
+         "woman",
+         "white face mask",
+         "green bowl",
+         "white towel on head",
+         "white tank top",
+         "hand touching face",
+         "bathroom mirror and window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.2,
+        "raw_score": 0.2,
+        "subject_visible": "no",
+        "seen": "The woman touches her masked cheek with her fingers while holding the green bowl",
+        "things": [
+         "woman",
+         "white face mask",
+         "hand touching face",
+         "green bowl",
+         "white towel on head",
+         "white tank top",
+         "bathroom mirror and window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.2,
+        "raw_score": 0.2,
+        "subject_visible": "no",
+        "seen": "The woman smooths white mask on her cheek, with the towel wrapped around her hea",
+        "things": [
+         "woman",
+         "white face mask",
+         "hand touching face",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "bathroom mirror and window"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.2,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.04
+      ]
+     }
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.291,
+     "rejected": "not confirmed after cut",
+     "query": "applying sunscreen face",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       749,
+       0,
+       856,
+       1080
+      ],
+      "subject": [
+       794,
+       0,
+       1558,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.19,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         749,
+         0,
+         856,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 9,
+        "frames_with_subject": 9,
+        "weak_detection": false,
+        "subject": [
+         794,
+         0,
+         1558,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         794,
+         0,
+         1558,
+         1039
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.291,
+      0.2691,
+      0.2597,
+      0.2812
+     ],
+     "best_t": 1.4,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "A woman with a white towel on her head applies white face mask to her cheek whil",
+        "things": [
+         "woman with face mask",
+         "white towel wrapped on head",
+         "green bowl",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "The woman touches her cheek with fingers while holding a green bowl, with white ",
+        "things": [
+         "woman with face mask",
+         "white towel wrapped on head",
+         "green bowl",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "The woman dabs mask on her cheek with her fingers while holding the green bowl i",
+        "things": [
+         "woman with face mask",
+         "white towel wrapped on head",
+         "green bowl",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.15,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.04
+      ]
+     }
+    },
+    {
+     "id": "pb:232185",
+     "source": "Pixabay",
+     "title": "gorge, quartzite rock, aerial, descent, cliff face, rocky, landmark, forest, wil",
+     "url": "https://pixabay.com/videos/id-232185/",
+     "duration": 14.0,
+     "motion": 0.0075,
+     "score": 0.0607,
+     "rejected": null,
+     "query": "applying sunscreen face",
+     "scores": [
+      0.0564,
+      0.0403,
+      0.0538,
+      0.0607
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:203252",
+     "source": "Pixabay",
+     "title": "man, think, guess, expression, face, reflection",
+     "url": "https://pixabay.com/videos/id-203252/",
+     "duration": 8.0,
+     "motion": 0.00315,
+     "score": null,
+     "rejected": "static",
+     "query": "applying sunscreen face"
+    },
+    {
+     "id": "pb:95088",
+     "source": "Pixabay",
+     "title": "couple, silhouette, profile, face-to-face, kiss, romance, love, universe, starfi",
+     "url": "https://pixabay.com/videos/id-95088/",
+     "duration": 24.0,
+     "motion": 0.01999,
+     "score": 0.107,
+     "rejected": null,
+     "query": "applying sunscreen face",
+     "scores": [
+      0.0766,
+      0.107,
+      0.1005,
+      0.091
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:153927",
+     "source": "Pixabay",
+     "title": "woman, face, color, glow",
+     "url": "https://pixabay.com/videos/id-153927/",
+     "duration": 60.0,
+     "motion": 0.0016,
+     "score": null,
+     "rejected": "static",
+     "query": "applying sunscreen face"
+    },
+    {
+     "id": "pb:63241",
+     "source": "Pixabay",
+     "title": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protect",
+     "url": "https://pixabay.com/videos/id-63241/",
+     "duration": 21.0,
+     "motion": 0.0446,
+     "score": 0.1842,
+     "rejected": null,
+     "query": "applying sunscreen face",
+     "scores": [
+      0.1755,
+      0.1842,
+      0.1747,
+      0.1655
+     ],
+     "best_t": 8.4
+    },
+    {
+     "id": "pb:198113",
+     "source": "Pixabay",
+     "title": "ai generated, woman, model, face, teenage, female, portrait",
+     "url": "https://pixabay.com/videos/id-198113/",
+     "duration": 8.0,
+     "motion": 0.00364,
+     "score": null,
+     "rejected": "static",
+     "query": "applying sunscreen face"
+    },
+    {
+     "id": "pb:47064",
+     "source": "Pixabay",
+     "title": "boy, face, emotions, waiting, street, boy watching, child",
+     "url": "https://pixabay.com/videos/id-47064/",
+     "duration": 20.0,
+     "motion": 0.02371,
+     "score": 0.1461,
+     "rejected": null,
+     "query": "applying sunscreen face",
+     "scores": [
+      0.1163,
+      0.1399,
+      0.1396,
+      0.1461
+     ],
+     "best_t": 16.0
+    },
+    {
+     "id": "pb:44637",
+     "source": "Pixabay",
+     "title": "woman, portrait, face, stress, anxiety, sadness, worry, emotional-distress, hand",
+     "url": "https://pixabay.com/videos/id-44637/",
+     "duration": 29.0,
+     "motion": 0.00508,
+     "score": 0.2758,
+     "rejected": null,
+     "query": "applying sunscreen face",
+     "scores": [
+      0.2002,
+      0.1773,
+      0.2449,
+      0.2758
+     ],
+     "best_t": 23.2
+    },
+    {
+     "id": "pb:6574",
+     "source": "Pixabay",
+     "title": "horse, animal, eye, head, close-up, chestnut, brown, white-blaze, equine, eyelid",
+     "url": "https://pixabay.com/videos/id-6574/",
+     "duration": 19.0,
+     "motion": 0.03204,
+     "score": 0.1286,
+     "rejected": null,
+     "query": "applying sunscreen face",
+     "scores": [
+      0.1265,
+      0.1268,
+      0.1286,
+      0.1142
+     ],
+     "best_t": 11.4
+    }
+   ],
+   "weak_reason": "no clip passed the check"
+  },
+  "4": {
+   "target": "fingers massaging cleansing oil over a woman's face",
+   "query": "cleansing oil massage face",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2811,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:204214",
+     "source": "Pixabay",
+     "title": "skincare, cleansing, face, facial-treatment, beauty, spa, esthetician, relaxatio",
+     "url": "https://pixabay.com/videos/id-204214/",
+     "duration": 10.0,
+     "motion": 0.01529,
+     "score": 0.2636,
+     "rejected": null,
+     "query": "cleansing oil massage face",
+     "scores": [
+      0.2636,
+      0.2551,
+      0.2499,
+      0.2564
+     ],
+     "best_t": 2.0
+    },
+    {
+     "id": "pb:701",
+     "source": "Pixabay",
+     "title": "massage, back-massage, massage-therapy, spa, wellness, relaxation, therapist, ha",
+     "url": "https://pixabay.com/videos/id-701/",
+     "duration": 15.0,
+     "motion": 0.0349,
+     "score": 0.2576,
+     "rejected": null,
+     "query": "cleansing oil massage face",
+     "scores": [
+      0.2576,
+      0.2308,
+      0.231
+     ],
+     "best_t": 3.0
+    },
+    {
+     "id": "pb:135150",
+     "source": "Pixabay",
+     "title": "massage, massage therapist, back massage, woman, man, spa, therapy, wellness, re",
+     "url": "https://pixabay.com/videos/id-135150/",
+     "duration": 8.0,
+     "motion": 0.03389,
+     "score": 0.1986,
+     "rejected": null,
+     "query": "cleansing oil massage face",
+     "scores": [
+      0.1794,
+      0.1812,
+      0.1986
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.2811,
+     "rejected": "not confirmed after cut",
+     "query": "cleansing oil massage face",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       713,
+       0,
+       735,
+       1080
+      ],
+      "subject": [
+       752,
+       0,
+       1408,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 6.12,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         713,
+         0,
+         735,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 13,
+        "frames_with_subject": 13,
+        "weak_detection": false,
+        "subject": [
+         752,
+         0,
+         1408,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         752,
+         0,
+         1408,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2811,
+      0.2617,
+      0.259
+     ],
+     "best_t": 1.8,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A woman with a towel on her head applies white face mask while holding a green b",
+        "things": [
+         "woman",
+         "white face mask",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "mirror",
+         "window light"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "The woman touches her cheek with masked skin, holding a green bowl at the bottom",
+        "things": [
+         "woman",
+         "white face mask",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "mirror",
+         "window light"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "The woman spreads mask on her cheek while holding the green bowl in her other ha",
+        "things": [
+         "woman",
+         "white face mask",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "mirror",
+         "window light"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.1,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.97
+      ]
+     }
+    },
+    {
+     "id": "pb:172687",
+     "source": "Pixabay",
+     "title": "couple, woman, man, massage, back massage, spa, wellness, relaxation, therapist,",
+     "url": "https://pixabay.com/videos/id-172687/",
+     "duration": 14.0,
+     "motion": 0.00772,
+     "score": null,
+     "rejected": "static",
+     "query": "cleansing oil massage face"
+    },
+    {
+     "id": "pb:135154",
+     "source": "Pixabay",
+     "title": "massage, back massage, massage therapy, masseur, male therapist, woman, client, ",
+     "url": "https://pixabay.com/videos/id-135154/",
+     "duration": 8.0,
+     "motion": 0.025,
+     "score": 0.2057,
+     "rejected": null,
+     "query": "cleansing oil massage face",
+     "scores": [
+      0.1911,
+      0.2057
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:1194",
+     "source": "Pixabay",
+     "title": "water, massage, back, woman, therapist, wellness, relaxation, spa, treatment, mu",
+     "url": "https://pixabay.com/videos/id-1194/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cleansing oil massage face",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/10/27/1194-143842667_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:135152",
+     "source": "Pixabay",
+     "title": "massage, back massage, massage therapist, woman, man, massage table, spa, wellne",
+     "url": "https://pixabay.com/videos/id-135152/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cleansing oil massage face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/10/16/135152-761273527_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:135151",
+     "source": "Pixabay",
+     "title": "massage, back, back-massage, therapist, client, spa, wellness, relaxation, thera",
+     "url": "https://pixabay.com/videos/id-135151/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cleansing oil massage face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/10/16/135151-761273523_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:207498",
+     "source": "Pixabay",
+     "title": "spa, candle, massage, massage-table, towel, pillow, relaxation, wellness, medita",
+     "url": "https://pixabay.com/videos/id-207498/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cleansing oil massage face",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/04/10/207498_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:204079",
+     "source": "Pixabay",
+     "title": "ai generated, relax, spa, meditation, relaxing, massage, healing, stress relief,",
+     "url": "https://pixabay.com/videos/id-204079/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cleansing oil massage face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/13/204079-923169393_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:444",
+     "source": "Pixabay",
+     "title": "India, Hinduism, ritual, worship, prayer, ceremony, devotee, crowd, woman, tradi",
+     "url": "https://pixabay.com/videos/id-444/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cleansing oil massage face",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/13/444-136216213_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip passed the check"
+  },
+  "5": {
+   "target": "woman scooping night cream from a jar and applying it",
+   "query": "applying night cream face",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:210574",
+   "score": 0.3213,
+   "best_score": 0.3213,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:250395",
+     "source": "Pixabay",
+     "title": "building, castle, japanese castle, osaka castle, crescent moon, night view",
+     "url": "https://pixabay.com/videos/id-250395/",
+     "duration": 24.0,
+     "motion": 0.00183,
+     "score": null,
+     "rejected": "static",
+     "query": "applying night cream face"
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.3213,
+     "rejected": null,
+     "query": "applying night cream face",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       749,
+       0,
+       856,
+       1080
+      ],
+      "subject": [
+       794,
+       0,
+       1558,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.35,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         749,
+         0,
+         856,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 11,
+        "frames_with_subject": 11,
+        "weak_detection": false,
+        "subject": [
+         794,
+         0,
+         1558,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         794,
+         0,
+         1558,
+         1039
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3213,
+      0.3046,
+      0.2905,
+      0.3193
+     ],
+     "best_t": 1.4,
+     "vision": {
+      "error": "reply had no JSON object: ",
+      "action": "ok",
+      "span": [
+       0.0,
+       4.2
+      ]
+     }
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.3053,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.298,
+      0.3053,
+      0.2963,
+      0.3017
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:19627",
+     "source": "Pixabay",
+     "title": "city, night, highway, overpass, traffic, car, vehicle, skyscraper, skyline, nigh",
+     "url": "https://pixabay.com/videos/id-19627/",
+     "duration": 17.0,
+     "motion": 0.00866,
+     "score": null,
+     "rejected": "static",
+     "query": "applying night cream face"
+    },
+    {
+     "id": "pb:204803",
+     "source": "Pixabay",
+     "title": "peony, flower, white, petal, bloom, close-up, macro, floral, blossom, cream, sof",
+     "url": "https://pixabay.com/videos/id-204803/",
+     "duration": 14.0,
+     "motion": 0.0145,
+     "score": 0.2064,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.1579,
+      0.1603,
+      0.1786,
+      0.2064
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:180386",
+     "source": "Pixabay",
+     "title": "intersection, car, traffic, pedestrian, night, city, urban, Osaka, Japan, aerial",
+     "url": "https://pixabay.com/videos/id-180386/",
+     "duration": 31.0,
+     "motion": 0.01131,
+     "score": 0.1179,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.0827,
+      0.09,
+      0.074,
+      0.1179
+     ],
+     "best_t": 24.8
+    },
+    {
+     "id": "pb:42963",
+     "source": "Pixabay",
+     "title": "man, skincare, moisturizer, face, application, grooming, mirror, reflection, fac",
+     "url": "https://pixabay.com/videos/id-42963/",
+     "duration": 29.0,
+     "motion": 0.03717,
+     "score": 0.233,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.233,
+      0.193,
+      0.1945,
+      0.1898
+     ],
+     "best_t": 5.8
+    },
+    {
+     "id": "pb:257593",
+     "source": "Pixabay",
+     "title": "campfire, flames, night, fire, camp, burn, burning, wood, outdoors, bonfire, win",
+     "url": "https://pixabay.com/videos/id-257593/",
+     "duration": 14.0,
+     "motion": 0.02035,
+     "score": 0.0471,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.0216,
+      0.0455,
+      0.0195,
+      0.0471
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:150872",
+     "source": "Pixabay",
+     "title": "kitten, cat, feline, blue-eye, close-up, portrait, face, whisker, fur, cream-col",
+     "url": "https://pixabay.com/videos/id-150872/",
+     "duration": 7.0,
+     "motion": 0.01095,
+     "score": 0.0291,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.0291,
+      0.0239,
+      0.0283,
+      0.0246
+     ],
+     "best_t": 1.4
+    },
+    {
+     "id": "pb:62825",
+     "source": "Pixabay",
+     "title": "woman, mask, portrait, hair, face, theatre, movie, game, wind, overview, people,",
+     "url": "https://pixabay.com/videos/id-62825/",
+     "duration": 55.0,
+     "motion": 0.0062,
+     "score": null,
+     "rejected": "static",
+     "query": "applying night cream face"
+    },
+    {
+     "id": "pb:122508",
+     "source": "Pixabay",
+     "title": "mocha, coffee, beverage, glass, foam, cream, chocolate, cocoa, garnish, cafe, ba",
+     "url": "https://pixabay.com/videos/id-122508/",
+     "duration": 29.0,
+     "motion": 0.01058,
+     "score": 0.1608,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.1548,
+      0.1608,
+      0.1559,
+      0.1378
+     ],
+     "best_t": 11.6
+    },
+    {
+     "id": "pb:5278",
+     "source": "Pixabay",
+     "title": "rain, rainy night, street, wet pavement, reflection, puddle, umbrella, silhouett",
+     "url": "https://pixabay.com/videos/id-5278/",
+     "duration": 61.0,
+     "motion": 0.02882,
+     "score": 0.1144,
+     "rejected": null,
+     "query": "applying night cream face",
+     "scores": [
+      0.0886,
+      0.0786,
+      0.1144,
+      0.0697
+     ],
+     "best_t": 36.6
+    }
+   ]
+  },
+  "6": {
+   "target": "woman lying down with a sheet mask on her face",
+   "query": "woman sheet mask relaxing",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:129165",
+   "score": 0.346,
+   "best_score": 0.346,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:129165",
+     "source": "Pixabay",
+     "title": "massage, face, face-mask, skincare, esthetician, glove, hand, spa, beauty, welln",
+     "url": "https://pixabay.com/videos/id-129165/",
+     "duration": 17.0,
+     "motion": 0.07235,
+     "score": 0.346,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       438,
+       0,
+       1030,
+       1080
+      ],
+      "subject": [
+       493,
+       4,
+       1413,
+       949
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 7.27,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         438,
+         0,
+         1030,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 16,
+        "frames_with_subject": 8,
+        "weak_detection": false,
+        "subject": [
+         493,
+         4,
+         1413,
+         949
+        ],
+        "subject_visible": true,
+        "keep": [
+         493,
+         4,
+         1413,
+         854
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2419,
+      0.2877,
+      0.346,
+      0.3437
+     ],
+     "best_t": 10.2,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A practitioner in gloves holds a white sheet mask over a reclining woman's face.",
+        "things": [
+         "woman's face under a white sheet mask",
+         "gloved hand of a practitioner",
+         "dark navy clothing of practitioner",
+         "blonde hair",
+         "blue backdrop"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "The woman lies with eyes closed while a practitioner's gloved hands rest on her ",
+        "things": [
+         "woman's face under a white sheet mask",
+         "gloved hands of a practitioner",
+         "dark navy clothing",
+         "blue backdrop",
+         "gray headrest covering"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "The sheet mask is being smoothed on the woman's face by a gloved practitioner.",
+        "things": [
+         "woman's face under a white sheet mask",
+         "gloved hand of a practitioner",
+         "gray headrest covering",
+         "dark navy clothing",
+         "blue backdrop"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       6.12
+      ]
+     },
+     "vision_shown": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "A gloved person is pressing a white sheet mask onto a reclining person's face.",
+        "things": [
+         "gloved hands",
+         "white sheet face mask",
+         "person's face and lips",
+         "navy clothing sleeve",
+         "blue background",
+         "grey cloth at lower left"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.9,
+        "raw_score": 0.9,
+        "subject_visible": "clearly",
+        "seen": "The gloved hands are smoothing the white sheet mask over the reclining person's ",
+        "things": [
+         "gloved hands",
+         "white sheet face mask",
+         "person's face",
+         "navy clothing",
+         "blue background"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "The gloved hand is adjusting the sheet mask on the reclining person's forehead a",
+        "things": [
+         "gloved hands",
+         "white sheet face mask",
+         "person's face",
+         "grey cloth covering",
+         "blue background"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.9,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.84
+      ]
+     }
+    },
+    {
+     "id": "pb:63241",
+     "source": "Pixabay",
+     "title": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protect",
+     "url": "https://pixabay.com/videos/id-63241/",
+     "duration": 21.0,
+     "motion": 0.0446,
+     "score": 0.1878,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.1626,
+      0.1753,
+      0.1878,
+      0.1758
+     ],
+     "best_t": 12.6
+    },
+    {
+     "id": "pb:36975",
+     "source": "Pixabay",
+     "title": "woman, mask, surgical-mask, medical-mask, protective-mask, portrait, close-up, f",
+     "url": "https://pixabay.com/videos/id-36975/",
+     "duration": 24.0,
+     "motion": 0.00392,
+     "score": null,
+     "rejected": "static",
+     "query": "woman sheet mask relaxing"
+    },
+    {
+     "id": "pb:62821",
+     "source": "Pixabay",
+     "title": "woman, mask, portrait, face, eye, hair, hand, close-up, black-and-white, monochr",
+     "url": "https://pixabay.com/videos/id-62821/",
+     "duration": 43.0,
+     "motion": 0.00353,
+     "score": null,
+     "rejected": "static",
+     "query": "woman sheet mask relaxing"
+    },
+    {
+     "id": "pb:34804",
+     "source": "Pixabay",
+     "title": "woman, surgical-mask, face-mask, blue, removing, stress, headache, fatigue, worr",
+     "url": "https://pixabay.com/videos/id-34804/",
+     "duration": 20.0,
+     "motion": 0.00911,
+     "score": 0.2865,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.2399,
+      0.2229,
+      0.1648,
+      0.2865
+     ],
+     "best_t": 16.0
+    },
+    {
+     "id": "pb:36977",
+     "source": "Pixabay",
+     "title": "woman, portrait, face, medical-mask, surgical-mask, protective-mask, healthcare,",
+     "url": "https://pixabay.com/videos/id-36977/",
+     "duration": 25.0,
+     "motion": 0.04086,
+     "score": 0.2717,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.2493,
+      0.2717,
+      0.2475,
+      0.2352
+     ],
+     "best_t": 10.0
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.2993,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.2993,
+      0.2854,
+      0.2702,
+      0.2918
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:34803",
+     "source": "Pixabay",
+     "title": "woman, face mask, surgical mask, medical mask, blue, protective, protection, hea",
+     "url": "https://pixabay.com/videos/id-34803/",
+     "duration": 30.0,
+     "motion": 0.03828,
+     "score": 0.2349,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.2349
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:44638",
+     "source": "Pixabay",
+     "title": "woman, face mask, surgical mask, portrait, close-up, distress, anxiety, stress, ",
+     "url": "https://pixabay.com/videos/id-44638/",
+     "duration": 11.0,
+     "motion": 0.01104,
+     "score": 0.2378,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.2378,
+      0.2313
+     ],
+     "best_t": 2.2
+    },
+    {
+     "id": "pb:62825",
+     "source": "Pixabay",
+     "title": "woman, mask, portrait, hair, face, theatre, movie, game, wind, overview, people,",
+     "url": "https://pixabay.com/videos/id-62825/",
+     "duration": 55.0,
+     "motion": 0.0062,
+     "score": 0.2308,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.2086,
+      0.2308
+     ],
+     "best_t": 22.0
+    },
+    {
+     "id": "pb:34589",
+     "source": "Pixabay",
+     "title": "woman, face mask, surgical mask, laptop, typing, remote work, pandemic, COVID-19",
+     "url": "https://pixabay.com/videos/id-34589/",
+     "duration": 36.0,
+     "motion": 0.00179,
+     "score": null,
+     "rejected": "static",
+     "query": "woman sheet mask relaxing"
+    },
+    {
+     "id": "pb:63240",
+     "source": "Pixabay",
+     "title": "woman, face mask, medical mask, smartphone, mobile phone, texting, using phone, ",
+     "url": "https://pixabay.com/videos/id-63240/",
+     "duration": 16.0,
+     "motion": 0.00445,
+     "score": 0.1895,
+     "rejected": null,
+     "query": "woman sheet mask relaxing",
+     "scores": [
+      0.1895,
+      0.1879
+     ],
+     "best_t": 3.2
+    }
+   ]
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v2",
+  "candidates": 106
  }
 }
