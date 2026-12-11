@@ -359,7 +359,7 @@
   "render": {
    "agent": "producer",
    "started": "2026-12-11T22:28:53+00:00",
-   "status": "failed",
+   "status": "done",
    "output": {
     "versions": [
      {
@@ -406,10 +406,571 @@
       },
       "what": "",
       "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [
+       {
+        "scene": 5,
+        "source": "Pixabay",
+        "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home",
+        "author": "u_xhp5h45w73",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-210574/"
+       }
+      ],
+      "retrieval": {
+       "beats": 6,
+       "above": 1,
+       "weak": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "reused": 0,
+       "share": 0.167
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 4.233
+       },
+       {
+        "scene": 1,
+        "start": 4.233,
+        "end": 8.633
+       },
+       {
+        "scene": 2,
+        "start": 8.633,
+        "end": 12.7
+       },
+       {
+        "scene": 3,
+        "start": 12.7,
+        "end": 17.433
+       },
+       {
+        "scene": 4,
+        "start": 17.433,
+        "end": 21.0
+       },
+       {
+        "scene": 5,
+        "start": 21.0,
+        "end": 26.167
+       }
+      ],
+      "sheet": "run-023-v2-sheet.jpg",
+      "poster": "run-023-v2.jpg",
+      "file": "run-023-v2.mp4",
+      "duration": 26.2,
+      "lufs": -15.2,
+      "words": [
+       [
+        {
+         "word": "Viral",
+         "start": 0.2,
+         "end": 0.44
+        },
+        {
+         "word": "doesn't",
+         "start": 0.44,
+         "end": 0.8
+        },
+        {
+         "word": "mean",
+         "start": 0.8,
+         "end": 1.0
+        },
+        {
+         "word": "daily:",
+         "start": 1.0,
+         "end": 1.56
+        },
+        {
+         "word": "what",
+         "start": 1.56,
+         "end": 1.8
+        },
+        {
+         "word": "actually",
+         "start": 1.8,
+         "end": 2.32
+        },
+        {
+         "word": "stays",
+         "start": 2.32,
+         "end": 2.68
+        },
+        {
+         "word": "in",
+         "start": 2.68,
+         "end": 2.8
+        },
+        {
+         "word": "a",
+         "start": 2.8,
+         "end": 3.0
+        },
+        {
+         "word": "Seoul",
+         "start": 3.0,
+         "end": 3.2
+        },
+        {
+         "word": "routine.",
+         "start": 3.2,
+         "end": 3.883
+        }
+       ],
+       [
+        {
+         "word": "Viral",
+         "start": 0.2,
+         "end": 0.44
+        },
+        {
+         "word": "does",
+         "start": 0.44,
+         "end": 0.72
+        },
+        {
+         "word": "not",
+         "start": 0.72,
+         "end": 0.88
+        },
+        {
+         "word": "mean",
+         "start": 0.88,
+         "end": 1.08
+        },
+        {
+         "word": "daily;",
+         "start": 1.08,
+         "end": 1.64
+        },
+        {
+         "word": "many",
+         "start": 1.64,
+         "end": 2.0
+        },
+        {
+         "word": "famous",
+         "start": 2.0,
+         "end": 2.48
+        },
+        {
+         "word": "jars",
+         "start": 2.48,
+         "end": 2.88
+        },
+        {
+         "word": "are",
+         "start": 2.88,
+         "end": 3.08
+        },
+        {
+         "word": "made",
+         "start": 3.08,
+         "end": 3.28
+        },
+        {
+         "word": "for",
+         "start": 3.28,
+         "end": 3.48
+        },
+        {
+         "word": "export.",
+         "start": 3.48,
+         "end": 4.053
+        }
+       ],
+       [
+        {
+         "word": "Locals",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "often",
+         "start": 0.44,
+         "end": 0.76
+        },
+        {
+         "word": "reach",
+         "start": 0.76,
+         "end": 1.08
+        },
+        {
+         "word": "for",
+         "start": 1.08,
+         "end": 1.44
+        },
+        {
+         "word": "plain,",
+         "start": 1.44,
+         "end": 1.8
+        },
+        {
+         "word": "practical",
+         "start": 1.8,
+         "end": 2.44
+        },
+        {
+         "word": "tubes",
+         "start": 2.44,
+         "end": 2.88
+        },
+        {
+         "word": "from",
+         "start": 2.88,
+         "end": 3.0
+        },
+        {
+         "word": "the",
+         "start": 3.0,
+         "end": 3.08
+        },
+        {
+         "word": "pharmacy.",
+         "start": 3.08,
+         "end": 3.733
+        }
+       ],
+       [
+        {
+         "word": "Their",
+         "start": 0.0,
+         "end": 0.12
+        },
+        {
+         "word": "basics",
+         "start": 0.12,
+         "end": 0.6
+        },
+        {
+         "word": "are",
+         "start": 0.6,
+         "end": 0.72
+        },
+        {
+         "word": "a",
+         "start": 0.72,
+         "end": 0.84
+        },
+        {
+         "word": "gentle",
+         "start": 0.84,
+         "end": 1.2
+        },
+        {
+         "word": "cleanser,",
+         "start": 1.2,
+         "end": 2.04
+        },
+        {
+         "word": "moisturizer,",
+         "start": 2.04,
+         "end": 2.88
+        },
+        {
+         "word": "and",
+         "start": 2.88,
+         "end": 3.08
+        },
+        {
+         "word": "plenty",
+         "start": 3.08,
+         "end": 3.48
+        },
+        {
+         "word": "of",
+         "start": 3.48,
+         "end": 3.64
+        },
+        {
+         "word": "sunscreen.",
+         "start": 3.64,
+         "end": 4.395
+        }
+       ],
+       [
+        {
+         "word": "Smart",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "shoppers",
+         "start": 0.28,
+         "end": 0.84
+        },
+        {
+         "word": "read",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "the",
+         "start": 1.04,
+         "end": 1.2
+        },
+        {
+         "word": "ingredient",
+         "start": 1.2,
+         "end": 1.8
+        },
+        {
+         "word": "list",
+         "start": 1.8,
+         "end": 2.16
+        },
+        {
+         "word": "before",
+         "start": 2.16,
+         "end": 2.4
+        },
+        {
+         "word": "the",
+         "start": 2.4,
+         "end": 2.52
+        },
+        {
+         "word": "packaging.",
+         "start": 2.52,
+         "end": 3.221
+        }
+       ],
+       [
+        {
+         "word": "Before",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "you",
+         "start": 0.2,
+         "end": 0.4
+        },
+        {
+         "word": "buy,",
+         "start": 0.4,
+         "end": 0.72
+        },
+        {
+         "word": "ask",
+         "start": 0.72,
+         "end": 1.04
+        },
+        {
+         "word": "what",
+         "start": 1.04,
+         "end": 1.2
+        },
+        {
+         "word": "your",
+         "start": 1.2,
+         "end": 1.36
+        },
+        {
+         "word": "skin",
+         "start": 1.36,
+         "end": 1.72
+        },
+        {
+         "word": "needs.",
+         "start": 1.72,
+         "end": 2.32
+        },
+        {
+         "word": "Follow",
+         "start": 2.32,
+         "end": 2.68
+        },
+        {
+         "word": "Korean",
+         "start": 2.68,
+         "end": 3.2
+        },
+        {
+         "word": "skincare",
+         "start": 3.2,
+         "end": 3.72
+        },
+        {
+         "word": "routines",
+         "start": 3.72,
+         "end": 4.28
+        },
+        {
+         "word": "for",
+         "start": 4.28,
+         "end": 4.48
+        },
+        {
+         "word": "more.",
+         "start": 4.48,
+         "end": 4.821
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "credits": [
+     {
+      "scene": 5,
+      "source": "Pixabay",
+      "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home",
+      "author": "u_xhp5h45w73",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-210574/"
+     }
+    ],
+    "poster": "run-023-v2.jpg",
+    "file": "run-023-v2.mp4",
+    "version": "v2",
+    "duration": "26.2 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.2 LUFS"
    },
-   "finished": "2026-12-11T22:28:53+00:00"
+   "finished": "2026-12-11T22:46:19+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T22:46:19+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Facts match the sources, Footage match",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "The claim 'many famous jars are made for export' is not in the source facts and is unsupported; also 'plenty of sunscreen' and 'from the pharmacy' overstate the source's 'sunscreen' and 'pharmacy-style basics'.",
+      "pass": false
+     },
+     {
+      "name": "Length",
+      "detail": "26.2 s (target 25-60 s)",
+      "pass": true
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.2 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "detail": "1 of 6 clips match their shot. Weak: beat 1 \"rows of bottles and jars on a bright store shelf\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 2 \"pastel cream jars arranged on a table camera slowly panning\" has no footage (no clip at threshold: best scored 0.2256, needs 0.2777); beat 3 \"a hand picking a plain tube from a pharmacy counter\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 4 \"a woman smoothing sunscreen onto her cheek in soft morning light\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 5 \"a hand holding a bottle eyes scanning the ingredient label\" has no footage (no clip at threshold: best scored None, needs 0.2777)"
+     },
+     {
+      "name": "Watermarks",
+      "pass": true,
+      "detail": "No watermark found in the 1 clips"
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-11T22:46:21+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T22:46:21+00:00",
+   "status": "done",
+   "output": {
+    "title": "Viral \u2260 Daily: What Actually Stays in a Seoul Routine",
+    "description": "Viral doesn't always mean daily use. This calm myth-vs-reality walkthrough looks at what practical Seoul routines are built on: simple, pharmacy-style basics like a gentle cleanser, moisturizer, and sunscreen. Read the ingredient list before the packaging, and ask one question before your next purchase: what does my skin actually need?\n\nSources:\nThe gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.: https://www.instagram.com/reel/DXdjaAnkaUT/\n\nFootage:\nwoman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home by u_xhp5h45w73 (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-210574/",
+    "tags": [
+     "Korean skincare",
+     "Seoul skincare routine",
+     "viral skincare myths",
+     "skincare basics",
+     "ingredient list",
+     "sunscreen"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-11T22:46:24+00:00"
   }
  },
  "events": [
@@ -460,10 +1021,210 @@
    "agent": "producer",
    "msg": "Stopped: Voice neutral not found in available voices",
    "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:44:28+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 6 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/14/204214-923594173_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 1 \"rows of bottles and jars on a bright store shelf\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 1: rows of bottles and jars on a bright store shelf",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "6 unreadable (Pixabay 6); e.g. put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/02/29/2339-157269920_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0045",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 2 \"pastel cream jars arranged on a table camera slowly panning\": best score 0.2256 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 2: pastel cream jars arranged on a table camera slowly panning",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/22/177164-857004199_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 3 \"a hand picking a plain tube from a pharmacy counter\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 3: a hand picking a plain tube from a pharmacy counter",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/06/17/120616-721759630_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 4 \"a woman smoothing sunscreen onto her cheek in soft morning light\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 4: a woman smoothing sunscreen onto her cheek in soft morning light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/03/11/263961_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 5 \"a hand holding a bottle eyes scanning the ingredient label\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 5: a hand holding a bottle eyes scanning the ingredient label",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0029",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:15+00:00",
+   "agent": "producer",
+   "msg": "Footage from 6 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Shot 6: the scene shows 4.8 s of the clip, the job checked 5.7 s; checked again on the shown part: kept",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "1 of 6 clips match their shot; weak: shots 1, 2, 3, 4, 5",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 1 clips from Pixabay",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (9/11, 11/12, 9/10, 10/11, 9/9, 13/14 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:19+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 26.2 s, -15.2 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:19+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:21+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources, Footage match",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:46:24+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
   }
  ],
  "ratings": {},
- "media": {},
+ "media": {
+  "v2": "run-023-v2.mp4"
+ },
  "brief": {
   "angle": "The gap between what goes viral online and what locals actually keep in their daily Seoul routine: a calm myth-vs-reality walkthrough that ends with one simple question to ask before buying.",
   "hook": "The skincare shelves in Seoul look nothing like your feed.",
@@ -575,7 +1336,7 @@
   "banned": [],
   "voice": "af_heart"
  },
- "updated": "2026-12-11T22:28:54+00:00",
+ "updated": "2026-12-11T22:46:24+00:00",
  "autoloop": {
   "hash": "96897ef6cc726673507bc7877e36b5c3a593f0a8",
   "score": 1.074375,
@@ -583,18 +1344,25 @@
   "niche": "korean-skincare-routines"
  },
  "cost": {
-  "calls": 2,
-  "input_tokens": 2552,
-  "output_tokens": 754,
+  "calls": 8,
+  "input_tokens": 9570,
+  "output_tokens": 3229,
   "web_searches": 0,
-  "est_usd": 0.012644,
+  "est_usd": 0.023367,
   "by_model": {
    "claude-sonnet-5-5": {
-    "calls": 2,
-    "input_tokens": 2552,
-    "output_tokens": 754,
+    "calls": 4,
+    "input_tokens": 3745,
+    "output_tokens": 1440,
     "web_searches": 0,
-    "est_usd": 0.012644
+    "est_usd": 0.02189
+   },
+   "claude-haiku-5-5": {
+    "calls": 4,
+    "input_tokens": 5825,
+    "output_tokens": 1789,
+    "web_searches": 0,
+    "est_usd": 0.001477
    }
   },
   "by_stage": {
@@ -611,10 +1379,1955 @@
     "output_tokens": 667,
     "web_searches": 0,
     "est_usd": 0.010534
+   },
+   "footage": {
+    "calls": 2,
+    "input_tokens": 2919,
+    "output_tokens": 883,
+    "web_searches": 0,
+    "est_usd": 0.000733
+   },
+   "render": {
+    "calls": 2,
+    "input_tokens": 2906,
+    "output_tokens": 906,
+    "web_searches": 0,
+    "est_usd": 0.000744
+   },
+   "qa": {
+    "calls": 1,
+    "input_tokens": 597,
+    "output_tokens": 273,
+    "web_searches": 0,
+    "est_usd": 0.003924
+   },
+   "package": {
+    "calls": 1,
+    "input_tokens": 596,
+    "output_tokens": 413,
+    "web_searches": 0,
+    "est_usd": 0.005322
    }
   },
   "providers": [
    "claude"
   ]
+ },
+ "retrieval": {
+  "0": {
+   "target": "rows of bottles and jars on a bright store shelf",
+   "query": "skincare products store shelf",
+   "retry_query": "rows bottles jars",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:204214",
+     "source": "Pixabay",
+     "title": "skincare, cleansing, face, facial-treatment, beauty, spa, esthetician, relaxatio",
+     "url": "https://pixabay.com/videos/id-204214/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/14/204214-923594173_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:140595",
+     "source": "Pixabay",
+     "title": "woman, customer, browsing, vinyl record, record store, bookstore, book, album, m",
+     "url": "https://pixabay.com/videos/id-140595/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/11/26/140595-775389299_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:846",
+     "source": "Pixabay",
+     "title": "library, book, bookshelf, aisle, corridor, window, interior, architecture, educa",
+     "url": "https://pixabay.com/videos/id-846/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/09/27/846-140823862_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:2121",
+     "source": "Pixabay",
+     "title": "shopping, pedestrian, time lapse, city, consumption, pedestrian zone, department",
+     "url": "https://pixabay.com/videos/id-2121/",
+     "duration": 32.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/02/11/2121-155244120_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/03/210574_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4315",
+     "source": "Pixabay",
+     "title": "milk, bottle, pouring, organic milk, almond milk, drink, white, glass, dairy, ca",
+     "url": "https://pixabay.com/videos/id-4315/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/08/08/4315-178218581_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:24114",
+     "source": "Pixabay",
+     "title": "shopping mall, atrium, escalator, shopper, retail store, department store, shopp",
+     "url": "https://pixabay.com/videos/id-24114/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/06/01/24114-340421422_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1735",
+     "source": "Pixabay",
+     "title": "shopping cart, supermarket, grocery store, retail, shopping, shopper, customer, ",
+     "url": "https://pixabay.com/videos/id-1735/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/12/21/1735-149749903_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:189018",
+     "source": "Pixabay",
+     "title": "lipstick, cosmetics, makeup, woman, bride, wedding, beauty, hand, manicure, pink",
+     "url": "https://pixabay.com/videos/id-189018/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/11/13/189018-884234917_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:21117",
+     "source": "Pixabay",
+     "title": "supermarket, grocery store, checkout, cashier, shopper, shopping cart, tobacco, ",
+     "url": "https://pixabay.com/videos/id-21117/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/02/01/21117-315137086_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/04/27/209634_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:31960",
+     "source": "Pixabay",
+     "title": "convenience store, grocery, shopping, aisle, shelf, product, customer, shopper, ",
+     "url": "https://pixabay.com/videos/id-31960/",
+     "duration": 63.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "skincare products store shelf",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/02/05/31960-389713825_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:210759",
+     "source": "Pixabay",
+     "title": "tulip, flower, flower-field, spring, agriculture, cultivation, crop, row, red, g",
+     "url": "https://pixabay.com/videos/id-210759/",
+     "duration": 58.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/05/210759_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:133507",
+     "source": "Pixabay",
+     "title": "water, bottle, glass-bottle, cup, plastic-cup, pouring, liquid, beach, sea, shor",
+     "url": "https://pixabay.com/videos/id-133507/",
+     "duration": 40.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/10/04/133507-756991150_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:180057",
+     "source": "Pixabay",
+     "title": "flower, flower-field, pink, sunset, cloud, sky, landscape, nature, horizon, fiel",
+     "url": "https://pixabay.com/videos/id-180057/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/09/11/180057-863401699_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:152622",
+     "source": "Pixabay",
+     "title": "flower, flower-field, pink, blossom, sunrise, cloud, sky, landscape, nature, agr",
+     "url": "https://pixabay.com/videos/id-152622/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/28/152622-803732492_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:174926",
+     "source": "Pixabay",
+     "title": "tulip, flower, tulip field, windmill, Netherlands, landscape, sunset, golden hou",
+     "url": "https://pixabay.com/videos/id-174926/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/06/174926-852215350_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:205923",
+     "source": "Pixabay",
+     "title": "lavender, lavender field, flower, bloom, field, garden, nature, summer, meadow, ",
+     "url": "https://pixabay.com/videos/id-205923/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/28/205923_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:42420",
+     "source": "Pixabay",
+     "title": "rain, raindrop, window, condensation, houseplant, pothos, plant-cutting, propaga",
+     "url": "https://pixabay.com/videos/id-42420/",
+     "duration": 26.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/17/42420-431511648_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1098",
+     "source": "Pixabay",
+     "title": "agriculture, tractor, seed drill, sowing, field, farmland, farm machinery, agric",
+     "url": "https://pixabay.com/videos/id-1098/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/10/19/1098-143052476_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:84226",
+     "source": "Pixabay",
+     "title": "vineyard, grapevine, grape, grape-leaf, viticulture, agriculture, wine, row, pat",
+     "url": "https://pixabay.com/videos/id-84226/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/07/84226-586657520_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:85895",
+     "source": "Pixabay",
+     "title": "agriculture, aerial, drone, field, grass, hay, silage, row, harvest, mowing, far",
+     "url": "https://pixabay.com/videos/id-85895/",
+     "duration": 52.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/21/85895-591840751_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:35574",
+     "source": "Pixabay",
+     "title": "plastic bottle, water bottle, empty bottle, transparent, plastic, blue cap, floa",
+     "url": "https://pixabay.com/videos/id-35574/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "rows bottles jars",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/09/35574-407656740_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "1": {
+   "target": "pastel cream jars arranged on a table camera slowly panning",
+   "query": "cosmetic jars on table",
+   "retry_query": "pastel cream jars",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2256,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:283431",
+     "source": "Pixabay",
+     "title": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky",
+     "url": "https://pixabay.com/videos/id-283431/",
+     "duration": 8.0,
+     "motion": 0.00453,
+     "score": 0.1646,
+     "rejected": null,
+     "query": "cosmetic jars on table",
+     "scores": [
+      0.1646
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:342229",
+     "source": "Pixabay",
+     "title": "landscape, lake, mount fuji, sun, reflection on the water surface, angler, japan",
+     "url": "https://pixabay.com/videos/id-342229/",
+     "duration": 25.0,
+     "motion": 0.00466,
+     "score": 0.1411,
+     "rejected": null,
+     "query": "cosmetic jars on table",
+     "scores": [
+      0.1411
+     ],
+     "best_t": 12.5
+    },
+    {
+     "id": "pb:238823",
+     "source": "Pixabay",
+     "title": "coffee, bread, fruit, breakfast, food, healthy, cup, table, delicious, biscuits",
+     "url": "https://pixabay.com/videos/id-238823/",
+     "duration": 17.0,
+     "motion": 0.01211,
+     "score": 0.2256,
+     "rejected": null,
+     "query": "cosmetic jars on table",
+     "scores": [
+      0.2008,
+      0.2174,
+      0.2256
+     ],
+     "best_t": 10.2
+    },
+    {
+     "id": "pb:189018",
+     "source": "Pixabay",
+     "title": "lipstick, cosmetics, makeup, woman, bride, wedding, beauty, hand, manicure, pink",
+     "url": "https://pixabay.com/videos/id-189018/",
+     "duration": 14.0,
+     "motion": 0.01394,
+     "score": 0.1916,
+     "rejected": null,
+     "query": "cosmetic jars on table",
+     "scores": [
+      0.1916,
+      0.174,
+      0.1499
+     ],
+     "best_t": 2.8
+    },
+    {
+     "id": "pb:12040",
+     "source": "Pixabay",
+     "title": "on the table lies a thick textbook, homework, textbook, tutorial, pen, notebook,",
+     "url": "https://pixabay.com/videos/id-12040/",
+     "duration": 10.0,
+     "motion": 0.02439,
+     "score": 0.1973,
+     "rejected": null,
+     "query": "cosmetic jars on table",
+     "scores": [
+      0.1973,
+      0.1817,
+      0.1913
+     ],
+     "best_t": 2.0
+    },
+    {
+     "id": "pb:42420",
+     "source": "Pixabay",
+     "title": "rain, raindrop, window, condensation, houseplant, pothos, plant-cutting, propaga",
+     "url": "https://pixabay.com/videos/id-42420/",
+     "duration": 26.0,
+     "motion": 0.00127,
+     "score": null,
+     "rejected": "static",
+     "query": "cosmetic jars on table"
+    },
+    {
+     "id": "pb:2339",
+     "source": "Pixabay",
+     "title": "lunch, meal, people, tea cup, tea, couple, table, restaurant, diner, service, fo",
+     "url": "https://pixabay.com/videos/id-2339/",
+     "duration": 35.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cosmetic jars on table",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/02/29/2339-157269920_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:130513",
+     "source": "Pixabay",
+     "title": "man, pensive, sadness, loneliness, solitude, contemplation, seated, hand-on-face",
+     "url": "https://pixabay.com/videos/id-130513/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cosmetic jars on table",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/07/130513-747472688_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:3157",
+     "source": "Pixabay",
+     "title": "woman, cocktail, orange drink, beverage, straw, mason jar, drinking glass, resta",
+     "url": "https://pixabay.com/videos/id-3157/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cosmetic jars on table",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/05/12/3157-166336070_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:2340",
+     "source": "Pixabay",
+     "title": "meeting, planning, teamwork, business, office, writing, notebook, pen, pencil, h",
+     "url": "https://pixabay.com/videos/id-2340/",
+     "duration": 44.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cosmetic jars on table",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/02/29/2340-157269921_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:202987",
+     "source": "Pixabay",
+     "title": "smartphone, mobile-phone, touchscreen, typing, texting, hand, finger, communicat",
+     "url": "https://pixabay.com/videos/id-202987/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cosmetic jars on table",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/04/202987-919379330_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:28236",
+     "source": "Pixabay",
+     "title": "rain, raindrop, window, glass, water, droplet, rainfall, water-streak, wet, beau",
+     "url": "https://pixabay.com/videos/id-28236/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "cosmetic jars on table",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/10/24/28236-368501609_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:125295",
+     "source": "Pixabay",
+     "title": "tunnel, spiral, rotation, abstract, animation, geometric, radial, motion, loop, ",
+     "url": "https://pixabay.com/videos/id-125295/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/07/24/125295-733046577_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:128525",
+     "source": "Pixabay",
+     "title": "abstract, background, pastel, lilac, lavender, purple, pink, cream, yellow, stri",
+     "url": "https://pixabay.com/videos/id-128525/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/08/20/128525-741495530_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:22183",
+     "source": "Pixabay",
+     "title": "ocean, sea, wave, shoreline, beach, sunset, seascape, coast, water, seafoam, san",
+     "url": "https://pixabay.com/videos/id-22183/",
+     "duration": 31.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/03/21/22183-712840599_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1420",
+     "source": "Pixabay",
+     "title": "abstract, colorful, brushstroke, paint, burst, streak, graphic, animation, backg",
+     "url": "https://pixabay.com/videos/id-1420/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/11/27/1420-147169825_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:204803",
+     "source": "Pixabay",
+     "title": "peony, flower, white, petal, bloom, close-up, macro, floral, blossom, cream, sof",
+     "url": "https://pixabay.com/videos/id-204803/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/20/204803-925552205_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:146169",
+     "source": "Pixabay",
+     "title": "cloud, sky, cloudscape, sunset, sunlight, golden hour, evening, twilight, cloud ",
+     "url": "https://pixabay.com/videos/id-146169/",
+     "duration": 56.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/01/11/146169-788789382_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7141",
+     "source": "Pixabay",
+     "title": "soap bubble, frozen bubble, freezing, ice crystal, winter, cold, frost, evergree",
+     "url": "https://pixabay.com/videos/id-7141/",
+     "duration": 40.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/01/07/7141-198606872_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:24105",
+     "source": "Pixabay",
+     "title": "flower, scabious, bloom, blossom, plant, wildflower, purple, green, petal, flowe",
+     "url": "https://pixabay.com/videos/id-24105/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/05/31/24105-340394810_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:252951",
+     "source": "Pixabay",
+     "title": "ice cream, meal, dessert, yummy, food, cute, sin",
+     "url": "https://pixabay.com/videos/id-252951/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/01/16/252951_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:258981",
+     "source": "Pixabay",
+     "title": "ice cream, icicle, bach, water, frozen, frost, nature",
+     "url": "https://pixabay.com/videos/id-258981/",
+     "duration": 40.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/02/17/258981_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:248218",
+     "source": "Pixabay",
+     "title": "hair ice cream, ice cream, ice formation, icy, winter, natural wonders, nature, ",
+     "url": "https://pixabay.com/videos/id-248218/",
+     "duration": 40.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pastel cream jars",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/12/22/248218_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "2": {
+   "target": "a hand picking a plain tube from a pharmacy counter",
+   "query": "pharmacy skincare counter",
+   "retry_query": "hand picking plain",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:177164",
+     "source": "Pixabay",
+     "title": "barista, man, coffee, cafe, coffee shop, coffee brewing, coffee grinder, glass c",
+     "url": "https://pixabay.com/videos/id-177164/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/22/177164-857004199_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:204214",
+     "source": "Pixabay",
+     "title": "skincare, cleansing, face, facial-treatment, beauty, spa, esthetician, relaxatio",
+     "url": "https://pixabay.com/videos/id-204214/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/14/204214-923594173_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:280605",
+     "source": "Pixabay",
+     "title": "glowing skin, radiant face, skincare beauty, healthy skin, young woman, soft lig",
+     "url": "https://pixabay.com/videos/id-280605/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/05/21/280605_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:357743",
+     "source": "Pixabay",
+     "title": "ai generated, hourglass, time, clock, sand, timer, countdown, schedule, deadline",
+     "url": "https://pixabay.com/videos/id-357743/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/06/10/357743_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:10853",
+     "source": "Pixabay",
+     "title": "mechanical counter, split-flap display, number, digit, countdown, numeric displa",
+     "url": "https://pixabay.com/videos/id-10853/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/07/23/10853-226632937_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:5448",
+     "source": "Pixabay",
+     "title": "pills, medical, health, medicine, pharmacy, pharmaceutical, prescription, medica",
+     "url": "https://pixabay.com/videos/id-5448/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/21/5448-183788663_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:122366",
+     "source": "Pixabay",
+     "title": "counter, technology, grid, numbers, hud, drive unit, movement",
+     "url": "https://pixabay.com/videos/id-122366/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/06/28/122366-725513223_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/03/210574_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:5174",
+     "source": "Pixabay",
+     "title": "countdown, counter, numbers, rings, time, circles, vintage, beautiful wallpaper,",
+     "url": "https://pixabay.com/videos/id-5174/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/13/5174-183786398_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:5451",
+     "source": "Pixabay",
+     "title": "test tubes, experiment, science, lab, laboratory, test, beautiful wallpaper, med",
+     "url": "https://pixabay.com/videos/id-5451/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/21/5451-183788677_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:200260",
+     "source": "Pixabay",
+     "title": "coffee, cafe, espresso machine, coffee cup, counter, interior, coffeehouse, bar ",
+     "url": "https://pixabay.com/videos/id-200260/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/02/12/200260-912384743_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:200259",
+     "source": "Pixabay",
+     "title": "nightclub, lounge, bar, interior, nightlife, neon, lighting, magenta, cyan, purp",
+     "url": "https://pixabay.com/videos/id-200259/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "pharmacy skincare counter",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/02/12/200259-912384741_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:206140",
+     "source": "Pixabay",
+     "title": "horse, herd, gallop, running, chestnut horse, black, steppe, grassland, plain, d",
+     "url": "https://pixabay.com/videos/id-206140/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/29/206140_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:45445",
+     "source": "Pixabay",
+     "title": "electric guitar, guitar, musician, hand, playing, guitar string, fretboard, guit",
+     "url": "https://pixabay.com/videos/id-45445/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/24/45445-443133766_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:73847",
+     "source": "Pixabay",
+     "title": "sand, hand, beach, dessert, sea, live wallpaper",
+     "url": "https://pixabay.com/videos/id-73847/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:3191",
+     "source": "Pixabay",
+     "title": "daisy, yellow flower, flower, petal, hand, plucking, petal picking, love, romanc",
+     "url": "https://pixabay.com/videos/id-3191/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/05/12/3191-166339086_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1230",
+     "source": "Pixabay",
+     "title": "strawberry, strawberry-picking, harvest, farm, field, agriculture, fruit, berry,",
+     "url": "https://pixabay.com/videos/id-1230/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/10/31/1230-144234732_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:197898",
+     "source": "Pixabay",
+     "title": "desert, off-road, SUV, four-wheel-drive, convoy, vehicle, driving, aerial-view, ",
+     "url": "https://pixabay.com/videos/id-197898/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/01/23/197898-905833761_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:118229",
+     "source": "Pixabay",
+     "title": "leaf, foliage, vegetable, leafy-green, spinach, harvesting, gardening, garden, g",
+     "url": "https://pixabay.com/videos/id-118229/",
+     "duration": 36.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/05/26/118229-714285567_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:15292",
+     "source": "Pixabay",
+     "title": "Easter, Easter egg, wicker basket, basket, colored egg, dyed egg, hand, human ha",
+     "url": "https://pixabay.com/videos/id-15292/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/03/30/15292-262921835_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:212951",
+     "source": "Pixabay",
+     "title": "clapping, smiling, cheerful, cartoon, animation, three-dimensional-animation, ch",
+     "url": "https://pixabay.com/videos/id-212951/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/21/212951_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4952",
+     "source": "Pixabay",
+     "title": "writing, notebook, diary, pen, hand, teddy bear, plush toy, sticky note, bookmar",
+     "url": "https://pixabay.com/videos/id-4952/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/05/4952-181538531_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:355559",
+     "source": "Pixabay",
+     "title": "landscape, ruins, kherlen bars ruins, about 1000 years ago, dornod plain, mongol",
+     "url": "https://pixabay.com/videos/id-355559/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/05/30/355559_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:213835",
+     "source": "Pixabay",
+     "title": "zebra, plains zebra, herd, wildlife, Africa, savanna, grassland, safari, running",
+     "url": "https://pixabay.com/videos/id-213835/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand picking plain",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/27/213835_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "3": {
+   "target": "a woman smoothing sunscreen onto her cheek in soft morning light",
+   "query": "applying sunscreen face",
+   "retry_query": "woman smoothing sunscreen",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:120616",
+     "source": "Pixabay",
+     "title": "woman, sunscreen, sun protection, sunscreen spray, leg, skin care, pool, swimmin",
+     "url": "https://pixabay.com/videos/id-120616/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/06/17/120616-721759630_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/04/27/209634_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/03/210574_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:232185",
+     "source": "Pixabay",
+     "title": "gorge, quartzite rock, aerial, descent, cliff face, rocky, landmark, forest, wil",
+     "url": "https://pixabay.com/videos/id-232185/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/19/232185_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:203252",
+     "source": "Pixabay",
+     "title": "man, think, guess, expression, face, reflection",
+     "url": "https://pixabay.com/videos/id-203252/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/06/203252-920308104_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:95088",
+     "source": "Pixabay",
+     "title": "couple, silhouette, profile, face-to-face, kiss, romance, love, universe, starfi",
+     "url": "https://pixabay.com/videos/id-95088/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/11/08/95088-644716560_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:153927",
+     "source": "Pixabay",
+     "title": "woman, face, color, glow",
+     "url": "https://pixabay.com/videos/id-153927/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/03/09/153927-806526862_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:63241",
+     "source": "Pixabay",
+     "title": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protect",
+     "url": "https://pixabay.com/videos/id-63241/",
+     "duration": 21.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/01/28/63241-505964153_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:198113",
+     "source": "Pixabay",
+     "title": "ai generated, woman, model, face, teenage, female, portrait",
+     "url": "https://pixabay.com/videos/id-198113/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/01/25/198113-906522636_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:47064",
+     "source": "Pixabay",
+     "title": "boy, face, emotions, waiting, street, boy watching, child",
+     "url": "https://pixabay.com/videos/id-47064/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/08/13/47064-450094991_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:44637",
+     "source": "Pixabay",
+     "title": "woman, portrait, face, stress, anxiety, sadness, worry, emotional-distress, hand",
+     "url": "https://pixabay.com/videos/id-44637/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/13/44637-439413041_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:6574",
+     "source": "Pixabay",
+     "title": "horse, animal, eye, head, close-up, chestnut, brown, white-blaze, equine, eyelid",
+     "url": "https://pixabay.com/videos/id-6574/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying sunscreen face",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/11/27/6574-193379308_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:240659",
+     "source": "Pixabay",
+     "title": "woman, exploration, nature, outdoors",
+     "url": "https://pixabay.com/videos/id-240659/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/11/10/240659_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:301635",
+     "source": "Pixabay",
+     "title": "couple, lovers, grandparents, together, men, woman, portrait, wedding, marriage",
+     "url": "https://pixabay.com/videos/id-301635/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/09/04/301635_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:266436",
+     "source": "Pixabay",
+     "title": "woman, dress, style, modeling, model, fashion model, fashion",
+     "url": "https://pixabay.com/videos/id-266436/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/03/21/266436_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:263961",
+     "source": "Pixabay",
+     "title": "woman, quran, read, mosque, book reading, quranic verse, verses, truth, islamic,",
+     "url": "https://pixabay.com/videos/id-263961/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/03/11/263961_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:166808",
+     "source": "Pixabay",
+     "title": "carpenter, woodworking, wood, hand-plane, planing, plank, lumber, workshop, craf",
+     "url": "https://pixabay.com/videos/id-166808/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/06/11/166808-835670743_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:41391",
+     "source": "Pixabay",
+     "title": "pottery, clay, ceramic, potter, hand, bowl, vessel, shaping, smoothing, craft, w",
+     "url": "https://pixabay.com/videos/id-41391/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/07/41391-429396700_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:293085",
+     "source": "Pixabay",
+     "title": "woman, cardio, workout, home fitness, intense workout, woman training, high inte",
+     "url": "https://pixabay.com/videos/id-293085/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/07/23/293085_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:243647",
+     "source": "Pixabay",
+     "title": "couple, love, together, nature, lovers, relationship, men, woman, romantic, roma",
+     "url": "https://pixabay.com/videos/id-243647/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/11/27/243647_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:275498",
+     "source": "Pixabay",
+     "title": "woman, young, skater, skate, skateboard, sport, skateboarding, style, street, li",
+     "url": "https://pixabay.com/videos/id-275498/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/04/29/275498_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:11305",
+     "source": "Pixabay",
+     "title": "wallpaper, installation, renovation, wallcovering, DIY, interior design, handyma",
+     "url": "https://pixabay.com/videos/id-11305/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/08/11/11305-229392533_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:132",
+     "source": "Pixabay",
+     "title": "puzzle, puzzling, game, play, playing, people, girl, woman, problem solving, puz",
+     "url": "https://pixabay.com/videos/id-132/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing sunscreen",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/08/132-135736895_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "4": {
+   "target": "a hand holding a bottle eyes scanning the ingredient label",
+   "query": "reading ingredient label",
+   "retry_query": "hand holding bottle",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:263961",
+     "source": "Pixabay",
+     "title": "woman, quran, read, mosque, book reading, quranic verse, verses, truth, islamic,",
+     "url": "https://pixabay.com/videos/id-263961/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/03/11/263961_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:263962",
+     "source": "Pixabay",
+     "title": "quran, holy quran, islam, book reading, book, reading, knowledge, wisdom, learni",
+     "url": "https://pixabay.com/videos/id-263962/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/03/11/263962_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:261978",
+     "source": "Pixabay",
+     "title": "holy quran reading, quran, book reading, muslim, islam, islamic, girl, woman, ar",
+     "url": "https://pixabay.com/videos/id-261978/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/03/02/261978_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:57307",
+     "source": "Pixabay",
+     "title": "vinyl record, turntable, spinning, analog, music, audio, groove, record player, ",
+     "url": "https://pixabay.com/videos/id-57307/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/11/25/57307-484331149_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:65390",
+     "source": "Pixabay",
+     "title": "vinyl record, turntable, record player, spinning, rotation, music, analog, audio",
+     "url": "https://pixabay.com/videos/id-65390/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/02/16/65390-514139029_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4315",
+     "source": "Pixabay",
+     "title": "milk, bottle, pouring, organic milk, almond milk, drink, white, glass, dairy, ca",
+     "url": "https://pixabay.com/videos/id-4315/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/08/08/4315-178218581_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:33256",
+     "source": "Pixabay",
+     "title": "spaghetti, pasta, cooking, cook, kitchen, pot, steam, saucepan, lid, plate, Ital",
+     "url": "https://pixabay.com/videos/id-33256/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/03/05/33256-396487978_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:240531",
+     "source": "Pixabay",
+     "title": "bacon, pork belly, frying, pan, cooking, food, meat, raw, fat, sizzling, close-u",
+     "url": "https://pixabay.com/videos/id-240531/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/11/09/240531_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:185096",
+     "source": "Pixabay",
+     "title": "open book, book, page, page turning, reading, literature, beach, shore, ocean, s",
+     "url": "https://pixabay.com/videos/id-185096/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/10/15/185096-874643413_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4948",
+     "source": "Pixabay",
+     "title": "coffee, coffee-bean, roasted, pile, mound, close-up, macro, brown, dark, glossy,",
+     "url": "https://pixabay.com/videos/id-4948/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/05/4948-181538478_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:846",
+     "source": "Pixabay",
+     "title": "library, book, bookshelf, aisle, corridor, window, interior, architecture, educa",
+     "url": "https://pixabay.com/videos/id-846/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/09/27/846-140823862_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43459",
+     "source": "Pixabay",
+     "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, wind",
+     "url": "https://pixabay.com/videos/id-43459/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "reading ingredient label",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/30/43459-436106182_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:217307",
+     "source": "Pixabay",
+     "title": "bottle, water bottle, collapsible bottle, silicone, reusable, portable, hydratio",
+     "url": "https://pixabay.com/videos/id-217307/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/06/19/217307_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:228129",
+     "source": "Pixabay",
+     "title": "picnic, outdoor, wine, pouring, wineglass, bottle, bread, baguette, croissant, c",
+     "url": "https://pixabay.com/videos/id-228129/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/08/24/228129_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:215472",
+     "source": "Pixabay",
+     "title": "student, classroom, school, education, learning, hand-raising, question, partici",
+     "url": "https://pixabay.com/videos/id-215472/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/06/06/215472_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:152798",
+     "source": "Pixabay",
+     "title": "couple, holding hands, love, romance, relationship, affection, walk, street, cit",
+     "url": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/03/01/152798-803733100_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:20454",
+     "source": "Pixabay",
+     "title": "silhouette, couple, walking, hand-holding, sunset, dusk, seaside, ocean, promena",
+     "url": "https://pixabay.com/videos/id-20454/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/01/04/20454-309694522_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:180",
+     "source": "Pixabay",
+     "title": "coffee, cup, ceramic, hand, beverage, hot-drink, holding, person, pink-shirt, cl",
+     "url": "https://pixabay.com/videos/id-180/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/09/180-135788610_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:189018",
+     "source": "Pixabay",
+     "title": "lipstick, cosmetics, makeup, woman, bride, wedding, beauty, hand, manicure, pink",
+     "url": "https://pixabay.com/videos/id-189018/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/11/13/189018-884234917_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:552",
+     "source": "Pixabay",
+     "title": "hand, couple, wedding ring, marriage, love, romance, intimacy, affection, touch,",
+     "url": "https://pixabay.com/videos/id-552/",
+     "duration": 4.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/24/552-137115422_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:8281",
+     "source": "Pixabay",
+     "title": "water, drinking, plastic-bottle, hydration, thirst, thirsty, person, hand, mouth",
+     "url": "https://pixabay.com/videos/id-8281/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/03/10/8281-208046155_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:175741",
+     "source": "Pixabay",
+     "title": "couple, beach, sea, ocean, wave, running, hand-holding, silhouette, shoreline, s",
+     "url": "https://pixabay.com/videos/id-175741/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/12/175741-854057998_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:107243",
+     "source": "Pixabay",
+     "title": "ink, ink-bottle, candle, flame, match, hand, lighting, writing, fountain-pen, vi",
+     "url": "https://pixabay.com/videos/id-107243/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/02/09/107243-678130082_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:168353",
+     "source": "Pixabay",
+     "title": "family, beach, ocean, sea, shoreline, wave, sand, swimsuit, vacation, summer, tr",
+     "url": "https://pixabay.com/videos/id-168353/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand holding bottle",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/06/22/168353-841391729_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "5": {
+   "target": "a woman patting moisturizer on her face in front of a mirror",
+   "query": "woman moisturizing face mirror",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:210574",
+   "score": 0.338,
+   "best_score": 0.338,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.338,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       749,
+       0,
+       856,
+       1080
+      ],
+      "subject": [
+       794,
+       0,
+       1558,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 6.88,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         749,
+         0,
+         856,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 14,
+        "frames_with_subject": 14,
+        "weak_detection": false,
+        "subject": [
+         794,
+         0,
+         1558,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         794,
+         0,
+         1558,
+         1039
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.338,
+      0.3195,
+      0.3079,
+      0.3264
+     ],
+     "best_t": 1.4,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "A woman with a towel on her head applies white cream to her cheek while holding ",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "green bowl",
+         "white face cream on cheek",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "The woman touches her cheek, with cream on both cheeks, while holding the green ",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "green bowl",
+         "white face cream on cheeks",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "The woman spreads cream onto her nose and cheek while holding the green bowl.",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "green bowl",
+         "white face cream on cheek and nose",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       5.73
+      ]
+     },
+     "vision_shown": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "A woman with a towel on her head applies white face mask to her cheek while hold",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "green bowl",
+         "white face mask",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "A woman dabs white face mask onto her nose and cheek while holding a green bowl.",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "white face mask",
+         "green bowl",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "A woman spreads white face mask on her cheek with her fingers while holding a gr",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "white face mask",
+         "green bowl",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.82
+      ]
+     }
+    },
+    {
+     "id": "pb:113878",
+     "source": "Pixabay",
+     "title": "woman, skincare, skincare routine, face, facial cleansing, towel, moisturizer, l",
+     "url": "https://pixabay.com/videos/id-113878/",
+     "duration": 17.0,
+     "motion": 0.01362,
+     "score": 0.3171,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      0.2275,
+      0.273,
+      0.2987,
+      0.3171
+     ],
+     "best_t": 13.6
+    },
+    {
+     "id": "pb:42963",
+     "source": "Pixabay",
+     "title": "man, skincare, moisturizer, face, application, grooming, mirror, reflection, fac",
+     "url": "https://pixabay.com/videos/id-42963/",
+     "duration": 29.0,
+     "motion": 0.03717,
+     "score": 0.2541,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      0.2541,
+      0.2292,
+      0.2331,
+      0.2235
+     ],
+     "best_t": 5.8
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.3345,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      0.3345,
+      0.3309,
+      0.3221,
+      0.3256
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:133707",
+     "source": "Pixabay",
+     "title": "woman, driver, car, rearview mirror, reflection, driving, road, car interior, ey",
+     "url": "https://pixabay.com/videos/id-133707/",
+     "duration": 25.0,
+     "motion": 0.04325,
+     "score": 0.1224,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      0.1023,
+      0.1196,
+      0.1151,
+      0.1224
+     ],
+     "best_t": 20.0
+    },
+    {
+     "id": "pb:153927",
+     "source": "Pixabay",
+     "title": "woman, face, color, glow",
+     "url": "https://pixabay.com/videos/id-153927/",
+     "duration": 60.0,
+     "motion": 0.0016,
+     "score": null,
+     "rejected": "static",
+     "query": "woman moisturizing face mirror"
+    },
+    {
+     "id": "pb:63241",
+     "source": "Pixabay",
+     "title": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protect",
+     "url": "https://pixabay.com/videos/id-63241/",
+     "duration": 21.0,
+     "motion": 0.0446,
+     "score": 0.1742,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      0.1704,
+      0.1742,
+      0.1629,
+      0.1512
+     ],
+     "best_t": 8.4
+    },
+    {
+     "id": "pb:198113",
+     "source": "Pixabay",
+     "title": "ai generated, woman, model, face, teenage, female, portrait",
+     "url": "https://pixabay.com/videos/id-198113/",
+     "duration": 8.0,
+     "motion": 0.00364,
+     "score": 0.247,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      0.2395,
+      0.2341,
+      0.247,
+      0.2347
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:5154",
+     "source": "Pixabay",
+     "title": "disco ball, mirror ball, disco, retro, music, nightclub, dance, light ray, beaut",
+     "url": "https://pixabay.com/videos/id-5154/",
+     "duration": 10.0,
+     "motion": 0.07582,
+     "score": -0.0366,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      -0.0539,
+      -0.0413,
+      -0.0366,
+      -0.0425
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:7826",
+     "source": "Pixabay",
+     "title": "woman, model, portrait, colored powder, powder cloud, colorful smoke, face paint",
+     "url": "https://pixabay.com/videos/id-7826/",
+     "duration": 9.0,
+     "motion": 0.00231,
+     "score": null,
+     "rejected": "static",
+     "query": "woman moisturizing face mirror"
+    },
+    {
+     "id": "pb:275172",
+     "source": "Pixabay",
+     "title": "trader, woman, portrait, people, selling, africa, face, female, nigerian, lagos",
+     "url": "https://pixabay.com/videos/id-275172/",
+     "duration": 13.0,
+     "motion": 0.01076,
+     "score": 0.156,
+     "rejected": null,
+     "query": "woman moisturizing face mirror",
+     "scores": [
+      0.1425,
+      0.1498,
+      0.156,
+      0.1457
+     ],
+     "best_t": 7.8
+    },
+    {
+     "id": "pb:167505",
+     "source": "Pixabay",
+     "title": "woman, silhouette, meditation, yoga, lotus position, lake, sunset, reflection, c",
+     "url": "https://pixabay.com/videos/id-167505/",
+     "duration": 59.0,
+     "motion": 0.00272,
+     "score": null,
+     "rejected": "static",
+     "query": "woman moisturizing face mirror"
+    }
+   ]
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v2",
+  "candidates": 129
  }
 }
