@@ -26,7 +26,7 @@
   },
   "voice": {
    "provider": "kokoro",
-   "voice": "neutral",
+   "voice": "af_heart",
    "speed": 1.05
   },
   "footage": {
@@ -571,7 +571,7 @@
    "Write for Bedwetting and potty training viewers (about 9,753,692 people reachable)."
   ],
   "banned": [],
-  "voice": "neutral"
+  "voice": "af_heart"
  },
  "updated": "2026-12-11T22:30:32+00:00",
  "autoloop": {

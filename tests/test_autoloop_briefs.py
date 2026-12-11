@@ -97,7 +97,8 @@ class BriefsTest(unittest.TestCase):
     def test_mapping(self):
         m = BR.map_niche_report({"name": "Bee Science", "audience": {"estimated_total": 1234567}}, "bee-science")
         self.assertEqual(set(m), {"name", "tagline", "audience", "rules", "banned", "voice"})
-        self.assertEqual((m["name"], m["tagline"], m["banned"], m["voice"]), ("Bee Science", "Bee Science, explained", [], "neutral"))
+        self.assertEqual((m["name"], m["tagline"], m["banned"], m["voice"]), ("Bee Science", "Bee Science, explained", [], BR.house_voice()))
+        self.assertNotEqual(m["voice"], "neutral"); self.assertEqual(m["voice"], "af_heart")
         self.assertIn("1,234,567", m["audience"]); self.assertEqual(m["rules"][-1], f"Write for {m['audience']}.")
         e = BR.map_niche_report({}, "owl-facts"); self.assertEqual((e["name"], e["audience"]), ("Owl Facts", "Owl Facts viewers"))
         p = profiles.from_niche("bee-science", m); self.assertEqual((p["name"], p["tagline"], p["audience"]), ("Bee Science", "Bee Science, explained", m["audience"]))

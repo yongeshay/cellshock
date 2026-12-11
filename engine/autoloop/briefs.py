@@ -12,7 +12,7 @@ Niche report mapping (what engine.pipeline.new_derived_run / engine.profiles.fro
     audience  "<name> viewers (about N people reachable)" from report["audience"]["estimated_total"] (a plain string audience is used as is; no figure -> "<name> viewers")
     rules     generic set + "Write for <audience>."
     banned    []
-    voice     "neutral"
+    voice     the house default (profiles/cellshock.json "voice", fallback DEFAULT_VOICE "af_heart")
 Each selected brief becomes runs/run-NNN (new_derived_run; no stage is started) and run.json gets "autoloop": {"hash","score","rank","niche"}.
 Writes data/autoloop/briefs.json = {"t","top","selected","shortfall","per_niche","dropped_duplicates"}. --dry selects and writes nothing (no runs, no briefs.json)."""
 import argparse, glob, json, math, os, re, sys, time
@@ -22,6 +22,18 @@ from engine.autoloop import budget as B
 
 REPO = B.ROOT
 DEFAULT_TOP = 25
+DEFAULT_VOICE = "af_heart"
+
+
+def house_voice():
+    """The house TTS voice from profiles/cellshock.json, falling back to DEFAULT_VOICE if unreadable."""
+    try:
+        with open(os.path.join(REPO, "profiles", "cellshock.json"), encoding="utf-8") as f:
+            v = json.load(f).get("voice")
+        return v if isinstance(v, str) and v.strip() else DEFAULT_VOICE
+    except (OSError, ValueError, AttributeError):
+        return DEFAULT_VOICE
+
 MAX_OVERLAP = 0.6
 RULES = ["Explain real, recent stories in this niche so anyone can follow.", "Use only facts that the source states.", "Say what it is not.", "30-60 seconds."]
 
@@ -93,7 +105,7 @@ def map_niche_report(report, slug):
         n = _num(aud.get("estimated_total")); audience = f"{name} viewers (about {int(n):,} people reachable)" if n else f"{name} viewers"
     elif isinstance(aud, str) and aud.strip(): audience = aud.strip()
     else: audience = f"{name} viewers"
-    return {"name": name, "tagline": f"{name}, explained", "audience": audience, "rules": [*RULES, f"Write for {audience}."], "banned": [], "voice": "neutral"}
+    return {"name": name, "tagline": f"{name}, explained", "audience": audience, "rules": [*RULES, f"Write for {audience}."], "banned": [], "voice": house_voice()}
 
 
 def _words(s): return set(norm(s).split())

@@ -26,7 +26,7 @@
   },
   "voice": {
    "provider": "kokoro",
-   "voice": "neutral",
+   "voice": "af_heart",
    "speed": 1.05
   },
   "footage": {
@@ -618,7 +618,7 @@
    "Write for Korean skincare routines viewers (about 21,998,600 people reachable)."
   ],
   "banned": [],
-  "voice": "neutral"
+  "voice": "af_heart"
  },
  "updated": "2026-12-11T22:28:29+00:00",
  "autoloop": {

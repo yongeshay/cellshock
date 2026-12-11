@@ -26,7 +26,7 @@
   },
   "voice": {
    "provider": "kokoro",
-   "voice": "neutral",
+   "voice": "af_heart",
    "speed": 1.05
   },
   "footage": {
@@ -573,7 +573,7 @@
    "Write for Speaking English practice viewers (about 122,608,700 people reachable)."
   ],
   "banned": [],
-  "voice": "neutral"
+  "voice": "af_heart"
  },
  "updated": "2026-12-11T22:29:28+00:00",
  "autoloop": {
