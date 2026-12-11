@@ -358,7 +358,7 @@
   "render": {
    "agent": "producer",
    "started": "2026-12-11T22:28:22+00:00",
-   "status": "failed",
+   "status": "done",
    "output": {
     "versions": [
      {
@@ -405,10 +405,530 @@
       },
       "what": "",
       "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [],
+      "retrieval": {
+       "beats": 6,
+       "above": 0,
+       "weak": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "reused": 0,
+       "share": 0.0
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 4.9
+       },
+       {
+        "scene": 1,
+        "start": 4.9,
+        "end": 8.033
+       },
+       {
+        "scene": 2,
+        "start": 8.033,
+        "end": 11.4
+       },
+       {
+        "scene": 3,
+        "start": 11.4,
+        "end": 14.333
+       },
+       {
+        "scene": 4,
+        "start": 14.333,
+        "end": 17.1
+       },
+       {
+        "scene": 5,
+        "start": 17.1,
+        "end": 21.367
+       }
+      ],
+      "sheet": "run-022-v2-sheet.jpg",
+      "poster": "run-022-v2.jpg",
+      "file": "run-022-v2.mp4",
+      "duration": 21.4,
+      "lufs": -15.0,
+      "words": [
+       [
+        {
+         "word": "Think",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "glass",
+         "start": 0.16,
+         "end": 0.52
+        },
+        {
+         "word": "skin",
+         "start": 0.52,
+         "end": 0.84
+        },
+        {
+         "word": "is",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "only",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "for",
+         "start": 1.24,
+         "end": 1.9
+        },
+        {
+         "word": "twenty-somethings?",
+         "start": 1.9,
+         "end": 2.56
+        },
+        {
+         "word": "Your",
+         "start": 2.56,
+         "end": 2.88
+        },
+        {
+         "word": "night",
+         "start": 2.88,
+         "end": 3.12
+        },
+        {
+         "word": "routine",
+         "start": 3.12,
+         "end": 3.68
+        },
+        {
+         "word": "says",
+         "start": 3.68,
+         "end": 3.96
+        },
+        {
+         "word": "otherwise.",
+         "start": 3.96,
+         "end": 4.565
+        }
+       ],
+       [
+        {
+         "word": "Start",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "by",
+         "start": 0.28,
+         "end": 0.48
+        },
+        {
+         "word": "washing",
+         "start": 0.48,
+         "end": 0.92
+        },
+        {
+         "word": "away",
+         "start": 0.92,
+         "end": 1.12
+        },
+        {
+         "word": "the",
+         "start": 1.12,
+         "end": 1.28
+        },
+        {
+         "word": "day",
+         "start": 1.28,
+         "end": 1.52
+        },
+        {
+         "word": "with",
+         "start": 1.52,
+         "end": 1.72
+        },
+        {
+         "word": "a",
+         "start": 1.72,
+         "end": 1.84
+        },
+        {
+         "word": "gentle",
+         "start": 1.84,
+         "end": 2.2
+        },
+        {
+         "word": "cleanse.",
+         "start": 2.2,
+         "end": 2.795
+        }
+       ],
+       [
+        {
+         "word": "Press",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "a",
+         "start": 0.16,
+         "end": 0.32
+        },
+        {
+         "word": "hydrating",
+         "start": 0.32,
+         "end": 0.8
+        },
+        {
+         "word": "toner",
+         "start": 0.8,
+         "end": 1.24
+        },
+        {
+         "word": "into",
+         "start": 1.24,
+         "end": 1.44
+        },
+        {
+         "word": "damp",
+         "start": 1.44,
+         "end": 1.8
+        },
+        {
+         "word": "skin",
+         "start": 1.8,
+         "end": 2.16
+        },
+        {
+         "word": "with",
+         "start": 2.16,
+         "end": 2.32
+        },
+        {
+         "word": "your",
+         "start": 2.32,
+         "end": 2.48
+        },
+        {
+         "word": "palms.",
+         "start": 2.48,
+         "end": 3.029
+        }
+       ],
+       [
+        {
+         "word": "Layer",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "a",
+         "start": 0.28,
+         "end": 0.44
+        },
+        {
+         "word": "light",
+         "start": 0.44,
+         "end": 0.64
+        },
+        {
+         "word": "essence,",
+         "start": 0.64,
+         "end": 1.16
+        },
+        {
+         "word": "and",
+         "start": 1.16,
+         "end": 1.32
+        },
+        {
+         "word": "let",
+         "start": 1.32,
+         "end": 1.52
+        },
+        {
+         "word": "each",
+         "start": 1.52,
+         "end": 1.72
+        },
+        {
+         "word": "layer",
+         "start": 1.72,
+         "end": 2.04
+        },
+        {
+         "word": "sink",
+         "start": 2.04,
+         "end": 2.32
+        },
+        {
+         "word": "in.",
+         "start": 2.32,
+         "end": 2.581
+        }
+       ],
+       [
+        {
+         "word": "Seal",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "it",
+         "start": 0.28,
+         "end": 0.4
+        },
+        {
+         "word": "all",
+         "start": 0.4,
+         "end": 0.56
+        },
+        {
+         "word": "in",
+         "start": 0.56,
+         "end": 0.72
+        },
+        {
+         "word": "with",
+         "start": 0.72,
+         "end": 0.84
+        },
+        {
+         "word": "a",
+         "start": 0.84,
+         "end": 1.1
+        },
+        {
+         "word": "serum",
+         "start": 1.1,
+         "end": 1.36
+        },
+        {
+         "word": "and",
+         "start": 1.36,
+         "end": 1.56
+        },
+        {
+         "word": "a",
+         "start": 1.56,
+         "end": 1.64
+        },
+        {
+         "word": "soft",
+         "start": 1.64,
+         "end": 2.0
+        },
+        {
+         "word": "cream.",
+         "start": 2.0,
+         "end": 2.432
+        }
+       ],
+       [
+        {
+         "word": "Repeat",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "this",
+         "start": 0.36,
+         "end": 0.64
+        },
+        {
+         "word": "each",
+         "start": 0.64,
+         "end": 0.96
+        },
+        {
+         "word": "night.",
+         "start": 0.96,
+         "end": 1.4
+        },
+        {
+         "word": "Follow",
+         "start": 1.4,
+         "end": 1.84
+        },
+        {
+         "word": "Korean",
+         "start": 1.84,
+         "end": 2.34
+        },
+        {
+         "word": "skincare",
+         "start": 2.34,
+         "end": 2.84
+        },
+        {
+         "word": "routines",
+         "start": 2.84,
+         "end": 3.4
+        },
+        {
+         "word": "for",
+         "start": 3.4,
+         "end": 3.6
+        },
+        {
+         "word": "more.",
+         "start": 3.6,
+         "end": 3.925
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "credits": [],
+    "poster": "run-022-v2.jpg",
+    "file": "run-022-v2.mp4",
+    "version": "v2",
+    "duration": "21.4 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.0 LUFS"
    },
-   "finished": "2026-12-11T22:28:24+00:00"
+   "finished": "2026-12-11T22:45:29+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T22:45:29+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Facts match the sources, Length, Footage match",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "The toner line ('press a hydrating toner into damp skin with your palms') adds application details the source never states, and the essence line adds 'light' and 'let each layer sink in', so those claims are unsupported.",
+      "pass": false
+     },
+     {
+      "name": "Length",
+      "detail": "21.4 s (target 25-60 s)",
+      "pass": false
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.0 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "detail": "0 of 6 clips match their shot. Weak: beat 1 \"woman in white robe standing at bathroom mirror warm light\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 2 \"woman washing her face with foam at a bathroom sink\" has no footage (3 clips rejected in a row); beat 3 \"hands pressing toner into cheeks dewy skin close-up\" has no footage (no clip at threshold: best scored 0.2706, needs 0.2777); beat 4 \"clear essence dropping from a glass dropper into a palm\" has no footage (no clip at the threshold passed the vision check); beat 5 \"woman smoothing white cream onto her cheek from a jar\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 6 \"woman with dewy glowing skin touching her cheek in soft light\" has no footage (no clip at threshold: best scored None, needs 0.2777)"
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-11T22:45:33+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T22:45:33+00:00",
+   "status": "done",
+   "output": {
+    "title": "Glass Skin After 40? A 5-Step Wind-Down Ritual",
+    "description": "Think glass skin is only for your twenties? This calm nighttime ritual shows how gentle cleansing, layered hydration, and a simple serum and cream finish can create a dewy glow. Repeat it nightly, and follow Korean skincare routines for more.\n\nSources:\nGlass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.: https://www.tiktok.com/@ariellelorre/video/7711805106655726879",
+    "tags": [
+     "glassskin",
+     "koreanskincare",
+     "skincareover40",
+     "nightroutine",
+     "hydrationlayering",
+     "kbeauty"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-11T22:45:35+00:00"
   }
  },
  "events": [
@@ -459,10 +979,234 @@
    "agent": "producer",
    "msg": "Stopped: Voice neutral not found in available voices",
    "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:44:13+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 6 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233400_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 1 \"woman in white robe standing at bathroom mirror warm light\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 1: woman in white robe standing at bathroom mirror warm light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0174",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Shot 2: rejected \"handwashing, hand, soap, lather, foam, water, faucet, sink, \" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: Two hands lathered with soap suds are being rubbed together under a chrome fauce; Lathered hands are rubbed together beside a chrome faucet above a white basin.; Soapy hands are washed under a running chrome faucet at a white sink.), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Shot 2: rejected \"hand, handwashing, faucet, sink, water, soap, hygiene, sanit\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A person rinses their hands under the running chrome faucet at a white sink.; The person rubs their hands together under the running faucet while water splash; The person's hands are blurred in motion over the sink next to the faucet and wh), 2 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Shot 2: rejected \"handwashing, hand, hygiene, soap, water, faucet, sink, bathr\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: Hands are being washed under running water from a chrome faucet over a white sin; Hands are rubbed together under the faucet stream above the white sink.; The hands have left the frame, leaving the faucet running into the empty white s), 3 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Shot 2: 3 clips rejected in a row; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 2: woman washing her face with foam at a bathroom sink",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0053",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 3 \"hands pressing toner into cheeks dewy skin close-up\": best score 0.2706 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 3: hands pressing toner into cheeks dewy skin close-up",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "3 unreadable (Pixabay 3); e.g. 0/mjpeg @ 0x6543f0f74fc0] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x6543f0f9ed80] Nothing was written into output file, because at least one of its streams received no packets.",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0095",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Shot 4: rejected \"skincare, beauty, cosmetic, facial roller, face massage, gua\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A jade roller and a jar of scrub sit on a white surface with a jade gua sha tool; The same skincare setup is framed slightly differently, with the roller tilted t; The camera has shifted so the jade gua sha tool is more prominent in the lower p), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Shot 4 \"clear essence dropping from a glass dropper into a palm\": no clip at the threshold passed the check; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 4: clear essence dropping from a glass dropper into a palm",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/03/210574_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 5 \"woman smoothing white cream onto her cheek from a jar\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 5: woman smoothing white cream onto her cheek from a jar",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/02/17/258799_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 6 \"woman with dewy glowing skin touching her cheek in soft light\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 6: woman with dewy glowing skin touching her cheek in soft light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Footage from 6 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "0 of 6 clips match their shot; weak: shots 1, 2, 3, 4, 5, 6",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 0 clips from ",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (11/12, 10/10, 10/10, 10/10, 10/11, 9/10 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:44:45+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:29+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 21.4 s, -15.0 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:29+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:33+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Facts match the sources, Length, Footage match",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:45:35+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
   }
  ],
  "ratings": {},
- "media": {},
+ "media": {
+  "v2": "run-022-v2.mp4"
+ },
  "brief": {
   "angle": "Glass skin after 40 is about a simple, calm order of steps and layering hydration, not a long product list. Frame it as a five-step wind-down ritual.",
   "hook": "Think glass skin is only for twenty-somethings? Your night routine says otherwise.",
@@ -573,7 +1317,7 @@
   "banned": [],
   "voice": "af_heart"
  },
- "updated": "2026-12-11T22:28:24+00:00",
+ "updated": "2026-12-11T22:45:35+00:00",
  "autoloop": {
   "hash": "d7e7fd2153e87c061242577594f14e9bc4173db4",
   "score": 1.368765,
@@ -581,18 +1325,25 @@
   "niche": "korean-skincare-routines"
  },
  "cost": {
-  "calls": 2,
-  "input_tokens": 2437,
-  "output_tokens": 281,
+  "calls": 13,
+  "input_tokens": 15847,
+  "output_tokens": 4565,
   "web_searches": 0,
-  "est_usd": 0.007684,
+  "est_usd": 0.019493,
   "by_model": {
    "claude-sonnet-5-5": {
-    "calls": 2,
-    "input_tokens": 2437,
-    "output_tokens": 281,
+    "calls": 4,
+    "input_tokens": 3450,
+    "output_tokens": 955,
     "web_searches": 0,
-    "est_usd": 0.007684
+    "est_usd": 0.01645
+   },
+   "claude-haiku-5-5": {
+    "calls": 9,
+    "input_tokens": 12397,
+    "output_tokens": 3610,
+    "web_searches": 0,
+    "est_usd": 0.003043
    }
   },
   "by_stage": {
@@ -609,10 +1360,2329 @@
     "output_tokens": 190,
     "web_searches": 0,
     "est_usd": 0.00565
+   },
+   "footage": {
+    "calls": 9,
+    "input_tokens": 12397,
+    "output_tokens": 3610,
+    "web_searches": 0,
+    "est_usd": 0.003043
+   },
+   "qa": {
+    "calls": 1,
+    "input_tokens": 507,
+    "output_tokens": 508,
+    "web_searches": 0,
+    "est_usd": 0.006094
+   },
+   "package": {
+    "calls": 1,
+    "input_tokens": 506,
+    "output_tokens": 166,
+    "web_searches": 0,
+    "est_usd": 0.002672
    }
   },
   "providers": [
    "claude"
   ]
+ },
+ "retrieval": {
+  "0": {
+   "target": "woman in white robe standing at bathroom mirror warm light",
+   "query": "woman bathrobe bathroom mirror",
+   "retry_query": "woman white robe",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:233400",
+     "source": "Pixabay",
+     "title": "couple, intimacy, romance, relationship, touch, hand, leg, knee, barefoot, bathr",
+     "url": "https://pixabay.com/videos/id-233400/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233400_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:159310",
+     "source": "Pixabay",
+     "title": "rainbow, cloud, sky, reflection, water, sunset, orange, golden, horizon, landsca",
+     "url": "https://pixabay.com/videos/id-159310/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/04/17/159310-818469335_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:205001",
+     "source": "Pixabay",
+     "title": "candle, spa, relaxation, meditation, bathroom, interior, towel, houseplant, mirr",
+     "url": "https://pixabay.com/videos/id-205001/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/21/205001-926015670_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/03/210574_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:3967",
+     "source": "Pixabay",
+     "title": "bathroom, bathtub, freestanding bathtub, interior design, modern, luxury, window",
+     "url": "https://pixabay.com/videos/id-3967/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/07/23/3967-175963622_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:39292",
+     "source": "Pixabay",
+     "title": "man, silhouette, window, curtain, bathrobe, standing, looking-outside, back-view",
+     "url": "https://pixabay.com/videos/id-39292/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/05/17/39292-422630811_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:34210",
+     "source": "Pixabay",
+     "title": "hand, handwashing, faucet, sink, water, soap, hygiene, sanitation, cleanliness, ",
+     "url": "https://pixabay.com/videos/id-34210/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/03/24/34210-400954431_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:79155",
+     "source": "Pixabay",
+     "title": "mother, baby, infant, parenthood, motherhood, toothbrush, toothbrushing, oral-hy",
+     "url": "https://pixabay.com/videos/id-79155/",
+     "duration": 36.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/06/27/79155-568265335_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:5154",
+     "source": "Pixabay",
+     "title": "disco ball, mirror ball, disco, retro, music, nightclub, dance, light ray, beaut",
+     "url": "https://pixabay.com/videos/id-5154/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/13/5154-183300180_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:167505",
+     "source": "Pixabay",
+     "title": "woman, silhouette, meditation, yoga, lotus position, lake, sunset, reflection, c",
+     "url": "https://pixabay.com/videos/id-167505/",
+     "duration": 59.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/06/16/167505-837077523_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:135157",
+     "source": "Pixabay",
+     "title": "woman, squat, gym, fitness, workout, exercise, bodyweight, strength, training, s",
+     "url": "https://pixabay.com/videos/id-135157/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/10/16/135157-761273549_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman bathrobe bathroom mirror",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/04/27/209634_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:236257",
+     "source": "Pixabay",
+     "title": "woman, model, flowers, modeling, fashion, pose, posing, beauty, style, black and",
+     "url": "https://pixabay.com/videos/id-236257/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/10/13/236257_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:359535",
+     "source": "Pixabay",
+     "title": "bird, blue-and-white fly, cyanoptila cyanomelana, male, whisper, territorial cla",
+     "url": "https://pixabay.com/videos/id-359535/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/06/20/359535_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:336603",
+     "source": "Pixabay",
+     "title": "winter, snow, nature, cold, frost, trees, snowy, tree, white, icy, frozen, wintr",
+     "url": "https://pixabay.com/videos/id-336603/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/02/25/336603_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:170654",
+     "source": "Pixabay",
+     "title": "angel, wing, woman, white robe, book, reading, fantasy, garden, pond, reflection",
+     "url": "https://pixabay.com/videos/id-170654/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/08/170654-843752691_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:35066",
+     "source": "Pixabay",
+     "title": "statue, sculpture, marble, classical, ancient, Greek, Roman, goddess, mythology,",
+     "url": "https://pixabay.com/videos/id-35066/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/05/35066-405620813_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:145738",
+     "source": "Pixabay",
+     "title": "judge, justice, law, scales of justice, gavel, woman, lawyer, legal, balance, fa",
+     "url": "https://pixabay.com/videos/id-145738/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/01/08/145738-787427540_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:149477",
+     "source": "Pixabay",
+     "title": "woman, chocolate, bed, robe, joy",
+     "url": "https://pixabay.com/videos/id-149477/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/05/149477-796096126_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:186824",
+     "source": "Pixabay",
+     "title": "AI-generated, woman, meditation, lotus-position, crown, robe, temple, flower, bl",
+     "url": "https://pixabay.com/videos/id-186824/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/10/28/186824-879050049_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43238",
+     "source": "Pixabay",
+     "title": "man, reading, book, page-turning, traditional-robe, Chinese-culture, tea-culture",
+     "url": "https://pixabay.com/videos/id-43238/",
+     "duration": 46.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/27/43238-435970498_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:148597",
+     "source": "Pixabay",
+     "title": "woman, walking, beach, sea, rock, shoreline, wave, white dress, long hair, back ",
+     "url": "https://pixabay.com/videos/id-148597/",
+     "duration": 26.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/01/30/148597-794221559_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:443",
+     "source": "Pixabay",
+     "title": "Buddhist monk, monk, Buddhism, temple, monastery, prayer, spirituality, religion",
+     "url": "https://pixabay.com/videos/id-443/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/13/443-136216085_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1670",
+     "source": "Pixabay",
+     "title": "woman, dancer, dance, car, white car, auto show, car exhibition, model, fashion,",
+     "url": "https://pixabay.com/videos/id-1670/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman white robe",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/12/12/1670-148708866_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "1": {
+   "target": "woman washing her face with foam at a bathroom sink",
+   "query": "woman washing face sink",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.3316,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:271",
+     "source": "Pixabay",
+     "title": "washbasin, plug hole, drain, efflux, sink, basin, lavatory, wash-bowl, water, fl",
+     "url": "https://pixabay.com/videos/id-271/",
+     "duration": 28.0,
+     "motion": 0.00883,
+     "score": null,
+     "rejected": "static",
+     "query": "woman washing face sink"
+    },
+    {
+     "id": "pb:38116",
+     "source": "Pixabay",
+     "title": "dishwashing, dish, washing, hand, sponge, suds, sink, kitchen, glass, cup, bowl,",
+     "url": "https://pixabay.com/videos/id-38116/",
+     "duration": 60.0,
+     "motion": 0.01398,
+     "score": null,
+     "rejected": "static",
+     "query": "woman washing face sink"
+    },
+    {
+     "id": "pb:5629",
+     "source": "Pixabay",
+     "title": "dishwashing, glass, cup, hand, faucet, running-water, rinsing, washing, kitchen,",
+     "url": "https://pixabay.com/videos/id-5629/",
+     "duration": 18.0,
+     "motion": 0.02796,
+     "score": 0.2382,
+     "rejected": null,
+     "query": "woman washing face sink",
+     "scores": [
+      0.2171,
+      0.2382,
+      0.219,
+      0.2168
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:34817",
+     "source": "Pixabay",
+     "title": "handwashing, hand, soap, lather, hygiene, faucet, water, sink, bathroom, rinsing",
+     "url": "https://pixabay.com/videos/id-34817/",
+     "duration": 56.0,
+     "motion": 0.01481,
+     "score": null,
+     "rejected": "static",
+     "query": "woman washing face sink"
+    },
+    {
+     "id": "pb:34211",
+     "source": "Pixabay",
+     "title": "handwashing, hand, soap, lather, foam, water, faucet, sink, hygiene, cleanliness",
+     "url": "https://pixabay.com/videos/id-34211/",
+     "duration": 10.0,
+     "motion": 0.05995,
+     "score": 0.3316,
+     "rejected": "not confirmed after cut",
+     "query": "woman washing face sink",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       0,
+       0,
+       1637,
+       1080
+      ],
+      "subject": [
+       0,
+       0,
+       1462,
+       1059
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.35,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         0,
+         0,
+         1637,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 12,
+        "frames_with_subject": 2,
+        "weak_detection": true,
+        "subject": [
+         0,
+         0,
+         1462,
+         1059
+        ],
+        "subject_visible": true,
+        "keep": [
+         0,
+         0,
+         1462,
+         1059
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3316,
+      0.3117,
+      0.3252,
+      0.2832
+     ],
+     "best_t": 2.0,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "Two hands lathered with soap suds are being rubbed together under a chrome fauce",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "Lathered hands are rubbed together beside a chrome faucet above a white basin.",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "Soapy hands are washed under a running chrome faucet at a white sink.",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.15,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.2
+      ]
+     }
+    },
+    {
+     "id": "pb:51807",
+     "source": "Pixabay",
+     "title": "handwashing, hand, hygiene, soap, water, faucet, sink, bathroom, washing, rinsin",
+     "url": "https://pixabay.com/videos/id-51807/",
+     "duration": 51.0,
+     "motion": 0.03781,
+     "score": 0.3141,
+     "rejected": "not confirmed after cut",
+     "query": "woman washing face sink",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       0,
+       0,
+       1538,
+       1080
+      ],
+      "subject": [
+       0,
+       0,
+       1373,
+       1033
+      ],
+      "source": [
+       2048,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.35,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         0,
+         0,
+         1538,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 12,
+        "frames_with_subject": 4,
+        "weak_detection": true,
+        "subject": [
+         0,
+         0,
+         1373,
+         1033
+        ],
+        "subject_visible": true,
+        "keep": [
+         0,
+         0,
+         1373,
+         1033
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3141,
+      0.3115,
+      0.3113,
+      0.2863
+     ],
+     "best_t": 10.2,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.2,
+        "raw_score": 0.2,
+        "subject_visible": "no",
+        "seen": "Hands are being washed under running water from a chrome faucet over a white sin",
+        "things": [
+         "hands",
+         "sink",
+         "faucet",
+         "running water",
+         "soap dispenser",
+         "teal wall",
+         "blue towel"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "Hands are rubbed together under the faucet stream above the white sink.",
+        "things": [
+         "hands",
+         "running water",
+         "faucet",
+         "sink",
+         "blue soap bottle",
+         "teal wall"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.05,
+        "raw_score": 0.05,
+        "subject_visible": "no",
+        "seen": "The hands have left the frame, leaving the faucet running into the empty white s",
+        "things": [
+         "sink",
+         "running water",
+         "faucet",
+         "soap dispenser",
+         "teal wall",
+         "blue towel"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.15,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.2
+      ]
+     }
+    },
+    {
+     "id": "pb:11604",
+     "source": "Pixabay",
+     "title": "collard greens, leafy vegetable, green, vegetable, washing, rinsing, faucet, sin",
+     "url": "https://pixabay.com/videos/id-11604/",
+     "duration": 44.0,
+     "motion": 0.04425,
+     "score": 0.2281,
+     "rejected": null,
+     "query": "woman washing face sink",
+     "scores": [
+      0.2281,
+      0.1174,
+      0.0927,
+      0.1213
+     ],
+     "best_t": 8.8
+    },
+    {
+     "id": "pb:34209",
+     "source": "Pixabay",
+     "title": "hand, handwashing, soap, lather, foam, sink, faucet, hygiene, sanitation, washin",
+     "url": "https://pixabay.com/videos/id-34209/",
+     "duration": 10.0,
+     "motion": 0.07293,
+     "score": 0.3126,
+     "rejected": null,
+     "query": "woman washing face sink",
+     "scores": [
+      0.3017,
+      0.2956,
+      0.3126,
+      0.2913
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:34210",
+     "source": "Pixabay",
+     "title": "hand, handwashing, faucet, sink, water, soap, hygiene, sanitation, cleanliness, ",
+     "url": "https://pixabay.com/videos/id-34210/",
+     "duration": 18.0,
+     "motion": 0.03319,
+     "score": 0.3246,
+     "rejected": "not confirmed after cut",
+     "query": "woman washing face sink",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       546,
+       0,
+       1374,
+       1080
+      ],
+      "subject": [
+       693,
+       4,
+       1919,
+       1068
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.35,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         546,
+         0,
+         1374,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 12,
+        "frames_with_subject": 5,
+        "weak_detection": true,
+        "subject": [
+         693,
+         4,
+         1919,
+         1068
+        ],
+        "subject_visible": true,
+        "keep": [
+         693,
+         4,
+         1919,
+         1068
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3095,
+      0.323,
+      0.3044,
+      0.3246
+     ],
+     "best_t": 14.4,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "A person rinses their hands under the running chrome faucet at a white sink.",
+        "things": [
+         "sink",
+         "person's hands",
+         "chrome faucet",
+         "running water stream",
+         "drain",
+         "white soap dispenser",
+         "white sleeve"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "The person rubs their hands together under the running faucet while water splash",
+        "things": [
+         "person's hands",
+         "sink",
+         "chrome faucet",
+         "running water stream",
+         "drain",
+         "white soap dispenser",
+         "white sleeve"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.12,
+        "raw_score": 0.12,
+        "subject_visible": "no",
+        "seen": "The person's hands are blurred in motion over the sink next to the faucet and wh",
+        "things": [
+         "sink",
+         "person's arms and hands",
+         "chrome faucet",
+         "white soap dispenser",
+         "drain",
+         "white sleeve"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.15,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible; only a soft gray blurred border framing the sc",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.2
+      ]
+     }
+    },
+    {
+     "id": "pb:33742",
+     "source": "Pixabay",
+     "title": "handwashing, hand, soap, water, faucet, sink, hygiene, cleaning, lather, washing",
+     "url": "https://pixabay.com/videos/id-33742/",
+     "duration": 32.0,
+     "motion": 0.03921,
+     "score": 0.2826,
+     "rejected": null,
+     "query": "woman washing face sink",
+     "scores": [
+      0.2639,
+      0.2565,
+      0.2528,
+      0.2826
+     ],
+     "best_t": 25.6
+    },
+    {
+     "id": "pb:25310",
+     "source": "Pixabay",
+     "title": "hand, handwashing, water, faucet, tap, sink, bathroom, hygiene, cleanliness, per",
+     "url": "https://pixabay.com/videos/id-25310/",
+     "duration": 12.0,
+     "motion": 0.03698,
+     "score": 0.3036,
+     "rejected": null,
+     "query": "woman washing face sink",
+     "scores": [
+      0.2563,
+      0.3036,
+      0.2811,
+      0.2921
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:2348",
+     "source": "Pixabay",
+     "title": "sink, basin, drain, plug, drain-stopper, water, stream, flowing, splash, plumbin",
+     "url": "https://pixabay.com/videos/id-2348/",
+     "duration": 41.0,
+     "motion": 0.0755,
+     "score": 0.2317,
+     "rejected": null,
+     "query": "woman washing face sink",
+     "scores": [
+      0.2187,
+      0.2261,
+      0.2317,
+      0.1977
+     ],
+     "best_t": 24.6
+    }
+   ],
+   "weak_reason": "quality cap"
+  },
+  "2": {
+   "target": "hands pressing toner into cheeks dewy skin close-up",
+   "query": "applying toner palms face",
+   "retry_query": "hands pressing toner",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2706,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:152853",
+     "source": "Pixabay",
+     "title": "palm tree, palm canopy, palm frond, tropical, tree, foliage, swaying, breeze, bl",
+     "url": "https://pixabay.com/videos/id-152853/",
+     "duration": 7.0,
+     "motion": 0.00944,
+     "score": 0.0813,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.0797,
+      0.0739,
+      0.0813,
+      0.0741
+     ],
+     "best_t": 4.2
+    },
+    {
+     "id": "pb:136608",
+     "source": "Pixabay",
+     "title": "palm tree, date palm, palm frond, leaf, blue sky, clear sky, tropical, greenery,",
+     "url": "https://pixabay.com/videos/id-136608/",
+     "duration": 37.0,
+     "motion": 0.02186,
+     "score": 0.0476,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.0396,
+      0.0408,
+      0.0476,
+      0.0461
+     ],
+     "best_t": 22.2
+    },
+    {
+     "id": "pb:197529",
+     "source": "Pixabay",
+     "title": "couple, sunset, tree, palm tree, nature, sky, lanzarote, canary islands",
+     "url": "https://pixabay.com/videos/id-197529/",
+     "duration": 26.0,
+     "motion": 0.00286,
+     "score": null,
+     "rejected": "static",
+     "query": "applying toner palms face"
+    },
+    {
+     "id": "pb:161446",
+     "source": "Pixabay",
+     "title": "palm, palm frond, leaf, foliage, tropical, green, canopy, sunlight, blue sky, br",
+     "url": "https://pixabay.com/videos/id-161446/",
+     "duration": 48.0,
+     "motion": 0.03172,
+     "score": 0.0611,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.0564,
+      0.0399,
+      0.0575,
+      0.0611
+     ],
+     "best_t": 38.4
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.2706,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.2706,
+      0.2681,
+      0.2516,
+      0.2617
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.2684,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.2559,
+      0.2632,
+      0.2426,
+      0.2684
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:218714",
+     "source": "Pixabay",
+     "title": "palm tree, palm frond, silhouette, sunset, golden hour, water, reflection, sunli",
+     "url": "https://pixabay.com/videos/id-218714/",
+     "duration": 59.0,
+     "motion": 0.01109,
+     "score": 0.065,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.039,
+      0.046,
+      0.065,
+      0.0576
+     ],
+     "best_t": 35.4
+    },
+    {
+     "id": "pb:41897",
+     "source": "Pixabay",
+     "title": "palm tree, coconut palm, beach, ocean, sea, turquoise water, white sand, tropica",
+     "url": "https://pixabay.com/videos/id-41897/",
+     "duration": 19.0,
+     "motion": 0.00522,
+     "score": null,
+     "rejected": "static",
+     "query": "applying toner palms face"
+    },
+    {
+     "id": "pb:363",
+     "source": "Pixabay",
+     "title": "palms, palm trees, wind, breeze, breath of air, holiday, tree, palm leaf, nature",
+     "url": "https://pixabay.com/videos/id-363/",
+     "duration": 12.0,
+     "motion": 0.04544,
+     "score": 0.073,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.073,
+      0.0653,
+      0.0698,
+      0.0627
+     ],
+     "best_t": 2.4
+    },
+    {
+     "id": "pb:135540",
+     "source": "Pixabay",
+     "title": "ocean, wave, beach, coastline, palm tree, tropical, aerial view, drone, turquois",
+     "url": "https://pixabay.com/videos/id-135540/",
+     "duration": 15.0,
+     "motion": 0.01814,
+     "score": 0.0108,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.0108,
+      0.0031,
+      -0.023,
+      -0.0239
+     ],
+     "best_t": 3.0
+    },
+    {
+     "id": "pb:191354",
+     "source": "Pixabay",
+     "title": "mountain, tropical forest, palm tree, aerial view, drone, rainforest, jungle, la",
+     "url": "https://pixabay.com/videos/id-191354/",
+     "duration": 7.0,
+     "motion": 0.00551,
+     "score": 0.007,
+     "rejected": null,
+     "query": "applying toner palms face",
+     "scores": [
+      0.007,
+      0.0002,
+      -0.001,
+      -0.0059
+     ],
+     "best_t": 1.4
+    },
+    {
+     "id": "pb:200427",
+     "source": "Pixabay",
+     "title": "bird, bee-eater, green bee-eater, Thailand, tropical, perch, wire, long-tail, fe",
+     "url": "https://pixabay.com/videos/id-200427/",
+     "duration": 29.0,
+     "motion": 0.0043,
+     "score": null,
+     "rejected": "static",
+     "query": "applying toner palms face"
+    },
+    {
+     "id": "pb:212710",
+     "source": "Pixabay",
+     "title": "blue flame, fire, flame, animated, 2D animation, cartoon, illustration, hand-dra",
+     "url": "https://pixabay.com/videos/id-212710/",
+     "duration": 15.0,
+     "motion": 0.05649,
+     "score": 0.1318,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1291,
+      0.1258,
+      0.1302,
+      0.1318
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:43653",
+     "source": "Pixabay",
+     "title": "dough, hand, pressing, flattening, flour, baking, baker, bakery, pastry, bread, ",
+     "url": "https://pixabay.com/videos/id-43653/",
+     "duration": 13.0,
+     "motion": 0.02357,
+     "score": 0.228,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1946,
+      0.228,
+      0.1915,
+      0.191
+     ],
+     "best_t": 5.2
+    },
+    {
+     "id": "pb:73847",
+     "source": "Pixabay",
+     "title": "sand, hand, beach, dessert, sea, live wallpaper",
+     "url": "https://pixabay.com/videos/id-73847/",
+     "duration": 14.0,
+     "motion": 0.01312,
+     "score": 0.2273,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1999,
+      0.1926,
+      0.2068,
+      0.2273
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:51136",
+     "source": "Pixabay",
+     "title": "coffee, french press, coffee maker, plunger, brewing, pressing, hand, coffee pre",
+     "url": "https://pixabay.com/videos/id-51136/",
+     "duration": 18.0,
+     "motion": 0.01261,
+     "score": 0.1484,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1142,
+      0.13,
+      0.1422,
+      0.1484
+     ],
+     "best_t": 14.4
+    },
+    {
+     "id": "pb:4952",
+     "source": "Pixabay",
+     "title": "writing, notebook, diary, pen, hand, teddy bear, plush toy, sticky note, bookmar",
+     "url": "https://pixabay.com/videos/id-4952/",
+     "duration": 16.0,
+     "motion": 0.01249,
+     "score": 0.1357,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1191,
+      0.127,
+      0.1302,
+      0.1357
+     ],
+     "best_t": 12.8
+    },
+    {
+     "id": "pb:7549",
+     "source": "Pixabay",
+     "title": "clock, analog clock, wall clock, clock face, clock hand, Roman numeral, time, ti",
+     "url": "https://pixabay.com/videos/id-7549/",
+     "duration": 10.0,
+     "motion": 0.00395,
+     "score": null,
+     "rejected": "static",
+     "query": "hands pressing toner"
+    },
+    {
+     "id": "pb:152798",
+     "source": "Pixabay",
+     "title": "couple, holding hands, love, romance, relationship, affection, walk, street, cit",
+     "url": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0,
+     "motion": 0.0222,
+     "score": 0.1291,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1145,
+      0.1096,
+      0.1291,
+      0.1114
+     ],
+     "best_t": 16.2
+    },
+    {
+     "id": "pb:129422",
+     "source": "Pixabay",
+     "title": "open hand, outstretched hand, helping hand, hello, offering, invitation, gesture",
+     "url": "https://pixabay.com/videos/id-129422/",
+     "duration": 8.0,
+     "motion": 0.0057,
+     "score": 0.2141,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1881,
+      0.1989,
+      0.2095,
+      0.2141
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:502",
+     "source": "Pixabay",
+     "title": "button, push-button, red, press, pressing, switch, control, activation, click, 3",
+     "url": "https://pixabay.com/videos/id-502/",
+     "duration": 3.0,
+     "motion": 0.00514,
+     "score": null,
+     "rejected": "static",
+     "query": "hands pressing toner"
+    },
+    {
+     "id": "pb:58142",
+     "source": "Pixabay",
+     "title": "woman, hand, touch, pink, zinnia, flower, flower field, garden, nature, bloom, p",
+     "url": "https://pixabay.com/videos/id-58142/",
+     "duration": 13.0,
+     "motion": 0.07412,
+     "score": 0.1874,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1794,
+      0.1874,
+      0.1822,
+      0.1718
+     ],
+     "best_t": 5.2
+    },
+    {
+     "id": "pb:43559",
+     "source": "Pixabay",
+     "title": "laptop, keyboard, typing, hand, computer, technology, work, office, internet, wr",
+     "url": "https://pixabay.com/videos/id-43559/",
+     "duration": 18.0,
+     "motion": 0.0357,
+     "score": 0.1522,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.1375,
+      0.1311,
+      0.1463,
+      0.1522
+     ],
+     "best_t": 14.4
+    },
+    {
+     "id": "pb:129427",
+     "source": "Pixabay",
+     "title": "woman, businesswoman, headache, stress, work, career, close-up, employee, facial",
+     "url": "https://pixabay.com/videos/id-129427/",
+     "duration": 11.0,
+     "motion": 0.01661,
+     "score": 0.2508,
+     "rejected": null,
+     "query": "hands pressing toner",
+     "scores": [
+      0.2508,
+      0.2424,
+      0.2404,
+      0.2399
+     ],
+     "best_t": 2.2
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "3": {
+   "target": "clear essence dropping from a glass dropper into a palm",
+   "query": "essence dropper skincare closeup",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2805,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:204214",
+     "source": "Pixabay",
+     "title": "skincare, cleansing, face, facial-treatment, beauty, spa, esthetician, relaxatio",
+     "url": "https://pixabay.com/videos/id-204214/",
+     "duration": 10.0,
+     "motion": 0.01529,
+     "score": 0.2063,
+     "rejected": null,
+     "query": "essence dropper skincare closeup",
+     "scores": [
+      0.1892,
+      0.1882,
+      0.1979,
+      0.2063
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:210846",
+     "source": "Pixabay",
+     "title": "skincare, beauty, cosmetic, facial roller, face massage, gua sha, facial massage",
+     "url": "https://pixabay.com/videos/id-210846/",
+     "duration": 8.0,
+     "motion": 0.01012,
+     "score": 0.2805,
+     "rejected": "not confirmed after cut",
+     "query": "essence dropper skincare closeup",
+     "reframe": {
+      "mode": "crop",
+      "found": "object",
+      "crop": [
+       0,
+       0,
+       1080,
+       1920
+      ],
+      "subject": [
+       2,
+       394,
+       1057,
+       1596
+      ],
+      "source": [
+       1080,
+       1920
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.35,
+        "mode": "crop",
+        "found": "object",
+        "crop": [
+         0,
+         0,
+         1080,
+         1920
+        ],
+        "path": [
+         [
+          0.0,
+          0,
+          0
+         ],
+         [
+          0.073,
+          0,
+          0
+         ],
+         [
+          0.593,
+          0,
+          0
+         ],
+         [
+          1.113,
+          0,
+          0
+         ],
+         [
+          1.633,
+          0,
+          0
+         ],
+         [
+          2.153,
+          0,
+          0
+         ],
+         [
+          2.673,
+          0,
+          0
+         ],
+         [
+          3.193,
+          0,
+          0
+         ],
+         [
+          3.713,
+          0,
+          0
+         ],
+         [
+          4.233,
+          0,
+          0
+         ],
+         [
+          4.753,
+          0,
+          0
+         ],
+         [
+          5.273,
+          0,
+          0
+         ],
+         [
+          5.346,
+          0,
+          0
+         ]
+        ],
+        "tracked": false,
+        "hands_kept": 2,
+        "frames": 11,
+        "frames_with_subject": 10,
+        "weak_detection": false,
+        "subject": [
+         2,
+         394,
+         1057,
+         1596
+        ],
+        "subject_visible": true,
+        "keep": [
+         2,
+         394,
+         1057,
+         1596
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2531,
+      0.2805,
+      0.2603,
+      0.2789
+     ],
+     "best_t": 3.2,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A jade roller and a jar of scrub sit on a white surface with a jade gua sha tool",
+        "things": [
+         "jade facial roller with gold metal frame",
+         "clear jar of body scrub",
+         "green jade gua sha tool at bottom right",
+         "blurred amber glass bottle at bottom left",
+         "round mirror at top left",
+         "black-lidded container at top right edge"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "The same skincare setup is framed slightly differently, with the roller tilted t",
+        "things": [
+         "jade facial roller with gold metal frame",
+         "clear jar of body scrub",
+         "green jade gua sha tool at bottom right",
+         "blurred amber glass bottle at bottom left",
+         "round mirror at top left",
+         "black-lidded container at top right edge"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "The camera has shifted so the jade gua sha tool is more prominent in the lower p",
+        "things": [
+         "jade facial roller with gold metal frame",
+         "green jade gua sha tool at bottom",
+         "clear jar of body scrub",
+         "blurred amber glass bottle at bottom left",
+         "round mirror at top left",
+         "black-lidded container at top right edge"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.1,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.2
+      ]
+     }
+    },
+    {
+     "id": "pb:280605",
+     "source": "Pixabay",
+     "title": "glowing skin, radiant face, skincare beauty, healthy skin, young woman, soft lig",
+     "url": "https://pixabay.com/videos/id-280605/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "essence dropper skincare closeup",
+     "error": "0/mjpeg @ 0x6543f0f74fc0] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x6543f0f9ed80] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:203733",
+     "source": "Pixabay",
+     "title": "woman, face, portrait, close-up, beauty, makeup, closed-eye, eyelash, eyebrow, l",
+     "url": "https://pixabay.com/videos/id-203733/",
+     "duration": 5.0,
+     "motion": 0.00848,
+     "score": null,
+     "rejected": "static",
+     "query": "essence dropper skincare closeup"
+    },
+    {
+     "id": "pb:387855",
+     "source": "Pixabay",
+     "title": "rose, dew, bokeh, droplets, nature, bloom, blossom, flora, flower, plant, petals",
+     "url": "https://pixabay.com/videos/id-387855/",
+     "duration": 5.0,
+     "motion": 0.02486,
+     "score": 0.1068,
+     "rejected": null,
+     "query": "essence dropper skincare closeup",
+     "scores": [
+      0.0983,
+      0.1049,
+      0.1029,
+      0.1068
+     ],
+     "best_t": 4.0
+    },
+    {
+     "id": "pb:150875",
+     "source": "Pixabay",
+     "title": "amethyst, crystal, purple, closeup, mineral, geology, amethyst quartz, quartz",
+     "url": "https://pixabay.com/videos/id-150875/",
+     "duration": 8.0,
+     "motion": 0.03851,
+     "score": 0.1493,
+     "rejected": null,
+     "query": "essence dropper skincare closeup",
+     "scores": [
+      0.1418,
+      0.1493,
+      0.1458,
+      0.1384
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.1674,
+     "rejected": null,
+     "query": "essence dropper skincare closeup",
+     "scores": [
+      0.1501,
+      0.1604,
+      0.1242,
+      0.1674
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.1756,
+     "rejected": null,
+     "query": "essence dropper skincare closeup",
+     "scores": [
+      0.1756,
+      0.1494,
+      0.1418,
+      0.1463
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:42963",
+     "source": "Pixabay",
+     "title": "man, skincare, moisturizer, face, application, grooming, mirror, reflection, fac",
+     "url": "https://pixabay.com/videos/id-42963/",
+     "duration": 29.0,
+     "motion": 0.03717,
+     "score": 0.1906,
+     "rejected": null,
+     "query": "essence dropper skincare closeup",
+     "scores": [
+      0.1849,
+      0.1906,
+      0.1746,
+      0.1753
+     ],
+     "best_t": 11.6
+    },
+    {
+     "id": "pb:292363",
+     "source": "Pixabay",
+     "title": "mushroom, fungus, nature, forest, macro, closeup",
+     "url": "https://pixabay.com/videos/id-292363/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "essence dropper skincare closeup",
+     "error": "0/mjpeg @ 0x55aa29f2b140] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x55aa29f4df00] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:292366",
+     "source": "Pixabay",
+     "title": "mushroom, fungus, nature, forest, macro, closeup, ant, insect",
+     "url": "https://pixabay.com/videos/id-292366/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "essence dropper skincare closeup",
+     "error": "0/mjpeg @ 0x606e54bb8140] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x606e54bdaf00] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:4933",
+     "source": "Pixabay",
+     "title": "aflame, alight, background, banner, bright, burn, candle, closeup, combustion, e",
+     "url": "https://pixabay.com/videos/id-4933/",
+     "duration": 33.0,
+     "motion": 0.00317,
+     "score": null,
+     "rejected": "static",
+     "query": "essence dropper skincare closeup"
+    }
+   ],
+   "weak_reason": "no clip passed the check"
+  },
+  "4": {
+   "target": "woman smoothing white cream onto her cheek from a jar",
+   "query": "applying moisturizer cream face",
+   "retry_query": "woman smoothing white",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/03/210574_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/04/27/209634_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:42963",
+     "source": "Pixabay",
+     "title": "man, skincare, moisturizer, face, application, grooming, mirror, reflection, fac",
+     "url": "https://pixabay.com/videos/id-42963/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/23/42963-434316724_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:20935",
+     "source": "Pixabay",
+     "title": "tulip, dew, waterdrop, flower, plant, garden, bloom, white, cream, petal, spring",
+     "url": "https://pixabay.com/videos/id-20935/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/01/25/20935-316083741_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:103254",
+     "source": "Pixabay",
+     "title": "skincare, body lotion, cream, moisturizer, moisturizing, shoulder, arm, skin, wo",
+     "url": "https://pixabay.com/videos/id-103254/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/01/03/103254-662114533_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:204803",
+     "source": "Pixabay",
+     "title": "peony, flower, white, petal, bloom, close-up, macro, floral, blossom, cream, sof",
+     "url": "https://pixabay.com/videos/id-204803/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/20/204803-925552205_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:150872",
+     "source": "Pixabay",
+     "title": "kitten, cat, feline, blue-eye, close-up, portrait, face, whisker, fur, cream-col",
+     "url": "https://pixabay.com/videos/id-150872/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/15/150872-799327599_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:24105",
+     "source": "Pixabay",
+     "title": "flower, scabious, bloom, blossom, plant, wildflower, purple, green, petal, flowe",
+     "url": "https://pixabay.com/videos/id-24105/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/05/31/24105-340394810_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:120616",
+     "source": "Pixabay",
+     "title": "woman, sunscreen, sun protection, sunscreen spray, leg, skin care, pool, swimmin",
+     "url": "https://pixabay.com/videos/id-120616/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/06/17/120616-721759630_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:16230",
+     "source": "Pixabay",
+     "title": "cat, domestic cat, feline, pet, sleeping, animal, resting, nap, relaxed, close-u",
+     "url": "https://pixabay.com/videos/id-16230/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/05/15/16230-270577464_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:113878",
+     "source": "Pixabay",
+     "title": "woman, skincare, skincare routine, face, facial cleansing, towel, moisturizer, l",
+     "url": "https://pixabay.com/videos/id-113878/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/04/14/113878-699653931_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:252951",
+     "source": "Pixabay",
+     "title": "ice cream, meal, dessert, yummy, food, cute, sin",
+     "url": "https://pixabay.com/videos/id-252951/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying moisturizer cream face",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/01/16/252951_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:236257",
+     "source": "Pixabay",
+     "title": "woman, model, flowers, modeling, fashion, pose, posing, beauty, style, black and",
+     "url": "https://pixabay.com/videos/id-236257/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/10/13/236257_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:359535",
+     "source": "Pixabay",
+     "title": "bird, blue-and-white fly, cyanoptila cyanomelana, male, whisper, territorial cla",
+     "url": "https://pixabay.com/videos/id-359535/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/06/20/359535_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:336603",
+     "source": "Pixabay",
+     "title": "winter, snow, nature, cold, frost, trees, snowy, tree, white, icy, frozen, wintr",
+     "url": "https://pixabay.com/videos/id-336603/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/02/25/336603_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:231762",
+     "source": "Pixabay",
+     "title": "couple, love, romance, relationship, partner, man, woman, water, wading, walking",
+     "url": "https://pixabay.com/videos/id-231762/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/16/231762_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:131607",
+     "source": "Pixabay",
+     "title": "woman, hair, hairstyle, hair-styling, bun, updo, natural-hair, curly-hair, groom",
+     "url": "https://pixabay.com/videos/id-131607/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/17/131607-750753070_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:166808",
+     "source": "Pixabay",
+     "title": "carpenter, woodworking, wood, hand-plane, planing, plank, lumber, workshop, craf",
+     "url": "https://pixabay.com/videos/id-166808/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/06/11/166808-835670743_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:148597",
+     "source": "Pixabay",
+     "title": "woman, walking, beach, sea, rock, shoreline, wave, white dress, long hair, back ",
+     "url": "https://pixabay.com/videos/id-148597/",
+     "duration": 26.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/01/30/148597-794221559_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:41391",
+     "source": "Pixabay",
+     "title": "pottery, clay, ceramic, potter, hand, bowl, vessel, shaping, smoothing, craft, w",
+     "url": "https://pixabay.com/videos/id-41391/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/07/41391-429396700_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1670",
+     "source": "Pixabay",
+     "title": "woman, dancer, dance, car, white car, auto show, car exhibition, model, fashion,",
+     "url": "https://pixabay.com/videos/id-1670/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/12/12/1670-148708866_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:3174",
+     "source": "Pixabay",
+     "title": "computer keyboard, typing, hand, finger, woman, manicure, black nail polish, rin",
+     "url": "https://pixabay.com/videos/id-3174/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/05/12/3174-166338976_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:189018",
+     "source": "Pixabay",
+     "title": "lipstick, cosmetics, makeup, woman, bride, wedding, beauty, hand, manicure, pink",
+     "url": "https://pixabay.com/videos/id-189018/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman smoothing white",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/11/13/189018-884234917_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "5": {
+   "target": "woman with dewy glowing skin touching her cheek in soft light",
+   "query": "glowing skin woman morning",
+   "retry_query": "woman dewy glowing",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:258799",
+     "source": "Pixabay",
+     "title": "morning, fog, winter, forest, netherlands, grass, trees, drenthe, sun, quiet, si",
+     "url": "https://pixabay.com/videos/id-258799/",
+     "duration": 54.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/02/17/258799_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:178472",
+     "source": "Pixabay",
+     "title": "woman, portrait, face, eye, gaze, straw-hat, woven-hat, freckle, sunlight, dappl",
+     "url": "https://pixabay.com/videos/id-178472/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/31/178472-859955927_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:164360",
+     "source": "Pixabay",
+     "title": "fogging, landscape, forest, grasslands, nature, morning mist, fog",
+     "url": "https://pixabay.com/videos/id-164360/",
+     "duration": 41.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/05/24/164360-830461265_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:66810",
+     "source": "Pixabay",
+     "title": "grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water ",
+     "url": "https://pixabay.com/videos/id-66810/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/03/03/66810-520427372_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:289855",
+     "source": "Pixabay",
+     "title": "mountains, morning, cloud, sea of clouds, asahi, kii mountains, japan, landscape",
+     "url": "https://pixabay.com/videos/id-289855/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/07/06/289855_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:199076",
+     "source": "Pixabay",
+     "title": "Shiva, Hindu deity, meditation, lotus position, mandala, turquoise, spiritual, H",
+     "url": "https://pixabay.com/videos/id-199076/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/02/03/199076-909564660_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:233037",
+     "source": "Pixabay",
+     "title": "chameleon, reptile, animal, eye, close-up, macro, scale, skin, camouflage, wildl",
+     "url": "https://pixabay.com/videos/id-233037/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/24/233037_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:313145",
+     "source": "Pixabay",
+     "title": "fog, wisps of mist, fall, landscape, nature, morning sun, sunlight, forest, autu",
+     "url": "https://pixabay.com/videos/id-313145/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/10/31/313145_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:2337",
+     "source": "Pixabay",
+     "title": "metropole, morning, city, mist, sunrise, early, urban, america, usa, buildings, ",
+     "url": "https://pixabay.com/videos/id-2337/",
+     "duration": 44.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/02/29/2337-157269912_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7374",
+     "source": "Pixabay",
+     "title": "abstract, 3D animation, motion graphics, rotation, metallic object, blue light, ",
+     "url": "https://pixabay.com/videos/id-7374/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/01/15/7374-199627560_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:12910",
+     "source": "Pixabay",
+     "title": "fire, explosion, flame, burst, energy, heat, abstract, background, animation, mo",
+     "url": "https://pixabay.com/videos/id-12910/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/11/12/12910-242487556_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:382582",
+     "source": "Pixabay",
+     "title": "netherlands, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, ",
+     "url": "https://pixabay.com/videos/id-382582/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "glowing skin woman morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/10/14/382582_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:171183",
+     "source": "Pixabay",
+     "title": "woman, portrait, profile, fantasy, digital-art, glowing, leaf, nature, forest, l",
+     "url": "https://pixabay.com/videos/id-171183/",
+     "duration": 21.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/12/171183-844787978_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:185554",
+     "source": "Pixabay",
+     "title": "witch, woman, fantasy, Halloween, digital-art, AI-generated, purple, hat, pointe",
+     "url": "https://pixabay.com/videos/id-185554/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/10/18/185554-875823669_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:173239",
+     "source": "Pixabay",
+     "title": "woman, fantasy-warrior, heroine, hood, cape, portrait, close-up, anime, digital-",
+     "url": "https://pixabay.com/videos/id-173239/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/25/173239-848944192_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:138370",
+     "source": "Pixabay",
+     "title": "anime, fantasy, woman, gown, kneeling, pond, butterfly, firefly, water-lily, rab",
+     "url": "https://pixabay.com/videos/id-138370/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/11/09/138370-769235235_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1971",
+     "source": "Pixabay",
+     "title": "fireplace, fire, flame, log, firewood, ember, ash, hearth, burning, flicker, war",
+     "url": "https://pixabay.com/videos/id-1971/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/01/24/1971-152947486_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:199558",
+     "source": "Pixabay",
+     "title": "abstract, bokeh, particle, sparkle, light, beautiful wallpaper, golden, glowing,",
+     "url": "https://pixabay.com/videos/id-199558/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/02/06/199558-910609536_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:173505",
+     "source": "Pixabay",
+     "title": "woman, tree, lake, forest, swing, moon, night, fantasy, magical, glowing-orb, re",
+     "url": "https://pixabay.com/videos/id-173505/",
+     "duration": 59.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/27/173505-849645883_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:187590",
+     "source": "Pixabay",
+     "title": "woman, silhouette, seated meditation, meditation, cosmic portal, galaxy, univers",
+     "url": "https://pixabay.com/videos/id-187590/",
+     "duration": 57.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/11/02/187590-880681822_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:153927",
+     "source": "Pixabay",
+     "title": "woman, face, color, glow",
+     "url": "https://pixabay.com/videos/id-153927/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/03/09/153927-806526862_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1210",
+     "source": "Pixabay",
+     "title": "electrocardiogram, ECG, heart rate, heartbeat, pulse, cardiac monitor, medical m",
+     "url": "https://pixabay.com/videos/id-1210/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman dewy glowing",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/10/28/1210-143977098_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v2",
+  "candidates": 117
  }
 }
