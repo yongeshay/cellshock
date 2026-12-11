@@ -390,7 +390,7 @@
   "render": {
    "agent": "producer",
    "started": "2026-12-11T22:28:28+00:00",
-   "status": "failed",
+   "status": "done",
    "output": {
     "versions": [
      {
@@ -437,10 +437,588 @@
       },
       "what": "",
       "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [
+       {
+        "scene": 0,
+        "source": "Pixabay",
+        "title": "woman, photo album, book, reading, browsing, window, reflection, mirror, curtain, daylight, interior, home, lifestyle, yellow dress, portrait, cityscape, natural light, smile, page-turning, relaxation",
+        "author": "serrats_ana",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-22592/"
+       },
+       {
+        "scene": 2,
+        "source": "Pixabay",
+        "title": "handwashing, hand, soap, lather, foam, water, faucet, sink, hygiene, cleanliness, washing, sanitation, disinfection, bacteria, virus, health, protection, prevention, bathroom, close-up",
+        "author": "josecr1920",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-34211/"
+       },
+       {
+        "scene": 5,
+        "source": "Pixabay",
+        "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home",
+        "author": "u_xhp5h45w73",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-210574/"
+       }
+      ],
+      "retrieval": {
+       "beats": 7,
+       "above": 3,
+       "weak": [
+        "1",
+        "3",
+        "4",
+        "6"
+       ],
+       "reused": 0,
+       "share": 0.429
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 4.667
+       },
+       {
+        "scene": 1,
+        "start": 4.667,
+        "end": 7.5
+       },
+       {
+        "scene": 2,
+        "start": 7.5,
+        "end": 10.7
+       },
+       {
+        "scene": 3,
+        "start": 10.7,
+        "end": 13.667
+       },
+       {
+        "scene": 4,
+        "start": 13.667,
+        "end": 16.467
+       },
+       {
+        "scene": 5,
+        "start": 16.467,
+        "end": 18.967
+       },
+       {
+        "scene": 6,
+        "start": 18.967,
+        "end": 24.1
+       }
+      ],
+      "sheet": "run-024-v2-sheet.jpg",
+      "poster": "run-024-v2.jpg",
+      "file": "run-024-v2.mp4",
+      "duration": 24.1,
+      "lufs": -15.2,
+      "words": [
+       [
+        {
+         "word": "Five",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "steps,",
+         "start": 0.28,
+         "end": 0.76
+        },
+        {
+         "word": "five",
+         "start": 0.76,
+         "end": 1.16
+        },
+        {
+         "word": "jobs:",
+         "start": 1.16,
+         "end": 1.72
+        },
+        {
+         "word": "the",
+         "start": 1.72,
+         "end": 1.92
+        },
+        {
+         "word": "Korean",
+         "start": 1.92,
+         "end": 2.44
+        },
+        {
+         "word": "evening",
+         "start": 2.44,
+         "end": 2.76
+        },
+        {
+         "word": "routine",
+         "start": 2.76,
+         "end": 3.28
+        },
+        {
+         "word": "order,",
+         "start": 3.28,
+         "end": 3.64
+        },
+        {
+         "word": "made",
+         "start": 3.64,
+         "end": 3.84
+        },
+        {
+         "word": "simple.",
+         "start": 3.84,
+         "end": 4.309
+        }
+       ],
+       [
+        {
+         "word": "Step",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "one:",
+         "start": 0.28,
+         "end": 0.56
+        },
+        {
+         "word": "cleansing",
+         "start": 0.56,
+         "end": 1.12
+        },
+        {
+         "word": "oil",
+         "start": 1.12,
+         "end": 1.4
+        },
+        {
+         "word": "melts",
+         "start": 1.4,
+         "end": 1.8
+        },
+        {
+         "word": "off",
+         "start": 1.8,
+         "end": 2.0
+        },
+        {
+         "word": "the",
+         "start": 2.0,
+         "end": 2.12
+        },
+        {
+         "word": "day.",
+         "start": 2.12,
+         "end": 2.475
+        }
+       ],
+       [
+        {
+         "word": "Step",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "two:",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "a",
+         "start": 0.6,
+         "end": 0.8
+        },
+        {
+         "word": "gentle",
+         "start": 0.8,
+         "end": 1.2
+        },
+        {
+         "word": "foam",
+         "start": 1.2,
+         "end": 1.52
+        },
+        {
+         "word": "rinses",
+         "start": 1.52,
+         "end": 1.96
+        },
+        {
+         "word": "the",
+         "start": 1.96,
+         "end": 2.08
+        },
+        {
+         "word": "skin",
+         "start": 2.08,
+         "end": 2.4
+        },
+        {
+         "word": "clean.",
+         "start": 2.4,
+         "end": 2.837
+        }
+       ],
+       [
+        {
+         "word": "Step",
+         "start": 0.0,
+         "end": 0.28
+        },
+        {
+         "word": "three:",
+         "start": 0.28,
+         "end": 0.6
+        },
+        {
+         "word": "a",
+         "start": 0.6,
+         "end": 0.76
+        },
+        {
+         "word": "milky",
+         "start": 0.76,
+         "end": 1.16
+        },
+        {
+         "word": "toner",
+         "start": 1.16,
+         "end": 1.48
+        },
+        {
+         "word": "hydrates",
+         "start": 1.48,
+         "end": 2.04
+        },
+        {
+         "word": "the",
+         "start": 2.04,
+         "end": 2.16
+        },
+        {
+         "word": "skin.",
+         "start": 2.16,
+         "end": 2.603
+        }
+       ],
+       [
+        {
+         "word": "Step",
+         "start": 0.0,
+         "end": 0.26
+        },
+        {
+         "word": "four:",
+         "start": 0.26,
+         "end": 0.56
+        },
+        {
+         "word": "a",
+         "start": 0.56,
+         "end": 0.92
+        },
+        {
+         "word": "serum",
+         "start": 0.92,
+         "end": 1.28
+        },
+        {
+         "word": "targets",
+         "start": 1.28,
+         "end": 1.64
+        },
+        {
+         "word": "dark",
+         "start": 1.64,
+         "end": 1.92
+        },
+        {
+         "word": "spots.",
+         "start": 1.92,
+         "end": 2.453
+        }
+       ],
+       [
+        {
+         "word": "Step",
+         "start": 0.0,
+         "end": 0.32
+        },
+        {
+         "word": "five:",
+         "start": 0.32,
+         "end": 0.68
+        },
+        {
+         "word": "seal",
+         "start": 0.68,
+         "end": 1.08
+        },
+        {
+         "word": "it",
+         "start": 1.08,
+         "end": 1.24
+        },
+        {
+         "word": "all",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "in",
+         "start": 1.4,
+         "end": 1.56
+        },
+        {
+         "word": "overnight.",
+         "start": 1.56,
+         "end": 2.155
+        }
+       ],
+       [
+        {
+         "word": "Save",
+         "start": 0.0,
+         "end": 0.24
+        },
+        {
+         "word": "this",
+         "start": 0.24,
+         "end": 0.44
+        },
+        {
+         "word": "routine",
+         "start": 0.44,
+         "end": 1.0
+        },
+        {
+         "word": "for",
+         "start": 1.0,
+         "end": 1.12
+        },
+        {
+         "word": "the",
+         "start": 1.12,
+         "end": 1.28
+        },
+        {
+         "word": "morning",
+         "start": 1.28,
+         "end": 1.56
+        },
+        {
+         "word": "glow.",
+         "start": 1.56,
+         "end": 2.24
+        },
+        {
+         "word": "Follow",
+         "start": 2.24,
+         "end": 2.733
+        },
+        {
+         "word": "Korean",
+         "start": 2.733,
+         "end": 3.227
+        },
+        {
+         "word": "skincare",
+         "start": 3.227,
+         "end": 3.72
+        },
+        {
+         "word": "routines",
+         "start": 3.72,
+         "end": 4.24
+        },
+        {
+         "word": "for",
+         "start": 4.24,
+         "end": 4.44
+        },
+        {
+         "word": "more.",
+         "start": 4.44,
+         "end": 4.779
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "credits": [
+     {
+      "scene": 0,
+      "source": "Pixabay",
+      "title": "woman, photo album, book, reading, browsing, window, reflection, mirror, curtain, daylight, interior, home, lifestyle, yellow dress, portrait, cityscape, natural light, smile, page-turning, relaxation",
+      "author": "serrats_ana",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-22592/"
+     },
+     {
+      "scene": 2,
+      "source": "Pixabay",
+      "title": "handwashing, hand, soap, lather, foam, water, faucet, sink, hygiene, cleanliness, washing, sanitation, disinfection, bacteria, virus, health, protection, prevention, bathroom, close-up",
+      "author": "josecr1920",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-34211/"
+     },
+     {
+      "scene": 5,
+      "source": "Pixabay",
+      "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home",
+      "author": "u_xhp5h45w73",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-210574/"
+     }
+    ],
+    "poster": "run-024-v2.jpg",
+    "file": "run-024-v2.mp4",
+    "version": "v2",
+    "duration": "24.1 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.2 LUFS"
    },
-   "finished": "2026-12-11T22:28:29+00:00"
+   "finished": "2026-12-11T22:45:56+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T22:45:56+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Length, Footage match",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "Every claim matches the source: the five steps (oil, gentle foam, milky hydrating toner, dark-spot serum, seal overnight) are in the right order with the right jobs, and the save and morning-glow close is supported. The salon-level promise is left out and the 'follow' call to action is added, but neither is a factual claim that contradicts the source.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "24.1 s (target 25-60 s)",
+      "pass": false
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.2 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       1,
+       3,
+       4,
+       6
+      ],
+      "detail": "3 of 7 clips match their shot. Weak: beat 2 \"fingers massaging cleansing oil into a woman's cheeks\" has no footage (no clip at the threshold passed the vision check); beat 4 \"hand patting milky toner onto a cheek\" has no footage (no clip at the threshold passed the vision check); beat 5 \"dropper releasing serum onto a fingertip above the face\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 7 \"woman stretching in bed in soft morning light\" has no footage (no clip at threshold: best scored None, needs 0.2777)"
+     },
+     {
+      "name": "Watermarks",
+      "pass": true,
+      "detail": "No watermark found in the 3 clips"
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-11T22:45:59+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T22:46:00+00:00",
+   "status": "done",
+   "output": {
+    "title": "5-Step Korean Evening Routine: One Job Per Layer",
+    "description": "Five steps, five jobs: here's the Korean evening skincare order made simple. Melt off the day with oil, rinse with a gentle foam, hydrate with a milky toner, target dark spots with a serum, then seal it all in overnight. No brands, nothing to buy. Save this routine for your morning glow and follow for more Korean skincare routines.\n\nSources:\nA calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.: https://www.instagram.com/reel/DRSqrqfEo1W/\n\nFootage:\nwoman, photo album, book, reading, browsing, window, reflection, mirror, curtain, daylight, interior, home, lifestyle, yellow dress, portrait, cityscape, natural light, smile, page-turning, relaxation by serrats_ana (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-22592/\nhandwashing, hand, soap, lather, foam, water, faucet, sink, hygiene, cleanliness, washing, sanitation, disinfection, bacteria, virus, health, protection, prevention, bathroom, close-up by josecr1920 (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-34211/\nwoman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towel, mirror, bathroom, self-care, applying, moisturizer, facial, skincare routine, eye mask, facial treatment, personal care, green bowl, natural beauty, home by u_xhp5h45w73 (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-210574/",
+    "tags": [
+     "Korean skincare",
+     "evening skincare routine",
+     "skincare order",
+     "glass skin",
+     "double cleanse",
+     "skincare for beginners"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-11T22:46:01+00:00"
   }
  },
  "events": [
@@ -491,10 +1069,222 @@
    "agent": "producer",
    "msg": "Stopped: Voice neutral not found in available voices",
    "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:44:44+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 7 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0066",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "1 unreadable (Pixabay 1); e.g. 0/mjpeg @ 0x566e1e6ed400] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x566e1e641d80] Nothing was written into output file, because at least one of its streams received no packets.",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0095",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Shot 2: rejected \"woman, facial-mask, skincare, applying, beauty, cosmetic, se\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A woman in a white towel and tank top applies white face mask in front of a mirr; The woman touches her cheek with her fingers while holding the green bowl, with ; The woman smooths mask on her cheek with her fingertips, with the towel draped t), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Shot 2 \"fingers massaging cleansing oil into a woman's cheeks\": no clip at the threshold passed the check; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 2: fingers massaging cleansing oil into a woman's cheeks",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0154",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "6 unreadable (Pixabay 6); e.g. 0/mjpeg @ 0x5fd77128f380] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x5fd771287080] Nothing was written into output file, because at least one of its streams received no packets.",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0044",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Shot 4: rejected \"woman, facial-mask, skincare, applying, beauty, cosmetic, se\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A woman with a white towel wrapped on her head applies white face mask with her ; The woman touches the mask on her cheek while looking into the mirror, holding t; The woman spreads mask on her cheek with her fingers, holding the green bowl in ), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Shot 4: rejected \"woman, skincare, face cream, eye cream, beauty, cosmetic, fa\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A woman with a towel wrapped on her head applies white face mask from a green bo; The woman touches her cheek with masked fingers while holding the green bowl.; The woman dabs white mask onto her nose area while holding the green bowl.), 2 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Shot 4 \"hand patting milky toner onto a cheek\": no clip at the threshold passed the check; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 4: hand patting milky toner onto a cheek",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/06/210846_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 5 \"dropper releasing serum onto a fingertip above the face\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 5: dropper releasing serum onto a fingertip above the face",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0036",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/02/17/258799_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 7 \"woman stretching in bed in soft morning light\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 7: woman stretching in bed in soft morning light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:09+00:00",
+   "agent": "producer",
+   "msg": "Footage from 7 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:16+00:00",
+   "agent": "producer",
+   "msg": "Shot 3: the scene shows 2.8 s of the clip, the job checked 3.8 s; checked again on the shown part: kept",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Shot 6: the scene shows 2.2 s of the clip, the job checked 3.0 s; checked again on the shown part: kept",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "3 of 7 clips match their shot; weak: shots 2, 4, 5, 7",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 3 clips from Pixabay",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (11/11, 8/8, 9/9, 8/8, 4/7, 6/7, 11/13 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:20+00:00",
+   "agent": "producer",
+   "msg": "Rendering 7 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:56+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 24.1 s, -15.2 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:45:56+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:00+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Length, Footage match",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:46:01+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
   }
  ],
  "ratings": {},
- "media": {},
+ "media": {
+  "v2": "run-024-v2.mp4"
+ },
  "brief": {
   "angle": "A calm, five-step evening routine that shows the order of Korean skincare layers and the one job each layer does, with no brand names and nothing to buy.",
   "hook": "You don't need a facial appointment to get this glow tonight.",
@@ -620,7 +1410,7 @@
   "banned": [],
   "voice": "af_heart"
  },
- "updated": "2026-12-11T22:28:29+00:00",
+ "updated": "2026-12-11T22:46:01+00:00",
  "autoloop": {
   "hash": "5505070c872f8925ef6517238c83bd81108e4848",
   "score": 0.872343,
@@ -628,18 +1418,25 @@
   "niche": "korean-skincare-routines"
  },
  "cost": {
-  "calls": 2,
-  "input_tokens": 2562,
-  "output_tokens": 900,
+  "calls": 20,
+  "input_tokens": 26954,
+  "output_tokens": 8212,
   "web_searches": 0,
-  "est_usd": 0.014124,
+  "est_usd": 0.028212,
   "by_model": {
    "claude-sonnet-5-5": {
-    "calls": 2,
-    "input_tokens": 2562,
-    "output_tokens": 900,
+    "calls": 4,
+    "input_tokens": 3639,
+    "output_tokens": 1526,
     "web_searches": 0,
-    "est_usd": 0.014124
+    "est_usd": 0.022538
+   },
+   "claude-haiku-5-5": {
+    "calls": 16,
+    "input_tokens": 23315,
+    "output_tokens": 6686,
+    "web_searches": 0,
+    "est_usd": 0.005674
    }
   },
   "by_stage": {
@@ -656,10 +1453,2553 @@
     "output_tokens": 805,
     "web_searches": 0,
     "est_usd": 0.012016
+   },
+   "footage": {
+    "calls": 12,
+    "input_tokens": 17495,
+    "output_tokens": 5029,
+    "web_searches": 0,
+    "est_usd": 0.004264
+   },
+   "render": {
+    "calls": 4,
+    "input_tokens": 5820,
+    "output_tokens": 1657,
+    "web_searches": 0,
+    "est_usd": 0.00141
+   },
+   "qa": {
+    "calls": 1,
+    "input_tokens": 540,
+    "output_tokens": 433,
+    "web_searches": 0,
+    "est_usd": 0.00541
+   },
+   "package": {
+    "calls": 1,
+    "input_tokens": 537,
+    "output_tokens": 193,
+    "web_searches": 0,
+    "est_usd": 0.003004
    }
   },
   "providers": [
    "claude"
   ]
+ },
+ "retrieval": {
+  "0": {
+   "target": "woman smiling at her reflection in a bright bathroom mirror",
+   "query": "woman smiling mirror bathroom",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:22592",
+   "score": 0.2831,
+   "best_score": 0.2831,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:205001",
+     "source": "Pixabay",
+     "title": "candle, spa, relaxation, meditation, bathroom, interior, towel, houseplant, mirr",
+     "url": "https://pixabay.com/videos/id-205001/",
+     "duration": 30.0,
+     "motion": 0.00282,
+     "score": null,
+     "rejected": "static",
+     "query": "woman smiling mirror bathroom"
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.2581,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.2558,
+      0.2564,
+      0.2493,
+      0.2581
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:3967",
+     "source": "Pixabay",
+     "title": "bathroom, bathtub, freestanding bathtub, interior design, modern, luxury, window",
+     "url": "https://pixabay.com/videos/id-3967/",
+     "duration": 12.0,
+     "motion": 0.03842,
+     "score": 0.2113,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.1339,
+      0.2113,
+      0.2004,
+      0.1951
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:22601",
+     "source": "Pixabay",
+     "title": "woman, fashion, dress, patterned, handbag, straw-bag, smile, window, interior, m",
+     "url": "https://pixabay.com/videos/id-22601/",
+     "duration": 12.0,
+     "motion": 0.0338,
+     "score": 0.2698,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.2133,
+      0.2446,
+      0.2249,
+      0.2698
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:22592",
+     "source": "Pixabay",
+     "title": "woman, photo album, book, reading, browsing, window, reflection, mirror, curtain",
+     "url": "https://pixabay.com/videos/id-22592/",
+     "duration": 10.0,
+     "motion": 0.04264,
+     "score": 0.2831,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       0,
+       0,
+       1337,
+       1080
+      ],
+      "subject": [
+       0,
+       128,
+       1194,
+       1066
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 5.73,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         0,
+         0,
+         1337,
+         1080
+        ],
+        "hands_kept": 1,
+        "frames": 13,
+        "frames_with_subject": 13,
+        "weak_detection": false,
+        "subject": [
+         0,
+         128,
+         1194,
+         1066
+        ],
+        "subject_visible": true,
+        "keep": [
+         0,
+         128,
+         969,
+         1066
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2831,
+      0.2602,
+      0.2247,
+      0.2399
+     ],
+     "best_t": 2.0,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.5,
+        "subject_visible": "clearly",
+        "seen": "A woman in a mustard dress flips through a book by a bright window, with her ref",
+        "things": [
+         "woman in yellow dress",
+         "open book or magazine",
+         "mirror reflecting the woman",
+         "white curtains",
+         "window",
+         "dark chair"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.5,
+        "subject_visible": "clearly",
+        "seen": "The same woman in a mustard dress looks down at an open book beside a window, re",
+        "things": [
+         "woman in yellow dress",
+         "open book or magazine",
+         "mirror reflecting the woman",
+         "white curtains",
+         "pink chair",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.5,
+        "subject_visible": "clearly",
+        "seen": "The woman in a mustard dress reads an open book near a bright window, with a mir",
+        "things": [
+         "woman in yellow dress",
+         "open book or magazine",
+         "mirror reflecting the woman",
+         "white curtains",
+         "window",
+         "dark chair"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.58
+      ]
+     }
+    },
+    {
+     "id": "pb:34210",
+     "source": "Pixabay",
+     "title": "hand, handwashing, faucet, sink, water, soap, hygiene, sanitation, cleanliness, ",
+     "url": "https://pixabay.com/videos/id-34210/",
+     "duration": 18.0,
+     "motion": 0.03319,
+     "score": 0.2127,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.1958,
+      0.2127,
+      0.2067,
+      0.1997
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:22599",
+     "source": "Pixabay",
+     "title": "woman, model, stylist, fashion, dress, patterned-dress, handbag, wicker-bag, acc",
+     "url": "https://pixabay.com/videos/id-22599/",
+     "duration": 35.0,
+     "motion": 0.03529,
+     "score": 0.252,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.252,
+      0.1985,
+      0.2473,
+      0.2184
+     ],
+     "best_t": 7.0
+    },
+    {
+     "id": "pb:79155",
+     "source": "Pixabay",
+     "title": "mother, baby, infant, parenthood, motherhood, toothbrush, toothbrushing, oral-hy",
+     "url": "https://pixabay.com/videos/id-79155/",
+     "duration": 36.0,
+     "motion": 0.0058,
+     "score": null,
+     "rejected": "static",
+     "query": "woman smiling mirror bathroom"
+    },
+    {
+     "id": "pb:5154",
+     "source": "Pixabay",
+     "title": "disco ball, mirror ball, disco, retro, music, nightclub, dance, light ray, beaut",
+     "url": "https://pixabay.com/videos/id-5154/",
+     "duration": 10.0,
+     "motion": 0.07582,
+     "score": 0.0377,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.0185,
+      0.0338,
+      0.0377,
+      0.0298
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:167505",
+     "source": "Pixabay",
+     "title": "woman, silhouette, meditation, yoga, lotus position, lake, sunset, reflection, c",
+     "url": "https://pixabay.com/videos/id-167505/",
+     "duration": 59.0,
+     "motion": 0.00272,
+     "score": null,
+     "rejected": "static",
+     "query": "woman smiling mirror bathroom"
+    },
+    {
+     "id": "pb:76888",
+     "source": "Pixabay",
+     "title": "man, smiling, farmer, happy, young, culture, senior, woman, girl, happiness, lif",
+     "url": "https://pixabay.com/videos/id-76888/",
+     "duration": 13.0,
+     "motion": 0.01,
+     "score": 0.1128,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.1008,
+      0.0859,
+      0.089,
+      0.1128
+     ],
+     "best_t": 10.4
+    },
+    {
+     "id": "pb:135157",
+     "source": "Pixabay",
+     "title": "woman, squat, gym, fitness, workout, exercise, bodyweight, strength, training, s",
+     "url": "https://pixabay.com/videos/id-135157/",
+     "duration": 12.0,
+     "motion": 0.02526,
+     "score": 0.1628,
+     "rejected": null,
+     "query": "woman smiling mirror bathroom",
+     "scores": [
+      0.1437,
+      0.1628,
+      0.1386,
+      0.1415
+     ],
+     "best_t": 4.8
+    }
+   ]
+  },
+  "1": {
+   "target": "fingers massaging cleansing oil into a woman's cheeks",
+   "query": "massaging cleansing oil face",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2799,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:204214",
+     "source": "Pixabay",
+     "title": "skincare, cleansing, face, facial-treatment, beauty, spa, esthetician, relaxatio",
+     "url": "https://pixabay.com/videos/id-204214/",
+     "duration": 10.0,
+     "motion": 0.01529,
+     "score": 0.265,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.265,
+      0.2559,
+      0.251,
+      0.2572
+     ],
+     "best_t": 2.0
+    },
+    {
+     "id": "pb:701",
+     "source": "Pixabay",
+     "title": "massage, back-massage, massage-therapy, spa, wellness, relaxation, therapist, ha",
+     "url": "https://pixabay.com/videos/id-701/",
+     "duration": 15.0,
+     "motion": 0.0349,
+     "score": 0.2422,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.2398,
+      0.2393,
+      0.2422,
+      0.1866
+     ],
+     "best_t": 9.0
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.2799,
+     "rejected": "not confirmed after cut",
+     "query": "massaging cleansing oil face",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       718,
+       0,
+       729,
+       1080
+      ],
+      "subject": [
+       757,
+       0,
+       1408,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.58,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         718,
+         0,
+         729,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 10,
+        "frames_with_subject": 10,
+        "weak_detection": false,
+        "subject": [
+         757,
+         0,
+         1408,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         757,
+         0,
+         1408,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2799,
+      0.2626,
+      0.2604,
+      0.2738
+     ],
+     "best_t": 1.8,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A woman in a white towel and tank top applies white face mask in front of a mirr",
+        "things": [
+         "woman",
+         "white face mask",
+         "green bowl",
+         "white towel on head",
+         "white tank top",
+         "mirror",
+         "window light"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "The woman touches her cheek with her fingers while holding the green bowl, with ",
+        "things": [
+         "woman",
+         "white face mask",
+         "green bowl",
+         "white towel on head",
+         "white tank top",
+         "mirror",
+         "window light"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "The woman smooths mask on her cheek with her fingertips, with the towel draped t",
+        "things": [
+         "woman",
+         "white face mask",
+         "green bowl",
+         "white towel on head",
+         "white tank top",
+         "mirror",
+         "window light"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.15,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.43
+      ]
+     }
+    },
+    {
+     "id": "pb:444",
+     "source": "Pixabay",
+     "title": "India, Hinduism, ritual, worship, prayer, ceremony, devotee, crowd, woman, tradi",
+     "url": "https://pixabay.com/videos/id-444/",
+     "duration": 24.0,
+     "motion": 0.01979,
+     "score": 0.1455,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.1455,
+      0.0328,
+      0.0369,
+      0.094
+     ],
+     "best_t": 4.8
+    },
+    {
+     "id": "pb:13100",
+     "source": "Pixabay",
+     "title": "abstract, colorful, fluorescent, liquid, paint, ink, oil, water, droplet, bubble",
+     "url": "https://pixabay.com/videos/id-13100/",
+     "duration": 53.0,
+     "motion": 0.01176,
+     "score": 0.0893,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.0719,
+      0.066,
+      0.0857,
+      0.0893
+     ],
+     "best_t": 42.4
+    },
+    {
+     "id": "pb:240531",
+     "source": "Pixabay",
+     "title": "bacon, pork belly, frying, pan, cooking, food, meat, raw, fat, sizzling, close-u",
+     "url": "https://pixabay.com/videos/id-240531/",
+     "duration": 7.0,
+     "motion": 0.0151,
+     "score": 0.1087,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.0416,
+      0.0767,
+      0.0889,
+      0.1087
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:11186",
+     "source": "Pixabay",
+     "title": "kerosene lantern, oil lamp, lantern, kerosene, flame, glow, illumination, vintag",
+     "url": "https://pixabay.com/videos/id-11186/",
+     "duration": 11.0,
+     "motion": 0.00645,
+     "score": null,
+     "rejected": "static",
+     "query": "massaging cleansing oil face"
+    },
+    {
+     "id": "pb:130513",
+     "source": "Pixabay",
+     "title": "man, pensive, sadness, loneliness, solitude, contemplation, seated, hand-on-face",
+     "url": "https://pixabay.com/videos/id-130513/",
+     "duration": 60.0,
+     "motion": 0.00674,
+     "score": null,
+     "rejected": "static",
+     "query": "massaging cleansing oil face"
+    },
+    {
+     "id": "pb:199545",
+     "source": "Pixabay",
+     "title": "beef, beef patty, hamburger, burger, grilling, grill, electric grill, cooking, f",
+     "url": "https://pixabay.com/videos/id-199545/",
+     "duration": 7.0,
+     "motion": 0.0095,
+     "score": 0.0498,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.0409,
+      0.0482,
+      0.0492,
+      0.0498
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:7271",
+     "source": "Pixabay",
+     "title": "schnitzel, breaded cutlet, meat, frying, frying pan, cooking oil, hot oil, bubbl",
+     "url": "https://pixabay.com/videos/id-7271/",
+     "duration": 12.0,
+     "motion": 0.03968,
+     "score": 0.1475,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.1475,
+      0.1421,
+      0.1355,
+      0.1312
+     ],
+     "best_t": 2.4
+    },
+    {
+     "id": "pb:135150",
+     "source": "Pixabay",
+     "title": "massage, massage therapist, back massage, woman, man, spa, therapy, wellness, re",
+     "url": "https://pixabay.com/videos/id-135150/",
+     "duration": 8.0,
+     "motion": 0.03389,
+     "score": 0.1954,
+     "rejected": null,
+     "query": "massaging cleansing oil face",
+     "scores": [
+      0.1671,
+      0.1749,
+      0.1883,
+      0.1954
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:214632",
+     "source": "Pixabay",
+     "title": "abstract, oil-water, water, oil, rainbow, iridescent, marbling, swirl, beautiful",
+     "url": "https://pixabay.com/videos/id-214632/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "massaging cleansing oil face",
+     "error": "0/mjpeg @ 0x566e1e6ed400] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x566e1e641d80] Nothing was written into output file, because at least one of its streams received no packets."
+    }
+   ],
+   "weak_reason": "no clip passed the check"
+  },
+  "2": {
+   "target": "woman rinsing white foam off her face at a sink",
+   "query": "washing face foam cleanser",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:34211",
+   "score": 0.3384,
+   "best_score": 0.3384,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:204214",
+     "source": "Pixabay",
+     "title": "skincare, cleansing, face, facial-treatment, beauty, spa, esthetician, relaxatio",
+     "url": "https://pixabay.com/videos/id-204214/",
+     "duration": 10.0,
+     "motion": 0.01529,
+     "score": null,
+     "rejected": "static",
+     "query": "washing face foam cleanser"
+    },
+    {
+     "id": "pb:227567",
+     "source": "Pixabay",
+     "title": "beach, sea, wave, sunrise, reflection, sand, shoreline, foam, surf, golden-hour,",
+     "url": "https://pixabay.com/videos/id-227567/",
+     "duration": 18.0,
+     "motion": 0.0867,
+     "score": 0.0564,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.0385,
+      0.0417,
+      0.0564,
+      0.0312
+     ],
+     "best_t": 10.8
+    },
+    {
+     "id": "pb:30704",
+     "source": "Pixabay",
+     "title": "laundry, washing machine, front-loading washer, wash cycle, clothing, fabric, wa",
+     "url": "https://pixabay.com/videos/id-30704/",
+     "duration": 6.0,
+     "motion": 0.02392,
+     "score": 0.2119,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.1914,
+      0.2119,
+      0.1639,
+      0.1907
+     ],
+     "best_t": 2.4
+    },
+    {
+     "id": "pb:24515",
+     "source": "Pixabay",
+     "title": "waterfall, cascade, flowing-water, river, rock, cliff, mountain, forest, greener",
+     "url": "https://pixabay.com/videos/id-24515/",
+     "duration": 33.0,
+     "motion": 0.01751,
+     "score": 0.1001,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.1001,
+      0.0983,
+      0.0919,
+      0.0964
+     ],
+     "best_t": 6.6
+    },
+    {
+     "id": "pb:34211",
+     "source": "Pixabay",
+     "title": "handwashing, hand, soap, lather, foam, water, faucet, sink, hygiene, cleanliness",
+     "url": "https://pixabay.com/videos/id-34211/",
+     "duration": 10.0,
+     "motion": 0.05995,
+     "score": 0.3384,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "reframe": {
+      "mode": "fit",
+      "found": "animal",
+      "crop": [
+       0,
+       0,
+       1706,
+       1080
+      ],
+      "subject": [
+       0,
+       4,
+       1523,
+       1038
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "30000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": true,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.96,
+        "mode": "fit",
+        "found": "animal",
+        "crop": [
+         0,
+         0,
+         1706,
+         1080
+        ],
+        "hands_kept": 2,
+        "frames": 11,
+        "frames_with_subject": 2,
+        "weak_detection": true,
+        "subject": [
+         0,
+         4,
+         1523,
+         1038
+        ],
+        "subject_visible": true,
+        "keep": [
+         0,
+         4,
+         1523,
+         1038
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3334,
+      0.3153,
+      0.3384,
+      0.2983
+     ],
+     "best_t": 6.0,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.65,
+        "subject_visible": "clearly",
+        "seen": "Hands lathered with soap are being rinsed under a chrome faucet over a white sin",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink basin",
+         "white tiled wall"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.65,
+        "subject_visible": "clearly",
+        "seen": "Two foamy hands rub together beneath a running chrome faucet at a white sink.",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink basin",
+         "white tiled wall"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.65,
+        "subject_visible": "clearly",
+        "seen": "Soapy hands are being washed together under the faucet over a white sink.",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink basin",
+         "white tiled wall"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.81
+      ]
+     },
+     "vision_shown": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.6,
+        "subject_visible": "clearly",
+        "seen": "Two soapy hands are being rubbed together under a chrome faucet over a white sin",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink",
+         "wall tiles"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.55,
+        "subject_visible": "clearly",
+        "seen": "Soapy hands are rubbed together beside a chrome faucet above a white sink.",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet",
+         "white sink"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.7,
+        "subject_visible": "clearly",
+        "seen": "Foamy hands are scrubbed together while water runs from the chrome faucet into t",
+        "things": [
+         "hands covered in soap foam",
+         "chrome faucet with running water",
+         "white sink",
+         "wall tiles"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       2.84
+      ]
+     }
+    },
+    {
+     "id": "pb:62249",
+     "source": "Pixabay",
+     "title": "ocean, sunset, sea, coast, sky, cloud, wave, foam, horizon, seascape, twilight, ",
+     "url": "https://pixabay.com/videos/id-62249/",
+     "duration": 46.0,
+     "motion": 0.00196,
+     "score": null,
+     "rejected": "static",
+     "query": "washing face foam cleanser"
+    },
+    {
+     "id": "pb:19205",
+     "source": "Pixabay",
+     "title": "rock, pebble, shoreline, beach, ocean, wave, surf, seawater, wet, glistening, su",
+     "url": "https://pixabay.com/videos/id-19205/",
+     "duration": 21.0,
+     "motion": 0.01591,
+     "score": 0.0423,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.0203,
+      0.0335,
+      0.036,
+      0.0423
+     ],
+     "best_t": 16.8
+    },
+    {
+     "id": "pb:4006",
+     "source": "Pixabay",
+     "title": "sea, ocean, beach, shoreline, sand, wave, seawater, foam, surf, reflection, sunl",
+     "url": "https://pixabay.com/videos/id-4006/",
+     "duration": 40.0,
+     "motion": 0.07963,
+     "score": 0.0918,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.0918,
+      0.0648,
+      0.0747,
+      0.0479
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:34209",
+     "source": "Pixabay",
+     "title": "hand, handwashing, soap, lather, foam, sink, faucet, hygiene, sanitation, washin",
+     "url": "https://pixabay.com/videos/id-34209/",
+     "duration": 10.0,
+     "motion": 0.07293,
+     "score": 0.3179,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.2932,
+      0.294,
+      0.3179,
+      0.2897
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:24216",
+     "source": "Pixabay",
+     "title": "ocean, sea, wave, beach, shoreline, aerial, top-down, surf, foam, sand, water, c",
+     "url": "https://pixabay.com/videos/id-24216/",
+     "duration": 31.0,
+     "motion": 0.0174,
+     "score": 0.0914,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.0878,
+      0.0735,
+      0.0575,
+      0.0914
+     ],
+     "best_t": 24.8
+    },
+    {
+     "id": "pb:33194",
+     "source": "Pixabay",
+     "title": "ocean, sea, wave, seawater, surf, whitecap, foam, horizon, seascape, sky, cloud,",
+     "url": "https://pixabay.com/videos/id-33194/",
+     "duration": 40.0,
+     "motion": 0.0094,
+     "score": null,
+     "rejected": "static",
+     "query": "washing face foam cleanser"
+    },
+    {
+     "id": "pb:34091",
+     "source": "Pixabay",
+     "title": "handwashing, hand, water, hygiene, cleanliness, sanitation, rinsing, rubbing, pa",
+     "url": "https://pixabay.com/videos/id-34091/",
+     "duration": 24.0,
+     "motion": 0.14596,
+     "score": 0.2646,
+     "rejected": null,
+     "query": "washing face foam cleanser",
+     "scores": [
+      0.2421,
+      0.2559,
+      0.2646,
+      0.2366
+     ],
+     "best_t": 14.4
+    }
+   ]
+  },
+  "3": {
+   "target": "hand patting milky toner onto a cheek",
+   "query": "applying toner cotton pad",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2908,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:204214",
+     "source": "Pixabay",
+     "title": "skincare, cleansing, face, facial-treatment, beauty, spa, esthetician, relaxatio",
+     "url": "https://pixabay.com/videos/id-204214/",
+     "duration": 10.0,
+     "motion": 0.01529,
+     "score": 0.2718,
+     "rejected": null,
+     "query": "applying toner cotton pad",
+     "scores": [
+      0.2718,
+      0.2578,
+      0.2524,
+      0.2597
+     ],
+     "best_t": 2.0
+    },
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.2908,
+     "rejected": "not confirmed after cut",
+     "query": "applying toner cotton pad",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       680,
+       0,
+       729,
+       1080
+      ],
+      "subject": [
+       719,
+       0,
+       1370,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.58,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         680,
+         0,
+         729,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 10,
+        "frames_with_subject": 10,
+        "weak_detection": false,
+        "subject": [
+         719,
+         0,
+         1370,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         719,
+         0,
+         1370,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2869,
+      0.2884,
+      0.2779,
+      0.2908
+     ],
+     "best_t": 7.2,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A woman with a white towel wrapped on her head applies white face mask with her ",
+        "things": [
+         "woman",
+         "face mask",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "bathroom mirror and wall"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "The woman touches the mask on her cheek while looking into the mirror, holding t",
+        "things": [
+         "woman",
+         "white towel on head",
+         "face mask",
+         "green bowl",
+         "bathroom mirror and wall"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "The woman spreads mask on her cheek with her fingers, holding the green bowl in ",
+        "things": [
+         "woman",
+         "white towel on head",
+         "green bowl",
+         "face mask",
+         "bathroom wall"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.1,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.43
+      ]
+     }
+    },
+    {
+     "id": "pb:383824",
+     "source": "Pixabay",
+     "title": "cotton bat, wildflower, wind, nature, flower, spring flowers, field",
+     "url": "https://pixabay.com/videos/id-383824/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying toner cotton pad",
+     "error": "0/mjpeg @ 0x5fd77128f380] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x5fd771287080] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:262484",
+     "source": "Pixabay",
+     "title": "blue-collar workers, textile, cotton, worker, factory worker",
+     "url": "https://pixabay.com/videos/id-262484/",
+     "duration": 12.0,
+     "motion": 0.00442,
+     "score": 0.0944,
+     "rejected": null,
+     "query": "applying toner cotton pad",
+     "scores": [
+      0.087,
+      0.0849,
+      0.0836,
+      0.0944
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:262468",
+     "source": "Pixabay",
+     "title": "blue-collar workers, worker, textile, cotton",
+     "url": "https://pixabay.com/videos/id-262468/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying toner cotton pad",
+     "error": "0/mjpeg @ 0x627e1cdad380] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x627e1cda5080] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:262479",
+     "source": "Pixabay",
+     "title": "blue-collar workers, textile, cotton, worker, factory worker",
+     "url": "https://pixabay.com/videos/id-262479/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying toner cotton pad",
+     "error": "0/mjpeg @ 0x5db5e2996380] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x5db5e298e080] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:262476",
+     "source": "Pixabay",
+     "title": "blue-collar workers, textile, cotton, worker, factory worker",
+     "url": "https://pixabay.com/videos/id-262476/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying toner cotton pad",
+     "error": "0/mjpeg @ 0x55845ed66380] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x55845ed5e080] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:262482",
+     "source": "Pixabay",
+     "title": "blue-collar workers, textile, cotton, worker, factory worker",
+     "url": "https://pixabay.com/videos/id-262482/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying toner cotton pad",
+     "error": "0/mjpeg @ 0x610ab40b9380] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x610ab40aed80] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.2878,
+     "rejected": "not confirmed after cut",
+     "query": "applying toner cotton pad",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       738,
+       0,
+       858,
+       1080
+      ],
+      "subject": [
+       784,
+       0,
+       1550,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.58,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         738,
+         0,
+         858,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 10,
+        "frames_with_subject": 10,
+        "weak_detection": false,
+        "subject": [
+         784,
+         0,
+         1550,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         784,
+         0,
+         1550,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2874,
+      0.2701,
+      0.2504,
+      0.2878
+     ],
+     "best_t": 5.6,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A woman with a towel wrapped on her head applies white face mask from a green bo",
+        "things": [
+         "woman",
+         "green bowl",
+         "white towel on head",
+         "white face mask on cheeks",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.15,
+        "raw_score": 0.15,
+        "subject_visible": "no",
+        "seen": "The woman touches her cheek with masked fingers while holding the green bowl.",
+        "things": [
+         "woman",
+         "green bowl",
+         "white towel on head",
+         "white face mask on cheeks",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "The woman dabs white mask onto her nose area while holding the green bowl.",
+        "things": [
+         "woman",
+         "green bowl",
+         "white towel on head",
+         "white face mask on cheeks",
+         "white tank top",
+         "window"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.1,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.43
+      ]
+     }
+    },
+    {
+     "id": "pb:262471",
+     "source": "Pixabay",
+     "title": "blue-collar workers, textile, cotton, worker, factory worker",
+     "url": "https://pixabay.com/videos/id-262471/",
+     "duration": 26.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "applying toner cotton pad",
+     "error": "0/mjpeg @ 0x64fcca39d380] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x64fcca395080] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:120616",
+     "source": "Pixabay",
+     "title": "woman, sunscreen, sun protection, sunscreen spray, leg, skin care, pool, swimmin",
+     "url": "https://pixabay.com/videos/id-120616/",
+     "duration": 14.0,
+     "motion": 0.06212,
+     "score": 0.2616,
+     "rejected": null,
+     "query": "applying toner cotton pad",
+     "scores": [
+      0.2616,
+      0.2338,
+      0.2397,
+      0.2057
+     ],
+     "best_t": 2.8
+    },
+    {
+     "id": "pb:175312",
+     "source": "Pixabay",
+     "title": "pond, water lily, sunset, reflection, water, flower, pink, landscape, fantasy, i",
+     "url": "https://pixabay.com/videos/id-175312/",
+     "duration": 60.0,
+     "motion": 0.00254,
+     "score": null,
+     "rejected": "static",
+     "query": "applying toner cotton pad"
+    }
+   ],
+   "weak_reason": "no clip passed the check"
+  },
+  "4": {
+   "target": "dropper releasing serum onto a fingertip above the face",
+   "query": "serum dropper face application",
+   "retry_query": "dropper releasing serum",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:210846",
+     "source": "Pixabay",
+     "title": "skincare, beauty, cosmetic, facial roller, face massage, gua sha, facial massage",
+     "url": "https://pixabay.com/videos/id-210846/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/05/06/210846_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:174003",
+     "source": "Pixabay",
+     "title": "woman, smartphone, mobile-phone, texting, typing, touchscreen, communication, so",
+     "url": "https://pixabay.com/videos/id-174003/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/31/174003-850361299_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1360",
+     "source": "Pixabay",
+     "title": "smartphone, touchscreen, finger, tapping, social media, social network, icon, co",
+     "url": "https://pixabay.com/videos/id-1360/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/11/25/1360-147055409_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:12004",
+     "source": "Pixabay",
+     "title": "woman, makeup, makeup artist, makeup brush, face, eye, eyelid, beauty, close-up,",
+     "url": "https://pixabay.com/videos/id-12004/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/09/15/12004-234428494_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:42963",
+     "source": "Pixabay",
+     "title": "man, skincare, moisturizer, face, application, grooming, mirror, reflection, fac",
+     "url": "https://pixabay.com/videos/id-42963/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/23/42963-434316724_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:42967",
+     "source": "Pixabay",
+     "title": "tablet, photo-editing, retouching, acne, pimple, blemish, skin, portrait, face, ",
+     "url": "https://pixabay.com/videos/id-42967/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/23/42967-434316750_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:35344",
+     "source": "Pixabay",
+     "title": "social-media, icon, floating, animation, digital, network, communication, intern",
+     "url": "https://pixabay.com/videos/id-35344/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/08/35344-405897623_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:47678",
+     "source": "Pixabay",
+     "title": "henna, mehndi, hand, hand decoration, body art, applicator, henna paste, floral ",
+     "url": "https://pixabay.com/videos/id-47678/",
+     "duration": 62.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/08/20/47678-451695697_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:232185",
+     "source": "Pixabay",
+     "title": "gorge, quartzite rock, aerial, descent, cliff face, rocky, landmark, forest, wil",
+     "url": "https://pixabay.com/videos/id-232185/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/19/232185_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:148493",
+     "source": "Pixabay",
+     "title": "smartphone, cell phone, touchscreen, typing, texting, hand, finger, keyboard, me",
+     "url": "https://pixabay.com/videos/id-148493/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/01/29/148493-794343997_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:6385",
+     "source": "Pixabay",
+     "title": "brush, paint, painting, hand, wood, wooden surface, table, furniture, varnish, c",
+     "url": "https://pixabay.com/videos/id-6385/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/11/15/6385-191687856_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:131161",
+     "source": "Pixabay",
+     "title": "smartphone, mobile phone, touchscreen, hand, finger, scrolling, tapping, messagi",
+     "url": "https://pixabay.com/videos/id-131161/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "serum dropper face application",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/13/131161-749706760_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:241809",
+     "source": "Pixabay",
+     "title": "sky lantern, lantern, festival, night, crowd, release, floating, flame, light, c",
+     "url": "https://pixabay.com/videos/id-241809/",
+     "duration": 32.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/11/17/241809_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:371835",
+     "source": "Pixabay",
+     "title": "release, hands, sand, blur, sunset, golden hour, dramatic, beach, ai generated",
+     "url": "https://pixabay.com/videos/id-371835/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/08/21/371835_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:346654",
+     "source": "Pixabay",
+     "title": "spa, essential oil, aromatherapy, oil drop, dropper, wellness, relaxation, self ",
+     "url": "https://pixabay.com/videos/id-346654/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/04/15/346654_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:371843",
+     "source": "Pixabay",
+     "title": "ai generated, hands, sand, release, surrender, anxiety, stress, meditation",
+     "url": "https://pixabay.com/videos/id-371843/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/08/21/371843_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:158541",
+     "source": "Pixabay",
+     "title": "perfume, fragrance, bottle, cosmetic, beauty, luxury, glass, purple, violet, blu",
+     "url": "https://pixabay.com/videos/id-158541/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/04/12/158541-816999800_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:317666",
+     "source": "Pixabay",
+     "title": "fashion, portrait, white, flower, elegance, high fashion, model, beauty, glamour",
+     "url": "https://pixabay.com/videos/id-317666/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/11/23/317666_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:142801",
+     "source": "Pixabay",
+     "title": "scale model, model airplane, aircraft, miniature, hobby, model making, plastic, ",
+     "url": "https://pixabay.com/videos/id-142801/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/12/13/142801-780943523_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:8256",
+     "source": "Pixabay",
+     "title": "pencil, hand, paper, eraser, blank-page, writing, stationery, close-up, placing,",
+     "url": "https://pixabay.com/videos/id-8256/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/03/08/8256-207598612_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:63040",
+     "source": "Pixabay",
+     "title": "Newton's cradle, pendulum, metal, sphere, ball, collision, momentum, gravity, ph",
+     "url": "https://pixabay.com/videos/id-63040/",
+     "duration": 57.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/01/27/63040-505518614_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:13777",
+     "source": "Pixabay",
+     "title": "sky lantern, lantern, Chiang Mai, Thailand, lantern festival, night, cityscape, ",
+     "url": "https://pixabay.com/videos/id-13777/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/01/11/13777-251867997_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:5954",
+     "source": "Pixabay",
+     "title": "balloon, helium balloon, sky, blue sky, colorful, floating, release, upward, cel",
+     "url": "https://pixabay.com/videos/id-5954/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "dropper releasing serum",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/10/14/5954-187641505_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "5": {
+   "target": "woman smoothing a creamy mask over her face at night",
+   "query": "woman applying sleeping mask",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:210574",
+   "score": 0.3334,
+   "best_score": 0.3334,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:209634",
+     "source": "Pixabay",
+     "title": "woman, facial-mask, skincare, applying, beauty, cosmetic, self-care, facial-trea",
+     "url": "https://pixabay.com/videos/id-209634/",
+     "duration": 9.0,
+     "motion": 0.01093,
+     "score": 0.3215,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.3215,
+      0.3159,
+      0.3023,
+      0.3203
+     ],
+     "best_t": 1.8
+    },
+    {
+     "id": "pb:210574",
+     "source": "Pixabay",
+     "title": "woman, skincare, face cream, eye cream, beauty, cosmetic, face, towel, hair towe",
+     "url": "https://pixabay.com/videos/id-210574/",
+     "duration": 7.0,
+     "motion": 0.01356,
+     "score": 0.3334,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       749,
+       0,
+       856,
+       1080
+      ],
+      "subject": [
+       794,
+       0,
+       1558,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 4.19,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         749,
+         0,
+         856,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 9,
+        "frames_with_subject": 9,
+        "weak_detection": false,
+        "subject": [
+         794,
+         0,
+         1558,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         794,
+         0,
+         1558,
+         1039
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3334,
+      0.3138,
+      0.3108,
+      0.3233
+     ],
+     "best_t": 1.4,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "A woman with a towel wrapped on her head applies white face mask to her cheek wh",
+        "things": [
+         "woman",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "face mask on cheek",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.7,
+        "subject_visible": "clearly",
+        "seen": "The woman looks to the side with white mask on both cheeks, holding a green bowl",
+        "things": [
+         "woman",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "face mask on cheeks",
+         "window"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.8,
+        "subject_visible": "clearly",
+        "seen": "The woman touches her cheek with mask on it while holding the green bowl, with a",
+        "things": [
+         "woman",
+         "white towel on head",
+         "green bowl",
+         "white tank top",
+         "face mask on cheeks",
+         "window"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       3.04
+      ]
+     },
+     "vision_shown": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "A woman with a towel on her head applies white face mask from a green bowl while",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "green bowl",
+         "white tank top",
+         "face mask on cheek",
+         "window with blinds"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "The woman continues applying white face mask to her cheek with her fingers, hold",
+        "things": [
+         "woman",
+         "white towel wrapped on head",
+         "green bowl",
+         "white tank top",
+         "face mask on cheek",
+         "window with blinds"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.85,
+        "raw_score": 0.85,
+        "subject_visible": "clearly",
+        "seen": "The woman has white face mask on both cheeks and her nose, with fingers touching",
+        "things": [
+         "woman",
+         "green bowl",
+         "white tank top",
+         "white towel wrapped on head",
+         "face mask on cheeks and nose",
+         "window"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.85,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       2.15
+      ]
+     }
+    },
+    {
+     "id": "pb:63241",
+     "source": "Pixabay",
+     "title": "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protect",
+     "url": "https://pixabay.com/videos/id-63241/",
+     "duration": 21.0,
+     "motion": 0.0446,
+     "score": 0.1907,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.1854,
+      0.186,
+      0.1907,
+      0.188
+     ],
+     "best_t": 12.6
+    },
+    {
+     "id": "pb:36975",
+     "source": "Pixabay",
+     "title": "woman, mask, surgical-mask, medical-mask, protective-mask, portrait, close-up, f",
+     "url": "https://pixabay.com/videos/id-36975/",
+     "duration": 24.0,
+     "motion": 0.00392,
+     "score": 0.2447,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.2361,
+      0.2447,
+      0.2396,
+      0.2369
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:200882",
+     "source": "Pixabay",
+     "title": "woman, sleep, sleeping, rain, heavy-rain, forest, night, camper-van, interior, w",
+     "url": "https://pixabay.com/videos/id-200882/",
+     "duration": 16.0,
+     "motion": 0.00161,
+     "score": null,
+     "rejected": "static",
+     "query": "woman applying sleeping mask"
+    },
+    {
+     "id": "pb:62821",
+     "source": "Pixabay",
+     "title": "woman, mask, portrait, face, eye, hair, hand, close-up, black-and-white, monochr",
+     "url": "https://pixabay.com/videos/id-62821/",
+     "duration": 43.0,
+     "motion": 0.00353,
+     "score": null,
+     "rejected": "static",
+     "query": "woman applying sleeping mask"
+    },
+    {
+     "id": "pb:36977",
+     "source": "Pixabay",
+     "title": "woman, portrait, face, medical-mask, surgical-mask, protective-mask, healthcare,",
+     "url": "https://pixabay.com/videos/id-36977/",
+     "duration": 25.0,
+     "motion": 0.04086,
+     "score": 0.2601,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.2455,
+      0.2601,
+      0.2481,
+      0.2252
+     ],
+     "best_t": 10.0
+    },
+    {
+     "id": "pb:34804",
+     "source": "Pixabay",
+     "title": "woman, surgical-mask, face-mask, blue, removing, stress, headache, fatigue, worr",
+     "url": "https://pixabay.com/videos/id-34804/",
+     "duration": 20.0,
+     "motion": 0.00911,
+     "score": 0.3178,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.2769,
+      0.2835,
+      0.2154,
+      0.3178
+     ],
+     "best_t": 16.0
+    },
+    {
+     "id": "pb:120616",
+     "source": "Pixabay",
+     "title": "woman, sunscreen, sun protection, sunscreen spray, leg, skin care, pool, swimmin",
+     "url": "https://pixabay.com/videos/id-120616/",
+     "duration": 14.0,
+     "motion": 0.06212,
+     "score": 0.227,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.1982,
+      0.2146,
+      0.227,
+      0.1639
+     ],
+     "best_t": 8.4
+    },
+    {
+     "id": "pb:47159",
+     "source": "Pixabay",
+     "title": "coronavirus, mask, quarantine, epidemic, health, infection, covid-19, virus, wom",
+     "url": "https://pixabay.com/videos/id-47159/",
+     "duration": 22.0,
+     "motion": 0.00338,
+     "score": null,
+     "rejected": "static",
+     "query": "woman applying sleeping mask"
+    },
+    {
+     "id": "pb:34803",
+     "source": "Pixabay",
+     "title": "woman, face mask, surgical mask, medical mask, blue, protective, protection, hea",
+     "url": "https://pixabay.com/videos/id-34803/",
+     "duration": 30.0,
+     "motion": 0.03828,
+     "score": 0.2972,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.2568,
+      0.2972,
+      0.2606,
+      0.2636
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:44638",
+     "source": "Pixabay",
+     "title": "woman, face mask, surgical mask, portrait, close-up, distress, anxiety, stress, ",
+     "url": "https://pixabay.com/videos/id-44638/",
+     "duration": 11.0,
+     "motion": 0.01104,
+     "score": 0.3051,
+     "rejected": null,
+     "query": "woman applying sleeping mask",
+     "scores": [
+      0.2798,
+      0.2665,
+      0.2495,
+      0.3051
+     ],
+     "best_t": 8.8
+    }
+   ]
+  },
+  "6": {
+   "target": "woman stretching in bed in soft morning light",
+   "query": "woman waking up stretching morning",
+   "retry_query": "woman stretching bed",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:258799",
+     "source": "Pixabay",
+     "title": "morning, fog, winter, forest, netherlands, grass, trees, drenthe, sun, quiet, si",
+     "url": "https://pixabay.com/videos/id-258799/",
+     "duration": 54.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/02/17/258799_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:151297",
+     "source": "Pixabay",
+     "title": "woman, waking up, morning, bed, smile, stretching, bedroom, pillow, blanket, sle",
+     "url": "https://pixabay.com/videos/id-151297/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/19/151297-800360308_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:445",
+     "source": "Pixabay",
+     "title": "yoga, woman, triangle-pose, stretching, fitness, exercise, mountain, rocky-lands",
+     "url": "https://pixabay.com/videos/id-445/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/13/445-136216234_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:66810",
+     "source": "Pixabay",
+     "title": "grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water ",
+     "url": "https://pixabay.com/videos/id-66810/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/03/03/66810-520427372_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:111252",
+     "source": "Pixabay",
+     "title": "dog, pet, dog bed, resting, waking, stretching, lying, panting, playful, indoor,",
+     "url": "https://pixabay.com/videos/id-111252/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/03/19/111252-690770644_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:129423",
+     "source": "Pixabay",
+     "title": "woman, yoga, stretching, exercise, warm-up, seated, pose, wellness, mindfulness,",
+     "url": "https://pixabay.com/videos/id-129423/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/08/28/129423-744370596_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:189729",
+     "source": "Pixabay",
+     "title": "woman, side-lunge, stretching, warm-up, fitness, workout, exercise, athlete, spo",
+     "url": "https://pixabay.com/videos/id-189729/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/11/19/189729-886596145_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:27230",
+     "source": "Pixabay",
+     "title": "coffee, mug, cup, book, reading, open-book, blanket, cozy, morning, warm-light, ",
+     "url": "https://pixabay.com/videos/id-27230/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/09/25/27230-362518559_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:37918",
+     "source": "Pixabay",
+     "title": "man, blanket, armchair, sleepy, waking, morning, home, living room, window, sunl",
+     "url": "https://pixabay.com/videos/id-37918/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/05/02/37918-415925014_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:44098",
+     "source": "Pixabay",
+     "title": "exercise, fitness, group, woman, workout, stretching, exercise-ball, spiky-ball,",
+     "url": "https://pixabay.com/videos/id-44098/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/07/44098-437964250_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:224421",
+     "source": "Pixabay",
+     "title": "alarm clock, analog, red, clock, time, clock hand, minute hand, wake-up, bedside",
+     "url": "https://pixabay.com/videos/id-224421/",
+     "duration": 59.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/08/02/224421_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:75644",
+     "source": "Pixabay",
+     "title": "aerobics, exercise, fitness, workout, silhouette, dance, stretching, movement, w",
+     "url": "https://pixabay.com/videos/id-75644/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/05/28/75644-556482803_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:233390",
+     "source": "Pixabay",
+     "title": "woman, smartphone, bed, bedroom, candle, phone-use, texting, scrolling, night, r",
+     "url": "https://pixabay.com/videos/id-233390/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233390_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:86867",
+     "source": "Pixabay",
+     "title": "woman, bedroom, sitting, drinking, mug, hot drink, relaxation, home, comfort, lo",
+     "url": "https://pixabay.com/videos/id-86867/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/30/86867-594991237_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:233399",
+     "source": "Pixabay",
+     "title": "couple, love, romance, relationship, bedroom, bed, breakfast, breakfast-in-bed, ",
+     "url": "https://pixabay.com/videos/id-233399/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233399_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43459",
+     "source": "Pixabay",
+     "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, wind",
+     "url": "https://pixabay.com/videos/id-43459/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/30/43459-436106182_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:149477",
+     "source": "Pixabay",
+     "title": "woman, chocolate, bed, robe, joy",
+     "url": "https://pixabay.com/videos/id-149477/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/05/149477-796096126_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:35009",
+     "source": "Pixabay",
+     "title": "woman, stretching, yoga, exercise, fitness, workout, flexibility, seated-stretch",
+     "url": "https://pixabay.com/videos/id-35009/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/04/35009-405620783_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:124251",
+     "source": "Pixabay",
+     "title": "woman, yoga, meditation, lotus-position, sitting, mindfulness, wellness, exercis",
+     "url": "https://pixabay.com/videos/id-124251/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/07/15/124251-730508536_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:149481",
+     "source": "Pixabay",
+     "title": "couple, romance, man, woman, strawberry, feeding, bed, breakfast in bed, champag",
+     "url": "https://pixabay.com/videos/id-149481/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/05/149481-796105914_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v2",
+  "candidates": 103
  }
 }
