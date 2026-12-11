@@ -385,6 +385,61 @@
     "by": "autonomous"
    },
    "finished": "2026-12-11T16:33:04+00:00"
+  },
+  "render": {
+   "agent": "producer",
+   "started": "2026-12-11T22:27:33+00:00",
+   "status": "failed",
+   "output": {
+    "versions": [
+     {
+      "name": "v1",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "neutral",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "working"
+     }
+    ]
+   },
+   "finished": "2026-12-11T22:27:34+00:00"
   }
  },
  "events": [
@@ -423,6 +478,18 @@
    "agent": "autopilot",
    "msg": "Autonomous: approved with hook A",
    "need": null
+  },
+  {
+   "t": "2026-12-11T22:27:33+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: neutral)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:27:34+00:00",
+   "agent": "producer",
+   "msg": "Stopped: Voice neutral not found in available voices",
+   "need": "you"
   }
  ],
  "ratings": {},
@@ -551,7 +618,7 @@
   "banned": [],
   "voice": "neutral"
  },
- "updated": "2026-12-11T16:33:04+00:00",
+ "updated": "2026-12-11T22:27:34+00:00",
  "autoloop": {
   "hash": "bb70e01fcab53f7cdec6d486f9092a83af1bf304",
   "score": 1.8492174999999997,
