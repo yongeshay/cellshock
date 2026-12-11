@@ -359,7 +359,7 @@
   "render": {
    "agent": "producer",
    "started": "2026-12-11T22:29:26+00:00",
-   "status": "failed",
+   "status": "done",
    "output": {
     "versions": [
      {
@@ -406,10 +406,556 @@
       },
       "what": "",
       "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [
+       {
+        "scene": 5,
+        "source": "Pixabay",
+        "title": "woman, camera, photographer, photography, lens, photo, technology, professional, digital",
+        "author": "xBriantcx",
+        "license": "Pixabay Content License",
+        "url": "https://pixabay.com/videos/id-251587/"
+       }
+      ],
+      "retrieval": {
+       "beats": 6,
+       "above": 1,
+       "weak": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "reused": 0,
+       "share": 0.167
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 3.8
+       },
+       {
+        "scene": 1,
+        "start": 3.8,
+        "end": 6.167
+       },
+       {
+        "scene": 2,
+        "start": 6.167,
+        "end": 8.167
+       },
+       {
+        "scene": 3,
+        "start": 8.167,
+        "end": 11.033
+       },
+       {
+        "scene": 4,
+        "start": 11.033,
+        "end": 13.9
+       },
+       {
+        "scene": 5,
+        "start": 13.9,
+        "end": 18.667
+       }
+      ],
+      "sheet": "run-027-v2-sheet.jpg",
+      "poster": "run-027-v2.jpg",
+      "file": "run-027-v2.mp4",
+      "duration": 18.7,
+      "lufs": -14.9,
+      "words": [
+       [
+        {
+         "word": "Wake",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "up,",
+         "start": 0.16,
+         "end": 0.36
+        },
+        {
+         "word": "get",
+         "start": 0.36,
+         "end": 0.56
+        },
+        {
+         "word": "up,",
+         "start": 0.56,
+         "end": 0.76
+        },
+        {
+         "word": "turn",
+         "start": 0.76,
+         "end": 1.04
+        },
+        {
+         "word": "on:",
+         "start": 1.04,
+         "end": 1.36
+        },
+        {
+         "word": "see",
+         "start": 1.36,
+         "end": 1.64
+        },
+        {
+         "word": "each",
+         "start": 1.64,
+         "end": 1.88
+        },
+        {
+         "word": "English",
+         "start": 1.88,
+         "end": 2.28
+        },
+        {
+         "word": "verb",
+         "start": 2.28,
+         "end": 2.6
+        },
+        {
+         "word": "as",
+         "start": 2.6,
+         "end": 2.76
+        },
+        {
+         "word": "it",
+         "start": 2.76,
+         "end": 2.92
+        },
+        {
+         "word": "happens.",
+         "start": 2.92,
+         "end": 3.456
+        }
+       ],
+       [
+        {
+         "word": "First,",
+         "start": 0.0,
+         "end": 0.24
+        },
+        {
+         "word": "you",
+         "start": 0.24,
+         "end": 0.48
+        },
+        {
+         "word": "wake",
+         "start": 0.48,
+         "end": 0.76
+        },
+        {
+         "word": "up,",
+         "start": 0.76,
+         "end": 0.92
+        },
+        {
+         "word": "and",
+         "start": 0.92,
+         "end": 1.04
+        },
+        {
+         "word": "the",
+         "start": 1.04,
+         "end": 1.16
+        },
+        {
+         "word": "day",
+         "start": 1.16,
+         "end": 1.4
+        },
+        {
+         "word": "begins.",
+         "start": 1.4,
+         "end": 2.027
+        }
+       ],
+       [
+        {
+         "word": "Then",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "you",
+         "start": 0.04,
+         "end": 0.2
+        },
+        {
+         "word": "get",
+         "start": 0.2,
+         "end": 0.4
+        },
+        {
+         "word": "up",
+         "start": 0.4,
+         "end": 0.56
+        },
+        {
+         "word": "and",
+         "start": 0.56,
+         "end": 0.72
+        },
+        {
+         "word": "turn",
+         "start": 0.72,
+         "end": 0.96
+        },
+        {
+         "word": "on",
+         "start": 0.96,
+         "end": 1.08
+        },
+        {
+         "word": "the",
+         "start": 1.08,
+         "end": 1.28
+        },
+        {
+         "word": "light.",
+         "start": 1.28,
+         "end": 1.643
+        }
+       ],
+       [
+        {
+         "word": "You",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "put",
+         "start": 0.04,
+         "end": 0.28
+        },
+        {
+         "word": "on",
+         "start": 0.28,
+         "end": 0.4
+        },
+        {
+         "word": "your",
+         "start": 0.4,
+         "end": 0.6
+        },
+        {
+         "word": "jacket,",
+         "start": 0.6,
+         "end": 1.04
+        },
+        {
+         "word": "and",
+         "start": 1.04,
+         "end": 1.24
+        },
+        {
+         "word": "later",
+         "start": 1.24,
+         "end": 1.6
+        },
+        {
+         "word": "you",
+         "start": 1.6,
+         "end": 1.8
+        },
+        {
+         "word": "take",
+         "start": 1.8,
+         "end": 2.0
+        },
+        {
+         "word": "it",
+         "start": 2.0,
+         "end": 2.2
+        },
+        {
+         "word": "off.",
+         "start": 2.2,
+         "end": 2.517
+        }
+       ],
+       [
+        {
+         "word": "Before",
+         "start": 0.0,
+         "end": 0.24
+        },
+        {
+         "word": "you",
+         "start": 0.24,
+         "end": 0.48
+        },
+        {
+         "word": "leave,",
+         "start": 0.48,
+         "end": 0.76
+        },
+        {
+         "word": "you",
+         "start": 0.76,
+         "end": 1.0
+        },
+        {
+         "word": "turn",
+         "start": 1.0,
+         "end": 1.24
+        },
+        {
+         "word": "off",
+         "start": 1.24,
+         "end": 1.4
+        },
+        {
+         "word": "the",
+         "start": 1.4,
+         "end": 1.56
+        },
+        {
+         "word": "light",
+         "start": 1.56,
+         "end": 1.76
+        },
+        {
+         "word": "and",
+         "start": 1.76,
+         "end": 1.96
+        },
+        {
+         "word": "go",
+         "start": 1.96,
+         "end": 2.2
+        },
+        {
+         "word": "out.",
+         "start": 2.2,
+         "end": 2.517
+        }
+       ],
+       [
+        {
+         "word": "Replay",
+         "start": 0.0,
+         "end": 0.44
+        },
+        {
+         "word": "and",
+         "start": 0.44,
+         "end": 0.6
+        },
+        {
+         "word": "say",
+         "start": 0.6,
+         "end": 0.88
+        },
+        {
+         "word": "each",
+         "start": 0.88,
+         "end": 1.16
+        },
+        {
+         "word": "verb",
+         "start": 1.16,
+         "end": 1.52
+        },
+        {
+         "word": "aloud.",
+         "start": 1.52,
+         "end": 2.12
+        },
+        {
+         "word": "Follow",
+         "start": 2.12,
+         "end": 2.52
+        },
+        {
+         "word": "Speaking",
+         "start": 2.52,
+         "end": 2.96
+        },
+        {
+         "word": "English",
+         "start": 2.96,
+         "end": 3.36
+        },
+        {
+         "word": "practice",
+         "start": 3.36,
+         "end": 3.88
+        },
+        {
+         "word": "for",
+         "start": 3.88,
+         "end": 4.08
+        },
+        {
+         "word": "more.",
+         "start": 4.08,
+         "end": 4.416
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "credits": [
+     {
+      "scene": 5,
+      "source": "Pixabay",
+      "title": "woman, camera, photographer, photography, lens, photo, technology, professional, digital",
+      "author": "xBriantcx",
+      "license": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/id-251587/"
+     }
+    ],
+    "poster": "run-027-v2.jpg",
+    "file": "run-027-v2.mp4",
+    "version": "v2",
+    "duration": "18.7 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -14.9 LUFS"
    },
-   "finished": "2026-12-11T22:29:28+00:00"
+   "finished": "2026-12-11T22:47:53+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T22:47:53+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Length, Footage match",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "Every script line matches the source: wake up, get up, turn on, put on/take off, turn off/go out, and the replay-and-say-aloud recap. The jacket and the light are reasonable concrete examples of 'clothes' and 'the room comes alive', not contradictions.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "18.7 s (target 25-60 s)",
+      "pass": false
+     },
+     {
+      "name": "Sound level",
+      "detail": "-14.9 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "detail": "1 of 6 clips match their shot. Weak: beat 1 \"alarm clock ringing on a bedside table in a bright bedroom\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 2 \"woman stretching in bed as she wakes up in morning light\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 3 \"hand pressing a lamp switch in a dim bedroom\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 4 \"man pulling a jacket onto his shoulders by a door\" has no footage (no clip at threshold: best scored 0.2518, needs 0.2777); beat 5 \"woman stepping through a front door and closing it behind her\" has no footage (no clip at threshold: best scored 0.0787, needs 0.2777)"
+     },
+     {
+      "name": "Watermarks",
+      "pass": true,
+      "detail": "No watermark found in the 1 clips"
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-11T22:47:57+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T22:47:57+00:00",
+   "status": "done",
+   "output": {
+    "title": "Learn 6 Phrasal Verbs by Watching Your Morning Routine",
+    "description": "Wake up, get up, turn on, put on, take off, turn off, go out: see each English phrasal verb at the exact moment the action happens, so no translation is needed. Watch the morning routine in a short loop, then replay and say each verb aloud. Follow Speaking English practice for more beginner-friendly lessons.\n\nSources:\nTeach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.: https://www.instagram.com/reel/DSyCzJVkacf/\n\nFootage:\nwoman, camera, photographer, photography, lens, photo, technology, professional, digital by xBriantcx (Pixabay, Pixabay Content License) https://pixabay.com/videos/id-251587/",
+    "tags": [
+     "phrasal verbs",
+     "learn English",
+     "English for beginners",
+     "morning routine English",
+     "speaking English practice",
+     "English vocabulary"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-11T22:47:59+00:00"
   }
  },
  "events": [
@@ -460,10 +1006,210 @@
    "agent": "producer",
    "msg": "Stopped: Voice neutral not found in available voices",
    "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:46:57+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:17+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 6 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233399_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 1 \"alarm clock ringing on a bedside table in a bright bedroom\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 1: alarm clock ringing on a bedside table in a bright bedroom",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/19/151297-800360308_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 2 \"woman stretching in bed as she wakes up in morning light\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 2: woman stretching in bed as she wakes up in morning light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/06/03/283431_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 3 \"hand pressing a lamp switch in a dim bedroom\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 3: hand pressing a lamp switch in a dim bedroom",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "6 unreadable (Pixabay 6); e.g. ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/02/34803-403432632_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0047",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 4 \"man pulling a jacket onto his shoulders by a door\": best score 0.2518 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 4: man pulling a jacket onto his shoulders by a door",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/08/10/11285-229221014_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 5 \"woman stepping through a front door and closing it behind her\": best score 0.0787 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 5: woman stepping through a front door and closing it behind her",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0048",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:18+00:00",
+   "agent": "producer",
+   "msg": "Footage from 6 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:22+00:00",
+   "agent": "producer",
+   "msg": "Shot 6: the scene shows 4.4 s of the clip, the job checked 5.0 s; checked again on the shown part: kept",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:22+00:00",
+   "agent": "producer",
+   "msg": "1 of 6 clips match their shot; weak: shots 1, 2, 3, 4, 5",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:22+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 1 clips from Pixabay",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:22+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (13/13, 8/8, 9/9, 11/11, 11/11, 12/12 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:22+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:53+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 18.7 s, -14.9 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:53+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:57+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Length, Footage match",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:47:59+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
   }
  ],
  "ratings": {},
- "media": {},
+ "media": {
+  "v2": "run-027-v2.mp4"
+ },
  "brief": {
   "angle": "Teach three everyday phrasal verbs around a morning routine, with each verb said at the moment its action happens on screen, so the meaning needs no translation.",
   "hook": "Three little words that change every English verb: watch the action.",
@@ -575,7 +1321,7 @@
   "banned": [],
   "voice": "af_heart"
  },
- "updated": "2026-12-11T22:29:28+00:00",
+ "updated": "2026-12-11T22:47:59+00:00",
  "autoloop": {
   "hash": "94fb9c14eab151f2873aa3b5c12ff4be46e9075c",
   "score": 0.27387,
@@ -583,18 +1329,25 @@
   "niche": "speaking-english-practice"
  },
  "cost": {
-  "calls": 2,
-  "input_tokens": 2406,
-  "output_tokens": 1191,
+  "calls": 8,
+  "input_tokens": 9283,
+  "output_tokens": 3310,
   "web_searches": 0,
-  "est_usd": 0.016722,
+  "est_usd": 0.02776,
   "by_model": {
    "claude-sonnet-5-5": {
-    "calls": 2,
-    "input_tokens": 2406,
-    "output_tokens": 1191,
+    "calls": 4,
+    "input_tokens": 3431,
+    "output_tokens": 1964,
     "web_searches": 0,
-    "est_usd": 0.016722
+    "est_usd": 0.026502
+   },
+   "claude-haiku-5-5": {
+    "calls": 4,
+    "input_tokens": 5852,
+    "output_tokens": 1346,
+    "web_searches": 0,
+    "est_usd": 0.001258
    }
   },
   "by_stage": {
@@ -611,10 +1364,1898 @@
     "output_tokens": 725,
     "web_searches": 0,
     "est_usd": 0.010912
+   },
+   "footage": {
+    "calls": 2,
+    "input_tokens": 2928,
+    "output_tokens": 756,
+    "web_searches": 0,
+    "est_usd": 0.000671
+   },
+   "render": {
+    "calls": 2,
+    "input_tokens": 2924,
+    "output_tokens": 590,
+    "web_searches": 0,
+    "est_usd": 0.000587
+   },
+   "qa": {
+    "calls": 1,
+    "input_tokens": 513,
+    "output_tokens": 588,
+    "web_searches": 0,
+    "est_usd": 0.006906
+   },
+   "package": {
+    "calls": 1,
+    "input_tokens": 512,
+    "output_tokens": 185,
+    "web_searches": 0,
+    "est_usd": 0.002874
    }
   },
   "providers": [
    "claude"
   ]
+ },
+ "retrieval": {
+  "0": {
+   "target": "alarm clock ringing on a bedside table in a bright bedroom",
+   "query": "alarm clock bedroom morning",
+   "retry_query": "alarm clock ringing",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:233399",
+     "source": "Pixabay",
+     "title": "couple, love, romance, relationship, bedroom, bed, breakfast, breakfast-in-bed, ",
+     "url": "https://pixabay.com/videos/id-233399/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233399_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:236256",
+     "source": "Pixabay",
+     "title": "coffee, cup, cafe, caffeine, colombia, drink, smell, breakfast, clock, hot, capp",
+     "url": "https://pixabay.com/videos/id-236256/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/10/13/236256_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:258799",
+     "source": "Pixabay",
+     "title": "morning, fog, winter, forest, netherlands, grass, trees, drenthe, sun, quiet, si",
+     "url": "https://pixabay.com/videos/id-258799/",
+     "duration": 54.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/02/17/258799_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:729",
+     "source": "Pixabay",
+     "title": "sleeping, man, person, alarm, clock, morning, wakeup, male, adult, sleep, bed, b",
+     "url": "https://pixabay.com/videos/id-729/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/09/08/729-138678099_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:224421",
+     "source": "Pixabay",
+     "title": "alarm clock, analog, red, clock, time, clock hand, minute hand, wake-up, bedside",
+     "url": "https://pixabay.com/videos/id-224421/",
+     "duration": 59.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/08/02/224421_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:19044",
+     "source": "Pixabay",
+     "title": "smartphone, alarm-clock, alarm, wake-up, morning, time, digital-clock, mobile-ph",
+     "url": "https://pixabay.com/videos/id-19044/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/11/01/19044-298313350_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:16346",
+     "source": "Pixabay",
+     "title": "digital alarm clock, digital clock, clock, time, morning, wake-up, alarm, LED, r",
+     "url": "https://pixabay.com/videos/id-16346/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/05/22/16346-271607288_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:15629",
+     "source": "Pixabay",
+     "title": "alarm clock, desk clock, time, vintage, retro, analog, clock face, clock hand, b",
+     "url": "https://pixabay.com/videos/id-15629/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/04/16/15629-265015278_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:21222",
+     "source": "Pixabay",
+     "title": "alarm clock, clock, time, time passing, ticking, analog, clock hand, hour, minut",
+     "url": "https://pixabay.com/videos/id-21222/",
+     "duration": 61.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/02/07/21222-316092837_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:132295",
+     "source": "Pixabay",
+     "title": "chicken, rooster, alarm-clock, clock, morning, wake-up, time, running, jumping, ",
+     "url": "https://pixabay.com/videos/id-132295/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/23/132295-753175509_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7549",
+     "source": "Pixabay",
+     "title": "clock, analog clock, wall clock, clock face, clock hand, Roman numeral, time, ti",
+     "url": "https://pixabay.com/videos/id-7549/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/01/27/7549-201442276_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:122810",
+     "source": "Pixabay",
+     "title": "clock, time, minutes, second, gold, clock face, numbers, division, frame, alarm,",
+     "url": "https://pixabay.com/videos/id-122810/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock bedroom morning",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/07/01/122810-726391893_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:63836",
+     "source": "Pixabay",
+     "title": "alarm clock, clock, ringing, alarm, time, wake-up, morning, sleep, bell, clock f",
+     "url": "https://pixabay.com/videos/id-63836/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock ringing",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/02/02/63836-508272950_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:5528",
+     "source": "Pixabay",
+     "title": "clock, alarm clock, bell, time, brass, metal, vintage, antique, mechanism, mecha",
+     "url": "https://pixabay.com/videos/id-5528/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock ringing",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/21/5528-184666646_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:228095",
+     "source": "Pixabay",
+     "title": "alarm clock, clock, bell, ringing, cloud, sky, floating, time, wake-up, morning,",
+     "url": "https://pixabay.com/videos/id-228095/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock ringing",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/08/24/228095_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:99049",
+     "source": "Pixabay",
+     "title": "alarm clock, clock, time, wake-up, alarm, bell, morning, ringing, analog, timepi",
+     "url": "https://pixabay.com/videos/id-99049/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock ringing",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/11/26/99049-650523569_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:6358",
+     "source": "Pixabay",
+     "title": "clock, antique, steampunk, gear, clockwork, clock hand, time, mechanism, rust, v",
+     "url": "https://pixabay.com/videos/id-6358/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "alarm clock ringing",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/11/13/6358-191453143_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "1": {
+   "target": "woman stretching in bed as she wakes up in morning light",
+   "query": "woman waking up stretching",
+   "retry_query": "woman stretching bed",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:151297",
+     "source": "Pixabay",
+     "title": "woman, waking up, morning, bed, smile, stretching, bedroom, pillow, blanket, sle",
+     "url": "https://pixabay.com/videos/id-151297/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/19/151297-800360308_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:445",
+     "source": "Pixabay",
+     "title": "yoga, woman, triangle-pose, stretching, fitness, exercise, mountain, rocky-lands",
+     "url": "https://pixabay.com/videos/id-445/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/13/445-136216234_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:111252",
+     "source": "Pixabay",
+     "title": "dog, pet, dog bed, resting, waking, stretching, lying, panting, playful, indoor,",
+     "url": "https://pixabay.com/videos/id-111252/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/03/19/111252-690770644_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:129423",
+     "source": "Pixabay",
+     "title": "woman, yoga, stretching, exercise, warm-up, seated, pose, wellness, mindfulness,",
+     "url": "https://pixabay.com/videos/id-129423/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/08/28/129423-744370596_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:189729",
+     "source": "Pixabay",
+     "title": "woman, side-lunge, stretching, warm-up, fitness, workout, exercise, athlete, spo",
+     "url": "https://pixabay.com/videos/id-189729/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/11/19/189729-886596145_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:44098",
+     "source": "Pixabay",
+     "title": "exercise, fitness, group, woman, workout, stretching, exercise-ball, spiky-ball,",
+     "url": "https://pixabay.com/videos/id-44098/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/07/44098-437964250_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:75644",
+     "source": "Pixabay",
+     "title": "aerobics, exercise, fitness, workout, silhouette, dance, stretching, movement, w",
+     "url": "https://pixabay.com/videos/id-75644/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/05/28/75644-556482803_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:81872",
+     "source": "Pixabay",
+     "title": "woman, 3D-animation, jogging, stretching, warm-up, fitness, exercise, workout, r",
+     "url": "https://pixabay.com/videos/id-81872/",
+     "duration": 51.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/07/18/81872-577880797_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:58142",
+     "source": "Pixabay",
+     "title": "woman, hand, touch, pink, zinnia, flower, flower field, garden, nature, bloom, p",
+     "url": "https://pixabay.com/videos/id-58142/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/12/03/58142-487508532_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:142005",
+     "source": "Pixabay",
+     "title": "cat, Persian cat, white, fluffy, sleepy, resting, animal, lying, whisker, fur, e",
+     "url": "https://pixabay.com/videos/id-142005/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/12/07/142005-779025538_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:35009",
+     "source": "Pixabay",
+     "title": "woman, stretching, yoga, exercise, fitness, workout, flexibility, seated-stretch",
+     "url": "https://pixabay.com/videos/id-35009/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/04/35009-405620783_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:124251",
+     "source": "Pixabay",
+     "title": "woman, yoga, meditation, lotus-position, sitting, mindfulness, wellness, exercis",
+     "url": "https://pixabay.com/videos/id-124251/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman waking up stretching",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/07/15/124251-730508536_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:233390",
+     "source": "Pixabay",
+     "title": "woman, smartphone, bed, bedroom, candle, phone-use, texting, scrolling, night, r",
+     "url": "https://pixabay.com/videos/id-233390/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233390_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:86867",
+     "source": "Pixabay",
+     "title": "woman, bedroom, sitting, drinking, mug, hot drink, relaxation, home, comfort, lo",
+     "url": "https://pixabay.com/videos/id-86867/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/30/86867-594991237_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:233399",
+     "source": "Pixabay",
+     "title": "couple, love, romance, relationship, bedroom, bed, breakfast, breakfast-in-bed, ",
+     "url": "https://pixabay.com/videos/id-233399/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/26/233399_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43459",
+     "source": "Pixabay",
+     "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, wind",
+     "url": "https://pixabay.com/videos/id-43459/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/30/43459-436106182_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:149477",
+     "source": "Pixabay",
+     "title": "woman, chocolate, bed, robe, joy",
+     "url": "https://pixabay.com/videos/id-149477/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/05/149477-796096126_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:149481",
+     "source": "Pixabay",
+     "title": "couple, romance, man, woman, strawberry, feeding, bed, breakfast in bed, champag",
+     "url": "https://pixabay.com/videos/id-149481/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stretching bed",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/05/149481-796105914_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "2": {
+   "target": "hand pressing a lamp switch in a dim bedroom",
+   "query": "hand turning on lamp",
+   "retry_query": "hand pressing lamp",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:283431",
+     "source": "Pixabay",
+     "title": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky",
+     "url": "https://pixabay.com/videos/id-283431/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/06/03/283431_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43238",
+     "source": "Pixabay",
+     "title": "man, reading, book, page-turning, traditional-robe, Chinese-culture, tea-culture",
+     "url": "https://pixabay.com/videos/id-43238/",
+     "duration": 46.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/27/43238-435970498_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:111280",
+     "source": "Pixabay",
+     "title": "antique book, book opening, page turning, book, hand, candle, candlelight, readi",
+     "url": "https://pixabay.com/videos/id-111280/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/03/19/111280-690770681_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:130513",
+     "source": "Pixabay",
+     "title": "man, pensive, sadness, loneliness, solitude, contemplation, seated, hand-on-face",
+     "url": "https://pixabay.com/videos/id-130513/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/07/130513-747472688_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4878",
+     "source": "Pixabay",
+     "title": "book, paperback, reading, page-turning, page, hand, literature, education, study",
+     "url": "https://pixabay.com/videos/id-4878/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/02/4878-181170845_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:185096",
+     "source": "Pixabay",
+     "title": "open book, book, page, page turning, reading, literature, beach, shore, ocean, s",
+     "url": "https://pixabay.com/videos/id-185096/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/10/15/185096-874643413_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:84005",
+     "source": "Pixabay",
+     "title": "open book, reading, page, page-turning, hand, book, literature, novel, study, le",
+     "url": "https://pixabay.com/videos/id-84005/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/05/84005-584870917_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:207982",
+     "source": "Pixabay",
+     "title": "antique book, old book, page, paper, leather, hand, opening, page turning, bookb",
+     "url": "https://pixabay.com/videos/id-207982/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/04/14/207982_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:185092",
+     "source": "Pixabay",
+     "title": "book, page, wind, beach, sand, sunset, sunlight, literature, reading, paper, pag",
+     "url": "https://pixabay.com/videos/id-185092/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/10/15/185092-874643408_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:23879",
+     "source": "Pixabay",
+     "title": "Bible, book, reading, page-turning, hand, scripture, Christianity, faith, religi",
+     "url": "https://pixabay.com/videos/id-23879/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/05/22/23879-337972820_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:84006",
+     "source": "Pixabay",
+     "title": "book, reading, page, page-turning, hand, printed-text, literature, novel, paper,",
+     "url": "https://pixabay.com/videos/id-84006/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/05/84006-584870923_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:21723",
+     "source": "Pixabay",
+     "title": "European robin, songbird, bird, wildlife, nature, moss, mossy branch, branch, pe",
+     "url": "https://pixabay.com/videos/id-21723/",
+     "duration": 21.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand turning on lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/02/28/21723-320725678_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43653",
+     "source": "Pixabay",
+     "title": "dough, hand, pressing, flattening, flour, baking, baker, bakery, pastry, bread, ",
+     "url": "https://pixabay.com/videos/id-43653/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/02/43653-436237688_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:73847",
+     "source": "Pixabay",
+     "title": "sand, hand, beach, dessert, sea, live wallpaper",
+     "url": "https://pixabay.com/videos/id-73847/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:51136",
+     "source": "Pixabay",
+     "title": "coffee, french press, coffee maker, plunger, brewing, pressing, hand, coffee pre",
+     "url": "https://pixabay.com/videos/id-51136/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/09/29/51136-463233907_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:2818",
+     "source": "Pixabay",
+     "title": "lava lamp, light, lamp, silver, glass, liquid, retro, seventies, lavalamp, illum",
+     "url": "https://pixabay.com/videos/id-2818/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/04/16/2818-163160472_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4952",
+     "source": "Pixabay",
+     "title": "writing, notebook, diary, pen, hand, teddy bear, plush toy, sticky note, bookmar",
+     "url": "https://pixabay.com/videos/id-4952/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/05/4952-181538531_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7549",
+     "source": "Pixabay",
+     "title": "clock, analog clock, wall clock, clock face, clock hand, Roman numeral, time, ti",
+     "url": "https://pixabay.com/videos/id-7549/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/01/27/7549-201442276_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:152798",
+     "source": "Pixabay",
+     "title": "couple, holding hands, love, romance, relationship, affection, walk, street, cit",
+     "url": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/03/01/152798-803733100_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:129422",
+     "source": "Pixabay",
+     "title": "open hand, outstretched hand, helping hand, hello, offering, invitation, gesture",
+     "url": "https://pixabay.com/videos/id-129422/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/08/28/129422-744370591_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:21698",
+     "source": "Pixabay",
+     "title": "lantern, kerosene-lamp, oil-lamp, vintage, antique, metal, glass, camping, porta",
+     "url": "https://pixabay.com/videos/id-21698/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/02/27/21698-320725439_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:11186",
+     "source": "Pixabay",
+     "title": "kerosene lantern, oil lamp, lantern, kerosene, flame, glow, illumination, vintag",
+     "url": "https://pixabay.com/videos/id-11186/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/08/06/11186-228573647_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:502",
+     "source": "Pixabay",
+     "title": "button, push-button, red, press, pressing, switch, control, activation, click, 3",
+     "url": "https://pixabay.com/videos/id-502/",
+     "duration": 3.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "hand pressing lamp",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/22/502-137078153_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "3": {
+   "target": "man pulling a jacket onto his shoulders by a door",
+   "query": "putting on jacket",
+   "retry_query": "man pulling jacket",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2518,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:283431",
+     "source": "Pixabay",
+     "title": "night view, yamada's rice fields, rice farming, rice terraces, starry sky, milky",
+     "url": "https://pixabay.com/videos/id-283431/",
+     "duration": 8.0,
+     "motion": 0.00453,
+     "score": null,
+     "rejected": "static",
+     "query": "putting on jacket"
+    },
+    {
+     "id": "pb:342229",
+     "source": "Pixabay",
+     "title": "landscape, lake, mount fuji, sun, reflection on the water surface, angler, japan",
+     "url": "https://pixabay.com/videos/id-342229/",
+     "duration": 25.0,
+     "motion": 0.00466,
+     "score": 0.0582,
+     "rejected": null,
+     "query": "putting on jacket",
+     "scores": [
+      0.0582
+     ],
+     "best_t": 12.5
+    },
+    {
+     "id": "pb:22704",
+     "source": "Pixabay",
+     "title": "doctor, physician, tablet, eyeglasses, stethoscope, white coat, touchscreen, tap",
+     "url": "https://pixabay.com/videos/id-22704/",
+     "duration": 24.0,
+     "motion": 0.006,
+     "score": 0.158,
+     "rejected": null,
+     "query": "putting on jacket",
+     "scores": [
+      0.158
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:132653",
+     "source": "Pixabay",
+     "title": "man, sunglasses, mirrored-sunglasses, backpack, traveler, alley, city-street, ur",
+     "url": "https://pixabay.com/videos/id-132653/",
+     "duration": 8.0,
+     "motion": 0.01768,
+     "score": 0.2518,
+     "rejected": null,
+     "query": "putting on jacket",
+     "scores": [
+      0.2518
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:51016",
+     "source": "Pixabay",
+     "title": "pilot, cockpit, aviation, aircraft, airplane, headset, aviation-headset, communi",
+     "url": "https://pixabay.com/videos/id-51016/",
+     "duration": 11.0,
+     "motion": 0.01115,
+     "score": 0.1811,
+     "rejected": null,
+     "query": "putting on jacket",
+     "scores": [
+      0.1811
+     ],
+     "best_t": 2.2
+    },
+    {
+     "id": "pb:133900",
+     "source": "Pixabay",
+     "title": "physician, healthcare worker, woman, medical, stethoscope, glove, blue glove, pu",
+     "url": "https://pixabay.com/videos/id-133900/",
+     "duration": 11.0,
+     "motion": 0.04975,
+     "score": 0.0978,
+     "rejected": null,
+     "query": "putting on jacket",
+     "scores": [
+      0.0978
+     ],
+     "best_t": 5.5
+    },
+    {
+     "id": "pb:34803",
+     "source": "Pixabay",
+     "title": "woman, face mask, surgical mask, medical mask, blue, protective, protection, hea",
+     "url": "https://pixabay.com/videos/id-34803/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "putting on jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/02/34803-403432632_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:10803",
+     "source": "Pixabay",
+     "title": "golf, golf-course, putting-green, golfer, golf-player, sand-bunker, bunker, aeri",
+     "url": "https://pixabay.com/videos/id-10803/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "putting on jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/07/23/10803-226624929_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:41471",
+     "source": "Pixabay",
+     "title": "golf, golf ball, putter, golf club, putting, putt, putting green, turf, grass, s",
+     "url": "https://pixabay.com/videos/id-41471/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "putting on jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/08/41471-429661224_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:46621",
+     "source": "Pixabay",
+     "title": "man, medical worker, protective gown, face mask, PPE, putting on, infection prev",
+     "url": "https://pixabay.com/videos/id-46621/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "putting on jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/08/07/46621-448480587_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:35590",
+     "source": "Pixabay",
+     "title": "man, person, thoughtful, thinking, contemplation, sitting, rock, boulder, outdoo",
+     "url": "https://pixabay.com/videos/id-35590/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "putting on jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/10/35590-407701452_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:45132",
+     "source": "Pixabay",
+     "title": "woman, portrait, smile, model, fashion, blonde hair, hairstyle, ponytail, adjust",
+     "url": "https://pixabay.com/videos/id-45132/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "putting on jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/20/45132-441301006_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:149591",
+     "source": "Pixabay",
+     "title": "man, walking, backpack, jacket, jeans, solitude, path, dirt-road, countryside, d",
+     "url": "https://pixabay.com/videos/id-149591/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/02/06/149591-797189020_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:389491",
+     "source": "Pixabay",
+     "title": "autumn, umbrella, tree, plant, nature, landscape, sky, man, colonnade",
+     "url": "https://pixabay.com/videos/id-389491/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/11/16/389491_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:253998",
+     "source": "Pixabay",
+     "title": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man,",
+     "url": "https://pixabay.com/videos/id-253998/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/01/22/253998_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:253997",
+     "source": "Pixabay",
+     "title": "kiss, love, together, father, family, baby, parent, child, dad, man, people, hap",
+     "url": "https://pixabay.com/videos/id-253997/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/01/22/253997_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:23803",
+     "source": "Pixabay",
+     "title": "man, person, smartphone, phone, vape, vaping, e-cigarette, jacket, leather-jacke",
+     "url": "https://pixabay.com/videos/id-23803/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/05/20/23803-337232416_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:85428",
+     "source": "Pixabay",
+     "title": "man, hooded-jacket, walking, parking-garage, basement, underground, concrete, co",
+     "url": "https://pixabay.com/videos/id-85428/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/17/85428-588675541_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7650",
+     "source": "Pixabay",
+     "title": "stop motion, man, leather jacket, jacket, clothing, getting dressed, undressing,",
+     "url": "https://pixabay.com/videos/id-7650/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/02/03/7650-202459217_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:140591",
+     "source": "Pixabay",
+     "title": "bookstore, book, reading, reader, man, browsing, bookshelf, literature, educatio",
+     "url": "https://pixabay.com/videos/id-140591/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/11/26/140591-775389284_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:64655",
+     "source": "Pixabay",
+     "title": "man, businessman, business suit, jacket, white shirt, red t-shirt, superhero, he",
+     "url": "https://pixabay.com/videos/id-64655/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/02/09/64655-510782982_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:204421",
+     "source": "Pixabay",
+     "title": "man, smartphone, phone-call, anger, frustration, unhappy, conversation, speaking",
+     "url": "https://pixabay.com/videos/id-204421/",
+     "duration": 22.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/16/204421-924209373_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:64651",
+     "source": "Pixabay",
+     "title": "man, superhero, hero, t-shirt, blazer, jacket, clothing, reveal, open, chest, il",
+     "url": "https://pixabay.com/videos/id-64651/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "man pulling jacket",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/02/09/64651-510782960_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "4": {
+   "target": "woman stepping through a front door and closing it behind her",
+   "query": "leaving house closing door",
+   "retry_query": "woman stepping front",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.0787,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:11285",
+     "source": "Pixabay",
+     "title": "door, door handle, hand, man, suit, white door, green screen, chroma key, closin",
+     "url": "https://pixabay.com/videos/id-11285/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/08/10/11285-229221014_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:28237",
+     "source": "Pixabay",
+     "title": "door, doorway, hallway, darkness, opening, closing, light, shadow, interior, hou",
+     "url": "https://pixabay.com/videos/id-28237/",
+     "duration": 68.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/10/24/28237-368501613_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7924",
+     "source": "Pixabay",
+     "title": "succulent, flower, yellow, bud, bloom, opening, closing, timelapse, plant, natur",
+     "url": "https://pixabay.com/videos/id-7924/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/02/24/7924-205529295_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:28235",
+     "source": "Pixabay",
+     "title": "abandoned house, interior, hallway, room, darkness, eerie, haunted house, door, ",
+     "url": "https://pixabay.com/videos/id-28235/",
+     "duration": 71.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/10/24/28235-368512059_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:88883",
+     "source": "Pixabay",
+     "title": "green screen, open door, door opening, door, chroma key, entrance, interior, red",
+     "url": "https://pixabay.com/videos/id-88883/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/09/17/88883-608445873_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:20459",
+     "source": "Pixabay",
+     "title": "door, padlock, wooden door, weathered wood, rustic, old, lock, latch, metal, han",
+     "url": "https://pixabay.com/videos/id-20459/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/01/04/20459-309694545_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:230060",
+     "source": "Pixabay",
+     "title": "bird, sperling, house sparrow, collect nesting material, nature",
+     "url": "https://pixabay.com/videos/id-230060/",
+     "duration": 45.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/09/06/230060_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:217981",
+     "source": "Pixabay",
+     "title": "ghosts, cemetery, graveyard, spirits, spooky, leaving, foggy, night",
+     "url": "https://pixabay.com/videos/id-217981/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/06/24/217981_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:192283",
+     "source": "Pixabay",
+     "title": "dog, sleeping-dog, orange-dog, courtyard, house, blue-door, doorway, animal, por",
+     "url": "https://pixabay.com/videos/id-192283/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/12/06/192283-892475138_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:6714",
+     "source": "Pixabay",
+     "title": "door, open-door, doorway, light, bright-light, darkness, wooden-door, interior, ",
+     "url": "https://pixabay.com/videos/id-6714/",
+     "duration": 11.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/12/09/6714-195124800_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:20265",
+     "source": "Pixabay",
+     "title": "abandoned, ruin, house, building, interior, doorway, door, nail, window, sunligh",
+     "url": "https://pixabay.com/videos/id-20265/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2018/12/26/20265-308335549_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:203363",
+     "source": "Pixabay",
+     "title": "gate, door, afterlife, ghost, journey, new age, out of body experience, reincarn",
+     "url": "https://pixabay.com/videos/id-203363/",
+     "duration": 13.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "leaving house closing door",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/07/203363-920724138_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:140638",
+     "source": "Pixabay",
+     "title": "woman, walking, cartoon, 2D animation, animated character, illustration, full-bo",
+     "url": "https://pixabay.com/videos/id-140638/",
+     "duration": 5.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/11/27/140638-775595903_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:185451",
+     "source": "Pixabay",
+     "title": "brook, stream, stepping-stone, stone path, crossing, water, current, mist, fog, ",
+     "url": "https://pixabay.com/videos/id-185451/",
+     "duration": 37.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/10/17/185451-875362711_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:82667",
+     "source": "Pixabay",
+     "title": "human figure, walking, walk cycle, 3D animation, CGI, mannequin, white, person, ",
+     "url": "https://pixabay.com/videos/id-82667/",
+     "duration": 21.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/07/25/82667-580050745_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:168740",
+     "source": "Pixabay",
+     "title": "brook, stream, stone crossing, stepping stone, flowing water, current, river, cr",
+     "url": "https://pixabay.com/videos/id-168740/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/06/25/168740-839542546_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:45404",
+     "source": "Pixabay",
+     "title": "child, girl, play, walking, river, stream, water, riverbank, wildflower, flower,",
+     "url": "https://pixabay.com/videos/id-45404/",
+     "duration": 57.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/07/23/45404-443057243_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:88644",
+     "source": "Pixabay",
+     "title": "stepping stone, stream, river, stone bridge, crossing, water, flowing water, roc",
+     "url": "https://pixabay.com/videos/id-88644/",
+     "duration": 33.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/09/14/88644-608506144_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:91855",
+     "source": "Pixabay",
+     "title": "silver grass, reed, plume, autumn, stream, stone bridge, stepping stone, wind, s",
+     "url": "https://pixabay.com/videos/id-91855/",
+     "duration": 46.0,
+     "motion": 0.02534,
+     "score": 0.0787,
+     "rejected": null,
+     "query": "woman stepping front",
+     "scores": [
+      0.0787,
+      0.0608,
+      0.0307,
+      0.03
+     ],
+     "best_t": 9.2
+    },
+    {
+     "id": "pb:111318",
+     "source": "Pixabay",
+     "title": "stepping-stone bridge, stream, stone, water, current, rural, countryside, Korea,",
+     "url": "https://pixabay.com/videos/id-111318/",
+     "duration": 33.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/03/20/111318-690743148_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:164742",
+     "source": "Pixabay",
+     "title": "stepping stone, stream, stone, water, river, creek, reflection, grass, greenery,",
+     "url": "https://pixabay.com/videos/id-164742/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/05/27/164742-830893414_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:90087",
+     "source": "Pixabay",
+     "title": "stepping stone, stone bridge, stream, river, flowing water, stone, crossing, riv",
+     "url": "https://pixabay.com/videos/id-90087/",
+     "duration": 43.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman stepping front",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/09/28/90087-620258385_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:88481",
+     "source": "Pixabay",
+     "title": "car, sedan, sports car, luxury car, driving, urban, night, road, wet pavement, h",
+     "url": "https://pixabay.com/videos/id-88481/",
+     "duration": 8.0,
+     "motion": 0.04782,
+     "score": 0.0387,
+     "rejected": null,
+     "query": "woman stepping front",
+     "scores": [
+      0.0335,
+      0.0387,
+      0.0353,
+      0.0227
+     ],
+     "best_t": 3.2
+    },
+    {
+     "id": "pb:185461",
+     "source": "Pixabay",
+     "title": "stepping stone, stone path, stream, creek, water, landscape, crossing, footpath,",
+     "url": "https://pixabay.com/videos/id-185461/",
+     "duration": 32.0,
+     "motion": 0.00267,
+     "score": 0.0378,
+     "rejected": null,
+     "query": "woman stepping front",
+     "scores": [
+      0.0354,
+      0.0378,
+      0.0376,
+      0.0351
+     ],
+     "best_t": 12.8
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "5": {
+   "target": "smiling woman to the camera at a desk",
+   "query": "woman talking to camera smiling",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": "pb:251587",
+   "score": 0.3218,
+   "best_score": 0.3218,
+   "weak": false,
+   "candidates": [
+    {
+     "id": "pb:251587",
+     "source": "Pixabay",
+     "title": "woman, camera, photographer, photography, lens, photo, technology, professional,",
+     "url": "https://pixabay.com/videos/id-251587/",
+     "duration": 8.0,
+     "motion": 0.03168,
+     "score": 0.3218,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "reframe": {
+      "mode": "crop",
+      "found": "person",
+      "crop": [
+       0,
+       0,
+       1080,
+       1920
+      ],
+      "subject": [
+       19,
+       402,
+       1034,
+       1920
+      ],
+      "source": [
+       1080,
+       1920
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "25/1",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 6.12,
+        "mode": "crop",
+        "found": "person",
+        "crop": [
+         0,
+         0,
+         1080,
+         1920
+        ],
+        "path": [
+         [
+          0.0,
+          0,
+          0
+         ],
+         [
+          0.08,
+          0,
+          0
+         ],
+         [
+          0.6,
+          0,
+          0
+         ],
+         [
+          1.12,
+          0,
+          0
+         ],
+         [
+          1.64,
+          0,
+          0
+         ],
+         [
+          2.16,
+          0,
+          0
+         ],
+         [
+          2.68,
+          0,
+          0
+         ],
+         [
+          3.2,
+          0,
+          0
+         ],
+         [
+          3.72,
+          0,
+          0
+         ],
+         [
+          4.24,
+          0,
+          0
+         ],
+         [
+          4.76,
+          0,
+          0
+         ],
+         [
+          5.28,
+          0,
+          0
+         ],
+         [
+          5.8,
+          0,
+          0
+         ],
+         [
+          6.075,
+          0,
+          0
+         ],
+         [
+          6.115,
+          0,
+          0
+         ]
+        ],
+        "tracked": false,
+        "hands_kept": 1,
+        "frames": 13,
+        "frames_with_subject": 12,
+        "weak_detection": false,
+        "subject": [
+         19,
+         402,
+         1034,
+         1920
+        ],
+        "subject_visible": true,
+        "keep": [
+         90,
+         402,
+         1034,
+         1920
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.3218,
+      0.3019,
+      0.3127,
+      0.2928
+     ],
+     "best_t": 1.6,
+     "vision": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "A smiling woman with curly hair in a pink shirt looks down at a camera she holds",
+        "things": [
+         "woman with curly hair",
+         "black and silver camera",
+         "pink shirt",
+         "white pillar",
+         "red wall in background",
+         "dark curtain at left edge"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.7,
+        "subject_visible": "clearly",
+        "seen": "The woman laughs broadly while looking down at the camera in her hands.",
+        "things": [
+         "woman with curly hair",
+         "black and silver camera",
+         "pink shirt",
+         "white pillar",
+         "red wall in background",
+         "dark curtain at left edge"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "The woman smiles and looks down at the camera, which she holds with both hands.",
+        "things": [
+         "woman with curly hair",
+         "black and silver camera",
+         "pink shirt",
+         "white pillar",
+         "red wall in background",
+         "dark curtain at left edge"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.97
+      ]
+     },
+     "vision_shown": {
+      "action": "ok",
+      "reason": null,
+      "frames": [
+       {
+        "score": 0.8,
+        "raw_score": 0.7,
+        "subject_visible": "clearly",
+        "seen": "A woman in a pink shirt looks down at a black camera she is holding, with a slig",
+        "things": [
+         "woman with curly dark hair",
+         "pink button-up shirt",
+         "black camera held in hands",
+         "white and red background wall",
+         "dark curtain on left"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.75,
+        "subject_visible": "clearly",
+        "seen": "The woman smiles broadly with her teeth showing while looking down at the camera",
+        "things": [
+         "woman with curly dark hair",
+         "pink button-up shirt",
+         "black camera held in hands",
+         "white and red background wall",
+         "dark curtain on left"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.8,
+        "raw_score": 0.7,
+        "subject_visible": "clearly",
+        "seen": "The woman laughs while looking down at the black camera in her hands.",
+        "things": [
+         "woman with curly dark hair",
+         "pink button-up shirt",
+         "black camera held in hands",
+         "white and red background wall",
+         "dark curtain on left"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 3,
+      "score": 0.8,
+      "subject": "ok",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.42
+      ]
+     }
+    },
+    {
+     "id": "pb:234920",
+     "source": "Pixabay",
+     "title": "woman, photographer, camera, photography, lens, autumn, tree, leaf, park, stone ",
+     "url": "https://pixabay.com/videos/id-234920/",
+     "duration": 13.0,
+     "motion": 0.00436,
+     "score": null,
+     "rejected": "static",
+     "query": "woman talking to camera smiling"
+    },
+    {
+     "id": "pb:91",
+     "source": "Pixabay",
+     "title": "woman, photographer, camera, photography, beach, coastline, sea, ocean, cityscap",
+     "url": "https://pixabay.com/videos/id-91/",
+     "duration": 15.0,
+     "motion": 0.01429,
+     "score": 0.1526,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.1225,
+      0.1386,
+      0.1292,
+      0.1526
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:318654",
+     "source": "Pixabay",
+     "title": "drone, beach, nature, landscape, camera, flight, sea, uav, travel",
+     "url": "https://pixabay.com/videos/id-318654/",
+     "duration": 29.0,
+     "motion": 0.01323,
+     "score": 0.0671,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.0337,
+      0.0671,
+      0.0435,
+      0.0411
+     ],
+     "best_t": 11.6
+    },
+    {
+     "id": "pb:83865",
+     "source": "Pixabay",
+     "title": "woman, smile, smiling, portrait, fashion, boutique, clothing store, blue blouse,",
+     "url": "https://pixabay.com/videos/id-83865/",
+     "duration": 8.0,
+     "motion": 0.00925,
+     "score": 0.2851,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.2724,
+      0.2799,
+      0.2618,
+      0.2851
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:314643",
+     "source": "Pixabay",
+     "title": "drone, nature, beach, landscape, camera, technology, tech, aircraft, uav, travel",
+     "url": "https://pixabay.com/videos/id-314643/",
+     "duration": 8.0,
+     "motion": 0.00897,
+     "score": 0.035,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.0295,
+      0.0315,
+      0.0338,
+      0.035
+     ],
+     "best_t": 6.4
+    },
+    {
+     "id": "pb:80857",
+     "source": "Pixabay",
+     "title": "woman, hijab, abaya, Muslim woman, animation, cartoon, green screen, chroma key,",
+     "url": "https://pixabay.com/videos/id-80857/",
+     "duration": 10.0,
+     "motion": 0.00162,
+     "score": null,
+     "rejected": "static",
+     "query": "woman talking to camera smiling"
+    },
+    {
+     "id": "pb:7826",
+     "source": "Pixabay",
+     "title": "woman, model, portrait, colored powder, powder cloud, colorful smoke, face paint",
+     "url": "https://pixabay.com/videos/id-7826/",
+     "duration": 9.0,
+     "motion": 0.00231,
+     "score": null,
+     "rejected": "static",
+     "query": "woman talking to camera smiling"
+    },
+    {
+     "id": "pb:27594",
+     "source": "Pixabay",
+     "title": "camera, lens, camera lens, optical glass, reflection, lens flare, light, blue, m",
+     "url": "https://pixabay.com/videos/id-27594/",
+     "duration": 13.0,
+     "motion": 0.06501,
+     "score": 0.1183,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.1029,
+      0.0782,
+      0.0676,
+      0.1183
+     ],
+     "best_t": 10.4
+    },
+    {
+     "id": "pb:44223",
+     "source": "Pixabay",
+     "title": "child, boy, portrait, smile, smiling, happy, cheerful, joy, face, close-up, head",
+     "url": "https://pixabay.com/videos/id-44223/",
+     "duration": 11.0,
+     "motion": 0.02817,
+     "score": 0.164,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.164,
+      0.1591,
+      0.1443,
+      0.1547
+     ],
+     "best_t": 2.2
+    },
+    {
+     "id": "pb:44639",
+     "source": "Pixabay",
+     "title": "woman, thumbs-up, gesture, approval, positive, confidence, success, agreement, s",
+     "url": "https://pixabay.com/videos/id-44639/",
+     "duration": 8.0,
+     "motion": 0.00678,
+     "score": 0.2243,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.2243,
+      0.1911,
+      0.197,
+      0.2057
+     ],
+     "best_t": 1.6
+    },
+    {
+     "id": "pb:117119",
+     "source": "Pixabay",
+     "title": "businessman, man, three-dimensional-animation, cartoon, smartphone, phone-call, ",
+     "url": "https://pixabay.com/videos/id-117119/",
+     "duration": 6.0,
+     "motion": 0.01053,
+     "score": 0.0971,
+     "rejected": null,
+     "query": "woman talking to camera smiling",
+     "scores": [
+      0.0971,
+      0.0897,
+      0.0872,
+      0.0929
+     ],
+     "best_t": 1.2
+    }
+   ]
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v2",
+  "candidates": 117
  }
 }

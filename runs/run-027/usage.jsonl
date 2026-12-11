@@ -1,2 +1,8 @@
 {"stage": "ideas", "purpose": "ideas", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 575, "output_tokens": 466, "web_searches": 0, "est_usd": 0.00581, "t": "2026-12-11T16:34:17+00:00"}
 {"stage": "script", "purpose": "script", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 1831, "output_tokens": 725, "web_searches": 0, "est_usd": 0.010912, "t": "2026-12-11T16:34:22+00:00"}
+{"stage": "footage", "purpose": "cut_clip_describe", "provider": "claude", "model": "claude-haiku-5-5", "input_tokens": 2268, "output_tokens": 502, "web_searches": 0, "est_usd": 0.000478, "t": "2026-12-11T22:43:41+00:00"}
+{"stage": "footage", "purpose": "subject_judge", "provider": "claude", "model": "claude-haiku-5-5", "input_tokens": 660, "output_tokens": 254, "web_searches": 0, "est_usd": 0.000193, "t": "2026-12-11T22:43:42+00:00"}
+{"stage": "render", "purpose": "cut_clip_describe", "provider": "claude", "model": "claude-haiku-5-5", "input_tokens": 2268, "output_tokens": 285, "web_searches": 0, "est_usd": 0.000369, "t": "2026-12-11T22:47:20+00:00"}
+{"stage": "render", "purpose": "subject_judge", "provider": "claude", "model": "claude-haiku-5-5", "input_tokens": 656, "output_tokens": 305, "web_searches": 0, "est_usd": 0.000218, "t": "2026-12-11T22:47:22+00:00"}
+{"stage": "qa", "purpose": "fact_check", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 513, "output_tokens": 588, "web_searches": 0, "est_usd": 0.006906, "t": "2026-12-11T22:47:57+00:00"}
+{"stage": "package", "purpose": "package", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 512, "output_tokens": 185, "web_searches": 0, "est_usd": 0.002874, "t": "2026-12-11T22:47:59+00:00"}
