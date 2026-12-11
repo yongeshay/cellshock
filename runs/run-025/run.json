@@ -358,7 +358,7 @@
   "render": {
    "agent": "producer",
    "started": "2026-12-11T22:30:16+00:00",
-   "status": "failed",
+   "status": "done",
    "output": {
     "versions": [
      {
@@ -405,10 +405,565 @@
       },
       "what": "",
       "status": "working"
+     },
+     {
+      "name": "v2",
+      "settings": {
+       "voice": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.05
+       },
+       "footage": {
+        "provider": "stock",
+        "sources": "pexels, pixabay, mixkit, archive",
+        "youtube_license": "any",
+        "max_clip": 4,
+        "candidates": 12,
+        "science_sources": "pexels, pixabay, mixkit, archive"
+       },
+       "images": {
+        "provider": "kaggle_sdxl",
+        "style": "clean modern 3D render, scientific illustration, translucent glowing teal cells, bioluminescent glow, lime and pink accent lights, dark navy background, high detail",
+        "options": 2
+       },
+       "clips": {
+        "provider": "none"
+       },
+       "music": {
+        "provider": "library",
+        "track": "lofi",
+        "tone": "warm",
+        "mood": "curious",
+        "bpm": 96,
+        "beat": true,
+        "level": 0.15
+       },
+       "render": {
+        "format": "footage",
+        "theme": "light",
+        "fps": 30,
+        "captions": "minimal",
+        "sfx": false,
+        "loudness": -14
+       }
+      },
+      "what": "",
+      "status": "done",
+      "target_changes": [],
+      "credits": [],
+      "retrieval": {
+       "beats": 6,
+       "above": 0,
+       "weak": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "reused": 0,
+       "share": 0.0
+      },
+      "timeline": [
+       {
+        "scene": 0,
+        "start": 0,
+        "end": 3.333
+       },
+       {
+        "scene": 1,
+        "start": 3.333,
+        "end": 7.4
+       },
+       {
+        "scene": 2,
+        "start": 7.4,
+        "end": 11.6
+       },
+       {
+        "scene": 3,
+        "start": 11.6,
+        "end": 15.567
+       },
+       {
+        "scene": 4,
+        "start": 15.567,
+        "end": 19.867
+       },
+       {
+        "scene": 5,
+        "start": 19.867,
+        "end": 24.733
+       }
+      ],
+      "sheet": "run-025-v2-sheet.jpg",
+      "poster": "run-025-v2.jpg",
+      "file": "run-025-v2.mp4",
+      "duration": 24.7,
+      "lufs": -15.0,
+      "words": [
+       [
+        {
+         "word": "You",
+         "start": 0.0,
+         "end": 0.04
+        },
+        {
+         "word": "said",
+         "start": 0.04,
+         "end": 0.2
+        },
+        {
+         "word": "it",
+         "start": 0.2,
+         "end": 0.36
+        },
+        {
+         "word": "wrong",
+         "start": 0.36,
+         "end": 0.74
+        },
+        {
+         "word": "today?",
+         "start": 0.74,
+         "end": 1.12
+        },
+        {
+         "word": "Good.",
+         "start": 1.12,
+         "end": 1.48
+        },
+        {
+         "word": "Now",
+         "start": 1.48,
+         "end": 1.8
+        },
+        {
+         "word": "say",
+         "start": 1.8,
+         "end": 2.0
+        },
+        {
+         "word": "it",
+         "start": 2.0,
+         "end": 2.12
+        },
+        {
+         "word": "one",
+         "start": 2.12,
+         "end": 2.32
+        },
+        {
+         "word": "more",
+         "start": 2.32,
+         "end": 2.56
+        },
+        {
+         "word": "time.",
+         "start": 2.56,
+         "end": 2.987
+        }
+       ],
+       [
+        {
+         "word": "Every",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "learner",
+         "start": 0.2,
+         "end": 0.6
+        },
+        {
+         "word": "makes",
+         "start": 0.6,
+         "end": 0.88
+        },
+        {
+         "word": "mistakes,",
+         "start": 0.88,
+         "end": 1.48
+        },
+        {
+         "word": "and",
+         "start": 1.48,
+         "end": 1.72
+        },
+        {
+         "word": "each",
+         "start": 1.72,
+         "end": 2.0
+        },
+        {
+         "word": "one",
+         "start": 2.0,
+         "end": 2.24
+        },
+        {
+         "word": "means",
+         "start": 2.24,
+         "end": 2.52
+        },
+        {
+         "word": "you",
+         "start": 2.52,
+         "end": 2.76
+        },
+        {
+         "word": "actually",
+         "start": 2.76,
+         "end": 3.28
+        },
+        {
+         "word": "tried.",
+         "start": 3.28,
+         "end": 3.733
+        }
+       ],
+       [
+        {
+         "word": "Don't",
+         "start": 0.0,
+         "end": 0.2
+        },
+        {
+         "word": "wait",
+         "start": 0.2,
+         "end": 0.44
+        },
+        {
+         "word": "until",
+         "start": 0.44,
+         "end": 0.64
+        },
+        {
+         "word": "it",
+         "start": 0.64,
+         "end": 0.8
+        },
+        {
+         "word": "feels",
+         "start": 0.8,
+         "end": 1.16
+        },
+        {
+         "word": "perfect.",
+         "start": 1.16,
+         "end": 1.88
+        },
+        {
+         "word": "Just",
+         "start": 1.88,
+         "end": 2.16
+        },
+        {
+         "word": "repeat",
+         "start": 2.16,
+         "end": 2.56
+        },
+        {
+         "word": "the",
+         "start": 2.56,
+         "end": 2.68
+        },
+        {
+         "word": "sentence",
+         "start": 2.68,
+         "end": 3.2
+        },
+        {
+         "word": "out",
+         "start": 3.2,
+         "end": 3.4
+        },
+        {
+         "word": "loud.",
+         "start": 3.4,
+         "end": 3.861
+        }
+       ],
+       [
+        {
+         "word": "One",
+         "start": 0.0,
+         "end": 0.16
+        },
+        {
+         "word": "more",
+         "start": 0.16,
+         "end": 0.36
+        },
+        {
+         "word": "sentence",
+         "start": 0.36,
+         "end": 0.84
+        },
+        {
+         "word": "today",
+         "start": 0.84,
+         "end": 1.32
+        },
+        {
+         "word": "is",
+         "start": 1.32,
+         "end": 1.52
+        },
+        {
+         "word": "already",
+         "start": 1.52,
+         "end": 2.0
+        },
+        {
+         "word": "better",
+         "start": 2.0,
+         "end": 2.28
+        },
+        {
+         "word": "than",
+         "start": 2.28,
+         "end": 2.44
+        },
+        {
+         "word": "silence",
+         "start": 2.44,
+         "end": 2.96
+        },
+        {
+         "word": "yesterday.",
+         "start": 2.96,
+         "end": 3.605
+        }
+       ],
+       [
+        {
+         "word": "Small",
+         "start": 0.0,
+         "end": 0.36
+        },
+        {
+         "word": "tries",
+         "start": 0.36,
+         "end": 0.8
+        },
+        {
+         "word": "stack",
+         "start": 0.8,
+         "end": 1.12
+        },
+        {
+         "word": "up",
+         "start": 1.12,
+         "end": 1.36
+        },
+        {
+         "word": "quietly,",
+         "start": 1.36,
+         "end": 2.0
+        },
+        {
+         "word": "like",
+         "start": 2.0,
+         "end": 2.24
+        },
+        {
+         "word": "clouds",
+         "start": 2.24,
+         "end": 2.72
+        },
+        {
+         "word": "turning",
+         "start": 2.72,
+         "end": 3.08
+        },
+        {
+         "word": "into",
+         "start": 3.08,
+         "end": 3.32
+        },
+        {
+         "word": "morning",
+         "start": 3.32,
+         "end": 3.64
+        },
+        {
+         "word": "light.",
+         "start": 3.64,
+         "end": 3.947
+        }
+       ],
+       [
+        {
+         "word": "Take",
+         "start": 0.0,
+         "end": 0.08
+        },
+        {
+         "word": "a",
+         "start": 0.08,
+         "end": 0.2
+        },
+        {
+         "word": "breath,",
+         "start": 0.2,
+         "end": 0.64
+        },
+        {
+         "word": "say",
+         "start": 0.64,
+         "end": 0.84
+        },
+        {
+         "word": "your",
+         "start": 0.84,
+         "end": 1.04
+        },
+        {
+         "word": "sentence",
+         "start": 1.04,
+         "end": 1.56
+        },
+        {
+         "word": "once",
+         "start": 1.56,
+         "end": 1.84
+        },
+        {
+         "word": "more.",
+         "start": 1.84,
+         "end": 2.28
+        },
+        {
+         "word": "Follow",
+         "start": 2.28,
+         "end": 2.68
+        },
+        {
+         "word": "Speaking",
+         "start": 2.68,
+         "end": 3.08
+        },
+        {
+         "word": "English",
+         "start": 3.08,
+         "end": 3.48
+        },
+        {
+         "word": "practice",
+         "start": 3.48,
+         "end": 3.96
+        },
+        {
+         "word": "for",
+         "start": 3.96,
+         "end": 4.16
+        },
+        {
+         "word": "more.",
+         "start": 4.16,
+         "end": 4.523
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "credits": [],
+    "poster": "run-025-v2.jpg",
+    "file": "run-025-v2.mp4",
+    "version": "v2",
+    "duration": "24.7 s",
+    "voice": "kokoro (af_heart)",
+    "visuals": "images: kaggle_sdxl, clips: none",
+    "audio": "music: library, loudness -15.0 LUFS"
    },
-   "finished": "2026-12-11T22:30:18+00:00"
+   "finished": "2026-12-11T22:47:31+00:00"
+  },
+  "qa": {
+   "agent": "qa",
+   "started": "2026-12-11T22:47:31+00:00",
+   "status": "done",
+   "output": {
+    "verdict": "Needs a look: Length, Footage match",
+    "checks": [
+     {
+      "name": "Facts match the sources",
+      "detail": "Every script line matches the source's reframe of mistakes as practice, the repeat-aloud action, small repeats adding up, and the invitation to say a sentence now; no wrong claims, though the fear of mistakes is only implied rather than named.",
+      "pass": true
+     },
+     {
+      "name": "Length",
+      "detail": "24.7 s (target 25-60 s)",
+      "pass": false
+     },
+     {
+      "name": "Sound level",
+      "detail": "-15.0 LUFS (target -14)",
+      "pass": true
+     },
+     {
+      "name": "Brand words",
+      "detail": "No banned hype words",
+      "pass": true
+     },
+     {
+      "name": "In sync",
+      "detail": "Visuals and effects placed on speech-recognition word timings",
+      "pass": true
+     },
+     {
+      "name": "Rights",
+      "detail": "Voice, music, effects and art all generated for this video; no third-party footage",
+      "pass": true
+     },
+     {
+      "name": "AI label",
+      "detail": "On-screen 'AI voice and animation'; upload package sets the platform AI flag",
+      "pass": true
+     },
+     {
+      "name": "Footage match",
+      "level": "warning",
+      "pass": false,
+      "weak": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "detail": "0 of 6 clips match their shot. Weak: beat 1 \"woman quietly beside a bright window at sunrise\" has no footage (no clip at threshold: best scored 0.2555, needs 0.2777); beat 2 \"student's hand erasing a line and rewriting in a notebook\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 3 \"man repeating a sentence while looking into a bathroom mirror\" has no footage (no clip at the threshold passed the vision check); beat 4 \"hand crossing off a day on a wall calendar\" has no footage (no clip at threshold: best scored 0.2307, needs 0.2777); beat 5 \"sun rising above a sea of orange clouds\" has no footage (no clip at threshold: best scored None, needs 0.2777); beat 6 \"smiling woman taking a deep breath outdoors in soft light\" has no footage (no clip at threshold: best scored 0.2473, needs 0.2777)"
+     }
+    ],
+    "version": "v2"
+   },
+   "finished": "2026-12-11T22:47:35+00:00"
+  },
+  "package": {
+   "agent": "publisher",
+   "started": "2026-12-11T22:47:35+00:00",
+   "status": "done",
+   "output": {
+    "title": "Said It Wrong? Good. Now Say It One More Time",
+    "description": "Made a mistake speaking English today? That means you actually tried. This calm pep talk turns one small slip into a reason to repeat your sentence out loud and feel braver. Take a breath, say one sentence right now, and save this as your daily reminder. Follow Speaking English practice for more.\n\nSources:\nA calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.: https://www.tiktok.com/@speakenglish_999/video/7515924662203845910",
+    "tags": [
+     "speaking English",
+     "English practice",
+     "English learners",
+     "learn English",
+     "speak English confidently",
+     "English pep talk"
+    ],
+    "settings": {
+     "Platform": "YouTube Shorts",
+     "AI-content label": "On (altered or synthetic content)",
+     "Made for kids": "No",
+     "Status": "Not posted (posting not set up)"
+    }
+   },
+   "finished": "2026-12-11T22:47:37+00:00"
   }
  },
  "events": [
@@ -459,10 +1014,210 @@
    "agent": "producer",
    "msg": "Stopped: Voice neutral not found in available voices",
    "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:46:09+00:00",
+   "agent": "producer",
+   "msg": "Recording the voice (kokoro: af_heart)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Finding real footage for 6 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "11 unreadable (Pixabay 11); e.g. t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/08/06/126920-737187432_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0063",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 1 \"woman quietly beside a bright window at sunrise\": best score 0.2555 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 1: woman quietly beside a bright window at sunrise",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/06/06/215472_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 2 \"student's hand erasing a line and rewriting in a notebook\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 2: student's hand erasing a line and rewriting in a notebook",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0026",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Shot 3: rejected \"man, skincare, moisturizer, face, application, grooming, mir\" - not confirmed after cut: 0 of 3 cut frames show the subject (frames showed: A man with his hand pressed over one eye, with a white wall and door frame behin; A man's hand covers the left side of his face, leaving one eye visible.; A man holds his hand over his nose and cheek while his eyes are partly visible.), 1 in a row",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Shot 3 \"man repeating a sentence while looking into a bathroom mirror\": no clip at the threshold passed the check; no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 3: man repeating a sentence while looking into a bathroom mirror",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0117",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 4 \"hand crossing off a day on a wall calendar\": best score 0.2307 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 4: hand crossing off a day on a wall calendar",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "12 unreadable (Pixabay 12); e.g. t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/10/175495-853593548_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 5 \"sun rising above a sea of orange clouds\": best score None (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:46+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 5: sun rising above a sea of orange clouds",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "Looked at 12 candidate clips for 1 shots; motion floor 0.0085",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "No clip at the threshold for shot 6 \"smiling woman taking a deep breath outdoors in soft light\": best score 0.2473 (needs 0.2777); no footage for this shot, marked weak",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "No footage found for shot 6: smiling woman taking a deep breath outdoors in soft light",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "Footage from 6 beat jobs",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "0 of 6 clips match their shot; weak: shots 1, 2, 3, 4, 5, 6",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "Footage ready: 0 clips from ",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "Matched every word to its time (11/12, 11/11, 12/12, 9/10, 11/11, 13/14 words heard exactly)",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:46:47+00:00",
+   "agent": "producer",
+   "msg": "Rendering 6 scenes",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:31+00:00",
+   "agent": "producer",
+   "msg": "v2 rendered: 24.7 s, -15.0 LUFS",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:31+00:00",
+   "agent": "qa",
+   "msg": "Checking v2",
+   "need": null
+  },
+  {
+   "t": "2026-12-11T22:47:35+00:00",
+   "agent": "qa",
+   "msg": "Flagged: Length, Footage match",
+   "need": "you"
+  },
+  {
+   "t": "2026-12-11T22:47:37+00:00",
+   "agent": "publisher",
+   "msg": "Upload package ready: title, description with sources, tags, AI label on",
+   "need": null
   }
  ],
  "ratings": {},
- "media": {},
+ "media": {
+  "v2": "run-025-v2.mp4"
+ },
  "brief": {
   "angle": "A calm, spoken 'one more try' pep talk for English learners. Each scene turns one small mistake into a reason to try again, so the viewer feels brave about speaking out loud.",
   "hook": "You said it wrong today? Good. Now say it one more time.",
@@ -573,7 +1328,7 @@
   "banned": [],
   "voice": "af_heart"
  },
- "updated": "2026-12-11T22:30:18+00:00",
+ "updated": "2026-12-11T22:47:37+00:00",
  "autoloop": {
   "hash": "e255b2fd1797ef018c571da4a3803be085d45496",
   "score": 0.578331,
@@ -581,18 +1336,25 @@
   "niche": "speaking-english-practice"
  },
  "cost": {
-  "calls": 2,
-  "input_tokens": 2460,
-  "output_tokens": 296,
+  "calls": 6,
+  "input_tokens": 6422,
+  "output_tokens": 1670,
   "web_searches": 0,
-  "est_usd": 0.00788,
+  "est_usd": 0.017187,
   "by_model": {
    "claude-sonnet-5-5": {
-    "calls": 2,
-    "input_tokens": 2460,
-    "output_tokens": 296,
+    "calls": 4,
+    "input_tokens": 3553,
+    "output_tokens": 943,
     "web_searches": 0,
-    "est_usd": 0.00788
+    "est_usd": 0.016536
+   },
+   "claude-haiku-5-5": {
+    "calls": 2,
+    "input_tokens": 2869,
+    "output_tokens": 727,
+    "web_searches": 0,
+    "est_usd": 0.000651
    }
   },
   "by_stage": {
@@ -609,10 +1371,1859 @@
     "output_tokens": 208,
     "web_searches": 0,
     "est_usd": 0.005844
+   },
+   "footage": {
+    "calls": 2,
+    "input_tokens": 2869,
+    "output_tokens": 727,
+    "web_searches": 0,
+    "est_usd": 0.000651
+   },
+   "qa": {
+    "calls": 1,
+    "input_tokens": 547,
+    "output_tokens": 487,
+    "web_searches": 0,
+    "est_usd": 0.005964
+   },
+   "package": {
+    "calls": 1,
+    "input_tokens": 546,
+    "output_tokens": 160,
+    "web_searches": 0,
+    "est_usd": 0.002692
    }
   },
   "providers": [
    "claude"
   ]
+ },
+ "retrieval": {
+  "0": {
+   "target": "woman quietly beside a bright window at sunrise",
+   "query": "woman speaking at window sunrise",
+   "retry_query": "woman quietly beside",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2555,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:126920",
+     "source": "Pixabay",
+     "title": "open window, window, curtain, brick wall, sun, sunrise, sunset, cloud, sky, hori",
+     "url": "https://pixabay.com/videos/id-126920/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/08/06/126920-737187432_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:147899",
+     "source": "Pixabay",
+     "title": "road, tree, tree-lined, sunrise, sunlight, fog, morning, asphalt, path, countrys",
+     "url": "https://pixabay.com/videos/id-147899/",
+     "duration": 59.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/01/25/147899-792811391_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:293085",
+     "source": "Pixabay",
+     "title": "woman, cardio, workout, home fitness, intense workout, woman training, high inte",
+     "url": "https://pixabay.com/videos/id-293085/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/07/23/293085_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43459",
+     "source": "Pixabay",
+     "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, wind",
+     "url": "https://pixabay.com/videos/id-43459/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/30/43459-436106182_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:345244",
+     "source": "Pixabay",
+     "title": "kingfisher, bird, fauna, river, plugged, at the water's edge, colorful, beak, pl",
+     "url": "https://pixabay.com/videos/id-345244/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/04/08/345244_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7826",
+     "source": "Pixabay",
+     "title": "woman, model, portrait, colored powder, powder cloud, colorful smoke, face paint",
+     "url": "https://pixabay.com/videos/id-7826/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/02/17/7826-204516436_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1028",
+     "source": "Pixabay",
+     "title": "woman, student, laptop, typing, study, homework, education, learning, home, inte",
+     "url": "https://pixabay.com/videos/id-1028/",
+     "duration": 12.0,
+     "motion": 0.00626,
+     "score": 0.2555,
+     "rejected": null,
+     "query": "woman speaking at window sunrise",
+     "scores": [
+      0.2297,
+      0.2234,
+      0.2527,
+      0.2555
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:88266",
+     "source": "Pixabay",
+     "title": "woman, presenter, speaking, presentation, gesture, pointing, communication, publ",
+     "url": "https://pixabay.com/videos/id-88266/",
+     "duration": 25.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/09/11/88266-606175711_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:3681",
+     "source": "Pixabay",
+     "title": "woman, bedroom, bed, window, tropical, island, sunset, palm tree, ocean view, ba",
+     "url": "https://pixabay.com/videos/id-3681/",
+     "duration": 6.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/07/01/3681-173505067_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:90408",
+     "source": "Pixabay",
+     "title": "anime, train, train interior, woman, passenger, seated, window, sunset, cityscap",
+     "url": "https://pixabay.com/videos/id-90408/",
+     "duration": 29.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/10/01/90408-626004752_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:46226",
+     "source": "Pixabay",
+     "title": "cat, white-cat, window, pet, feline, blue-eye, curious, peeking, looking, close-",
+     "url": "https://pixabay.com/videos/id-46226/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/08/02/46226-447422835_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1844",
+     "source": "Pixabay",
+     "title": "sunrise, sunset, weather, sky, clouds, twilight, atmosphere, timelapse",
+     "url": "https://pixabay.com/videos/id-1844/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman speaking at window sunrise",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/01/05/1844-150885307_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:159382",
+     "source": "Pixabay",
+     "title": "palm tree, palm, beach, coast, shoreline, sea, ocean, turquoise, blue sky, cloud",
+     "url": "https://pixabay.com/videos/id-159382/",
+     "duration": 45.0,
+     "motion": 0.00282,
+     "score": null,
+     "rejected": "static",
+     "query": "woman quietly beside"
+    },
+    {
+     "id": "pb:240659",
+     "source": "Pixabay",
+     "title": "woman, exploration, nature, outdoors",
+     "url": "https://pixabay.com/videos/id-240659/",
+     "duration": 14.0,
+     "motion": 0.0391,
+     "score": 0.2286,
+     "rejected": null,
+     "query": "woman quietly beside",
+     "scores": [
+      0.2115,
+      0.1897,
+      0.198,
+      0.2286
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:301635",
+     "source": "Pixabay",
+     "title": "couple, lovers, grandparents, together, men, woman, portrait, wedding, marriage",
+     "url": "https://pixabay.com/videos/id-301635/",
+     "duration": 11.0,
+     "motion": 0.00388,
+     "score": null,
+     "rejected": "static",
+     "query": "woman quietly beside"
+    },
+    {
+     "id": "pb:266436",
+     "source": "Pixabay",
+     "title": "woman, dress, style, modeling, model, fashion model, fashion",
+     "url": "https://pixabay.com/videos/id-266436/",
+     "duration": 14.0,
+     "motion": 0.06182,
+     "score": 0.1763,
+     "rejected": null,
+     "query": "woman quietly beside",
+     "scores": [
+      0.1671,
+      0.1602,
+      0.1763,
+      0.1639
+     ],
+     "best_t": 8.4
+    },
+    {
+     "id": "pb:263961",
+     "source": "Pixabay",
+     "title": "woman, quran, read, mosque, book reading, quranic verse, verses, truth, islamic,",
+     "url": "https://pixabay.com/videos/id-263961/",
+     "duration": 13.0,
+     "motion": 0.00615,
+     "score": null,
+     "rejected": "static",
+     "query": "woman quietly beside"
+    },
+    {
+     "id": "pb:266435",
+     "source": "Pixabay",
+     "title": "woman, dress, style, modeling, model, fashion model, fashion",
+     "url": "https://pixabay.com/videos/id-266435/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman quietly beside",
+     "error": "0/mjpeg @ 0x5806378212c0] Terminating thread with error: Invalid argument\n[out#0/image2 @ 0x580637821d40] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+     "id": "pb:243647",
+     "source": "Pixabay",
+     "title": "couple, love, together, nature, lovers, relationship, men, woman, romantic, roma",
+     "url": "https://pixabay.com/videos/id-243647/",
+     "duration": 16.0,
+     "motion": 0.00231,
+     "score": null,
+     "rejected": "static",
+     "query": "woman quietly beside"
+    },
+    {
+     "id": "pb:275498",
+     "source": "Pixabay",
+     "title": "woman, young, skater, skate, skateboard, sport, skateboarding, style, street, li",
+     "url": "https://pixabay.com/videos/id-275498/",
+     "duration": 13.0,
+     "motion": 0.01546,
+     "score": 0.1678,
+     "rejected": null,
+     "query": "woman quietly beside",
+     "scores": [
+      0.1678
+     ],
+     "best_t": 6.5
+    },
+    {
+     "id": "pb:132",
+     "source": "Pixabay",
+     "title": "puzzle, puzzling, game, play, playing, people, girl, woman, problem solving, puz",
+     "url": "https://pixabay.com/videos/id-132/",
+     "duration": 15.0,
+     "motion": 0.01026,
+     "score": 0.2074,
+     "rejected": null,
+     "query": "woman quietly beside",
+     "scores": [
+      0.2003,
+      0.2074,
+      0.1972
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:58142",
+     "source": "Pixabay",
+     "title": "woman, hand, touch, pink, zinnia, flower, flower field, garden, nature, bloom, p",
+     "url": "https://pixabay.com/videos/id-58142/",
+     "duration": 13.0,
+     "motion": 0.07412,
+     "score": 0.0873,
+     "rejected": null,
+     "query": "woman quietly beside",
+     "scores": [
+      0.0873
+     ],
+     "best_t": 2.6
+    },
+    {
+     "id": "pb:170258",
+     "source": "Pixabay",
+     "title": "woman, silhouette, beach, sunset, ocean, shoreline, walking, dancing, twilight, ",
+     "url": "https://pixabay.com/videos/id-170258/",
+     "duration": 37.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "woman quietly beside",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/05/170258-843059148_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "1": {
+   "target": "student's hand erasing a line and rewriting in a notebook",
+   "query": "student writing in notebook",
+   "retry_query": "student's hand erasing",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:215472",
+     "source": "Pixabay",
+     "title": "student, classroom, school, education, learning, hand-raising, question, partici",
+     "url": "https://pixabay.com/videos/id-215472/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/06/06/215472_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:347309",
+     "source": "Pixabay",
+     "title": "academic pressure, student studying, late night study, exam preparation, educati",
+     "url": "https://pixabay.com/videos/id-347309/",
+     "duration": 8.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2026/04/17/347309_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:43459",
+     "source": "Pixabay",
+     "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, wind",
+     "url": "https://pixabay.com/videos/id-43459/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/06/30/43459-436106182_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:215471",
+     "source": "Pixabay",
+     "title": "student, classroom, education, school, learning, studying, writing, note-taking,",
+     "url": "https://pixabay.com/videos/id-215471/",
+     "duration": 9.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/06/06/215471_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:12040",
+     "source": "Pixabay",
+     "title": "on the table lies a thick textbook, homework, textbook, tutorial, pen, notebook,",
+     "url": "https://pixabay.com/videos/id-12040/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/09/17/12040-236265335_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:4952",
+     "source": "Pixabay",
+     "title": "writing, notebook, diary, pen, hand, teddy bear, plush toy, sticky note, bookmar",
+     "url": "https://pixabay.com/videos/id-4952/",
+     "duration": 16.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/09/05/4952-181538531_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:159029",
+     "source": "Pixabay",
+     "title": "student, study, book, notebook, paper, writing, reading, pen, desk, teamwork, co",
+     "url": "https://pixabay.com/videos/id-159029/",
+     "duration": 60.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/04/15/159029-818026300_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:2340",
+     "source": "Pixabay",
+     "title": "meeting, planning, teamwork, business, office, writing, notebook, pen, pencil, h",
+     "url": "https://pixabay.com/videos/id-2340/",
+     "duration": 44.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/02/29/2340-157269921_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1046",
+     "source": "Pixabay",
+     "title": "keyboard, typing, hand, computer, mouse, notebook, pen, writing, espresso, coffe",
+     "url": "https://pixabay.com/videos/id-1046/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/10/16/1046-142621379_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:131989",
+     "source": "Pixabay",
+     "title": "student, writing, notebook, pen, studying, desk, education, homework, learning, ",
+     "url": "https://pixabay.com/videos/id-131989/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/20/131989-751915301_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:130645",
+     "source": "Pixabay",
+     "title": "woman, model, notebook, book, creator, desk, businesswoman, young, writing, work",
+     "url": "https://pixabay.com/videos/id-130645/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/08/130645-747868363_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:131990",
+     "source": "Pixabay",
+     "title": "student, writing, studying, notebook, pen, handwriting, education, homework, lea",
+     "url": "https://pixabay.com/videos/id-131990/",
+     "duration": 24.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student writing in notebook",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/20/131990-751915304_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:22182",
+     "source": "Pixabay",
+     "title": "chalk-drawing, classroom, teacher, student, education, hand, chalk, blackboard, ",
+     "url": "https://pixabay.com/videos/id-22182/",
+     "duration": 56.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student's hand erasing",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/03/21/22182-325698769_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:86242",
+     "source": "Pixabay",
+     "title": "student, hand, drawing, pencil, paper, notebook, writing, sketch, education, lea",
+     "url": "https://pixabay.com/videos/id-86242/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student's hand erasing",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/08/24/86242-591841114_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:73847",
+     "source": "Pixabay",
+     "title": "sand, hand, beach, dessert, sea, live wallpaper",
+     "url": "https://pixabay.com/videos/id-73847/",
+     "duration": 14.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student's hand erasing",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/05/11/73847-549547533_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:8256",
+     "source": "Pixabay",
+     "title": "pencil, hand, paper, eraser, blank-page, writing, stationery, close-up, placing,",
+     "url": "https://pixabay.com/videos/id-8256/",
+     "duration": 15.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student's hand erasing",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/03/08/8256-207598612_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:296169",
+     "source": "Pixabay",
+     "title": "student, education, school",
+     "url": "https://pixabay.com/videos/id-296169/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student's hand erasing",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/08/08/296169_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:49395",
+     "source": "Pixabay",
+     "title": "girl, child, drawing, draw, coloring, colored pencil, pencil, paper, artwork, ar",
+     "url": "https://pixabay.com/videos/id-49395/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student's hand erasing",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/09/08/49395-459436810_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:131993",
+     "source": "Pixabay",
+     "title": "hand, writing, pen, ballpoint pen, paper, handwriting, study, education, school,",
+     "url": "https://pixabay.com/videos/id-131993/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "student's hand erasing",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2022/09/20/131993-751915314_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "2": {
+   "target": "man repeating a sentence while looking into a bathroom mirror",
+   "query": "man talking to mirror",
+   "retry_query": null,
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.3059,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:389491",
+     "source": "Pixabay",
+     "title": "autumn, umbrella, tree, plant, nature, landscape, sky, man, colonnade",
+     "url": "https://pixabay.com/videos/id-389491/",
+     "duration": 15.0,
+     "motion": 0.0461,
+     "score": 0.1248,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      0.0696,
+      0.031,
+      0.0324,
+      0.1248
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:253998",
+     "source": "Pixabay",
+     "title": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man,",
+     "url": "https://pixabay.com/videos/id-253998/",
+     "duration": 9.0,
+     "motion": 0.01226,
+     "score": 0.1231,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      0.0887,
+      0.1184,
+      0.1231,
+      0.1155
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:159310",
+     "source": "Pixabay",
+     "title": "rainbow, cloud, sky, reflection, water, sunset, orange, golden, horizon, landsca",
+     "url": "https://pixabay.com/videos/id-159310/",
+     "duration": 7.0,
+     "motion": 0.00868,
+     "score": 0.0985,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      0.0892,
+      0.0819,
+      0.0875,
+      0.0985
+     ],
+     "best_t": 5.6
+    },
+    {
+     "id": "pb:64729",
+     "source": "Pixabay",
+     "title": "man, silhouette, cloud, reflection, water, sky, mirror, stillness, solitude, pea",
+     "url": "https://pixabay.com/videos/id-64729/",
+     "duration": 40.0,
+     "motion": 0.00645,
+     "score": 0.1881,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      0.1546,
+      0.1128,
+      0.1644,
+      0.1881
+     ],
+     "best_t": 32.0
+    },
+    {
+     "id": "pb:132630",
+     "source": "Pixabay",
+     "title": "man, speaker, microphone, talk, chat, smartphone",
+     "url": "https://pixabay.com/videos/id-132630/",
+     "duration": 30.0,
+     "motion": 0.00014,
+     "score": null,
+     "rejected": "static",
+     "query": "man talking to mirror"
+    },
+    {
+     "id": "pb:142558",
+     "source": "Pixabay",
+     "title": "boy, talking, green screen, cartoon, character",
+     "url": "https://pixabay.com/videos/id-142558/",
+     "duration": 58.0,
+     "motion": 0.00114,
+     "score": null,
+     "rejected": "static",
+     "query": "man talking to mirror"
+    },
+    {
+     "id": "pb:40205",
+     "source": "Pixabay",
+     "title": "man, adult, reflection, mirror, drinking, orange juice, juice, glass, beverage, ",
+     "url": "https://pixabay.com/videos/id-40205/",
+     "duration": 30.0,
+     "motion": 0.0016,
+     "score": null,
+     "rejected": "static",
+     "query": "man talking to mirror"
+    },
+    {
+     "id": "pb:5154",
+     "source": "Pixabay",
+     "title": "disco ball, mirror ball, disco, retro, music, nightclub, dance, light ray, beaut",
+     "url": "https://pixabay.com/videos/id-5154/",
+     "duration": 10.0,
+     "motion": 0.07582,
+     "score": -0.0157,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      -0.0258,
+      -0.0182,
+      -0.0157,
+      -0.0171
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:370",
+     "source": "Pixabay",
+     "title": "sea, beach, ocean, back light, surfer, man, woman, pair, happy, holiday, talking",
+     "url": "https://pixabay.com/videos/id-370/",
+     "duration": 10.0,
+     "motion": 0.04707,
+     "score": 0.1652,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      0.0447,
+      0.0745,
+      0.0655,
+      0.1652
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:42963",
+     "source": "Pixabay",
+     "title": "man, skincare, moisturizer, face, application, grooming, mirror, reflection, fac",
+     "url": "https://pixabay.com/videos/id-42963/",
+     "duration": 29.0,
+     "motion": 0.03717,
+     "score": 0.3059,
+     "rejected": "not confirmed after cut",
+     "query": "man talking to mirror",
+     "reframe": {
+      "mode": "fit",
+      "found": "person",
+      "crop": [
+       439,
+       0,
+       1158,
+       1080
+      ],
+      "subject": [
+       501,
+       30,
+       1536,
+       1080
+      ],
+      "source": [
+       1920,
+       1080
+      ],
+      "out": [
+       1080,
+       1920
+      ],
+      "fps": "24000/1001",
+      "subject_visible": true,
+      "keep_visible": true,
+      "weak_detection": false,
+      "resamples": 1,
+      "encodes": 1,
+      "shots": [
+       {
+        "start": 0.0,
+        "end": 6.12,
+        "mode": "fit",
+        "found": "person",
+        "crop": [
+         439,
+         0,
+         1158,
+         1080
+        ],
+        "hands_kept": 0,
+        "frames": 13,
+        "frames_with_subject": 13,
+        "weak_detection": false,
+        "subject": [
+         501,
+         30,
+         1536,
+         1080
+        ],
+        "subject_visible": true,
+        "keep": [
+         501,
+         30,
+         1536,
+         1080
+        ],
+        "keep_visible": true,
+        "resamples": 1
+       }
+      ]
+     },
+     "scores": [
+      0.2761,
+      0.3059,
+      0.2849,
+      0.2949
+     ],
+     "best_t": 11.6,
+     "vision": {
+      "action": "reject",
+      "reason": "not confirmed after cut",
+      "frames": [
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A man with his hand pressed over one eye, with a white wall and door frame behin",
+        "things": [
+         "man",
+         "raised hand covering face",
+         "black shirt",
+         "white wall",
+         "door frame"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A man's hand covers the left side of his face, leaving one eye visible.",
+        "things": [
+         "man",
+         "hand covering face",
+         "black shirt",
+         "white wall"
+        ],
+        "watermark": null
+       },
+       {
+        "score": 0.1,
+        "raw_score": 0.1,
+        "subject_visible": "no",
+        "seen": "A man holds his hand over his nose and cheek while his eyes are partly visible.",
+        "things": [
+         "man",
+         "hand covering nose and cheek",
+         "black shirt",
+         "white wall"
+        ],
+        "watermark": null
+       }
+      ],
+      "ok_frames": 0,
+      "score": 0.1,
+      "subject": "reject",
+      "watermark": {
+       "present": false,
+       "confidence": 0.0,
+       "boxes": [],
+       "box": null,
+       "static": false,
+       "location": null,
+       "what": "none visible",
+       "action": "ok",
+       "crop": null
+      },
+      "crop": null,
+      "provider": "claude",
+      "judge_provider": "claude",
+      "span": [
+       0.0,
+       4.97
+      ]
+     }
+    },
+    {
+     "id": "pb:204420",
+     "source": "Pixabay",
+     "title": "man, call, smartphone, smile, laugh, conversation, communication, talking, liste",
+     "url": "https://pixabay.com/videos/id-204420/",
+     "duration": 15.0,
+     "motion": 0.0222,
+     "score": 0.2284,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      0.2125,
+      0.2284,
+      0.1994,
+      0.2155
+     ],
+     "best_t": 6.0
+    },
+    {
+     "id": "pb:75999",
+     "source": "Pixabay",
+     "title": "conversation, talking, communication, gesture, discussion, dialogue, silhouette,",
+     "url": "https://pixabay.com/videos/id-75999/",
+     "duration": 13.0,
+     "motion": 0.00689,
+     "score": 0.2128,
+     "rejected": null,
+     "query": "man talking to mirror",
+     "scores": [
+      0.2048,
+      0.1856,
+      0.2128,
+      0.1843
+     ],
+     "best_t": 7.8
+    }
+   ],
+   "weak_reason": "no clip passed the check"
+  },
+  "3": {
+   "target": "hand crossing off a day on a wall calendar",
+   "query": "calendar pages turning",
+   "retry_query": "hand crossing off",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2307,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:215474",
+     "source": "Pixabay",
+     "title": "girl, child, reading, book, storybook, picture-book, education, learning, litera",
+     "url": "https://pixabay.com/videos/id-215474/",
+     "duration": 10.0,
+     "motion": 0.03769,
+     "score": 0.1219,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.1075,
+      0.1203,
+      0.1218,
+      0.1219
+     ],
+     "best_t": 8.0
+    },
+    {
+     "id": "pb:135877",
+     "source": "Pixabay",
+     "title": "book, open-book, page, breeze, wind, sunset, dusk, reading, literature, wooden-b",
+     "url": "https://pixabay.com/videos/id-135877/",
+     "duration": 12.0,
+     "motion": 0.04422,
+     "score": 0.1534,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.142,
+      0.1454,
+      0.1534,
+      0.1426
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:185096",
+     "source": "Pixabay",
+     "title": "open book, book, page, page turning, reading, literature, beach, shore, ocean, s",
+     "url": "https://pixabay.com/videos/id-185096/",
+     "duration": 13.0,
+     "motion": 0.01792,
+     "score": 0.1721,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.1582,
+      0.1604,
+      0.1721,
+      0.1486
+     ],
+     "best_t": 7.8
+    },
+    {
+     "id": "pb:185092",
+     "source": "Pixabay",
+     "title": "book, page, wind, beach, sand, sunset, sunlight, literature, reading, paper, pag",
+     "url": "https://pixabay.com/videos/id-185092/",
+     "duration": 19.0,
+     "motion": 0.01157,
+     "score": null,
+     "rejected": "static",
+     "query": "calendar pages turning"
+    },
+    {
+     "id": "pb:4878",
+     "source": "Pixabay",
+     "title": "book, paperback, reading, page-turning, page, hand, literature, education, study",
+     "url": "https://pixabay.com/videos/id-4878/",
+     "duration": 11.0,
+     "motion": 0.03627,
+     "score": 0.2307,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.1976,
+      0.2307,
+      0.2058,
+      0.1833
+     ],
+     "best_t": 4.4
+    },
+    {
+     "id": "pb:84005",
+     "source": "Pixabay",
+     "title": "open book, reading, page, page-turning, hand, book, literature, novel, study, le",
+     "url": "https://pixabay.com/videos/id-84005/",
+     "duration": 18.0,
+     "motion": 0.04477,
+     "score": 0.2095,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.2028,
+      0.2095,
+      0.2091,
+      0.1968
+     ],
+     "best_t": 7.2
+    },
+    {
+     "id": "pb:84007",
+     "source": "Pixabay",
+     "title": "book, page, page-turn, reading, literature, novel, text, print, paper, story, kn",
+     "url": "https://pixabay.com/videos/id-84007/",
+     "duration": 9.0,
+     "motion": 0.05235,
+     "score": 0.1461,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.1387,
+      0.1338,
+      0.1461,
+      0.1316
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:84006",
+     "source": "Pixabay",
+     "title": "book, reading, page, page-turning, hand, printed-text, literature, novel, paper,",
+     "url": "https://pixabay.com/videos/id-84006/",
+     "duration": 18.0,
+     "motion": 0.02454,
+     "score": 0.1244,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.1244,
+      0.1057,
+      0.1164,
+      0.1108
+     ],
+     "best_t": 3.6
+    },
+    {
+     "id": "pb:43238",
+     "source": "Pixabay",
+     "title": "man, reading, book, page-turning, traditional-robe, Chinese-culture, tea-culture",
+     "url": "https://pixabay.com/videos/id-43238/",
+     "duration": 46.0,
+     "motion": 0.01222,
+     "score": 0.1608,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.1608,
+      0.1322,
+      0.1154,
+      0.1373
+     ],
+     "best_t": 9.2
+    },
+    {
+     "id": "pb:111280",
+     "source": "Pixabay",
+     "title": "antique book, book opening, page turning, book, hand, candle, candlelight, readi",
+     "url": "https://pixabay.com/videos/id-111280/",
+     "duration": 12.0,
+     "motion": 0.00803,
+     "score": null,
+     "rejected": "static",
+     "query": "calendar pages turning"
+    },
+    {
+     "id": "pb:197973",
+     "source": "Pixabay",
+     "title": "calendar, desk calendar, spiral binding, page, page flip, weekday, Wednesday, Sa",
+     "url": "https://pixabay.com/videos/id-197973/",
+     "duration": 9.0,
+     "motion": 0.00016,
+     "score": null,
+     "rejected": "static",
+     "query": "calendar pages turning"
+    },
+    {
+     "id": "pb:207982",
+     "source": "Pixabay",
+     "title": "antique book, old book, page, paper, leather, hand, opening, page turning, bookb",
+     "url": "https://pixabay.com/videos/id-207982/",
+     "duration": 7.0,
+     "motion": 0.0218,
+     "score": 0.1743,
+     "rejected": null,
+     "query": "calendar pages turning",
+     "scores": [
+      0.1743,
+      0.1669,
+      0.1371,
+      0.1619
+     ],
+     "best_t": 1.4
+    },
+    {
+     "id": "pb:217086",
+     "source": "Pixabay",
+     "title": "cyclist, bicycle, cargo-bike, bicycle-trailer, pedestrian-crossing, zebra-crossi",
+     "url": "https://pixabay.com/videos/id-217086/",
+     "duration": 19.0,
+     "motion": 0.01297,
+     "score": 0.1798,
+     "rejected": null,
+     "query": "hand crossing off",
+     "scores": [
+      0.1203,
+      0.1505,
+      0.1798,
+      0.1673
+     ],
+     "best_t": 11.4
+    },
+    {
+     "id": "pb:73847",
+     "source": "Pixabay",
+     "title": "sand, hand, beach, dessert, sea, live wallpaper",
+     "url": "https://pixabay.com/videos/id-73847/",
+     "duration": 14.0,
+     "motion": 0.01312,
+     "score": 0.216,
+     "rejected": null,
+     "query": "hand crossing off",
+     "scores": [
+      0.216,
+      0.2107,
+      0.2099,
+      0.2086
+     ],
+     "best_t": 2.8
+    },
+    {
+     "id": "pb:21116",
+     "source": "Pixabay",
+     "title": "Seoul, South Korea, city, street, night, intersection, traffic, car, vehicle, li",
+     "url": "https://pixabay.com/videos/id-21116/",
+     "duration": 7.0,
+     "motion": 0.06641,
+     "score": 0.0901,
+     "rejected": null,
+     "query": "hand crossing off",
+     "scores": [
+      0.0746,
+      0.0768,
+      0.0901,
+      0.0664
+     ],
+     "best_t": 4.2
+    },
+    {
+     "id": "pb:23838",
+     "source": "Pixabay",
+     "title": "boat, passenger boat, lake, mountain, mountain range, water, calm, ripple, trave",
+     "url": "https://pixabay.com/videos/id-23838/",
+     "duration": 59.0,
+     "motion": 0.01007,
+     "score": null,
+     "rejected": "static",
+     "query": "hand crossing off"
+    },
+    {
+     "id": "pb:48588",
+     "source": "Pixabay",
+     "title": "Japan, Train, Commuter train, Railway, Railway crossing, Level crossing, Crossin",
+     "url": "https://pixabay.com/videos/id-48588/",
+     "duration": 15.0,
+     "motion": 0.02618,
+     "score": 0.1379,
+     "rejected": null,
+     "query": "hand crossing off",
+     "scores": [
+      0.1068,
+      0.1267,
+      0.1112,
+      0.1379
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:4952",
+     "source": "Pixabay",
+     "title": "writing, notebook, diary, pen, hand, teddy bear, plush toy, sticky note, bookmar",
+     "url": "https://pixabay.com/videos/id-4952/",
+     "duration": 16.0,
+     "motion": 0.01249,
+     "score": 0.1976,
+     "rejected": null,
+     "query": "hand crossing off",
+     "scores": [
+      0.175,
+      0.175,
+      0.1976,
+      0.1879
+     ],
+     "best_t": 9.6
+    },
+    {
+     "id": "pb:1295",
+     "source": "Pixabay",
+     "title": "rally, rally car, motorsport, dirt track, dust, dust cloud, off-road, race, vehi",
+     "url": "https://pixabay.com/videos/id-1295/",
+     "duration": 10.0,
+     "motion": 0.00835,
+     "score": null,
+     "rejected": "static",
+     "query": "hand crossing off"
+    },
+    {
+     "id": "pb:197898",
+     "source": "Pixabay",
+     "title": "desert, off-road, SUV, four-wheel-drive, convoy, vehicle, driving, aerial-view, ",
+     "url": "https://pixabay.com/videos/id-197898/",
+     "duration": 17.0,
+     "motion": 0.02278,
+     "score": 0.1598,
+     "rejected": null,
+     "query": "hand crossing off",
+     "scores": [
+      0.1325,
+      0.1367,
+      0.1376,
+      0.1598
+     ],
+     "best_t": 13.6
+    },
+    {
+     "id": "pb:7549",
+     "source": "Pixabay",
+     "title": "clock, analog clock, wall clock, clock face, clock hand, Roman numeral, time, ti",
+     "url": "https://pixabay.com/videos/id-7549/",
+     "duration": 10.0,
+     "motion": 0.00395,
+     "score": null,
+     "rejected": "static",
+     "query": "hand crossing off"
+    },
+    {
+     "id": "pb:152798",
+     "source": "Pixabay",
+     "title": "couple, holding hands, love, romance, relationship, affection, walk, street, cit",
+     "url": "https://pixabay.com/videos/id-152798/",
+     "duration": 27.0,
+     "motion": 0.0222,
+     "score": 0.2101,
+     "rejected": null,
+     "query": "hand crossing off",
+     "scores": [
+      0.2101,
+      0.1871,
+      0.2085,
+      0.1981
+     ],
+     "best_t": 5.4
+    },
+    {
+     "id": "pb:168740",
+     "source": "Pixabay",
+     "title": "brook, stream, stone crossing, stepping stone, flowing water, current, river, cr",
+     "url": "https://pixabay.com/videos/id-168740/",
+     "duration": 28.0,
+     "motion": 0.00402,
+     "score": null,
+     "rejected": "static",
+     "query": "hand crossing off"
+    },
+    {
+     "id": "pb:61706",
+     "source": "Pixabay",
+     "title": "woman, portrait, close-up, indoors, home, resting, crossed-arms, thoughtful, pen",
+     "url": "https://pixabay.com/videos/id-61706/",
+     "duration": 27.0,
+     "motion": 0.00177,
+     "score": null,
+     "rejected": "static",
+     "query": "hand crossing off"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "4": {
+   "target": "sun rising above a sea of orange clouds",
+   "query": "sunrise above clouds timelapse",
+   "retry_query": "sun rising above",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": null,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:175495",
+     "source": "Pixabay",
+     "title": "sunrise, sun, cloud, fog, mist, sky, aerial, dawn, morning, golden-hour, above-c",
+     "url": "https://pixabay.com/videos/id-175495/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/10/175495-853593548_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:1844",
+     "source": "Pixabay",
+     "title": "sunrise, sunset, weather, sky, clouds, twilight, atmosphere, timelapse",
+     "url": "https://pixabay.com/videos/id-1844/",
+     "duration": 28.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/01/05/1844-150885307_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:7127",
+     "source": "Pixabay",
+     "title": "sunrise, Alps, mountain landscape, mountain range, sea of clouds, cloud, fog, mo",
+     "url": "https://pixabay.com/videos/id-7127/",
+     "duration": 23.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/01/07/7127-336300875_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:28975",
+     "source": "Pixabay",
+     "title": "sunrise, fog, sea of clouds, cloud inversion, timelapse, landscape, dawn, autumn",
+     "url": "https://pixabay.com/videos/id-28975/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/11/11/28975-372617944_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:80724",
+     "source": "Pixabay",
+     "title": "Taipei, Taiwan, Taipei 101, cityscape, skyline, skyscraper, sunset, twilight, ni",
+     "url": "https://pixabay.com/videos/id-80724/",
+     "duration": 19.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2021/07/08/80724-573496156_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:28690",
+     "source": "Pixabay",
+     "title": "fog, valley, rainbow, landscape, timelapse, meadow, sunset, autumn, tree, forest",
+     "url": "https://pixabay.com/videos/id-28690/",
+     "duration": 20.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/11/04/28690-371200522_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:12866",
+     "source": "Pixabay",
+     "title": "Dubrovnik, Croatia, Adriatic Sea, Coastal city, Sunset, Twilight, Timelapse, Har",
+     "url": "https://pixabay.com/videos/id-12866/",
+     "duration": 7.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/11/09/12866-242215707_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:35573",
+     "source": "Pixabay",
+     "title": "cloud, sky, cloudscape, aerial, above-cloud, beautiful wallpaper, high-altitude,",
+     "url": "https://pixabay.com/videos/id-35573/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/09/35573-407595474_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:2266",
+     "source": "Pixabay",
+     "title": "mountain, mountain range, cloud, fog, mist, peak, ridge, alpine meadow, snow, go",
+     "url": "https://pixabay.com/videos/id-2266/",
+     "duration": 21.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/02/29/2266-157183287_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:9825",
+     "source": "Pixabay",
+     "title": "cloud, sky, blue-sky, white-cloud, gray-cloud, cumulus, cloudscape, beautiful wa",
+     "url": "https://pixabay.com/videos/id-9825/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/06/11/9825-221185540_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:10851",
+     "source": "Pixabay",
+     "title": "storm, storm cloud, cloud, sky, weather, thunderstorm, cloudscape, timelapse, fa",
+     "url": "https://pixabay.com/videos/id-10851/",
+     "duration": 44.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2017/07/23/10851-226632936_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:22555",
+     "source": "Pixabay",
+     "title": "mountain, Schlern, Dolomites, night, night-sky, star, moonlight, cloud, timelaps",
+     "url": "https://pixabay.com/videos/id-22555/",
+     "duration": 17.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sunrise above clouds timelapse",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2019/04/03/22555-328624767_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:266987",
+     "source": "Pixabay",
+     "title": "vehicle, nature, drone, aerial, road, travel, forest, landscape, park, above, sp",
+     "url": "https://pixabay.com/videos/id-266987/",
+     "duration": 30.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/03/23/266987_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:258799",
+     "source": "Pixabay",
+     "title": "morning, fog, winter, forest, netherlands, grass, trees, drenthe, sun, quiet, si",
+     "url": "https://pixabay.com/videos/id-258799/",
+     "duration": 54.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "ening input: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2025/02/17/258799_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:33014",
+     "source": "Pixabay",
+     "title": "port, yachts, water, sea, boat, marina, ship, regatta, sailboat, reflection, shi",
+     "url": "https://pixabay.com/videos/id-33014/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/02/28/33014-395456435_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:173522",
+     "source": "Pixabay",
+     "title": "Mount Fuji, Japan, mountain, volcano, sea of clouds, cloud, above clouds, mornin",
+     "url": "https://pixabay.com/videos/id-173522/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/07/27/173522-849651812_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:161",
+     "source": "Pixabay",
+     "title": "lake, calm, quiet, sunrise, morning, meditative, water, rising sun, waves, natur",
+     "url": "https://pixabay.com/videos/id-161/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "nput: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2015/08/09/161-135787704_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:37712",
+     "source": "Pixabay",
+     "title": "underwater, bubble, air bubble, water, ocean, sea, blue, aquatic, rising, beauti",
+     "url": "https://pixabay.com/videos/id-37712/",
+     "duration": 27.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/04/30/37712-414754673_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:3068",
+     "source": "Pixabay",
+     "title": "smoke, vapor, smoke plume, blue, swirling, rising, billowing, abstract, dark, bl",
+     "url": "https://pixabay.com/videos/id-3068/",
+     "duration": 10.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "put: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2016/05/08/3068-165796695_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:175487",
+     "source": "Pixabay",
+     "title": "sunrise, cloud, sun, sky, aerial, dawn, morning, cloudscape, horizon, fog, sunli",
+     "url": "https://pixabay.com/videos/id-175487/",
+     "duration": 32.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2023/08/10/175487-853593513_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:33013",
+     "source": "Pixabay",
+     "title": "marina, yacht, sailing ships, water, harbor, view, sea, port, from above, drones",
+     "url": "https://pixabay.com/videos/id-33013/",
+     "duration": 18.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "ut: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2020/02/28/33013-395456427_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    },
+    {
+     "id": "pb:203322",
+     "source": "Pixabay",
+     "title": "sky, clouds, above the clouds, drone, nature, landscape",
+     "url": "https://pixabay.com/videos/id-203322/",
+     "duration": 12.0,
+     "motion": null,
+     "score": null,
+     "rejected": "unreadable",
+     "query": "sun rising above",
+     "error": "t: Server returned 429 Too Many Requests\nError opening input file https://cdn.pixabay.com/video/2024/03/07/203322-920603057_medium.mp4.\nError opening input files: Server returned 429 Too Many Requests"
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  },
+  "5": {
+   "target": "smiling woman taking a deep breath outdoors in soft light",
+   "query": "smiling woman taking deep breath",
+   "retry_query": "smiling woman taking",
+   "threshold": 0.2777,
+   "model": "open_clip:ViT-B-32/laion2b_e16",
+   "chosen": null,
+   "score": null,
+   "best_score": 0.2473,
+   "weak": true,
+   "candidates": [
+    {
+     "id": "pb:91",
+     "source": "Pixabay",
+     "title": "woman, photographer, camera, photography, beach, coastline, sea, ocean, cityscap",
+     "url": "https://pixabay.com/videos/id-91/",
+     "duration": 15.0,
+     "motion": 0.01429,
+     "score": 0.212,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.1582,
+      0.2046,
+      0.1883,
+      0.212
+     ],
+     "best_t": 12.0
+    },
+    {
+     "id": "pb:245",
+     "source": "Pixabay",
+     "title": "photography, camera, outdoors, vintage, photographer, photos, photo shooting, pi",
+     "url": "https://pixabay.com/videos/id-245/",
+     "duration": 179.0,
+     "motion": 0.01194,
+     "score": 0.1259,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.1208,
+      0.1259,
+      0.1095,
+      0.1163
+     ],
+     "best_t": 71.6
+    },
+    {
+     "id": "pb:130209",
+     "source": "Pixabay",
+     "title": "woman, tablet, stylus, writing, note-taking, drawing, touchscreen, digital, tech",
+     "url": "https://pixabay.com/videos/id-130209/",
+     "duration": 15.0,
+     "motion": 0.00503,
+     "score": null,
+     "rejected": "static",
+     "query": "smiling woman taking deep breath"
+    },
+    {
+     "id": "pb:197489",
+     "source": "Pixabay",
+     "title": "woman, scientist, chemist, laboratory, chemistry, experiment, research, flask, r",
+     "url": "https://pixabay.com/videos/id-197489/",
+     "duration": 28.0,
+     "motion": 0.02036,
+     "score": 0.0858,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.08,
+      0.0858,
+      0.0709,
+      0.0746
+     ],
+     "best_t": 11.2
+    },
+    {
+     "id": "pb:130210",
+     "source": "Pixabay",
+     "title": "woman, tablet, stylus, writing, digital note-taking, thinking, concentration, si",
+     "url": "https://pixabay.com/videos/id-130210/",
+     "duration": 17.0,
+     "motion": 0.0106,
+     "score": 0.1799,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.1285,
+      0.1604,
+      0.1529,
+      0.1799
+     ],
+     "best_t": 13.6
+    },
+    {
+     "id": "pb:80697",
+     "source": "Pixabay",
+     "title": "doctor, physician, woman, healthcare, medicine, medical, white-coat, stethoscope",
+     "url": "https://pixabay.com/videos/id-80697/",
+     "duration": 10.0,
+     "motion": 0.0008,
+     "score": null,
+     "rejected": "static",
+     "query": "smiling woman taking deep breath"
+    },
+    {
+     "id": "pb:76888",
+     "source": "Pixabay",
+     "title": "man, smiling, farmer, happy, young, culture, senior, woman, girl, happiness, lif",
+     "url": "https://pixabay.com/videos/id-76888/",
+     "duration": 13.0,
+     "motion": 0.01,
+     "score": 0.1662,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.1641,
+      0.141,
+      0.1516,
+      0.1662
+     ],
+     "best_t": 10.4
+    },
+    {
+     "id": "pb:304019",
+     "source": "Pixabay",
+     "title": "water, dark, background, sea, deep, blue, wave, liquid, seascape, ocean, surface",
+     "url": "https://pixabay.com/videos/id-304019/",
+     "duration": 16.0,
+     "motion": 0.04247,
+     "score": 0.1522,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.1351,
+      0.13,
+      0.1247,
+      0.1522
+     ],
+     "best_t": 12.8
+    },
+    {
+     "id": "pb:2859",
+     "source": "Pixabay",
+     "title": "road, travel, driving, cars, speed, street, race, taking over",
+     "url": "https://pixabay.com/videos/id-2859/",
+     "duration": 7.0,
+     "motion": 0.10935,
+     "score": 0.0646,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.0646,
+      0.0362,
+      0.0138,
+      0.0504
+     ],
+     "best_t": 1.4
+    },
+    {
+     "id": "pb:130213",
+     "source": "Pixabay",
+     "title": "woman, smartphone, texting, sitting, smiling, communication, social-media, techn",
+     "url": "https://pixabay.com/videos/id-130213/",
+     "duration": 18.0,
+     "motion": 0.02478,
+     "score": 0.2345,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.2337,
+      0.2259,
+      0.2345,
+      0.2156
+     ],
+     "best_t": 10.8
+    },
+    {
+     "id": "pb:6044",
+     "source": "Pixabay",
+     "title": "nebula, beautiful wallpaper, space, cosmos, universe, star, starfield, interstel",
+     "url": "https://pixabay.com/videos/id-6044/",
+     "duration": 15.0,
+     "motion": 0.02998,
+     "score": 0.0837,
+     "rejected": null,
+     "query": "smiling woman taking deep breath",
+     "scores": [
+      0.0837,
+      0.0619,
+      0.0765,
+      0.0756
+     ],
+     "best_t": 3.0
+    },
+    {
+     "id": "pb:166393",
+     "source": "Pixabay",
+     "title": "Highland cattle, Highland cow, cattle, bovine, livestock, farm animal, horn, sha",
+     "url": "https://pixabay.com/videos/id-166393/",
+     "duration": 31.0,
+     "motion": 0.00817,
+     "score": null,
+     "rejected": "static",
+     "query": "smiling woman taking deep breath"
+    },
+    {
+     "id": "pb:158597",
+     "source": "Pixabay",
+     "title": "spaghetti, pasta, woman, white hair, eating, fork, tomato sauce, basil, Italian ",
+     "url": "https://pixabay.com/videos/id-158597/",
+     "duration": 58.0,
+     "motion": 0.02498,
+     "score": 0.1828,
+     "rejected": null,
+     "query": "smiling woman taking",
+     "scores": [
+      0.1457,
+      0.1405,
+      0.163,
+      0.1828
+     ],
+     "best_t": 46.4
+    },
+    {
+     "id": "pb:69748",
+     "source": "Pixabay",
+     "title": "woman, camera, instant camera, photography, photograph, smile, happiness, portra",
+     "url": "https://pixabay.com/videos/id-69748/",
+     "duration": 19.0,
+     "motion": 0.00697,
+     "score": null,
+     "rejected": "static",
+     "query": "smiling woman taking"
+    },
+    {
+     "id": "pb:69747",
+     "source": "Pixabay",
+     "title": "woman, camera, compact-camera, photography, photographer, taking-photo, outdoor,",
+     "url": "https://pixabay.com/videos/id-69747/",
+     "duration": 11.0,
+     "motion": 0.01334,
+     "score": 0.2473,
+     "rejected": null,
+     "query": "smiling woman taking",
+     "scores": [
+      0.2473,
+      0.2167,
+      0.2179,
+      0.2203
+     ],
+     "best_t": 2.2
+    }
+   ],
+   "weak_reason": "no clip at threshold"
+  }
+ },
+ "retrieval_pool": {
+  "file": "pool.json",
+  "model": "open_clip:ViT-B-32/laion2b_e16",
+  "version": "v2",
+  "candidates": 115
  }
 }

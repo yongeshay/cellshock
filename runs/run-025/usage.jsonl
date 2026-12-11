@@ -1,2 +1,6 @@
 {"stage": "ideas", "purpose": "ideas", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 578, "output_tokens": 88, "web_searches": 0, "est_usd": 0.002036, "t": "2026-12-11T16:33:48+00:00"}
 {"stage": "script", "purpose": "script", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 1882, "output_tokens": 208, "web_searches": 0, "est_usd": 0.005844, "t": "2026-12-11T16:33:49+00:00"}
+{"stage": "footage", "purpose": "cut_clip_describe", "provider": "claude", "model": "claude-haiku-5-5", "input_tokens": 2268, "output_tokens": 538, "web_searches": 0, "est_usd": 0.000496, "t": "2026-12-11T22:43:33+00:00"}
+{"stage": "footage", "purpose": "subject_judge", "provider": "claude", "model": "claude-haiku-5-5", "input_tokens": 601, "output_tokens": 189, "web_searches": 0, "est_usd": 0.000155, "t": "2026-12-11T22:43:34+00:00"}
+{"stage": "qa", "purpose": "fact_check", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 547, "output_tokens": 487, "web_searches": 0, "est_usd": 0.005964, "t": "2026-12-11T22:47:35+00:00"}
+{"stage": "package", "purpose": "package", "provider": "claude", "model": "claude-sonnet-5-5", "input_tokens": 546, "output_tokens": 160, "web_searches": 0, "est_usd": 0.002692, "t": "2026-12-11T22:47:37+00:00"}
